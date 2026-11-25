@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-18",
-  "n_total": 146,
-  "n_matched": 144,
+  "generated": "2026-11-25",
+  "n_total": 147,
+  "n_matched": 145,
   "match_rate": 98.6,
   "members": {
     "aderholt-robert-b": {
@@ -9338,6 +9338,67 @@
         "Health Care Equipment & Services",
         "Insurance",
         "Pharmaceuticals & Biotech"
+      ]
+    },
+    "hageman-harriet": {
+      "bioguide": "H001096",
+      "match_method": "state+district",
+      "matched_name": "Harriet M. Hageman",
+      "committees": [
+        {
+          "id": "HSII",
+          "name": "House Committee on Natural Resources",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSJU",
+          "name": "House Committee on the Judiciary",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSII06",
+          "name": "House Committee on Natural Resources: Energy and Mineral Resources",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSII13",
+          "name": "House Committee on Natural Resources: Water, Wildlife and Fisheries",
+          "type": "house",
+          "is_sub": true,
+          "title": "Chair"
+        },
+        {
+          "id": "HSJU10",
+          "name": "House Committee on the Judiciary: The Constitution and Limited Government",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSJU05",
+          "name": "House Committee on the Judiciary: The Administrative State, Regulatory Reform, and Antitrust",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSQJ",
+          "name": "House Select Subcommittee to Investigate the Remaining Questions Surrounding January 6, 2021",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        }
+      ],
+      "industries": [
+        "Energy",
+        "Materials",
+        "Utilities"
       ]
     }
   },
