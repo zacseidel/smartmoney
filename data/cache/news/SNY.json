@@ -1,253 +1,297 @@
 [
   {
-    "id": "be1d5eca566555edfa8986bfbbff86fd47787864908cea6df2434c23fe306e93",
+    "id": "45f089709b924b4b24b924643cb7404c8c1f2b7e8d47d46265f9b3528a8bc722",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Age-related Macular Degeneration Clinical Trial Pipeline: DelveInsight Highlights Major Advances, Transformative Therapies, and 90+ Leading Players Wheeling the Therapeutics Landscape",
-    "author": "Delveinsight",
-    "published_utc": "2026-06-18T17:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/18/3314442/0/en/Age-related-Macular-Degeneration-Clinical-Trial-Pipeline-DelveInsight-Highlights-Major-Advances-Transformative-Therapies-and-90-Leading-Players-Wheeling-the-Therapeutics-Landscape.html",
+    "title": "Moderna vs. Sanofi: Which Stock Offers More Upside Potential?",
+    "author": "Na",
+    "published_utc": "2026-12-21T15:44:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048445/moderna-vs-sanofi-which-stock-offers-more-upside-potential?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3048445",
     "tickers": [
-      "FDMT",
+      "MRNA",
+      "SNY",
       "MRK",
-      "LLY",
-      "RGNX",
-      "SNY"
+      "REGN",
+      "NVAX",
+      "INSM"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/dbcddd65-71dd-4559-8875-ae89ac4f96db",
-    "description": "DelveInsight's 2026 report reveals a robust AMD clinical trial pipeline with 90+ active players developing 100+ pipeline drugs across various clinical stages. The report highlights promising therapies including elamipretide, 4D-150, MK-8748, and SAR402663, with approximately 15+ drugs in late-stage development. Recent advances include Merck's Phase IIb/III trial initiation for MK-8748, 4D Molecular Therapeutics' Phase III enrollment completion for 4D-150, and FDA fast-track designation for SAR402663.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/21/594.jpg",
+    "description": "Moderna (MRNA) and Sanofi (SNY) both compete in respiratory vaccines, but they differ sharply in risk and valuation. Moderna is diversifying beyond COVID-19 with RSV and flu vaccines, a flu/COVID combination vaccine, and oncology candidates such as intismeran, developed with Merck, which showed positive phase III results in melanoma. However, COVID-19 vaccines still generate nearly all its product sales, it is not consistently profitable, and it trades at about 35x forward sales. Sanofi is driven by Dupixent, whose sales rose 34.5% in the first nine months of 2026, and by newer medicines and the planned $41 billion Insmed acquisition, which will weigh on near-term earnings. Sanofi trades at about 2.2x forward sales and pays a steady dividend. The article concludes Sanofi is the better pick, though Moderna holds a stronger Zacks Rank.",
     "keywords": [
-      "age-related macular degeneration",
-      "AMD",
-      "clinical trials",
-      "pipeline drugs",
-      "gene therapy",
-      "wet AMD",
-      "dry AMD",
-      "geographic atrophy",
-      "VEGF inhibitors",
-      "bispecific antibodies"
+      "Moderna",
+      "Sanofi",
+      "MRNA",
+      "SNY",
+      "respiratory vaccines",
+      "COVID-19 vaccine",
+      "influenza vaccine",
+      "combination vaccine",
+      "intismeran autogene",
+      "Merck",
+      "Keytruda",
+      "oncology",
+      "Dupixent",
+      "Regeneron",
+      "Insmed acquisition",
+      "Novavax",
+      "price-to-sales valuation",
+      "Zacks Rank",
+      "dividend",
+      "immunology",
+      "rare diseases",
+      "mFlusiva",
+      "mResvia"
     ],
     "insights": [
       {
-        "ticker": "FDMT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Advanced 4D-150 to Phase III with completed enrollment in 4FRONT-1 trial and positive interim data from Phase I/II PRISM trial; accelerating development program."
-      },
-      {
-        "ticker": "MRK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Initiated pivotal Phase IIb/III trial for MK-8748 (Tiespectus), a novel bispecific antibody for wet AMD, demonstrating commitment to advancing next-generation therapies."
-      },
-      {
-        "ticker": "LLY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Acquired Adverum Biotechnologies and its lead product ixoberogene soroparvovec (Ixo-vec) in Phase III development for wet AMD."
-      },
-      {
-        "ticker": "RGNX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Completed Phase II pivotal trials (ATMOSPHERE and ASCENT) for RGX-314 in wet AMD with topline data expected in 2026."
+        "ticker": "MRNA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Oncology pipeline and vaccine diversification offer significant upside, and estimates have improved, but heavy dependence on COVID-19 sales, continued losses, competition, and a steep valuation (about 35x forward sales) make it riskier. The article ranks Sanofi as the better pick."
       },
       {
         "ticker": "SNY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Developing SAR402663, a one-time intravitreal gene therapy for neovascular AMD that received FDA fast-track designation in September 2025."
+        "sentiment_reasoning": "Strong Dupixent growth, rising sales of newer medicines, a diversified revenue base, a reasonable valuation (about 2.2x forward sales), rising 2026 and 2027 EPS estimates, and a consistent dividend support the case. Risks include Dupixent's 2031 U.S. patent expiry, vaccine pricing pressure, and near-term earnings dilution from the Insmed deal."
+      },
+      {
+        "ticker": "MRK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Merck co-develops intismeran with Moderna, and the combination with Keytruda showed positive phase III results in melanoma and a phase II interim signal in urothelial cancer, supporting its oncology franchise. The article also notes Merck's Enflonsia as a competitor to Sanofi's vaccine business."
+      },
+      {
+        "ticker": "REGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Regeneron co-develops Dupixent with Sanofi, the key driver of Sanofi's growth, and recently expanded its collaboration with Sanofi by adding four early-stage immunology programs."
+      },
+      {
+        "ticker": "NVAX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Novavax's partnership with Sanofi expands its COVID-19 presence through Nuvaxovid, and a Sanofi combination vaccine trial is ongoing. The article gives no clear view on its financial outlook, so the sentiment is neutral."
+      },
+      {
+        "ticker": "INSM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Sanofi plans to acquire Insmed for about $41 billion, adding marketed respiratory drugs and a phase III candidate that could strengthen Sanofi's growth. The deal is debt-financed and expected to weigh on near-term profitability, so the sentiment is neutral."
       }
     ]
   },
   {
-    "id": "ef9bc81cedab159312f05098531b47633f5e8069dcf4f24ef5b71e30c7eafef9",
+    "id": "9c7d8fe0209238f60575f8a0e2a56b563dc156eefe4e4ba8dc5c569e0fa8b250",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "[Latest] Global GLP-1 Receptor Agonist Market Size/Share Worth USD 95.3 Billion by 2035 at a 12.1% CAGR: Healthcare Foresights (Analysis, Outlook, Leaders, Report, Trends, Forecast, Segmentation, Growth Rate, Value, SWOT Analysis)",
-    "author": "Healthcare Foresights",
-    "published_utc": "2026-06-16T22:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/16/3313125/0/en/Latest-Global-GLP-1-Receptor-Agonist-Market-Size-Share-Worth-USD-95-3-Billion-by-2035-at-a-12-1-CAGR-Healthcare-Foresights-Analysis-Outlook-Leaders-Report-Trends-Forecast-Segmentat.html",
+    "title": "NVS' Rare Autoimmune Disorder Drug Misses Primary Goal in Study",
+    "author": "Na",
+    "published_utc": "2026-12-21T13:01:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048288/nvs-rare-autoimmune-disorder-drug-misses-primary-goal-in-study?cid=CS-ZC-FT-analyst_blog|company_news_medical_sector-3048288",
     "tickers": [
-      "NVO",
-      "LLY",
-      "AZN",
-      "GSK",
-      "PFE",
-      "MRK",
-      "SNY",
-      "ZLDPY"
+      "NVS",
+      "IONS",
+      "SNY"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/74609d89-5437-4826-b7b8-31238ea2e65c",
-    "description": "The global GLP-1 receptor agonist market, valued at USD 28.7 billion in 2025, is projected to grow to USD 95.3 billion by 2035 at a 12.1% CAGR. Growth is driven by rising type 2 diabetes and obesity cases, technological innovations including oral formulations, and expanded insurance coverage. North America leads the market while Asia Pacific shows the highest growth rate.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b7/2350.jpg",
+    "description": "Novartis announced that its phase III VAYHIT1 study of investigational antibody ianalumab in newly diagnosed immune thrombocytopenia (ITP) missed its primary endpoint of stable response off treatment at 12 months, though results numerically favored ianalumab without statistical significance. Safety was consistent with prior studies. Positive phase III VAYHIT2 data in second-line ITP (combined with eltrombopag) and ongoing phase II VAYHIT3 keep development prospects alive. The article also notes setbacks for del-desiran and pelacarsen, mixed results for remibrutinib (Rhapsido) in hidradenitis suppurativa, and strong sales of key brands offsetting Entresto generic competition. Sanofi is cited as another top-ranked pharma stock.",
     "keywords": [
-      "GLP-1 receptor agonist",
-      "type 2 diabetes",
-      "obesity management",
-      "pharmaceutical market",
-      "semaglutide",
-      "tirzepatide",
-      "market forecast",
-      "healthcare innovation"
+      "Novartis",
+      "ianalumab",
+      "immune thrombocytopenia",
+      "VAYHIT1",
+      "VAYHIT2",
+      "VAYHIT3",
+      "phase III",
+      "primary endpoint",
+      "pelacarsen",
+      "del-desiran",
+      "Rhapsido",
+      "remibrutinib",
+      "Entresto generic competition",
+      "Kisqali",
+      "Kesimpta",
+      "Scemblix",
+      "Leqvio",
+      "Sanofi"
     ],
     "insights": [
       {
-        "ticker": "NVO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key market player in the rapidly growing GLP-1 receptor agonist market with strong market presence and expected continued growth through 2035."
+        "ticker": "NVS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The VAYHIT1 failure and setbacks with del-desiran and pelacarsen weigh negatively, and generic erosion of Entresto is a pressure. However, positive VAYHIT2 results, strong sales of priority brands, and a Zacks Rank #2 (Buy) offset these concerns, leaving an overall balanced outlook."
       },
       {
-        "ticker": "LLY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key market player with recent positive development: advanced orforglipron (oral GLP-1 agonist) with positive Phase 3 results in December 2025, positioning for potential 2026 approval and launch."
+        "ticker": "IONS",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Pelacarsen, which Ionis discovered and led in early development, failed to show a statistically significant reduction in major cardiovascular events in the HORIZON study, a setback for a candidate Novartis licensed from Ionis."
       },
       {
-        "ticker": "AZN",
+        "ticker": "SNY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a key market player in the expanding GLP-1 receptor agonist sector with strong growth prospects."
+        "sentiment_reasoning": "Sanofi carries a Zacks Rank #2 (Buy), its shares have risen 23.4% year to date, and the consensus earnings estimate for 2027 has risen from $5.19 to $5.43 over the past 60 days, indicating improving analyst sentiment."
+      }
+    ]
+  },
+  {
+    "id": "1b94e8ebdc202225765fb17e7030c3eace249cfc63507f1576eab8bc19f97727",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Can Moderna's Flu Shot Become a Meaningful Growth Driver?",
+    "author": "Na",
+    "published_utc": "2026-12-16T15:39:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3046395/can-moderna-s-flu-shot-become-a-meaningful-growth-driver?cid=CS-ZC-FT-analyst_blog|quick_take-3046395",
+    "tickers": [
+      "MRNA",
+      "GSK",
+      "SNY",
+      "CSLLY"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/db/3160.jpg",
+    "description": "Moderna's mFlusiva, the first mRNA-based flu vaccine, received FDA approval in August 2026 and launched after the contracting cycle had largely closed, yet reached over 25% of U.S. retail pharmacies and more than 110,000 vaccinations, exceeding expectations. 2027 is expected to be the first full contracting cycle. Canada approved the vaccine in November 2026, and the EMA's CHMP recommended authorization for adults 50 and older, pending European Commission decision. Phase III data showed 26.6% relative vaccine efficacy versus standard-dose vaccine. Moderna faces strong competition from CSL Seqirus, GSK and Sanofi, and GSK's advancing mRNA flu vaccine could add competition. Moderna shares are up 641% year-to-date and trade at a steep premium on price-to-sales, while loss-per-share estimates for 2026 and 2027 have improved, and the stock carries a Zacks Rank #3 (Hold).",
+    "keywords": [
+      "Moderna",
+      "mFlusiva",
+      "mRNA flu vaccine",
+      "FDA approval",
+      "EMA CHMP",
+      "European launch",
+      "contracting cycle",
+      "vaccine efficacy",
+      "GSK",
+      "CSL Seqirus",
+      "Sanofi",
+      "competition",
+      "price-to-sales",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "MRNA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Early mFlusiva traction, regulatory progress in Canada and the EU, and improving loss estimates are positive, but the stock's 641% year-to-date gain, steep valuation premium (31.98x forward sales vs. 2.11x industry), limited initial uptake, and intense competition offset these gains. The Zacks Rank #3 (Hold) also supports a neutral view."
       },
       {
         "ticker": "GSK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed among key market players in the growing GLP-1 receptor agonist market."
-      },
-      {
-        "ticker": "PFE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key player in the high-growth GLP-1 receptor agonist market."
-      },
-      {
-        "ticker": "MRK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a key market player in the expanding GLP-1 receptor agonist sector."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "GSK is an established competitor in the flu market and is advancing its own mRNA flu vaccine to late-stage development after positive phase II results, which could intensify competition for Moderna. The article presents no direct financial impact on GSK itself, so the view is neutral."
       },
       {
         "ticker": "SNY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a major player in the high-growth GLP-1 receptor agonist market with significant market opportunities."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Sanofi is named as an established player with strong distribution networks and a broad influenza vaccine portfolio, posing competitive pressure to Moderna. The article offers no specific performance data for Sanofi, so the rating is neutral."
       },
       {
-        "ticker": "ZLDPY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key player in the growing GLP-1 receptor agonist market."
+        "ticker": "CSLLY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "CSL Seqirus is described as a dominant incumbent in the seasonal flu market with established networks and enhanced formulations for older adults, creating a competitive challenge for Moderna. No direct performance data is given, so the rating is neutral."
       }
     ]
   },
   {
-    "id": "481c353c5142cc9f06db8b0164cf92b1672ff02861e6de4dcba272962a556a89",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "FDA OKs Sanofi Diabetes Drug In Newly Diagnosed Pediatric Patients",
-    "author": "Vandana Singh",
-    "published_utc": "2026-06-15T17:15:21Z",
-    "article_url": "https://www.benzinga.com/news/fda/26/06/53204769/fda-sanofi-diabetes-drug-in-newly-diagnosed-pediatric-patients?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "SNY"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/15/Sanofi-SA.jpeg",
-    "description": "The FDA has granted accelerated approval to Sanofi's Tzield (teplizumab-mzwv) to delay the decline of endogenous insulin production in children ages 8 to 17 recently diagnosed with stage 3 type 1 diabetes. The approval was based on Phase 3 PROTECT study data showing Tzield significantly slowed the decline in C-peptide levels versus placebo. This expands the drug's use following an earlier April 2026 label expansion for stage 2 disease patients as young as 1 year old.",
-    "keywords": [
-      "FDA approval",
-      "Tzield",
-      "teplizumab-mzwv",
-      "type 1 diabetes",
-      "pediatric patients",
-      "accelerated approval",
-      "PROTECT study",
-      "beta-cell function",
-      "C-peptide levels"
-    ],
-    "insights": [
-      {
-        "ticker": "SNY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "FDA approval of Tzield for newly diagnosed pediatric T1D patients represents a significant label expansion and regulatory milestone. The drug demonstrated clinical efficacy in slowing beta-cell function decline. However, the stock was down 0.97% at publication, suggesting the market may have already priced in this approval or had other concerns."
-      }
-    ]
-  },
-  {
-    "id": "d2b6c73f63cf8b291569a319a85c6ce2a149922b1dca77bcc76c71ef80c2ad92",
+    "id": "b82d6b4f554f4f5233fa24293bfb55423b2d1b503deb593b4b507aca0b29df44",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Osteoarthritis Market Expected to Showcase Moderate Growth at a CAGR of 3% During the Forecast Period (2026\u20132036) Driven by Emerging Therapies and Rising Disease Burden | DelveInsight",
-    "author": "Delveinsight",
-    "published_utc": "2026-06-15T17:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/15/3312034/0/en/Osteoarthritis-Market-Expected-to-Showcase-Moderate-Growth-at-a-CAGR-of-3-During-the-Forecast-Period-2026-2036-Driven-by-Emerging-Therapies-and-Rising-Disease-Burden-DelveInsight.html",
+    "title": "MoonLake Announces the PDUFA Goal Date for its Biologics License Application for Sonelokimab in Hidradenitis Suppurativa and Advances its U.S. Commercial Build and a New Phase 3 Trial in Palmoplantar Pustulosis",
+    "author": "Not Specified",
+    "published_utc": "2026-12-15T13:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/15/3421481/0/en/moonlake-announces-the-pdufa-goal-date-for-its-biologics-license-application-for-sonelokimab-in-hidradenitis-suppurativa-and-advances-its-u-s-commercial-build-and-a-new-phase-3-tri.html",
     "tickers": [
-      "PCRX",
       "SNY"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/dbcddd65-71dd-4559-8875-ae89ac4f96db",
-    "description": "The osteoarthritis market is projected to grow at a 3% CAGR from 2026 to 2036, reaching USD 32.5 billion in 2025 across seven major markets. Growth is driven by an aging population, rising disease prevalence, and the launch of emerging therapies including LEVI-04, ZILOSUL, TissueGene-C, and AMZ001. Current treatment is dominated by opioids, but novel disease-modifying therapies and regenerative medicine approaches are expected to reshape the market landscape.",
+    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/f894fe8c-bb73-4375-a7de-30c9195f573a",
+    "description": "The FDA accepted MoonLake's Biologics License Application for sonelokimab, an IL-17A/IL-17F-inhibiting Nanobody, for moderate-to-severe hidradenitis suppurativa in adults and adolescents 12 and older, with a PDUFA goal date of September 30, 2027 and no advisory committee planned. MoonLake appointed Liz Gutierrez and Tino Anthamatten as U.S. commercial leaders, selected Miami as its U.S. headquarters, and added Owen Hughes to its Board. It also started NOVA, a 52-week global Phase 3 trial in palmoplantar pustulosis, with the first patient dosed in December 2026. Potential U.S. launch is expected in H2 2027 if approved.",
     "keywords": [
-      "osteoarthritis market",
-      "emerging therapies",
-      "disease-modifying drugs",
-      "regenerative medicine",
-      "stem cell therapy",
-      "aging population",
-      "market growth",
-      "clinical trials"
+      "MoonLake Immunotherapeutics",
+      "sonelokimab",
+      "hidradenitis suppurativa",
+      "PDUFA",
+      "Biologics License Application",
+      "FDA",
+      "palmoplantar pustulosis",
+      "NOVA trial",
+      "Phase 3",
+      "commercial launch",
+      "Nanobody",
+      "IL-17A",
+      "IL-17F",
+      "psoriatic arthritis",
+      "Miami headquarters",
+      "Board of Directors"
     ],
     "insights": [
       {
-        "ticker": "PCRX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "PCRX-201 (enekinragene inzadenovec), a gene therapy candidate, is highlighted as an emerging therapy expected to transform the osteoarthritis market landscape."
-      },
-      {
         "ticker": "SNY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "SAR446959 is listed among leading emerging osteoarthritis candidates expected to address unmet treatment needs and contribute to market expansion."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Referenced only as the owner of the Nanobody trademarks through Ablynx. The article contains no financial or business developments involving Sanofi, so the mention is neutral."
       }
     ]
   },
   {
-    "id": "8a9271c1ac678c45df087ad118d0b768e55e1fa1b59969fe08c7d630329fe5c5",
+    "id": "6be2d457c849684b116b3edf37c2dda26f58b96fb65a853cfbafc9ef13ba63b4",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Press Release: Sanofi\u2019s Tzield approved in the US as the first disease-modifying therapy for patients recently diagnosed with stage 3 type 1 diabetes",
-    "author": "Sanofi",
-    "published_utc": "2026-06-12T22:09:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/12/3311349/0/en/Press-Release-Sanofi-s-Tzield-approved-in-the-US-as-the-first-disease-modifying-therapy-for-patients-recently-diagnosed-with-stage-3-type-1-diabetes.html",
+    "title": "MRNA's Flu Jab Gets CHMP Nod, Updates Data on Multiple Myeloma Therapy",
+    "author": "Na",
+    "published_utc": "2026-12-14T16:19:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3045259/mrna-s-flu-jab-gets-chmp-nod-updates-data-on-multiple-myeloma-therapy?cid=CS-ZC-FT-analyst_blog|investment_ideas-3045259",
     "tickers": [
+      "MRNA",
+      "CSLLY",
+      "GSK",
       "SNY"
     ],
-    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/06da731a-67a1-4258-939f-6ef0531ee3bf",
-    "description": "The FDA has granted accelerated approval to Sanofi's Tzield (teplizumab-mzwv) for children aged 8-17 years recently diagnosed with stage 3 type 1 diabetes, making it the first disease-modifying therapy for this indication. The approval is based on the PROTECT phase 3 study showing significant slowing of C-peptide decline compared to placebo. A confirmatory BETA-PRESERVE study is ongoing.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/db/3160.jpg",
+    "description": "Moderna received a positive CHMP opinion recommending EU marketing authorization for mFlusiva, its mRNA seasonal flu vaccine for adults 50 and older, which showed 26.6% relative efficacy over a standard-dose vaccine in a phase III study; the European Commission makes the final decision. Separately, updated phase I/II data for mRNA-2808, a multiplexed T-cell engager for relapsed/refractory multiple myeloma, showed a 45% overall response rate among 22 evaluable patients, though 74% of patients had grade 3 or higher adverse events. The stock has surged over 700% year to date, and the article notes competition from CSL Seqirus, GSK and Sanofi as a challenge for flu vaccine uptake.",
     "keywords": [
-      "type 1 diabetes",
-      "Tzield",
-      "teplizumab",
-      "FDA approval",
-      "accelerated approval",
-      "disease-modifying therapy",
-      "stage 3 T1D",
-      "autoimmune disease",
-      "monoclonal antibody",
-      "clinical trial"
+      "Moderna",
+      "mFlusiva",
+      "mRNA",
+      "influenza vaccine",
+      "CHMP",
+      "European Medicines Agency",
+      "mRNA-2808",
+      "multiple myeloma",
+      "T-cell engager",
+      "MyEngage",
+      "oncology pipeline",
+      "COVID-19 vaccines"
     ],
     "insights": [
       {
-        "ticker": "SNY",
+        "ticker": "MRNA",
         "sentiment": "positive",
-        "sentiment_reasoning": "Sanofi received FDA accelerated approval for Tzield in a new indication (stage 3 T1D in children 8-17 years), expanding its market opportunity. This represents a significant regulatory milestone as the first disease-modifying therapy for this patient population, addressing an unmet medical need affecting approximately 64,000 newly diagnosed patients annually in the US."
+        "sentiment_reasoning": "Received a favorable CHMP opinion for mFlusiva and encouraging early myeloma data with a 45% overall response rate, supporting diversification beyond declining COVID-19 vaccine demand. Sentiment is tempered by high adverse event rates, unproven commercial uptake, and the need for further clinical validation."
+      },
+      {
+        "ticker": "CSLLY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as an established competitor in the influenza vaccine market that could limit mFlusiva's commercial uptake; no direct impact on the company is reported."
+      },
+      {
+        "ticker": "GSK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named as a competitor with established influenza vaccines; the article presents no direct positive or negative development for the company."
+      },
+      {
+        "ticker": "SNY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named as a competitor with established influenza vaccines; the article presents no direct positive or negative development for the company."
       }
     ]
   }

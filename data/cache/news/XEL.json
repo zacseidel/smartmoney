@@ -1,56 +1,171 @@
 [
   {
-    "id": "801239eeaccc3fc87778e81e7623c99bcd56d0a339357a28fc095d555b8c9977",
+    "id": "7053cfdefb236933a4978e7ca08cada3fe558e7615e5e509e4d9df0ac63e2466",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Can Minnesota's Large-Load Rate Rules Support Otter Tail's Growth?",
+    "author": "Na",
+    "published_utc": "2026-12-17T16:51:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047301/can-minnesota-s-large-load-rate-rules-support-otter-tail-s-growth?cid=CS-ZC-FT-analyst_blog_plus|zer_report_insights-3047301",
+    "tickers": [
+      "OTTR",
+      "XEL",
+      "XELLL",
+      "IDA"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/fe/332.jpg",
+    "description": "The Minnesota Public Utilities Commission approved new rate schedules for very large customers (loads above 75 MW) of Otter Tail Power, with additional review for system-intensive projects of 20 MW or more. The framework clarifies that large customers fund needed system upgrades and creates a mechanism to pass benefits to existing retail customers, giving Otter Tail clearer terms for prospective data center and industrial customers. Separately, Otter Tail faces a pending general rate case with $28.6 million in interim rate relief subject to refund, with a final decision expected in April 2027. The company also has an $855 million transmission plan for 2026-2030, and management expects the Electric segment to make up about 70% of earnings in 2028. The stock has fallen 18.3% over six months, versus a 6.6% drop for its industry, and carries a Zacks Rank #3 (Hold).",
+    "keywords": [
+      "Otter Tail Power",
+      "Minnesota Public Utilities Commission",
+      "large load rate schedules",
+      "data centers",
+      "interim rate relief",
+      "rate case",
+      "transmission plan",
+      "Electric segment",
+      "Zacks Rank",
+      "utility regulation"
+    ],
+    "insights": [
+      {
+        "ticker": "OTTR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The new large-load framework gives clearer terms for future data center and industrial connections, a positive development, but earnings benefit depends on signed customer commitments and the final rate case decision, which is pending until April 2027. The stock's 18.3% six-month decline and Zacks Rank #3 (Hold) also temper the outlook."
+      },
+      {
+        "ticker": "XEL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article cites Xcel's signed electricity supply agreement for a Google data center in Pine Island, Minnesota, which illustrates a concrete customer commitment that lets the utility plan around new demand."
+      },
+      {
+        "ticker": "XELLL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article cites Xcel's signed electricity supply agreement for a Google data center in Pine Island, Minnesota, which illustrates a concrete customer commitment that lets the utility plan around new demand."
+      },
+      {
+        "ticker": "IDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article mentions Idaho Power's regulator-approved special contract to serve a Meta data center, allowing annual renewable procurement to cover usage. It is presented as an example of project-specific terms, without a clear financial impact stated."
+      }
+    ]
+  },
+  {
+    "id": "5306ca42ff4f4c00406e4e9fc8caccb6cfe055c1b7c81d468efd541273f900dd",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Is OTTR Worth Buying at a Discount as Its Utility Spending Picks Up?",
+    "author": "Na",
+    "published_utc": "2026-12-17T16:24:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047285/is-ottr-worth-buying-at-a-discount-as-its-utility-spending-picks-up?cid=CS-ZC-FT-analyst_blog_plus|zer_report_insights-3047285",
+    "tickers": [
+      "OTTR",
+      "IDA",
+      "XEL",
+      "XELLL"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/6f/861.jpg",
+    "description": "Otter Tail Corporation (OTTR) trades below its industry and five-year historical earnings multiples (15.3X forward earnings vs. 16X industry and 16.8X five-year median) as it expands its regulated electric utility, with the rate base projected to grow about 10% annually from $2.11 billion in 2025 through 2030. Capital expenditures of $451.6 million in the first nine months of 2026 exceeded operating cash flow of $307.9 million, and the company plans to fund the buildout with a $548 million net increase in debt rather than equity through 2030. The valuation discount offers appeal if project cost recovery stays timely and operations increasingly fund investment, but the stock has fallen 18.3% over six months versus a 6.6% industry decline and carries a Zacks Rank #3 (Hold).",
+    "keywords": [
+      "Otter Tail",
+      "OTTR",
+      "regulated utility",
+      "rate base",
+      "valuation discount",
+      "capital expenditures",
+      "operating cash flow",
+      "debt financing",
+      "riders",
+      "forward earnings",
+      "Zacks Rank",
+      "electric utility"
+    ],
+    "insights": [
+      {
+        "ticker": "OTTR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The stock trades at a discount to industry and historical multiples and has a favorable Value Score of B, supporting a positive case. However, construction spending exceeds operating cash flow, the plan relies on increased debt, the pipe business contributes less profit, and the stock has dropped 18.3% in six months with a Zacks Rank #3 (Hold), balancing the outlook."
+      },
+      {
+        "ticker": "IDA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The company raised its quarterly dividend to 90 cents per share in September while expecting capital spending to remain elevated, indicating it can balance payouts with investment."
+      },
+      {
+        "ticker": "XEL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Xcel used a different funding mix, issuing 10.5 million shares in Q3 2026 through forward agreements or at-the-market transactions. The article presents this as a contrast to Otter Tail's approach rather than a clear positive or negative signal."
+      },
+      {
+        "ticker": "XELLL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Xcel used a different funding mix, issuing 10.5 million shares in Q3 2026 through forward agreements or at-the-market transactions. The article presents this as a contrast to Otter Tail's approach rather than a clear positive or negative signal."
+      }
+    ]
+  },
+  {
+    "id": "2a2d17962e3e25c29c828ce8ed2f8b8eca1b3779e63a63ffbc1112810b97245b",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Aligned Data Centers Breaks Ground on \u201cProject Caprock,\u201d a Sustainable 540 MW Next-Generation Data Center Campus in Northwest Texas",
-    "author": "Aligned Data Centers",
-    "published_utc": "2026-04-09T20:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/09/3271435/0/en/Aligned-Data-Centers-Breaks-Ground-on-Project-Caprock-a-Sustainable-540-MW-Next-Generation-Data-Center-Campus-in-Northwest-Texas.html",
+    "title": "Electric cooperatives welcome permitting reform to strengthen reliability, affordability",
+    "author": "Na",
+    "published_utc": "2026-12-03T19:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/03/3415211/0/en/electric-cooperatives-welcome-permitting-reform-to-strengthen-reliability-affordability.html",
     "tickers": [
       "XEL",
       "XELLL"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/c887826d-7bf6-4290-8637-81bfdba9c08f",
-    "description": "Aligned Data Centers announced the groundbreaking of Project Caprock, a 540 MW sustainable data center campus in Hale County, Texas, expected to generate $5B in regional economic investment. The inaugural facility (LBB-01) is anticipated to be operational in Q1 2027. The company also closed a $2.58B credit facility to support continued U.S. expansion.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/688881e4-20de-441b-911b-bd0b15692eea",
+    "description": "The Minnesota Rural Electric Association welcomed congressional passage and presidential signing of the Bipartisan American Affordability and Jobs Act of 2026, a permitting reform law intended to reduce delays and add certainty to federal review of energy and infrastructure projects. The association says Minnesota electric cooperatives need a timelier, more predictable permitting process to build transmission that supports growing demand, reliability, affordability, and the state's carbon-free electricity standard. Cited projects include PowerOn Midwest, a 765-kV backbone across southern Minnesota, and the MariBell Transmission Project, a roughly 140-mile line, which together are expected to enable more than 12,000 MW of new generation.",
     "keywords": [
-      "data center",
-      "AI infrastructure",
-      "sustainable technology",
-      "Texas expansion",
-      "liquid cooling",
-      "economic development",
-      "credit facility"
+      "permitting reform",
+      "electric cooperatives",
+      "transmission",
+      "Bipartisan American Affordability and Jobs Act",
+      "PowerOn Midwest",
+      "MariBell Transmission Project",
+      "carbon-free electricity standard",
+      "grid reliability",
+      "Minnesota Rural Electric Association",
+      "federal permitting"
     ],
     "insights": [
       {
         "ticker": "XEL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Xcel Energy is partnering on a transformative infrastructure project that will generate substantial revenue from a major customer while maintaining grid reliability. The partnership demonstrates the utility's capability to support large-scale industrial development and positions it well for long-term commercial relationships."
+        "sentiment_reasoning": "Co-developer of PowerOn Midwest; the permitting reform is expected to ease delays for transmission projects in which it participates."
       },
       {
         "ticker": "XELLL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Xcel Energy is partnering on a transformative infrastructure project that will generate substantial revenue from a major customer while maintaining grid reliability. The partnership demonstrates the utility's capability to support large-scale industrial development and positions it well for long-term commercial relationships."
+        "sentiment_reasoning": "Co-developer of PowerOn Midwest; the permitting reform is expected to ease delays for transmission projects in which it participates."
       }
     ]
   },
   {
-    "id": "ba694f3fc77d9dc1bcbea57e7799c51d2f5cbb752e62790ed9f87b53fcf03e8c",
+    "id": "e8f2cb6f928a5691d6dd6ec84ba52c7019ee622023139ed40d4d8138f67f34c6",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "3 Utility Stocks With Strong Dividends and Room to Run Higher",
-    "author": "Dan Schmidt",
-    "published_utc": "2026-04-06T17:09:00Z",
-    "article_url": "https://www.investing.com/analysis/3-utility-stocks-with-strong-dividends-and-room-to-run-higher-200677919",
+    "title": "These 6 Utility Stocks Offer Income and a Link to Power Demand",
+    "author": "Reuben Gregg Brewer",
+    "published_utc": "2026-11-06T13:15:00Z",
+    "article_url": "https://www.fool.com/investing/2026/11/06/these-6-utility-stocks-offer-income-and-a-link-to/?source=iedfolrf0000001",
     "tickers": [
       "NEE",
       "NEEpN",
@@ -59,288 +174,272 @@
       "NEEpU",
       "NEEpV",
       "NEEpW",
+      "DUK",
+      "DUKB",
+      "DUKH",
+      "DUKU",
+      "DUKpA",
+      "SO",
+      "SOJC",
+      "SOJD",
+      "SOJE",
+      "SOJF",
+      "SOMN",
+      "AEP",
+      "D",
       "XEL",
       "XELLL",
-      "WEC"
+      "ENB"
     ],
-    "amp_url": "https://m.investing.com/analysis/3-utility-stocks-with-strong-dividends-and-room-to-run-higher-200677919?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "As geopolitical tensions drive investors toward safe-haven sectors, three utility stocks offer attractive combinations of steady dividend income and capital appreciation potential. NextEra Energy, Xcel Energy, and WEC Energy Group are highlighted for their strong dividend histories, consistent earnings growth, and low volatility characteristics that provide stability during market turbulence.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F893146%2F26_10_07-glowing-power-lines-_mf-dload-gettyimages-2224775705-1280x720-273823a.jpg&w=1200&op=resize",
+    "description": "Six major U.S. utility stocks are positioned to benefit from expected 60% growth in electricity demand between 2025 and 2045. NextEra Energy, Duke Energy, Southern Company, American Electric Power, Dominion Energy, and Xcel Energy all offer dividend yields ranging from 2.8% to 3.8% and have substantial capital investment plans supporting earnings growth of 5-9% annually.",
     "keywords": [
       "utility stocks",
-      "dividend yields",
-      "safe-haven investments",
-      "geopolitical risk",
+      "electricity demand",
+      "dividend yield",
+      "capital investment",
       "renewable energy",
-      "regulated utilities",
-      "capital appreciation"
+      "nuclear power",
+      "regulated utilities"
     ],
     "insights": [
       {
         "ticker": "NEE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company combines stable regulated utility (Florida Power and Light) with fast-growing renewable energy assets. Offers 2.7% dividend yield with 31 consecutive years of dividend increases and 10% annualized growth over five years. Stock shows bullish technical patterns (wedge consolidation, RSI and MACD buying pressure) despite trading at premium 25x forward earnings valuation."
+        "sentiment_reasoning": "World's largest utility by market cap with diversified business model combining regulated utilities and renewable energy. Acquiring Dominion to expand nuclear power portfolio and capitalize on growing electricity demand."
       },
       {
         "ticker": "NEEpN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company combines stable regulated utility (Florida Power and Light) with fast-growing renewable energy assets. Offers 2.7% dividend yield with 31 consecutive years of dividend increases and 10% annualized growth over five years. Stock shows bullish technical patterns (wedge consolidation, RSI and MACD buying pressure) despite trading at premium 25x forward earnings valuation."
+        "sentiment_reasoning": "World's largest utility by market cap with diversified business model combining regulated utilities and renewable energy. Acquiring Dominion to expand nuclear power portfolio and capitalize on growing electricity demand."
       },
       {
         "ticker": "NEEpS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company combines stable regulated utility (Florida Power and Light) with fast-growing renewable energy assets. Offers 2.7% dividend yield with 31 consecutive years of dividend increases and 10% annualized growth over five years. Stock shows bullish technical patterns (wedge consolidation, RSI and MACD buying pressure) despite trading at premium 25x forward earnings valuation."
+        "sentiment_reasoning": "World's largest utility by market cap with diversified business model combining regulated utilities and renewable energy. Acquiring Dominion to expand nuclear power portfolio and capitalize on growing electricity demand."
       },
       {
         "ticker": "NEEpT",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company combines stable regulated utility (Florida Power and Light) with fast-growing renewable energy assets. Offers 2.7% dividend yield with 31 consecutive years of dividend increases and 10% annualized growth over five years. Stock shows bullish technical patterns (wedge consolidation, RSI and MACD buying pressure) despite trading at premium 25x forward earnings valuation."
+        "sentiment_reasoning": "World's largest utility by market cap with diversified business model combining regulated utilities and renewable energy. Acquiring Dominion to expand nuclear power portfolio and capitalize on growing electricity demand."
       },
       {
         "ticker": "NEEpU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company combines stable regulated utility (Florida Power and Light) with fast-growing renewable energy assets. Offers 2.7% dividend yield with 31 consecutive years of dividend increases and 10% annualized growth over five years. Stock shows bullish technical patterns (wedge consolidation, RSI and MACD buying pressure) despite trading at premium 25x forward earnings valuation."
+        "sentiment_reasoning": "World's largest utility by market cap with diversified business model combining regulated utilities and renewable energy. Acquiring Dominion to expand nuclear power portfolio and capitalize on growing electricity demand."
       },
       {
         "ticker": "NEEpV",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company combines stable regulated utility (Florida Power and Light) with fast-growing renewable energy assets. Offers 2.7% dividend yield with 31 consecutive years of dividend increases and 10% annualized growth over five years. Stock shows bullish technical patterns (wedge consolidation, RSI and MACD buying pressure) despite trading at premium 25x forward earnings valuation."
+        "sentiment_reasoning": "World's largest utility by market cap with diversified business model combining regulated utilities and renewable energy. Acquiring Dominion to expand nuclear power portfolio and capitalize on growing electricity demand."
       },
       {
         "ticker": "NEEpW",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company combines stable regulated utility (Florida Power and Light) with fast-growing renewable energy assets. Offers 2.7% dividend yield with 31 consecutive years of dividend increases and 10% annualized growth over five years. Stock shows bullish technical patterns (wedge consolidation, RSI and MACD buying pressure) despite trading at premium 25x forward earnings valuation."
+        "sentiment_reasoning": "World's largest utility by market cap with diversified business model combining regulated utilities and renewable energy. Acquiring Dominion to expand nuclear power portfolio and capitalize on growing electricity demand."
       },
       {
-        "ticker": "XEL",
+        "ticker": "DUK",
         "sentiment": "positive",
-        "sentiment_reasoning": "Demonstrates impressive operational consistency with 22 consecutive years of dividend increases and 21 straight years of meeting/exceeding EPS guidance. Offers 2.9% yield with lowest dividend payout ratio (69%) among the three stocks. Trading at reasonable 21x forward earnings with low beta (0.45). Technical indicators show oversold RSI bounce with bullish momentum potential."
+        "sentiment_reasoning": "Top 10 global utility with 3.3% dividend yield, $100 billion five-year capital plan supporting 5-7% annual earnings growth, and constructive regulatory relationships across multiple states."
       },
       {
-        "ticker": "XELLL",
+        "ticker": "DUKB",
         "sentiment": "positive",
-        "sentiment_reasoning": "Demonstrates impressive operational consistency with 22 consecutive years of dividend increases and 21 straight years of meeting/exceeding EPS guidance. Offers 2.9% yield with lowest dividend payout ratio (69%) among the three stocks. Trading at reasonable 21x forward earnings with low beta (0.45). Technical indicators show oversold RSI bounce with bullish momentum potential."
+        "sentiment_reasoning": "Top 10 global utility with 3.3% dividend yield, $100 billion five-year capital plan supporting 5-7% annual earnings growth, and constructive regulatory relationships across multiple states."
       },
       {
-        "ticker": "WEC",
+        "ticker": "DUKH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Offers highest dividend yield at 3.27% with 23 consecutive years of dividend increases and 7% annualized growth. Stock has shown relative resilience during Iran conflict (roughly flat vs. broader market decline). Serves favorable Midwest regions for rate outcomes. Technical setup shows Golden Cross confirmation with RSI at 50 indicating buyer momentum, though dividend payout ratio at 78.8% is approaching warning levels."
-      }
-    ]
-  },
-  {
-    "id": "235b253077121aa71752f7869c76082a708108b7697a7ce48168411b8bd56d1c",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "GE Vernova Rallies on the AI Supercycle: Turbines, Transformers, and Cash Returns",
-    "author": "Jeffrey Neal Johnson",
-    "published_utc": "2026-02-12T17:04:00Z",
-    "article_url": "https://www.investing.com/analysis/ge-vernova-rallies-on-the-ai-supercycle-turbines-transformers-and-cash-returns-200674943",
-    "tickers": [
-      "GEV",
-      "XEL",
-      "XELLL"
-    ],
-    "amp_url": "https://m.investing.com/analysis/ge-vernova-rallies-on-the-ai-supercycle-turbines-transformers-and-cash-returns-200674943?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "GE Vernova has surged 107% over 12 months as AI data centers drive massive demand for electricity infrastructure. The company's Power segment benefits from record gas turbine backlogs (83 GW, targeting 100 GW by end-2026), while its $5.3 billion acquisition of Prolec GE strengthens its transformer business\u2014a critical bottleneck in grid modernization. With $3.7 billion in free cash flow in 2025, the company initiated dividends and buybacks. Trading at 45x earnings, the valuation reflects unprecedented visibility from a $150 billion backlog, though offshore wind challenges persist.",
-    "keywords": [
-      "AI infrastructure",
-      "data centers",
-      "electricity demand",
-      "gas turbines",
-      "grid modernization",
-      "transformers",
-      "renewable energy",
-      "cash flow",
-      "backlog growth",
-      "energy transition"
-    ],
-    "insights": [
-      {
-        "ticker": "GEV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong fundamentals driven by record backlog growth (62 GW to 83 GW), strategic acquisitions (Prolec GE for $5.3B), robust free cash flow ($3.7B in 2025), shareholder returns (dividends and buybacks), and positioned as primary infrastructure play for AI-driven electricity demand. Stock trading near all-time highs with 107% 12-month gain."
+        "sentiment_reasoning": "Top 10 global utility with 3.3% dividend yield, $100 billion five-year capital plan supporting 5-7% annual earnings growth, and constructive regulatory relationships across multiple states."
       },
       {
-        "ticker": "XEL",
+        "ticker": "DUKU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Top 10 global utility with 3.3% dividend yield, $100 billion five-year capital plan supporting 5-7% annual earnings growth, and constructive regulatory relationships across multiple states."
+      },
+      {
+        "ticker": "DUKpA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Top 10 global utility with 3.3% dividend yield, $100 billion five-year capital plan supporting 5-7% annual earnings growth, and constructive regulatory relationships across multiple states."
+      },
+      {
+        "ticker": "SO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "79-year dividend increase/maintenance history, 3.2% yield, recently completed Vogtle nuclear plants, and $81 billion capital plan supporting 7-8% long-term earnings growth."
+      },
+      {
+        "ticker": "SOJC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "79-year dividend increase/maintenance history, 3.2% yield, recently completed Vogtle nuclear plants, and $81 billion capital plan supporting 7-8% long-term earnings growth."
+      },
+      {
+        "ticker": "SOJD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "79-year dividend increase/maintenance history, 3.2% yield, recently completed Vogtle nuclear plants, and $81 billion capital plan supporting 7-8% long-term earnings growth."
+      },
+      {
+        "ticker": "SOJE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "79-year dividend increase/maintenance history, 3.2% yield, recently completed Vogtle nuclear plants, and $81 billion capital plan supporting 7-8% long-term earnings growth."
+      },
+      {
+        "ticker": "SOJF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "79-year dividend increase/maintenance history, 3.2% yield, recently completed Vogtle nuclear plants, and $81 billion capital plan supporting 7-8% long-term earnings growth."
+      },
+      {
+        "ticker": "SOMN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "79-year dividend increase/maintenance history, 3.2% yield, recently completed Vogtle nuclear plants, and $81 billion capital plan supporting 7-8% long-term earnings growth."
+      },
+      {
+        "ticker": "AEP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Top 10 global utility with 3% yield, projecting 7-9% earnings growth through 2030 backed by $78 billion capital investment plan, and highly diversified 11-state footprint."
+      },
+      {
+        "ticker": "D",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as signing a Strategic Alliance Agreement with GE Vernova securing hardware capacity through 2030s. While this indicates utility commitment to infrastructure upgrades, the article provides no direct financial impact or performance data for Xcel Energy itself."
-      },
-      {
-        "ticker": "XELLL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as signing a Strategic Alliance Agreement with GE Vernova securing hardware capacity through 2030s. While this indicates utility commitment to infrastructure upgrades, the article provides no direct financial impact or performance data for Xcel Energy itself."
-      }
-    ]
-  },
-  {
-    "id": "95e6e60b86081321831035b2b961ef4c4360afe4b5075e8a9f0576c607d9f5e1",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Maxim Reserves GE Vernova Turbine To Fuel Alberta's Energy Future",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-02-09T13:17:51Z",
-    "article_url": "https://www.benzinga.com/markets/large-cap/26/02/50477241/maxim-reserves-ge-vernova-turbine-to-fuel-albertas-energy-future?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "GEV",
-      "XEL",
-      "XELLL"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/02/09/Stuttgart--Germany---07-19-2024-Smartpho.jpeg?width=1200&height=800&fit=crop",
-    "description": "GE Vernova (GEV) stock declined 0.52% in premarket trading Monday following news of a gas turbine reservation agreement with Maxim Power Corp. for 2030 delivery as part of Alberta's Prairie Lights Power project. The stock shows strong momentum, trading 12.1% above its 20-day moving average and 23.4% above its 100-day moving average, with analysts maintaining a Buy rating and $782.24 average price target.",
-    "keywords": [
-      "gas turbine",
-      "power generation",
-      "renewable energy",
-      "Alberta energy project",
-      "stock momentum",
-      "analyst rating"
-    ],
-    "insights": [
-      {
-        "ticker": "GEV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Company secured a significant turbine manufacturing slot with Maxim Power, demonstrating continued demand for its products. Stock shows strong technical momentum (91.86 momentum score), trades above key moving averages, and maintains analyst Buy rating with $782.24 price target, indicating confidence in growth prospects."
+        "sentiment_reasoning": "Highest yield at 3.8% but characterized as a 'special-situations play' due to pending NextEra acquisition. Limited appeal to most investors despite attractive yield given uncertain acquisition timeline."
       },
       {
         "ticker": "XEL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Recently announced partnership agreement with GE Vernova to support energy projects through the 2030s, aimed at improving reliability, affordability, and sustainability for customers."
+        "sentiment_reasoning": "2.9% yield with particularly high growth prospects of 9%+ earnings growth through 2031 backed by $70 billion capital plan. Well-positioned in regions suited for solar and wind development."
       },
       {
         "ticker": "XELLL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Recently announced partnership agreement with GE Vernova to support energy projects through the 2030s, aimed at improving reliability, affordability, and sustainability for customers."
+        "sentiment_reasoning": "2.9% yield with particularly high growth prospects of 9%+ earnings growth through 2031 backed by $70 billion capital plan. Well-positioned in regions suited for solar and wind development."
+      },
+      {
+        "ticker": "ENB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as acquirer of Dominion's regulated natural gas utilities; peripheral to main article focus on electricity demand growth."
       }
     ]
   },
   {
-    "id": "9f3cfafe0b2120523d367172d2c6847bba3a1bfb708922436188c8496900184b",
+    "id": "4878ce2fe65d138477b47a7b2437f8a7de8eedcb6b3d632a45b84d6501e3357e",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Investor Days to Watch: Insights From Utilities, Energy, Industrials, and Banks",
-    "author": "Christine Short",
-    "published_utc": "2026-02-04T20:24:00Z",
-    "article_url": "https://www.investing.com/analysis/investor-days-to-watch-insights-from-utilities-energy-industrials-and-banks-200674470",
+    "title": "Xcel Energy Q3 Earnings Beat Estimates, Revenues Increase Y/Y",
+    "author": "Na",
+    "published_utc": "2026-10-29T14:41:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3018773/xcel-energy-q3-earnings-beat-estimates-revenues-increase-y-y?cid=CS-ZC-FT-analyst_blog|earnings_article-3018773",
     "tickers": [
       "XEL",
       "XELLL",
-      "WMB",
-      "FDX",
-      "AMJB",
-      "JPM",
-      "JPMpC",
-      "JPMpD",
-      "JPMpJ",
-      "JPMpK",
-      "JPMpL",
-      "JPMpM",
-      "VYLD",
-      "LHX",
-      "HWM"
+      "CNP",
+      "PCG",
+      "PCGpA",
+      "PCGpB",
+      "PCGpC",
+      "PCGpD",
+      "PCGpE",
+      "PCGpG",
+      "PCGpH",
+      "PCGpI",
+      "PCGpX",
+      "CMS",
+      "CMSpB",
+      "CMSpC"
     ],
-    "amp_url": "https://m.investing.com/analysis/investor-days-to-watch-insights-from-utilities-energy-industrials-and-banks-200674470?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "The bull market is broadening beyond tech into cyclical and value sectors including Energy, Materials, Consumer Staples, and Industrials. Several upcoming investor days and analyst conferences from major non-tech companies in utilities, energy, industrials, and banking sectors will provide insights into Main Street economic momentum. Key events include Xcel Energy's analyst day, Williams' Q4 update, FedEx's investor day on February 12th, and JPMorgan Chase's business update on February 23rd, which could signal whether the bull market is entering a more diversified phase.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/8c/172505.webp",
+    "description": "Xcel Energy reported Q3 2026 earnings of $1.52 per share, beating consensus by 9.4% with a 22.6% year-over-year increase. Revenues climbed 6.6% to $4.17 billion, driven by infrastructure investment recovery, favorable weather, and higher electric sales. The company narrowed 2026 EPS guidance to $4.10-$4.16 and introduced 2027 outlook of $4.48-$4.62 per share.",
     "keywords": [
-      "sector rotation",
-      "investor days",
-      "bull market",
-      "utilities",
-      "energy",
-      "industrials",
-      "banking",
-      "economic momentum",
-      "manufacturing PMI"
+      "Q3 2026 earnings",
+      "infrastructure investment",
+      "electric sales",
+      "revenue growth",
+      "EPS guidance",
+      "utility sector"
     ],
     "insights": [
       {
         "ticker": "XEL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Dividend aristocrat with shares up ~10% in past year; management outlined aggressive capex plan in Q3; upcoming analyst day will detail project developments and AI infrastructure trends"
+        "sentiment_reasoning": "Strong Q3 earnings beat (9.4% above consensus), 22.6% YoY EPS growth, 6.6% revenue increase, improved operating income (+59% YoY), and narrowed guidance with confidence. Supported by infrastructure recovery, favorable weather, and higher electric sales volumes."
       },
       {
         "ticker": "XELLL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Dividend aristocrat with shares up ~10% in past year; management outlined aggressive capex plan in Q3; upcoming analyst day will detail project developments and AI infrastructure trends"
+        "sentiment_reasoning": "Strong Q3 earnings beat (9.4% above consensus), 22.6% YoY EPS growth, 6.6% revenue increase, improved operating income (+59% YoY), and narrowed guidance with confidence. Supported by infrastructure recovery, favorable weather, and higher electric sales volumes."
       },
       {
-        "ticker": "WMB",
+        "ticker": "CNP",
         "sentiment": "positive",
-        "sentiment_reasoning": "Weathered winter storms well; signaled major $5.1 billion power innovation capex initiative in November with 9% annualized growth projection; rising U.S. power demand provides growth opportunity"
+        "sentiment_reasoning": "Q3 adjusted EPS of 53 cents beat consensus by 6%, with 6% YoY growth. Revenues of $2.19 billion exceeded estimates by 1.9% and grew 10.2% year-over-year."
       },
       {
-        "ticker": "FDX",
+        "ticker": "PCG",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "PCGpA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "PCGpB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "PCGpC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "PCGpD",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "PCGpE",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "PCGpG",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "PCGpH",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "PCGpI",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "PCGpX",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS of 41 cents missed consensus by 2.4% and declined 18% YoY. Revenues of $6.19 billion missed estimates by 6% and declined 1% year-over-year."
+      },
+      {
+        "ticker": "CMS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Beat earnings in December with shares up 50% in past six months; CEO has successfully navigated macro challenges; upcoming investor day on Feb 12 expected to be upbeat given company's positive momentum and FedEx Freight spinoff by June 1"
+        "sentiment_reasoning": "Q3 adjusted EPS of $1.44 beat consensus by 7.5% with exceptional 54.8% YoY growth. Operating revenues of $2.183 billion slightly beat estimates and grew 8% year-over-year."
       },
       {
-        "ticker": "AMJB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Most valuable U.S. bank facing near-term headwinds with 12% early-year drawdown and all-time high followed by dip; business update on Feb 23 could provide recovery catalyst, but stock under pressure from Trump administration's floated credit card interest rate cap"
+        "ticker": "CMSpB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Q3 adjusted EPS of $1.44 beat consensus by 7.5% with exceptional 54.8% YoY growth. Operating revenues of $2.183 billion slightly beat estimates and grew 8% year-over-year."
       },
       {
-        "ticker": "JPM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Most valuable U.S. bank facing near-term headwinds with 12% early-year drawdown and all-time high followed by dip; business update on Feb 23 could provide recovery catalyst, but stock under pressure from Trump administration's floated credit card interest rate cap"
-      },
-      {
-        "ticker": "JPMpC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Most valuable U.S. bank facing near-term headwinds with 12% early-year drawdown and all-time high followed by dip; business update on Feb 23 could provide recovery catalyst, but stock under pressure from Trump administration's floated credit card interest rate cap"
-      },
-      {
-        "ticker": "JPMpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Most valuable U.S. bank facing near-term headwinds with 12% early-year drawdown and all-time high followed by dip; business update on Feb 23 could provide recovery catalyst, but stock under pressure from Trump administration's floated credit card interest rate cap"
-      },
-      {
-        "ticker": "JPMpJ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Most valuable U.S. bank facing near-term headwinds with 12% early-year drawdown and all-time high followed by dip; business update on Feb 23 could provide recovery catalyst, but stock under pressure from Trump administration's floated credit card interest rate cap"
-      },
-      {
-        "ticker": "JPMpK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Most valuable U.S. bank facing near-term headwinds with 12% early-year drawdown and all-time high followed by dip; business update on Feb 23 could provide recovery catalyst, but stock under pressure from Trump administration's floated credit card interest rate cap"
-      },
-      {
-        "ticker": "JPMpL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Most valuable U.S. bank facing near-term headwinds with 12% early-year drawdown and all-time high followed by dip; business update on Feb 23 could provide recovery catalyst, but stock under pressure from Trump administration's floated credit card interest rate cap"
-      },
-      {
-        "ticker": "JPMpM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Most valuable U.S. bank facing near-term headwinds with 12% early-year drawdown and all-time high followed by dip; business update on Feb 23 could provide recovery catalyst, but stock under pressure from Trump administration's floated credit card interest rate cap"
-      },
-      {
-        "ticker": "VYLD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Most valuable U.S. bank facing near-term headwinds with 12% early-year drawdown and all-time high followed by dip; business update on Feb 23 could provide recovery catalyst, but stock under pressure from Trump administration's floated credit card interest rate cap"
-      },
-      {
-        "ticker": "LHX",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Defense stock under pressure in early 2026; mentioned negatively in Trump's Truth Social posts; threatened capital controls on dividends and buybacks; dipped after reporting Q4 results"
-      },
-      {
-        "ticker": "HWM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Aerospace & Defense firm facing headwinds; mentioned negatively in Trump administration posts regarding threatened capital controls; reports Q4 results on Feb 12 amid sector pressure"
+        "ticker": "CMSpC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Q3 adjusted EPS of $1.44 beat consensus by 7.5% with exceptional 54.8% YoY growth. Operating revenues of $2.183 billion slightly beat estimates and grew 8% year-over-year."
       }
     ]
   }

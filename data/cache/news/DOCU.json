@@ -1,230 +1,253 @@
 [
   {
-    "id": "441f61bb801b7b434666b255f3103675ef8d1798d9846d18da3da5857b20a6d3",
+    "id": "d0d4eb94435da235dd49abac9f232e1a5fb9e0820c21c706e3b9108bed0a9faa",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "1 Glorious Growth Stock Down 84% to Buy on the Dip in June",
-    "author": "Anthony Di Pizio",
-    "published_utc": "2026-06-08T08:32:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/08/1-glorious-growth-stock-down-84-buy-on-dip-in-june/?source=iedfolrf0000001",
+    "title": "Datadog vs. Docusign: Which Tech Company Is Having a Better Revenue Trend?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-22T18:55:01Z",
+    "article_url": "https://www.fool.com/coverage/charts/2026/12/22/datadog-vs-docusign-which-tech-company-is-having-a-better-revenue-trend/?source=iedfolrf0000001",
     "tickers": [
+      "DDOG",
+      "DOCU",
+      "CRM"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fcharts%2Fproduction%2Fprocessed%2Fddog-docu%2Fquarter%2Frevenue%2Fbar%2Fprimary%2Fstandard%2Flimit-8%2Flatest%2Fddog-docu_quarter_revenue_bar_primary_standard_limit8.png&w=1200&op=resize",
+    "description": "Datadog's revenue rose every quarter over the past two years, while Docusign's rose in five of seven sequential quarters. Both companies sell subscription software, so GAAP revenue is smoother than their bookings, and both show steady growth. Datadog has launched new AI products, and Docusign bought Suplari to add AI contract tools. On revenue trend alone, Datadog looks stronger.",
+    "keywords": [
+      "Datadog",
+      "Docusign",
+      "revenue trend",
+      "quarterly revenue",
+      "subscription accounting",
+      "seasonality",
+      "SaaS",
+      "AI",
+      "Suplari acquisition",
+      "Intelligent Agreement Management",
+      "Scout 1.0",
+      "Bits AI"
+    ],
+    "insights": [
+      {
+        "ticker": "DDOG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose every quarter in the review period, growing from about $737.7 million to about $1.2 billion, and the company launched new AI products such as Scout 1.0 and updated Bits AI."
+      },
+      {
+        "ticker": "DOCU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Revenue rose in five of seven sequential quarters, with dips in several quarters, though it still grew overall. The Suplari acquisition and AI contract tools add potential, but the trend is less consistent than Datadog's."
+      },
+      {
+        "ticker": "CRM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Salesforce is mentioned only as the partner for Docusign's Intelligent Agreement Management launch. The article gives no financial performance data for it, so no clear positive or negative view can be drawn."
+      }
+    ]
+  },
+  {
+    "id": "dd27f3665e44d391aeb34d815ed25b80bfc0817f3b4e0c3d0574088da3e3c284",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "3 Software Stocks to Buy for Strong AI Pricing Power Heading Into 2027",
+    "author": "Na",
+    "published_utc": "2026-12-18T14:46:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047868/3-software-stocks-to-buy-for-strong-ai-pricing-power-heading-into-2027?cid=CS-ZC-FT-analyst_blog|investment_ideas-3047868",
+    "tickers": [
+      "U",
+      "MDB",
       "DOCU"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F873294%2Fa-person-in-a-car-signing-a-digital-tablet.jpg&w=1200&op=resize",
-    "description": "Docusign's stock has plummeted 84% from its 2021 peak of $310 to $48 as pandemic-driven demand for e-signatures cooled. However, the company's new AI-powered Intelligent Agreement Management (IAM) platform is gaining traction and could catalyze a turnaround. With IAM representing 12.6% of annual recurring revenue and the company achieving profitability while maintaining a P/S ratio well below its historical average, analysts view the current price as an attractive entry point for long-term investors.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/d3/848.jpg",
+    "description": "Unity, MongoDB and DocuSign are monetizing AI in different ways that could lift customer spending heading into 2027. Unity's AI-driven Vector advertising engine grew revenue 126% year over year in Q3 2026, with growth mostly from existing advertisers. MongoDB's consumption-based Atlas platform rose 29% year over year, with net ARR expansion at 121%. DocuSign's Intelligent Agreement Management platform reached 17.4% of total ARR, and its credit-based deals nearly tripled sequentially. All three generated positive free cash flow, have upward-revised earnings estimates, and carry Zacks Rank #2 (Buy) with a Growth Score of A.",
+    "keywords": [
+      "AI monetization",
+      "enterprise software",
+      "consumption-based pricing",
+      "credit-based pricing",
+      "seat-based subscriptions",
+      "Unity",
+      "MongoDB",
+      "DocuSign",
+      "Vector advertising engine",
+      "Atlas",
+      "Intelligent Agreement Management",
+      "free cash flow",
+      "Zacks Rank",
+      "Growth Score"
+    ],
+    "insights": [
+      {
+        "ticker": "U",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Vector revenue grew 126% year over year and 40% sequentially, driven largely by existing advertisers and higher install volumes. The company generated $220 million in Q3 2026 free cash flow, the consensus 2026 EPS estimate was revised up, and it carries a Zacks Rank #2 with a Growth Score of A."
+      },
+      {
+        "ticker": "MDB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Atlas revenue rose 29% year over year, net ARR expansion reached 121%, and more customers are using multiple platform features. Q3 fiscal 2027 free cash flow was $169.2 million, the EPS estimate was revised upward, and it holds a Zacks Rank #2 with a Growth Score of A."
+      },
+      {
+        "ticker": "DOCU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "IAM rose to 17.4% of total ARR from 15.1% the prior quarter, net retention improved to over 103%, and credit-based deals nearly tripled sequentially. Q3 fiscal 2027 free cash flow was $330.7 million, the EPS estimate was revised upward, and it carries a Zacks Rank #2 with a Growth Score of A."
+      }
+    ]
+  },
+  {
+    "id": "f52dbc7f8bdf0e45d8c5560d840a74ee1608e91c7f818282ecfc3a9c8d614f8b",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "FactSet's Q1 Earnings Beat Estimates, Revenues Increase 5.9% Y/Y",
+    "author": "Na",
+    "published_utc": "2026-12-17T16:16:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047282/factset-s-q1-earnings-beat-estimates-revenues-increase-5-9-y-y?cid=CS-ZC-FT-analyst_blog|earnings_article-3047282",
+    "tickers": [
+      "FDS",
+      "EFX",
+      "DOCU"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/eb/200.jpg",
+    "description": "FactSet Research Systems (FDS) reported first-quarter fiscal 2027 adjusted earnings of $5.25 per share, beating the Zacks Consensus Estimate of $5.03, with earnings up 16.4% year over year. Revenue rose 5.9% to $643.76 million, slightly above consensus, driven by enterprise agreements, AI adoption, and organic ASV growth of 7.0%. Adjusted operating margin expanded to 37.9%, free cash flow rose 23.1%, and the board approved a new $1 billion buyback authorization. FactSet reaffirmed its fiscal 2027 guidance, with revenue of $2.600-$2.625 billion and adjusted EPS of $19.25-$19.65, with the adjusted EPS midpoint slightly below consensus. The article also briefly mentions Equifax and Docusign earnings beats.",
+    "keywords": [
+      "FactSet",
+      "FDS",
+      "first-quarter earnings",
+      "fiscal 2027",
+      "AI adoption",
+      "enterprise agreements",
+      "annual subscription value",
+      "organic ASV",
+      "MCP",
+      "free cash flow",
+      "share buyback",
+      "fiscal 2027 guidance",
+      "Zacks Consensus Estimate",
+      "Equifax",
+      "Docusign"
+    ],
+    "insights": [
+      {
+        "ticker": "FDS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "FactSet beat EPS and revenue consensus estimates, grew adjusted operating margin and free cash flow, saw strong AI-driven client engagement and high ASV retention, and approved a new $1 billion buyback. Guidance was merely reaffirmed, with adjusted EPS midpoint slightly below consensus, tempering the outlook somewhat."
+      },
+      {
+        "ticker": "EFX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Equifax reported impressive third-quarter 2026 results, with adjusted EPS up 10.8% year over year, beating consensus by 3.2%, and revenue rising 9.6%, topping consensus by a small margin."
+      },
+      {
+        "ticker": "DOCU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Docusign posted strong third-quarter fiscal 2027 results, with adjusted EPS up 23.8% year over year, beating consensus by 6.8%, and revenue rising 9.6% and topping consensus by 0.9%."
+      }
+    ]
+  },
+  {
+    "id": "1d70e3a6bb8990dbb02eed34ffb76e8fbe0a4f81fadd1401a46522b406d0ce03",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Docusign vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-16T14:05:02Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/16/docusign-vs-snowflake-which-tech-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+    "tickers": [
+      "DOCU",
+      "SNOW",
+      "MSFT",
+      "AMZN"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff7139fc02282b89617854f93bf3d1d84c3db9b52-8660x5773.jpg&w=1200&op=resize",
+    "description": "The article compares Docusign, a profitable e-signature company with about 9% revenue growth and a forward P/E of about 17.5x, with Snowflake, a cloud data platform growing about 36% but posting a large GAAP net loss and trading at a forward P/E of about 119x. The author favors Docusign for 2027 because its valuation is more reasonable and its eSignature business appears resilient, despite competitive threats from AI tools such as a possible ChatGPT product. Snowflake is praised for its AI-driven growth and partnerships, including a $6 billion AWS deal, but its valuation and losses make it less attractive.",
     "keywords": [
       "Docusign",
-      "artificial intelligence",
-      "contract management",
+      "Snowflake",
+      "stock comparison",
+      "2027 outlook",
+      "valuation",
+      "forward P/E",
+      "AI data cloud",
+      "eSignature",
       "Intelligent Agreement Management",
-      "stock decline",
-      "pandemic recovery",
-      "profitability",
-      "valuation discount"
+      "competition",
+      "net loss",
+      "revenue growth"
     ],
     "insights": [
       {
         "ticker": "DOCU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Despite an 84% stock decline from peak, the company is transitioning to AI-powered solutions with strong early adoption of IAM platform, achieving profitability, and trading at significant valuation discounts (P/S of 3.1 vs. historical 12.1 average). Management is strategically sacrificing short-term growth for sustainable profitability, positioning the company for long-term recovery."
+        "sentiment_reasoning": "The author recommends Docusign for 2027, citing steady GAAP profits, strong free cash flow, low debt, a reasonable valuation near the S&P 500's forward P/E, and an expanding IAM platform. Concerns about AI competition are noted but seen as not yet threatening its core signature business."
+      },
+      {
+        "ticker": "SNOW",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Although Snowflake shows rapid revenue growth of about 36% and strong AI partnerships, the author does not recommend it for 2027. Reasons include a forward P/E of about 119x, a GAAP net loss of about $1 billion, consumption-based revenue visibility issues, and heavy competition from large cloud providers."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Microsoft is cited as a competitive threat to both Docusign and Snowflake, with the potential to bundle competing products. It is also a partner of Docusign, which tempers the negative view."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Amazon's AWS signed a $6 billion services agreement with Snowflake, which the article presents as a positive validation of Snowflake's platform-agnostic strategy. Amazon is also named as a competitor to Snowflake, which limits the positive view."
       }
     ]
   },
   {
-    "id": "4aa2eb5dd98c5c110e1dc74c32bb612fc23c2d9b9517d21d61ed055bbd02b347",
+    "id": "7836f50dcebdfe58db9241b6249b60a3e5a22442fc95475b5844ce255f5e3741",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Why Is DocuSign Stock Falling Friday?",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-06-05T13:15:56Z",
-    "article_url": "https://www.benzinga.com/trading-ideas/movers/26/06/53025920/why-is-docusign-stock-falling-friday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Why DocuSign (DOCU) is a Top Momentum Stock for the Long-Term",
+    "author": "Na",
+    "published_utc": "2026-12-15T13:50:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3045589/why-docusign-docu-is-a-top-momentum-stock-for-the-long-term?cid=CS-ZC-FT-fundamental_analysis|zacks_education_momentum_score-3045589",
     "tickers": [
       "DOCU"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/05/Stuttgart--Germany---01-30-2025-Mobile-P.jpeg",
-    "description": "DocuSign reported Q1 FY2027 results that beat revenue and earnings estimates, with strong profitability metrics and record share buybacks. The company raised full-year guidance and highlighted growing adoption of its AI-powered Intelligent Agreement Management platform. However, the stock fell 4.83% in premarket trading as several analysts lowered price targets despite the beat-and-raise quarter, with Q2 guidance coming in largely in line with expectations.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default21.jpg",
+    "description": "The article explains Zacks Style Scores, which grade stocks A through F on Value, Growth, Momentum, and a combined VGM measure to help investors identify stocks likely to beat the market over the next 30 days. It advises pairing Zacks Rank #1 or #2 stocks with Style Scores of A or B, since earnings estimate revisions drive the Rank. As an example, it highlights DocuSign (DOCU), a #2 (Buy) with a VGM Score of A, a Momentum Score of B, upward analyst estimate revisions, and a +7.4% average earnings surprise. The remainder is promotional material for Zacks Premium and other stock picks.",
     "keywords": [
+      "Zacks Style Scores",
+      "Zacks Rank",
+      "Value Score",
+      "Growth Score",
+      "Momentum Score",
+      "VGM Score",
+      "earnings estimate revisions",
       "DocuSign",
-      "earnings",
-      "beat-and-raise",
-      "AI platform",
-      "guidance",
-      "analyst downgrade",
-      "share buyback"
-    ],
-    "insights": [
-      {
-        "ticker": "DOCU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Despite beating Q1 estimates and raising FY2027 guidance, the stock declined 4.83% in premarket trading. Multiple analysts lowered price targets (Wells Fargo from $60 to $55, BTIG from $70 to $60), and Q2 guidance was in line with expectations rather than exceeding them, disappointing investors despite strong operational performance."
-      }
-    ]
-  },
-  {
-    "id": "3811be5fd132a27507b6b87a6797dce03446730affc7cb030ac031077f987f83",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Stock Market Today: Dow Futures Gain, S&P 500 Slips As May Payrolls Rise By 172K, Unemployment Rate Holds At 4.3% \u2014 Lululemon, Keel In Focus (UPDATED)",
-    "author": "Rishabh Mishra",
-    "published_utc": "2026-06-05T12:56:43Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/06/53022226/stock-market-today-dow-futures-gain-sp-500-slips-as-trump-floats-meeting-irans-supreme-leader-lu?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "LULU",
-      "DOCU",
-      "IOT",
-      "KEEL",
-      "MRLN",
-      "SPY",
-      "QQQ"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/05/Volatile-U-s--Stock-Market-Candlestick-C.jpeg",
-    "description": "U.S. stock futures showed mixed performance on Friday with the Dow gaining 0.06% while the S&P 500 and Nasdaq 100 declined 0.53% and 1.09% respectively. President Trump indicated willingness to meet Iran's Supreme Leader if diplomacy progresses, amid ongoing U.S.-Iran tensions. Several stocks moved significantly: Lululemon dropped 11.82% after missing earnings estimates and cutting guidance, Docusign fell 4.73% despite beating earnings, Samsara declined 5.14% on weak revenue guidance, and Keel Infrastructure dropped 8.94% after announcing a convertible notes offering. Merlin Inc. surged 24.97% following successful completion of its autonomy program review.",
-    "keywords": [
-      "stock market",
-      "futures",
-      "Iran diplomacy",
-      "earnings",
-      "guidance",
-      "volatility",
-      "Treasury yields",
-      "employment data"
-    ],
-    "insights": [
-      {
-        "ticker": "LULU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock dropped 11.82% in premarket after missing Q1 earnings estimates and announcing disappointing forward guidance, hitting an 8-year low with concerns about Q2 headwinds and intense competition."
-      },
-      {
-        "ticker": "DOCU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock tumbled 4.73% despite beating Q1 earnings expectations, as in-line guidance disappointed investors who may have expected stronger forward outlook."
-      },
-      {
-        "ticker": "IOT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock declined 5.14% despite beating Q1 earnings, as Q2 revenue guidance fell below Wall Street expectations, signaling potential slowdown ahead."
-      },
-      {
-        "ticker": "KEEL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock fell 8.94% following announcement of a $350 million convertible senior notes offering, which typically dilutes existing shareholders."
-      },
-      {
-        "ticker": "MRLN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock jumped 24.97% after successfully completing the Critical Design Review for its C-130J autonomy program with U.S. Special Operations Command, representing significant program milestone."
-      },
-      {
-        "ticker": "SPY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "ETF tracking S&P 500 declined 0.47% in premarket, reflecting broader market weakness amid mixed signals from geopolitical tensions and earnings season."
-      },
-      {
-        "ticker": "QQQ",
-        "sentiment": "negative",
-        "sentiment_reasoning": "ETF tracking Nasdaq 100 declined 1.04% in premarket, reflecting weakness in technology stocks which have shown volatility amid macro uncertainty."
-      }
-    ]
-  },
-  {
-    "id": "3fa8f4a101554d814484384061882ac1d58bbc052261723c989463c0531400b7",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "[Latest] Global Legal Technology Market Size/Share Worth USD 71.9 Billion by 2034 at a 10.5% CAGR: Custom Market Insights (Analysis, Outlook, Leaders, Report, Trends, Forecast, Segmentation, Growth, Growth Rate, Value)",
-    "author": "Custom Market Insights",
-    "published_utc": "2026-06-02T17:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/02/3305516/0/en/Latest-Global-Legal-Technology-Market-Size-Share-Worth-USD-71-9-Billion-by-2034-at-a-10-5-CAGR-Custom-Market-Insights-Analysis-Outlook-Leaders-Report-Trends-Forecast-Segmentation-G.html",
-    "tickers": [
-      "DOCU"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/74609d89-5437-4826-b7b8-31238ea2e65c",
-    "description": "The global legal technology market is projected to grow from USD 26.5 billion in 2024 to USD 71.9 billion by 2034, at a CAGR of 10.5%. Growth is driven by increasing regulatory complexity, shift to cloud and remote work models, and automation of legal processes. North America leads with over 46% market share, while Asia Pacific is expected to grow at the highest CAGR.",
-    "keywords": [
-      "legal technology",
-      "market growth",
-      "cloud computing",
-      "AI and machine learning",
-      "document automation",
-      "compliance management",
-      "e-discovery",
-      "contract lifecycle management",
-      "remote work",
-      "regulatory complexity"
+      "stock screening",
+      "Zacks Premium"
     ],
     "insights": [
       {
         "ticker": "DOCU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key market player in the rapidly growing legal technology sector, which is projected to reach USD 71.9 billion by 2034 with 10.5% CAGR. Document automation and contract management are highlighted as growth drivers."
-      }
-    ]
-  },
-  {
-    "id": "073f297901274a743dd7341542906dc78bf008276c84baefbb96588e1a319756",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "SEON Appoints Sagnik Nandy, CTO of Docusign, to Board of Directors",
-    "author": "Seon",
-    "published_utc": "2026-05-11T12:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/11/3291803/0/en/SEON-Appoints-Sagnik-Nandy-CTO-of-Docusign-to-Board-of-Directors.html",
-    "tickers": [
-      "GOOG",
-      "GOOGL",
-      "OKTA",
-      "DOCU"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/8fd4ac28-222b-467c-9be5-e2d4b3fb2974",
-    "description": "SEON announced the appointment of Sagnik Nandy, CTO at Docusign and former engineering leader at Google and Okta, to its Board of Directors. Nandy brings 15+ years of experience in enterprise technology, AI infrastructure, and identity management. His appointment reflects SEON's focus on scaling its AI-driven fraud prevention, identity verification, and AML compliance platform globally.",
-    "keywords": [
-      "board appointment",
-      "fraud prevention",
-      "AML compliance",
-      "AI platform",
-      "identity verification",
-      "enterprise technology",
-      "engineering leadership"
-    ],
-    "insights": [
-      {
-        "ticker": "GOOG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Google is mentioned only as a former employer of the appointee, providing context for his credentials. No direct business implications or developments involving Google are discussed."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Google is mentioned only as a former employer of the appointee, providing context for his credentials. No direct business implications or developments involving Google are discussed."
-      },
-      {
-        "ticker": "OKTA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Okta is referenced as a former employer where Nandy served as CTO and later President/CDO. The mention establishes his expertise in identity and access management but carries no direct implications for Okta's business."
-      },
-      {
-        "ticker": "DOCU",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Docusign is mentioned as Nandy's current employer where he serves as CTO. The article notes his departure from this role to join SEON's board but provides no information about impact on Docusign's operations or strategy."
+        "sentiment_reasoning": "DOCU is rated #2 (Buy) on the Zacks Rank with a VGM Score of A and Momentum Score of B. Five analysts raised fiscal 2027 earnings estimates in the last 60 days, the consensus rose to $4.64, and the company has an average earnings surprise of +7.4%."
       }
     ]
   }

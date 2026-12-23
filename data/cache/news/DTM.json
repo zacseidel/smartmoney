@@ -1,193 +1,226 @@
 [
   {
-    "id": "fc727bfcdb04df69e6e284edff5ea7df60dfacc0c587643c1752647b690ec7d0",
+    "id": "e8c6097fa8f8611e4f69d9cc3f04d3c508307909b45f34c0063845bb44761bf4",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "3 Stocks Flashing Rare Buy Signals After the Market\u2019s Wildest Month",
-    "author": "Bridget Bennett",
-    "published_utc": "2026-04-21T12:35:00Z",
-    "article_url": "https://www.investing.com/analysis/3-stocks-flashing-rare-buy-signals-after-the-markets-wildest-month-200678869",
+    "title": "OXY or DTM: Which Is the Better Value Stock Right Now?",
+    "author": "Na",
+    "published_utc": "2026-12-04T15:40:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3040400/oxy-or-dtm-which-is-the-better-value-stock-right-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3040400",
     "tickers": [
-      "UAL",
-      "DTM",
-      "ALAB"
-    ],
-    "amp_url": "https://m.investing.com/analysis/3-stocks-flashing-rare-buy-signals-after-the-markets-wildest-month-200678869?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Following extreme market volatility with the S&P 500 swinging nearly 10% down then recovering to new highs, a machine-learning trading system has identified three stocks with rare bullish signals. United Airlines, DT Midstream, and Astera Labs are flagged with high-quality mean reversion and momentum patterns showing historical win rates around 90% and average returns between 6-27%.",
-    "keywords": [
-      "buy signals",
-      "market volatility",
-      "mean reversion",
-      "machine learning",
-      "technical patterns",
-      "geopolitical risk",
-      "trading signals"
-    ],
-    "insights": [
-      {
-        "ticker": "UAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Flagged with bullish pivot signal (mean reversion setup) scoring 98.82/100 quality with 92.41% historical accuracy, 6.66% average return, and 8% target exit"
-      },
-      {
-        "ticker": "DTM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified with oversold fingerprint signal scoring 95.63 quality, 8.85% average return, 9-in-10 win rate, and under 4% historical max loss; caveat is lower liquidity due to small-cap status"
-      },
-      {
-        "ticker": "ALAB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Tagged with sprint momentum signal scoring near 100 quality, 27.22% average return, 9-in-10 win rate; however, carries higher risk with recent losses on this pattern and 5% recent pullback noted as potential second entry"
-      }
-    ]
-  },
-  {
-    "id": "26b1f2f7b37279269df51fe903739e9f91bf8332fe688b4c72aa2746d8db56fa",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "DT Midstream Announces Closing of Midwest Pipeline Acquisition",
-    "author": "Globe Newswire",
-    "published_utc": "2024-12-31T14:00:51Z",
-    "article_url": "https://www.benzinga.com/pressreleases/24/12/g42740534/dt-midstream-announces-closing-of-midwest-pipeline-acquisition",
-    "tickers": [
-      "DTM",
-      "OKE"
-    ],
-    "image_url": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-    "description": "DT Midstream has successfully closed the acquisition of a portfolio of three FERC-regulated natural gas transmission pipelines from ONEOK for $1.2 billion. The acquired pipelines have a total capacity of more than 3.7 Bcf/d and will increase DT Midstream's pipeline segment revenue.",
-    "keywords": [
-      "pipeline acquisition",
-      "natural gas transmission",
-      "FERC-regulated",
-      "revenue contribution"
-    ],
-    "insights": [
-      {
-        "ticker": "DTM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The acquisition aligns with DT Midstream's natural gas strategy and increases its pipeline segment revenue, which is supported by take-or-pay contracts with strong utility customers."
-      },
-      {
-        "ticker": "OKE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "ONEOK sold the pipeline assets to DT Midstream, which is a strategic move for the company but does not indicate a strong positive or negative sentiment."
-      }
-    ]
-  },
-  {
-    "id": "73ea840d0029d89fc4748efd149b91dd56db0e8f0b403b79a88b2dd9a9dfb920",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "CORRECTION - DT Midstream Announces $1.2 Billion Acquisition of Strategic Midwest FERC-Regulated Natural Gas Pipelines",
-    "author": "Globe Newswire",
-    "published_utc": "2024-11-20T00:03:45Z",
-    "article_url": "https://www.benzinga.com/pressreleases/24/11/g42078298/correction-dt-midstream-announces-1-2-billion-acquisition-of-strategic-midwest-ferc-regulated-natu",
-    "tickers": [
-      "DTM",
-      "OKE"
-    ],
-    "image_url": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-    "description": "DT Midstream announced the acquisition of three FERC-regulated natural gas transmission pipelines from ONEOK for $1.2 billion. The acquisition is expected to be immediately accretive to Distributable Cash Flow and increase DT Midstream's pipeline segment to approximately 70% of Adjusted EBITDA in 2025.",
-    "keywords": [
-      "natural gas pipelines",
-      "FERC-regulated",
-      "Midwest",
-      "acquisition",
-      "DT Midstream",
-      "ONEOK"
-    ],
-    "insights": [
-      {
-        "ticker": "DTM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights the strategic benefits of the acquisition for DT Midstream, including increased scale, revenue contribution from the pipeline segment, and accretion to Distributable Cash Flow. The acquisition aligns with DT Midstream's strategy of owning natural gas assets connecting supply and demand centers."
-      },
-      {
-        "ticker": "OKE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The article does not provide a clear sentiment for ONEOK, as it is simply mentioned as the seller of the pipeline assets to DT Midstream. The focus of the article is on the benefits of the acquisition for DT Midstream."
-      }
-    ]
-  },
-  {
-    "id": "a0018e5203864092fee554fbca9ef88a83148924cbfe39e75e72daa0a0348f18",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "CORRECTION - DT Midstream Announces $1.2 Billion Acquisition of Strategic Midwest FERC-Regulated Natural Gas Pipelines",
-    "author": "Dt Midstream, Inc.",
-    "published_utc": "2024-11-20T00:03:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2024/11/20/2984086/0/en/CORRECTION-DT-Midstream-Announces-1-2-Billion-Acquisition-of-Strategic-Midwest-FERC-Regulated-Natural-Gas-Pipelines.html",
-    "tickers": [
-      "DTM",
-      "OKE"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/6bb05e19-ef94-4d7d-9509-347606afe77c",
-    "description": "DT Midstream announced the acquisition of three FERC-regulated natural gas transmission pipelines from ONEOK for $1.2 billion. The acquisition will expand DT Midstream's pipeline segment and increase its presence in the Midwest market.",
-    "keywords": [
-      "natural gas",
-      "pipelines",
-      "acquisition",
-      "Midwest",
-      "FERC-regulated"
-    ],
-    "insights": [
-      {
-        "ticker": "DTM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights DT Midstream's strategic acquisition of natural gas pipelines, which is expected to be immediately accretive to its Distributable Cash Flow and increase its pipeline segment contribution. This suggests the company is making a positive move to expand its business and strengthen its position in the Midwest market."
-      },
-      {
-        "ticker": "OKE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The article does not provide any specific information about ONEOK's perspective on the transaction, so a neutral sentiment is assigned as the company is simply the seller in this deal."
-      }
-    ]
-  },
-  {
-    "id": "49f2fa05362fa9f8e1423c050f18e9e3b4fb2582719b1bbc0b1c9d6960208c45",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "DT Midstream Announces Proposed Public Offering of Common Stock",
-    "author": "N/A",
-    "published_utc": "2024-11-19T22:26:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2024/11/19/2984075/0/en/DT-Midstream-Announces-Proposed-Public-Offering-of-Common-Stock.html",
-    "tickers": [
+      "OXY",
+      "OXY.WS",
       "DTM"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/6bb05e19-ef94-4d7d-9509-347606afe77c",
-    "description": "DT Midstream, Inc. (NYSE: DTM) announced a $300 million public offering of common stock to fund the acquisition of Guardian Pipeline, Midwestern Gas Transmission, and Viking Gas Transmission from ONEOK Partners Intermediate Limited Partnership and Border Midwestern Company.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default349.jpg",
+    "description": "Zacks compares Occidental Petroleum (OXY) and DT Midstream (DTM) for value investors. OXY holds a Zacks Rank #2 (Buy), a Value grade of A, a forward P/E of 7.42, a PEG ratio of 0.58, and a P/B of 1.55, reflecting stronger estimate revisions and more attractive valuation. DTM holds a Zacks Rank #3 (Hold), a Value grade of F, a forward P/E of 26.43, a PEG of 2.14, and a P/B of 2.53. The article concludes OXY is the superior value option right now.",
     "keywords": [
-      "public offering",
-      "acquisition",
-      "natural gas",
-      "pipelines"
+      "Occidental Petroleum",
+      "DT Midstream",
+      "value investing",
+      "Zacks Rank",
+      "Value grade",
+      "forward P/E",
+      "PEG ratio",
+      "P/B ratio",
+      "estimate revisions",
+      "Oil and Gas Integrated sector"
     ],
     "insights": [
       {
-        "ticker": "DTM",
+        "ticker": "OXY",
         "sentiment": "positive",
-        "sentiment_reasoning": "The company is raising funds through a public offering to finance an acquisition, which suggests growth and expansion plans."
+        "sentiment_reasoning": "Holds a Zacks Rank #2 (Buy), a Value grade of A, and attractive metrics including a forward P/E of 7.42, PEG of 0.58, and P/B of 1.55. Article notes stronger earnings estimate revisions than DTM, leading to the conclusion it is the superior value option."
+      },
+      {
+        "ticker": "OXY.WS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Holds a Zacks Rank #2 (Buy), a Value grade of A, and attractive metrics including a forward P/E of 7.42, PEG of 0.58, and P/B of 1.55. Article notes stronger earnings estimate revisions than DTM, leading to the conclusion it is the superior value option."
+      },
+      {
+        "ticker": "DTM",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Holds a Zacks Rank #3 (Hold) and a Value grade of F, with less attractive valuation metrics including a forward P/E of 26.43, PEG of 2.14, and P/B of 2.53, and weaker estimate revisions than OXY."
+      }
+    ]
+  },
+  {
+    "id": "2fa50c19c09a9ed59af08de10f3268e5780472b85310311960f24bc8d875f9eb",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "OXY vs. DTM: Which Stock Is the Better Value Option?",
+    "author": "Na",
+    "published_utc": "2026-11-18T15:40:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3031951/oxy-vs-dtm-which-stock-is-the-better-value-option?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3031951",
+    "tickers": [
+      "OXY",
+      "OXY.WS",
+      "DTM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default290.jpg",
+    "description": "In a comparison of two Oil and Gas - Integrated stocks, Occidental Petroleum (OXY) emerges as the better value opportunity for investors compared to DT Midstream (DTM). OXY holds a Zacks Rank of #2 (Buy) with a Value grade of A, featuring a forward P/E of 8.02 and PEG ratio of 0.63, while DTM has a Zacks Rank of #3 (Hold) with a Value grade of D, sporting a forward P/E of 25.09 and PEG ratio of 1.63.",
+    "keywords": [
+      "value investing",
+      "P/E ratio",
+      "PEG ratio",
+      "Zacks Rank",
+      "oil and gas stocks",
+      "stock valuation",
+      "earnings estimates"
+    ],
+    "insights": [
+      {
+        "ticker": "OXY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "OXY demonstrates superior value metrics with a Zacks Rank #2 (Buy), Value grade A, lower forward P/E of 8.02, and lower PEG ratio of 0.63, indicating stronger earnings estimate revisions and better valuation relative to growth prospects."
+      },
+      {
+        "ticker": "OXY.WS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "OXY demonstrates superior value metrics with a Zacks Rank #2 (Buy), Value grade A, lower forward P/E of 8.02, and lower PEG ratio of 0.63, indicating stronger earnings estimate revisions and better valuation relative to growth prospects."
+      },
+      {
+        "ticker": "DTM",
+        "sentiment": "negative",
+        "sentiment_reasoning": "DTM shows weaker fundamentals with a Zacks Rank #3 (Hold), Value grade D, higher forward P/E of 25.09, and higher PEG ratio of 1.63, suggesting less attractive valuation and less impressive analyst outlook compared to OXY."
+      }
+    ]
+  },
+  {
+    "id": "14bfe137925d1a9a0502d735cac15a1d8a55ba56d909700cb4869b86d90f45a0",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "OXY or DTM: Which Is the Better Value Stock Right Now?",
+    "author": "Na",
+    "published_utc": "2026-11-02T15:40:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3020814/oxy-or-dtm-which-is-the-better-value-stock-right-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3020814",
+    "tickers": [
+      "OXY",
+      "OXY.WS",
+      "DTM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default61.jpg",
+    "description": "A comparison of two Oil and Gas - Integrated stocks shows Occidental Petroleum (OXY) as the better value investment option compared to DT Midstream (DTM). OXY has a superior Zacks Rank of #2 (Buy) versus DTM's #3 (Hold), and significantly better valuation metrics including a forward P/E of 9.40 versus DTM's 26.54, a PEG ratio of 0.74 versus 1.73, and a Value grade of A versus D.",
+    "keywords": [
+      "value investing",
+      "valuation metrics",
+      "P/E ratio",
+      "PEG ratio",
+      "Zacks Rank",
+      "oil and gas sector"
+    ],
+    "insights": [
+      {
+        "ticker": "OXY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "OXY demonstrates superior investment metrics with a Zacks Rank #2 (Buy), lower forward P/E ratio of 9.40, lower PEG ratio of 0.74, and an A-grade Value score, indicating it is undervalued and has positive earnings estimate revisions."
+      },
+      {
+        "ticker": "OXY.WS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "OXY demonstrates superior investment metrics with a Zacks Rank #2 (Buy), lower forward P/E ratio of 9.40, lower PEG ratio of 0.74, and an A-grade Value score, indicating it is undervalued and has positive earnings estimate revisions."
+      },
+      {
+        "ticker": "DTM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "DTM has a Zacks Rank #3 (Hold) with weaker valuation metrics including a higher forward P/E of 26.54, higher PEG ratio of 1.73, and a D-grade Value score, making it less attractive for value investors compared to OXY."
+      }
+    ]
+  },
+  {
+    "id": "fcf37c901b7577ed8291f1211fa054833e0f81e0832f7005bf873c6d84e7b457",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Earnings Preview: Atlas Energy Solutions Inc. (AESI) Q3 Earnings Expected to Decline",
+    "author": "Zacks.Com",
+    "published_utc": "2026-10-26T13:00:11Z",
+    "article_url": "https://www.zacks.com/stock/news/3014910/earnings-preview-atlas-energy-solutions-inc-aesi-q3-earnings-expected-to-decline?cid=CS-ZC-FT-fundamental_analysis|yseop_template_9-3014910",
+    "tickers": [
+      "AESI",
+      "DTM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default33.jpg",
+    "description": "Atlas Energy Solutions Inc. (AESI) is expected to report a quarterly loss of $0.26 per share for Q3 2026, representing a 100% year-over-year decline, with revenues down 1.5% to $255.72 million. The stock carries a Zacks Rank #4 (Sell) with a negative Earnings ESP of -2.86%, making it unlikely to beat consensus estimates. The company has failed to beat EPS estimates in the last four quarters.",
+    "keywords": [
+      "earnings preview",
+      "Q3 2026",
+      "earnings decline",
+      "negative earnings surprise",
+      "Zacks Rank",
+      "Earnings ESP"
+    ],
+    "insights": [
+      {
+        "ticker": "AESI",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Expected quarterly loss of $0.26 per share (100% YoY decline), revenues down 1.5%, negative Earnings ESP of -2.86%, Zacks Rank #4 (Sell), and consistent failure to beat consensus estimates over the last four quarters indicate poor earnings prospects and low probability of positive surprise."
+      },
+      {
+        "ticker": "DTM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Expected EPS of $1.01 with 10.6% YoY decline, but revenues up 6.4%. Negative Earnings ESP of -3.22% with Zacks Rank #3 (Hold) makes it difficult to predict earnings beat. Mixed signals with some positive revenue growth offset by earnings decline and recent estimate revisions."
+      }
+    ]
+  },
+  {
+    "id": "14fbed423616c02d479ce24c4a0ef555085828e6b9d71e6d95e566f7eecbf870",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "OXY or DTM: Which Is the Better Value Stock Right Now?",
+    "author": "Na",
+    "published_utc": "2026-10-16T14:40:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3009951/oxy-or-dtm-which-is-the-better-value-stock-right-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3009951",
+    "tickers": [
+      "OXY",
+      "OXY.WS",
+      "DTM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default351.jpg",
+    "description": "In a comparison of two Oil and Gas - Integrated stocks, Occidental Petroleum (OXY) emerges as the superior value investment option compared to DT Midstream (DTM). OXY holds a Zacks Rank #2 (Buy) with a Value grade of A, supported by a forward P/E of 9.37 and PEG ratio of 0.90. DTM, rated #4 (Sell) with a Value grade of D, has a forward P/E of 26.00 and PEG ratio of 3.32, indicating less attractive valuation metrics.",
+    "keywords": [
+      "value investing",
+      "stock comparison",
+      "valuation metrics",
+      "P/E ratio",
+      "PEG ratio",
+      "Zacks Rank",
+      "oil and gas sector"
+    ],
+    "insights": [
+      {
+        "ticker": "OXY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "OXY has a Zacks Rank #2 (Buy) indicating positive earnings estimate revisions, a Value grade of A, and superior valuation metrics including a lower forward P/E ratio (9.37 vs 26.00) and PEG ratio (0.90 vs 3.32) compared to its peer, making it more attractive for value investors."
+      },
+      {
+        "ticker": "OXY.WS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "OXY has a Zacks Rank #2 (Buy) indicating positive earnings estimate revisions, a Value grade of A, and superior valuation metrics including a lower forward P/E ratio (9.37 vs 26.00) and PEG ratio (0.90 vs 3.32) compared to its peer, making it more attractive for value investors."
+      },
+      {
+        "ticker": "DTM",
+        "sentiment": "negative",
+        "sentiment_reasoning": "DTM has a Zacks Rank #4 (Sell), a Value grade of D, and less attractive valuation metrics with a higher forward P/E ratio (26.00) and PEG ratio (3.32), indicating it is less undervalued and a weaker investment option compared to OXY."
       }
     ]
   }

@@ -1,291 +1,363 @@
 [
   {
-    "id": "bbec1aa02920ccc25f311b394defbcdd25af5dc456d1091a2187c379551b326a",
+    "id": "4bca1418923deb78e9dab36aea60902911ec89f5977bde33cac6e6058e545c5a",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "VHT vs. XBI: Vanguard Health Care ETF Tops SPDR Biotech in Yield and Cost",
-    "author": "Jake Lerch",
-    "published_utc": "2026-05-28T12:07:09Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/05/28/vht-vs-xbi-vanguard-health-care-etf-tops-spdr-biotech-in-yield-and-cost/?source=iedfolrf0000001",
+    "title": "Could a $10,000 Investment in Biotech Stocks Make You a Millionaire? Here's What History Says.",
+    "author": "Alex Carchidi",
+    "published_utc": "2026-12-18T07:35:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/18/could-a-10000-investment-in-biotech-stocks-make-you-a-millionaire-heres-what-history-says/?source=iedfolrf0000001",
     "tickers": [
-      "VHT",
-      "XBI",
-      "LLY",
-      "JNJ",
-      "ABBV"
+      "CRSP",
+      "CMPS",
+      "MRNA",
+      "NVAX",
+      "XBI"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3f28864d917b18e124dc110dee6614eac0a6339c-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The Vanguard Health Care ETF (VHT) offers broader healthcare sector exposure with lower costs (0.09% expense ratio) and higher dividend yield (1.69%), while the SPDR S&P Biotech ETF (XBI) provides targeted biotech exposure with higher volatility but stronger recent 1-year returns (62.20% vs 13.00%). VHT is better suited for income-seeking investors seeking diversified healthcare exposure, while XBI appeals to aggressive investors seeking biotech-specific growth.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe9b35aa8cfeef54f9e0a18459291bc8b6d144c25-2120x1414.jpg&w=1200&op=resize",
+    "description": "Reaching $1 million from a $10,000 biotech investment would require a 100-fold gain, a bar that even standout biotechs like Moderna, CRISPR Therapeutics, and Novavax failed to clear despite peak timing. Fortunes in biotech come from long-term compounding rather than single lucky bets, and the article suggests a diversified biotech ETF such as XBI, which has returned about 12% annually since 2006, as a more realistic path, while cautioning that expectations should stay modest given the sector's risk.",
     "keywords": [
-      "healthcare ETF",
-      "biotech ETF",
-      "expense ratio",
-      "dividend yield",
+      "biotech stocks",
+      "millionaire",
+      "CRISPR Therapeutics",
+      "Moderna",
+      "Novavax",
+      "Compass Pathways",
+      "XBI ETF",
+      "compounding",
+      "clinical catalysts",
       "volatility",
-      "sector exposure",
-      "ETF comparison"
+      "diversification"
     ],
     "insights": [
       {
-        "ticker": "VHT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "VHT is presented favorably with significantly lower expense ratio (0.09%), higher dividend yield (1.69%), broader diversification (411 holdings), superior 5-year returns (25% total return vs 6% for XBI), and lower volatility (max drawdown -17% vs -55%). Recommended for most investors seeking healthcare exposure."
+        "ticker": "CRSP",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The stock peaked at $210.04 in January 2021 but has since fallen significantly, and buyers at the end of December 2023 are down 37% despite the FDA approval of Casgevy."
+      },
+      {
+        "ticker": "CMPS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The stock trades well below its $17 IPO price, but its psilocybin depression treatment COMP360 has completed its FDA application with a possible 2027 launch, and a realistic 5x to 10x gain over years is seen as achievable if commercialized."
+      },
+      {
+        "ticker": "MRNA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Moderna is described as a biotech legend, but even buying right after its 2018 IPO and holding to its pandemic-era peak would not have produced a millionaire-level return, and its gross margin is modest at about 17.8%."
+      },
+      {
+        "ticker": "NVAX",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Even with perfect timing from $3.98 to its $331.68 peak, a $10,000 investment reached only about $833,000, and the article cites it as an example of how such attempts often end."
       },
       {
         "ticker": "XBI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "XBI is presented as a viable alternative with specific merits and drawbacks. While it offers higher 1-year returns (62.20%) and targeted biotech exposure (151 holdings), it has higher expense ratio (0.35%), lower dividend yield (0.33%), significantly higher volatility (max drawdown -54.70%), and weaker 5-year performance. Suitable only for aggressive investors seeking biotech-specific exposure."
-      },
-      {
-        "ticker": "LLY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding in VHT (12.12% position), indicating it is a major pharmaceutical company within the healthcare ETF, but no specific sentiment is expressed about the company itself."
-      },
-      {
-        "ticker": "JNJ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a significant holding in VHT (8.81% position) as a large-cap healthcare leader, but no specific sentiment is provided."
-      },
-      {
-        "ticker": "ABBV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Included as a top VHT holding (6.03%), representing a major pharmaceutical company, but no specific sentiment is expressed."
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article presents it as a sensible alternative because it diversifies across U.S. biotech stocks and has returned about 12% a year since 2006, though it would still take roughly 41 years of compounding to reach $1 million."
       }
     ]
   },
   {
-    "id": "d98201397e72688b2569f7bfddae212cb98463b2ce31adcb7172ba5bc90d32b1",
+    "id": "57e42167becee6e4cc8923fb3d3c8c62a5970649cbc6d1c38694a7c8af1da497",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "2 Ways to Play the Big Pharma Patent Cliff",
-    "author": "Nathan Reiff",
-    "published_utc": "2026-05-15T14:18:00Z",
-    "article_url": "https://www.investing.com/analysis/2-ways-to-play-the-big-pharma-patent-cliff-200680399",
+    "title": "Should You Invest in the Invesco Biotechnology & Genome ETF (PBE)?",
+    "author": "Na",
+    "published_utc": "2026-12-17T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3046789/should-you-invest-in-the-invesco-biotechnology-genome-etf-pbe?cid=CS-ZC-FT-sector_etf-3046789",
     "tickers": [
-      "PFE",
-      "NVO",
+      "PBE",
+      "REGN",
+      "GILD",
+      "BIIB",
       "XBI",
       "IBB"
     ],
-    "amp_url": "https://m.investing.com/analysis/2-ways-to-play-the-big-pharma-patent-cliff-200680399?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Major pharmaceutical companies face a patent cliff with $175 billion in annual drug sales losing exclusivity over the next six years, prompting increased M&A activity. Two biotech ETFs\u2014SPDR S&P Biotech (XBI) and iShares Biotechnology (IBB)\u2014offer investors exposure to capitalize on industry volatility and potential winners from consolidation.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default25.jpg",
+    "description": "The article profiles the Invesco Biotechnology & Genome ETF (PBE), a passively managed fund launched in 2005 that tracks the Dynamic Biotech & Genome Intellidex Index and holds about 32 healthcare stocks. It has roughly $432 million in assets, a 0.59% expense ratio, and a 1.35% trailing dividend yield. Its top holdings are Regeneron, Gilead, and Biogen, and the top 10 make up about 50% of assets. The fund is up about 24.76% over the past year, with a beta of 0.71 and a three-year standard deviation of 20.29%, which the article calls high risk. Zacks gives PBE a Hold rating (ETF Rank 3), and the article compares it with the larger XBI (0.35% fee) and IBB (0.44% fee).",
     "keywords": [
-      "patent cliff",
-      "pharmaceutical",
-      "biotech ETF",
-      "M&A activity",
-      "drug exclusivity",
-      "investment opportunity"
-    ],
-    "insights": [
-      {
-        "ticker": "PFE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a major pharma firm engaging in M&A activity (Metsera acquisition) in response to patent cliff threats, indicating both defensive strategy and market positioning."
-      },
-      {
-        "ticker": "NVO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a major pharma company actively pursuing M&A to address patent cliff challenges, showing strategic response to industry headwinds."
-      },
-      {
-        "ticker": "XBI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Highlighted as a strong investment vehicle with ~11% YTD returns outperforming S&P 500, diversified exposure across market caps, low 0.35% expense ratio, and positioned to benefit from patent cliff-driven M&A activity."
-      },
-      {
-        "ticker": "IBB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recommended as an alternative biotech ETF with broader international exposure, 250+ positions, and compelling 40%+ 12-month returns despite recent YTD underperformance, offering exposure to patent cliff opportunities."
-      }
-    ]
-  },
-  {
-    "id": "5a6168c10e744abd8d4d5d1d92ddcdd2c54a9604f2196f2b845bb69917728571",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Is Relay Therapeutics a Buy in 2026? One Institutional Investor Just Made a $6 Million Bet.",
-    "author": "Andy Gould",
-    "published_utc": "2026-03-19T19:03:04Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/03/19/is-relay-therapeutics-a-buy-in-2026-one-institutional-investor-just-made-a-usd6-million-bet/?source=iedfolrf0000001",
-    "tickers": [
-      "RLAY",
-      "RVMD",
-      "RVMDW",
+      "PBE",
+      "Invesco Biotechnology & Genome ETF",
+      "sector ETF",
+      "healthcare",
+      "biotech",
+      "passive investing",
+      "expense ratio",
+      "Zacks ETF Rank",
       "XBI",
       "IBB"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa8dc9bdd81bcb1d3921f5c802e4640087b0081c9-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "Nextech Invest, a Switzerland-based biotech-focused fund, increased its stake in Relay Therapeutics by 855,097 shares (~$6.1 million). The purchase brings Relay to 3.85% of Nextech's portfolio. Relay's stock has surged 197% over the past year, driven by its computational drug discovery platform and clinical-stage pipeline including lead candidates RLY-4008 and RLY-2608.",
-    "keywords": [
-      "biotech investment",
-      "institutional buying",
-      "precision oncology",
-      "clinical-stage pipeline",
-      "computational drug discovery",
-      "13F filing"
-    ],
     "insights": [
       {
-        "ticker": "RLAY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Institutional investor confidence demonstrated through significant share purchase; stock up 197% year-over-year; proprietary computational modeling platform provides competitive advantage in drug discovery; active clinical pipeline with promising lead candidates."
+        "ticker": "PBE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article cites strong one-year returns (about 24.76%) and a top-25% sector rank, but it gives the fund a Hold (Rank 3) rating, a high-risk label based on its volatility, and only average size, so the overall view is balanced."
       },
       {
-        "ticker": "RVMD",
+        "ticker": "REGN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as Nextech's largest holding (58.5% of portfolio) but no new transaction or developments reported; serves as context for fund's investment strategy."
+        "sentiment_reasoning": "Regeneron is mentioned only as the largest holding, at about 5.86% of fund assets, with no company-specific performance or outlook discussed."
       },
       {
-        "ticker": "RVMDW",
+        "ticker": "GILD",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as Nextech's largest holding (58.5% of portfolio) but no new transaction or developments reported; serves as context for fund's investment strategy."
+        "sentiment_reasoning": "Gilead is named only as a second-tier holding in the fund, with no company-specific commentary."
+      },
+      {
+        "ticker": "BIIB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Biogen is mentioned only as one of the fund's key holdings, with no company-specific performance or outlook discussed."
       },
       {
         "ticker": "XBI",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a diversified alternative for broader biotech exposure; no specific performance data or recommendation provided beyond being a sector option."
+        "sentiment_reasoning": "XBI is presented as an alternative with $10.14 billion in assets and a 0.35% expense ratio, with no performance judgment offered."
       },
       {
         "ticker": "IBB",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a diversified alternative for broader biotech exposure; no specific performance data or recommendation provided beyond being a sector option."
+        "sentiment_reasoning": "IBB is presented as an alternative with $11.66 billion in assets and a 0.44% expense ratio, with no performance judgment offered."
       }
     ]
   },
   {
-    "id": "d795a27e1ac725cea44ff5f603d5e038ea3dbbc97f6290d596e9b05e0c5218f2",
+    "id": "f8f5944faa29b4fdbfd1cbb7b8e0f0b5c7b97ac2a627c59678ed11f74faedada",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Jensen Has the Ball: Will Nvidia GTC AI Be a Market Buzzer-Beater?",
-    "author": "Mike Zaccardi, Cfa, Cmt",
-    "published_utc": "2026-03-12T06:43:00Z",
-    "article_url": "https://www.investing.com/analysis/jensen-has-the-ball-will-nvidia-gtc-ai-be-a-market-buzzerbeater-200676504",
+    "title": "Beyond Big Tech: Investment Opportunities for 2027",
+    "author": "Na",
+    "published_utc": "2026-12-15T19:52:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3045936/beyond-big-tech-investment-opportunities-for-2027?cid=CS-ZC-FT-etf_spotlight-3045936",
     "tickers": [
       "NVDA",
-      "XLK",
-      "XLE",
-      "XLC",
-      "XBI",
-      "MU",
-      "WDC",
-      "SPY"
+      "TSM",
+      "SPSM",
+      "SPEM",
+      "IEMG",
+      "IBB",
+      "XBI"
     ],
-    "amp_url": "https://m.investing.com/analysis/jensen-has-the-ball-will-nvidia-gtc-ai-be-a-market-buzzerbeater-200676504?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "NVIDIA's GTC AI Conference (March 16-19) is a critical moment for the stock and broader market. NVDA is precariously positioned near its 200-day moving average after a 15% crash from its $203 post-earnings peak. The stock's performance during CEO Jensen Huang's keynote could determine whether the S&P 500 breaks out to new highs or triggers a bearish correction. Key support levels are at $170-$175, with a breakdown potentially leading to a head-and-shoulders pattern targeting $130-$135.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/24/28006.jpg",
+    "description": "In this ETF Spotlight episode, Matt Bartolini of State Street Investment Management outlines a 2027 market outlook. A growing economy, strong earnings, resilient consumers, and heavy AI capital spending support a bull market, though the AI trade has been volatile and its path depends on the AI cycle. US small caps offer domestic earnings growth at attractive valuations with low debt growth. Emerging markets benefit from faster growth, favorable demographics, and key roles in AI and semiconductors. Healthcare, especially biotech and genomics using AI, has performed well, with IBB (market-cap weighted) and XBI (equal-weighted, tilted to smaller firms) offering different exposures.",
     "keywords": [
-      "NVIDIA GTC Conference",
-      "Jensen Huang keynote",
+      "2027 market outlook",
       "AI trade",
-      "technical support levels",
-      "S&P 500 outlook",
-      "bearish rounded-top pattern",
-      "Information Technology sector"
+      "AI capital expenditures",
+      "US small caps",
+      "emerging markets",
+      "biotech",
+      "genomics",
+      "healthcare sector",
+      "defense investments",
+      "portfolio diversification",
+      "interest rates",
+      "semiconductors"
     ],
     "insights": [
       {
         "ticker": "NVDA",
         "sentiment": "negative",
-        "sentiment_reasoning": "Stock is barely holding its 200-day moving average after a 15% crash from $203 to $173. Technical indicators show vulnerability with potential head-and-shoulders pattern. Bears have possession with bearish trend following signals. Critical support at $170-$175 is at risk."
+        "sentiment_reasoning": "The article notes continued drama surrounding NVIDIA amid a brutal stretch for the AI trade, with investors growing skeptical of returns from AI infrastructure spending."
       },
       {
-        "ticker": "XLK",
+        "ticker": "TSM",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Leading sector in March performance, but gains are fragile. Dependent on NVIDIA's performance at GTC. Only three sector funds beating SPY, with XLK being the strongest, but broader tech leadership is uncertain."
+        "sentiment_reasoning": "TSM is the top holding in both SPEM and IEMG, noted as a structural part of emerging market AI and semiconductor exposure, without a strong directional call."
       },
       {
-        "ticker": "XLE",
+        "ticker": "SPSM",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong performer in March with monster rallies in WTI and Brent crude oil, benefiting from Iraq tanker attacks and Oman port disruption."
+        "sentiment_reasoning": "Described as one of the cheapest products in the US small cap space, with small caps offering broader domestic earnings growth at more attractive valuations and low debt growth."
       },
       {
-        "ticker": "XLC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "One of only three sector funds beating SPY, but no specific analysis provided. Neutral positioning without clear directional catalyst."
+        "ticker": "SPEM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Emerging markets are presented as supported by faster growth, favorable demographics, and critical AI and semiconductor roles, making SPEM a suggested consideration, though it excludes South Korea."
+      },
+      {
+        "ticker": "IEMG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Suggested as an investment to consider given the supportive emerging market fundamentals cited in the article."
+      },
+      {
+        "ticker": "IBB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Healthcare is described as one of the best-performing sectors this year, with biotech doing particularly well; IBB is noted as the largest, market-cap weighted product in the space."
       },
       {
         "ticker": "XBI",
         "sentiment": "positive",
-        "sentiment_reasoning": "Quietly emerging as a contender, within earshot of 52-week highs on both absolute and relative basis to S&P 500. Appearing on SCTR reports with strong technical rank."
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Mentioned as a new tech leader ceding alpha from NVIDIA, with strong SCTR technical rank outperforming the former market leader."
-      },
-      {
-        "ticker": "WDC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Emerging as a new tech contender with better relative strength than NVIDIA, gaining alpha in the technology sector."
-      },
-      {
-        "ticker": "SPY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Vulnerable to bearish rounded-top pattern despite being only 3% off record highs. Dependent on NVIDIA's GTC performance. Poor price action next week could trigger breakdown from trendless stretch dating back to October."
+        "sentiment_reasoning": "Biotech and genomics are presented as strong performers, leveraging AI for protein design and automated experiments; XBI's equal-weighting tilts it toward smaller companies that benefit from this trend."
       }
     ]
   },
   {
-    "id": "aea9381d8399a28220dadb7ace573c5ff2ee4c569283bac5bf3afe23c2925d39",
+    "id": "c5593f47bf8fdd061a7e6917867c912c9fcdb736d00eee421c6f4357fd56bdaf",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "FDA Makes U-Turn Again On Moderna New Flu Vaccine Review, Stock Soars",
-    "author": "Vandana Singh",
-    "published_utc": "2026-02-18T18:20:40Z",
-    "article_url": "https://www.benzinga.com/news/fda/26/02/50697696/fda-makes-u-turn-again-on-moderna-new-flu-vaccine-review-stock-soars?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Why Biotech Could Be the Next Big AI Trade in 2027: An ETF Perspective",
+    "author": "Na",
+    "published_utc": "2026-12-10T16:34:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3044141/why-biotech-could-be-the-next-big-ai-trade-in-2027-an-etf-perspective?cid=CS-ZC-FT-etf_news_and_commentary-3044141",
     "tickers": [
-      "MRNA",
+      "IBB",
+      "XBI",
+      "BBH",
       "FBT",
-      "XBI"
+      "GILD",
+      "MRNA",
+      "AMGN",
+      "GMAB",
+      "SNY",
+      "INSM"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/02/18/Moderna-Inc-.jpeg?width=1200&height=800&fit=crop",
-    "description": "The FDA has reversed its previous refusal-to-file decision and accepted Moderna's biologics license application for mRNA-1010, an mRNA-based flu vaccine for adults 50 and older, with an August 5 PDUFA goal date. The stock surged 5.77% on the news. Moderna also beat Q4 earnings expectations with a smaller loss and higher-than-expected revenue of $678 million.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/7b/850.jpg",
+    "description": "Biotech has outperformed the Nasdaq 100 in 2026, with the Nasdaq Biotechnology Index up 34.2% year to date versus 6.5% for the Nasdaq 100, and biotech equity funding rising 49% year over year in the first half. The article attributes the rally to AI-driven drug discovery, with rentosertib advancing to Phase III, and to big pharma's patent-cliff pressure, which is driving acquisitions such as Sanofi's $41 billion purchase of Insmed. It expects M&A and AI-related readouts to remain key themes in 2027 and highlights biotech ETFs (IBB, XBI, BBH, FBT) as diversified ways to gain exposure while reducing single-stock binary risk.",
     "keywords": [
-      "FDA approval",
-      "mRNA-1010",
-      "flu vaccine",
-      "biologics license application",
-      "PDUFA goal date",
-      "earnings beat",
-      "regulatory pathway"
+      "biotech",
+      "AI drug discovery",
+      "patent cliff",
+      "biotech M&A",
+      "biotech ETFs",
+      "IBB",
+      "XBI",
+      "healthcare",
+      "2027 outlook",
+      "Phase III trials"
     ],
     "insights": [
       {
-        "ticker": "MRNA",
+        "ticker": "IBB",
         "sentiment": "positive",
-        "sentiment_reasoning": "FDA reversed its refusal-to-file decision and accepted the biologics license application for mRNA-1010, representing significant regulatory progress. The company also beat Q4 earnings expectations with lower losses and higher revenue than anticipated. Stock price increased 5.77% on the announcement."
+        "sentiment_reasoning": "The fund has risen 33.5% year to date, holds $12.03 billion in net assets, and offers diversified exposure to 243 U.S. biotech companies, which the article presents as a way to capture sector tailwinds while limiting company-specific risk."
+      },
+      {
+        "ticker": "XBI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The fund has rallied 31.6% year to date, has $10.86 billion in AUM, and holds 165 biotech stocks, which the article frames as a constructive way to benefit from the sector's momentum."
+      },
+      {
+        "ticker": "BBH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The fund has surged 41.3% year to date, which is the strongest return cited, though its concentrated 25-company portfolio and low trading volume add some caution."
+      },
+      {
+        "ticker": "FBT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The fund has gained 38.7% year to date and provides exposure to 30 leading biotech companies, supporting the article's view that the sector's rally is broad."
+      },
+      {
+        "ticker": "GILD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Gilead is only mentioned as the top holding of IBB at 8.74% of assets, with no company-specific performance or outlook discussed."
+      },
+      {
+        "ticker": "MRNA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Moderna is mentioned only as the top holding of XBI at 2.72% of assets, with no company-specific news or analysis provided."
+      },
+      {
+        "ticker": "AMGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Amgen is cited only as the largest holding of BBH at 16.56% of assets, with no independent assessment of the company."
+      },
+      {
+        "ticker": "GMAB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Genmab is noted only as the top holding of FBT at 4.76% of assets, with no company-specific commentary."
+      },
+      {
+        "ticker": "SNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Sanofi's $41 billion acquisition of Insmed is presented as a strategic move to offset Dupixent's eventual patent expiration, which signals proactive pipeline replenishment."
+      },
+      {
+        "ticker": "INSM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "As the target of a $41 billion acquisition by Sanofi, Insmed is positioned to benefit from the premium and the broader biotech M&A wave described in the article."
+      }
+    ]
+  },
+  {
+    "id": "133b4bc32f80ca0ffd7f5ab617f6b4022a7f35c99678d73ec779759d3dea4f72",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Is State Street SPDR S&P Biotech ETF (XBI) a Strong ETF Right Now?",
+    "author": "Na",
+    "published_utc": "2026-12-03T10:20:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3039043/is-state-street-spdr-s-p-biotech-etf-xbi-a-strong-etf-right-now?cid=CS-ZC-FT-smart_beta_etf-3039043",
+    "tickers": [
+      "XBI",
+      "MRNA",
+      "EXEL",
+      "SYRE",
+      "FBT",
+      "IBB"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default274.jpg",
+    "description": "The article profiles the State Street SPDR S&P Biotech ETF (XBI), a smart beta health care fund with over $11.17 billion in assets and a 0.35% expense ratio. It tracks the modified equal-weight S&P Biotechnology Select Industry Index and is about 100% health care. The fund gained about 34.85% year to date and 39.15% over one year as of 12/03/2026, but its three-year standard deviation of 27.90% makes it high risk. Top holdings include Moderna, Exelixis, and Spyre Therapeutics, and alternatives include FBT and IBB.",
+    "keywords": [
+      "smart beta ETF",
+      "biotechnology",
+      "health care ETF",
+      "XBI",
+      "S&P Biotechnology Select Industry Index",
+      "expense ratio",
+      "equal-weight index",
+      "sector exposure",
+      "standard deviation",
+      "ETF alternatives"
+    ],
+    "insights": [
+      {
+        "ticker": "XBI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article highlights strong returns (about 34.85% year to date and 39.15% over one year), a low 0.35% expense ratio that makes it one of the least expensive products in its space, and its description as a reasonable option for investors seeking to outperform the health care segment. Its high risk (three-year standard deviation of 27.90%) tempers the rating."
+      },
+      {
+        "ticker": "MRNA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Moderna is mentioned only as the largest holding, at about 2.7% of XBI's total assets. The article offers no company-specific performance or outlook, so the mention is neutral."
+      },
+      {
+        "ticker": "EXEL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Exelixis is named only as a top holding of XBI without any company-specific analysis, performance data, or outlook, so the mention is neutral."
+      },
+      {
+        "ticker": "SYRE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Spyre Therapeutics is named only as a top holding of XBI without any company-specific analysis, performance data, or outlook, so the mention is neutral."
       },
       {
         "ticker": "FBT",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a related biotech ETF with minimal price movement (0.05%), indicating the broader biotech sector showed limited reaction to Moderna's news."
+        "sentiment_reasoning": "FBT is presented as an alternative with $3.16 billion in assets and a 0.55% expense ratio, which is higher than XBI's. The article presents it neutrally without endorsing or criticizing it."
       },
       {
-        "ticker": "XBI",
+        "ticker": "IBB",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a related biotech ETF with modest price movement (0.96%), suggesting the broader biotech sector had a muted response to Moderna's positive regulatory news."
+        "sentiment_reasoning": "IBB is presented as an alternative with $11.98 billion in assets and a 0.44% expense ratio. The article lists it neutrally, without a performance assessment or recommendation."
       }
     ]
   }

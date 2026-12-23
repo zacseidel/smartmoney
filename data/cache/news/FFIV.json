@@ -1,236 +1,305 @@
 [
   {
-    "id": "01232434c9ec4acc24acef7f508b7308437fed50cbf5ca9ac838e686d74c03a0",
+    "id": "cdfe40c67dafbc7fd444f4bec87a657a0cf03583df70289b787f0e974b93965b",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Arm Debuts New Artificial Intelligence (AI) CPU, Nabs Meta, OpenAI, Cloudflare as First Customers",
-    "author": "Danny Vena, Cpa",
-    "published_utc": "2026-03-24T22:28:34Z",
-    "article_url": "https://www.fool.com/investing/2026/03/24/arm-debuts-new-artificial-intelligence-ai-cpu-nabs/?source=iedfolrf0000001",
+    "title": "Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-23T16:26:01Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/23/fastly-vs-sentinelone-which-cloud-tech-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
     "tickers": [
-      "ARM",
-      "META",
-      "NET",
-      "FFIV",
-      "SAP",
-      "SKM",
-      "AAPL",
+      "FSLY",
+      "S",
+      "CRWD",
       "MSFT",
+      "FFIV",
+      "RDWR",
       "AMZN",
-      "GOOG",
-      "GOOGL",
-      "NVDA"
+      "INGM",
+      "THLLY"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F862232%2Fa-digital-ai-brain-icon-positioned-over-a-semiconductor-exchanging-information.jpg&w=1200&op=resize",
-    "description": "Arm Holdings has made a historic pivot by creating its first physical silicon chip, the Arm AGI CPU, designed for AI infrastructure. The chip offers twice the performance-per-watt compared to x86 alternatives and has secured major customers including Meta (co-developer), OpenAI, Cloudflare, F5, SAP, and SK Telecom. This move positions Arm to capture a share of the $1 trillion AI CPU market.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F45aa0c0c9ca6f4702e02f7178bfd5c5f7715cff3-2560x1707.jpg&w=1200&op=resize",
+    "description": "The article compares Fastly, an edge cloud platform combining content delivery with security, and SentinelOne, an AI-driven endpoint security firm. Both grew revenue about 20-22% over their latest twelve-month periods and still post GAAP net losses. Fastly trades at a lower valuation (4.6x P/S, 32.6x forward P/E) than SentinelOne (10.1x P/S, 98.9x forward P/E), and the author concludes Fastly is the better 2027 buy. Both face strong competition, Fastly from F5 and Radware and SentinelOne from Microsoft and CrowdStrike, and both carry stock-based compensation that inflates reported cash generation.",
     "keywords": [
-      "AI CPU",
-      "semiconductor",
-      "Arm AGI CPU",
-      "artificial general intelligence",
-      "performance-per-watt",
-      "AI infrastructure",
-      "chip design"
+      "Fastly",
+      "SentinelOne",
+      "edge cloud",
+      "cybersecurity",
+      "endpoint protection",
+      "content delivery network",
+      "revenue growth",
+      "net loss",
+      "valuation",
+      "P/S ratio",
+      "forward P/E",
+      "stock-based compensation",
+      "competition",
+      "2027 outlook"
     ],
     "insights": [
       {
-        "ticker": "ARM",
+        "ticker": "FSLY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Historic pivot into physical chip manufacturing with strong initial customer roster and entry into $1 trillion AI CPU market. Forward PEG ratio of 0.57 indicates undervaluation. Significant competitive advantage with superior performance-per-watt efficiency."
+        "sentiment_reasoning": "The author recommends Fastly for 2027, citing a large addressable market ($22 billion), five straight quarters of over 40% year-over-year growth, expected 20% sales growth to $747 million this fiscal year and 16% to $862 million in 2027, narrowing losses, and a cheaper valuation than SentinelOne. Risks include customer concentration (top 10 customers were 32% of 2025 revenue) and litigation."
       },
       {
-        "ticker": "META",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Lead partner and co-developer of Arm AGI CPU with commitment to multi-generation collaboration. Strategic positioning to integrate with proprietary MTIA chips enhances AI infrastructure capabilities."
+        "ticker": "S",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Relative to Fastly, the author views SentinelOne unfavorably due to its much richer valuation (10.1x P/S, 98.9x forward P/E), a larger GAAP net loss ($320.5 million), and heavy stock-based compensation. It is still acknowledged to benefit from security platform consolidation and cross-selling, but the article does not recommend it for 2027."
       },
       {
-        "ticker": "NET",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Early customer of Arm AGI CPU enables optimization of content delivery and edge computing services with superior energy efficiency."
-      },
-      {
-        "ticker": "FFIV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Early adoption of Arm AGI CPU supports multi-cloud security operations with improved performance and efficiency."
-      },
-      {
-        "ticker": "SAP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Early customer positioning for enterprise software applications to benefit from Arm AGI CPU's efficiency gains."
-      },
-      {
-        "ticker": "SKM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Early adoption by major telecommunications operator indicates confidence in Arm AGI CPU for telecom infrastructure and AI applications."
-      },
-      {
-        "ticker": "AAPL",
+        "ticker": "CRWD",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Existing Arm licensee; no direct involvement in new AGI CPU initiative mentioned, though benefits from Arm's continued innovation."
+        "sentiment_reasoning": "CrowdStrike is described as a market leader in endpoint cybersecurity that competes with SentinelOne. It is mentioned for context only, with no investment view expressed."
       },
       {
         "ticker": "MSFT",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Existing Arm customer; no specific mention of involvement with new AGI CPU product."
+        "sentiment_reasoning": "Microsoft is named as a larger security vendor competing with both SentinelOne and as a market leader in endpoint security. It is cited as a competitive threat without a stated investment view."
+      },
+      {
+        "ticker": "FFIV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "F5 is mentioned as an established competitor to Fastly in the content delivery and application security space, with no investment view stated."
+      },
+      {
+        "ticker": "RDWR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Radware is named as an established tech competitor to Fastly, with no investment view stated."
       },
       {
         "ticker": "AMZN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Existing Arm customer; no specific mention of involvement with new AGI CPU product."
+        "sentiment_reasoning": "Amazon is mentioned as a third-party infrastructure provider that hosts SentinelOne's Singularity platform, creating a dependency risk, with no investment view stated."
       },
       {
-        "ticker": "GOOG",
+        "ticker": "INGM",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Existing Arm customer; no specific mention of involvement with new AGI CPU product."
+        "sentiment_reasoning": "Ingram Micro is cited as a key channel partner with an expanded agreement that helps SentinelOne reach over 10,000 customers, with no investment view stated."
       },
       {
-        "ticker": "GOOGL",
+        "ticker": "THLLY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Existing Arm customer; no specific mention of involvement with new AGI CPU product."
+        "sentiment_reasoning": "Thales is listed as a larger security vendor competing with SentinelOne, with no investment view stated."
+      }
+    ]
+  },
+  {
+    "id": "a4c733e3f49cd892cecdb9a8a4e70b18662916e737910ed6def5c54cf5171634",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Carahsoft Canada and Partners Showcase Cybersecurity Solutions at AccelerateGov 2026 in Ottawa, Canada, on December 16-17",
+    "author": "Na",
+    "published_utc": "2026-12-16T19:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/16/3423056/0/en/carahsoft-canada-and-partners-showcase-cybersecurity-solutions-at-accelerategov-2026-in-ottawa-canada-on-december-16-17.html",
+    "tickers": [
+      "ADBE",
+      "CVLT",
+      "DT",
+      "DELL",
+      "FFIV",
+      "HPE",
+      "HPEpC",
+      "IBM",
+      "OTEX"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/bfe42299-cc8c-4690-b352-806828e1bcbf",
+    "description": "Carahsoft Canada Inc. and more than 12 vendor partners will showcase cybersecurity solutions at the AccelerateGov 2026 conference, held December 16-17, 2026, at the Rogers Centre in Ottawa. Hosted by the Global Government Forum, the event focuses on helping public leaders drive government digital transformation, with keynote speakers from Canadian federal departments and OpenText. Carahsoft Canada will exhibit at booth C24 in its pavilion, and partners will also exhibit across the show floor.",
+    "keywords": [
+      "AccelerateGov 2026",
+      "Carahsoft Canada",
+      "cybersecurity",
+      "digital transformation",
+      "public sector",
+      "government IT",
+      "Ottawa",
+      "vendor partners",
+      "Global Government Forum"
+    ],
+    "insights": [
+      {
+        "ticker": "ADBE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Adobe is only listed as a vendor partner participating in Carahsoft Canada's pavilion. The article provides no performance, financial, or strategic information about the company."
       },
       {
-        "ticker": "NVDA",
+        "ticker": "CVLT",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Potential competitive concern as Arm enters AI chip market, but no direct negative impact mentioned in article."
+        "sentiment_reasoning": "Commvault is listed as a partner exhibiting both inside and outside the Carahsoft pavilion. The mention is purely promotional and contains no financial or performance information."
+      },
+      {
+        "ticker": "DT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Dynatrace is named only as a partner in the Carahsoft Canada pavilion, with no substantive information about its business or outlook."
+      },
+      {
+        "ticker": "DELL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Dell is named only as a partner exhibiting outside the Carahsoft pavilion. The article offers no financial or performance information."
+      },
+      {
+        "ticker": "FFIV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "F5 is listed only as a participating partner, with no substantive business information in the article."
+      },
+      {
+        "ticker": "HPE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Hewlett Packard Enterprise is listed only as a participating partner, with no performance or strategic information provided."
+      },
+      {
+        "ticker": "HPEpC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Hewlett Packard Enterprise is listed only as a participating partner, with no performance or strategic information provided."
+      },
+      {
+        "ticker": "IBM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "IBM is named only as a participating partner. The article gives no financial or performance information about the company."
+      },
+      {
+        "ticker": "OTEX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "OpenText is mentioned only because its CTO, Nathan Johnson, is a keynote speaker. The article contains no performance or business information about the company."
       }
     ]
   },
   {
-    "id": "8580e99bb6f193167e4c18e5458f6a0f5574642212f9e0a3673d6493cb6bdc7a",
+    "id": "35074e1f70b34dd611f6dadb56980b285e5631db1a1f6547fcf31f3037cdd42a",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "F5, INC. DEADLINE TOMORROW: ROSEN, TRUSTED INVESTOR COUNSEL, Encourages F5, Inc. Investors to Secure Counsel Before Important February 17 Deadline in Securities Class Action - FFIV",
-    "author": "Rosen Law Firm",
-    "published_utc": "2026-02-16T23:01:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/02/16/3238911/673/en/F5-INC-DEADLINE-TOMORROW-ROSEN-TRUSTED-INVESTOR-COUNSEL-Encourages-F5-Inc-Investors-to-Secure-Counsel-Before-Important-February-17-Deadline-in-Securities-Class-Action-FFIV.html",
+    "title": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
+    "author": "Na",
+    "published_utc": "2026-12-04T09:44:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3039824/f5-ffiv-soars-18-1-is-further-upside-left-in-the-stock?cid=CS-ZC-FT-fundamental_analysis|daily_price_change_3%-3039824",
     "tickers": [
-      "FFIV"
+      "FFIV",
+      "PENG"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/745335af-3a3a-4fb5-84c0-fdedc9adf092",
-    "description": "Rosen Law Firm reminds F5, Inc. (NASDAQ: FFIV) investors who purchased securities between October 28, 2024 and October 27, 2025 of the February 17, 2026 deadline to serve as lead plaintiff in a securities class action. The lawsuit alleges that F5 made false claims about its revenue outlook and security capabilities while concealing a significant security incident that affected clients and future prospects.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3f/1138.jpg",
+    "description": "F5 Networks (FFIV) jumped 18.1% in one session to $391.9 on heavy volume, driven by its planned acquisition of AI agent security firm Zenity and a raised fiscal 2027 revenue growth guidance of 9%-10%. Consensus EPS estimates for the upcoming quarter were revised slightly lower, and the stock holds a Zacks Rank #3 (Hold). Penguin Solutions (PENG) closed 2.6% higher at $46.39 despite a -6.5% monthly return, with its unchanged consensus EPS estimate of $1.06 and a Zacks Rank #1 (Strong Buy).",
     "keywords": [
-      "securities class action",
-      "lead plaintiff deadline",
-      "F5 Inc.",
-      "false statements",
-      "security incident",
-      "investor compensation"
+      "F5 Networks",
+      "FFIV",
+      "Zenity acquisition",
+      "AI agent security",
+      "revenue guidance",
+      "earnings estimate revisions",
+      "Zacks Rank",
+      "Penguin Solutions",
+      "PENG",
+      "momentum stocks"
     ],
     "insights": [
       {
         "ticker": "FFIV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company is the subject of a securities class action lawsuit alleging material misrepresentations regarding revenue outlook and security capabilities, combined with concealment of a significant security incident that placed client security and company prospects at risk. This represents serious allegations of fraud and breach of investor trust."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares soared 18.1% on strong volume, supported by the planned Zenity acquisition expanding its AI Security Platform and a raised fiscal 2027 revenue growth guidance. Expected revenue growth of 7.9% is also solid, though slightly lower consensus EPS estimates and a Zacks Rank #3 (Hold) temper the outlook."
+      },
+      {
+        "ticker": "PENG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The stock closed 2.6% higher and holds a Zacks Rank #1 (Strong Buy). Its consensus EPS estimate of $1.06 is unchanged over the past month and represents a 116.3% increase from the prior year, signaling strong expected earnings growth, though the stock returned -6.5% over the past month."
       }
     ]
   },
   {
-    "id": "113a477fe54e6537b3907f5b57871039a4562c889fbdf79fb8599813f4fe2b29",
+    "id": "e2fe7bdde074f6efb14022e81a985e4a1ce3af05b33d1bbb7da921a6346dc3e1",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "F5, INC. URGENT CLASS ACTION ALERT: Bragar Eagel & Squire, P.C. Urgently Reminds F5, Inc. Stockholders with Larges Losses to Contact the Firm Before February 17th",
-    "author": "Bragar Eagel & Squire, P.C.",
-    "published_utc": "2026-02-15T22:03:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/02/15/3238503/0/en/F5-INC-URGENT-CLASS-ACTION-ALERT-Bragar-Eagel-Squire-P-C-Urgently-Reminds-F5-Inc-Stockholders-with-Larges-Losses-to-Contact-the-Firm-Before-February-17th.html",
+    "title": "SailPoint, Inc.  (SAIL) Soars 17.7%: Is Further Upside Left in the Stock?",
+    "author": "Na",
+    "published_utc": "2026-12-04T07:55:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3039813/sailpoint-inc-sail-soars-17-7-is-further-upside-left-in-the-stock?cid=CS-ZC-FT-fundamental_analysis|daily_price_change_5%-3039813",
     "tickers": [
+      "SAIL",
       "FFIV"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/29481954-f2ff-4756-b5a9-d982a6497bd0",
-    "description": "A class action lawsuit has been filed against F5, Inc. for allegedly providing misleading positive statements while concealing a significant security breach affecting its BIG-IP product, the company's highest revenue product. The breach led to reduced sales projections and elongated sales cycles. F5's stock declined 10.9% following the October 27, 2025 disclosure, falling from $290.41 to $258.76 per share.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default185.jpg",
+    "description": "SailPoint (SAIL) shares jumped 17.7% to $27.46 on heavy volume, extending an 18.4% gain over four weeks, driven by demand for AI-driven identity security and SaaS growth. However, the consensus EPS estimate for the upcoming quarter ($0.08, flat year over year) has not changed in 30 days, and the article notes stock prices often struggle to keep rising without upward estimate revisions. SAIL carries a Zacks Rank #3 (Hold). F5 Networks (FFIV) also rose 18.1% to $391.90, though it has returned only 0.6% over the past month, its EPS estimate fell 0.2% to $4.34 (down 2.5% year over year), and it also holds a Zacks Rank #3 (Hold).",
     "keywords": [
-      "class action lawsuit",
-      "security breach",
-      "BIG-IP product",
-      "material misstatement",
-      "stock decline",
-      "investor losses",
-      "lead plaintiff deadline"
+      "SailPoint",
+      "SAIL",
+      "F5 Networks",
+      "FFIV",
+      "AI identity security",
+      "SaaS",
+      "earnings estimate revisions",
+      "Zacks Rank",
+      "Internet - Software",
+      "stock surge"
     ],
     "insights": [
       {
+        "ticker": "SAIL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The stock surged 17.7% on heavy volume and benefits from AI identity security demand and SaaS growth, but the consensus EPS estimate is unchanged over 30 days and the Zacks Rank is #3 (Hold), so the article sees no clear confirmation that the rally will continue."
+      },
+      {
         "ticker": "FFIV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "F5 is the subject of a class action lawsuit alleging material misstatements and concealment of a significant security breach affecting its flagship BIG-IP product. The breach resulted in reduced financial guidance, elongated sales cycles, and a 10.9% stock price decline, causing investor losses."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The stock rose 18.1% in one session, but it has gained only 0.6% over the past month, its consensus EPS estimate fell 0.2% and sits 2.5% below last year's results, and it carries a Zacks Rank #3 (Hold)."
       }
     ]
   },
   {
-    "id": "02af24b8b0eb3fdf28f075df94787e37ab8f00f3ba4d4b54e7b7755fd08d0e87",
+    "id": "bd98a6e2c0634721cff7330b5860520cb93c18c870f3f6a443a67dee3e4c2044",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Bronstein, Gewirtz & Grossman LLC Urges F5, Inc. Investors to Act: Class Action Filed Alleging Investor Harm",
-    "author": "Bronstein, Gewirtz & Grossman Llc",
-    "published_utc": "2026-02-15T17:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/02/15/3238487/9788/en/Bronstein-Gewirtz-Grossman-LLC-Urges-F5-Inc-Investors-to-Act-Class-Action-Filed-Alleging-Investor-Harm.html",
+    "title": "Why Is Toast (TOST) Down 0.8% Since Last Earnings Report?",
+    "author": "Na",
+    "published_utc": "2026-12-03T15:30:21Z",
+    "article_url": "https://www.zacks.com/stock/news/3039557/why-is-toast-tost-down-0-8-since-last-earnings-report?cid=CS-ZC-FT-realtime_blog-3039557",
     "tickers": [
+      "TOST",
       "FFIV"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/1a031130-a9cc-48ff-b281-d1e47c9a91a5",
-    "description": "A class action lawsuit has been filed against F5, Inc. alleging that the company made materially false and misleading statements about its security capabilities while concealing a significant security breach affecting key products. Investors who purchased F5 securities between October 28, 2024 and October 27, 2025 are encouraged to join the case, with a lead plaintiff deadline of February 17, 2026.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default238.jpg",
+    "description": "Toast reported strong third-quarter 2026 results, with revenue up 21.3% to $1.98 billion, ARR growing 24% to $2.5 billion, and adjusted EBITDA rising 36.4% to $240 million. The company raised its full-year recurring gross profit and adjusted EBITDA guidance, and consensus estimates have trended upward by about 8.7% since the report. Toast holds a Zacks Rank #3 (Hold), implying an in-line return in coming months. Its peer F5 Networks also reported revenue growth of 13.3%, but its estimates have slightly declined and it carries a Zacks Rank #3 (Hold).",
     "keywords": [
-      "class action lawsuit",
-      "securities fraud",
-      "F5 Inc",
-      "security breach",
-      "investor harm",
-      "materially false statements",
-      "artificially inflated prices"
+      "Toast",
+      "TOST",
+      "Q3 2026 earnings",
+      "ARR growth",
+      "payments",
+      "fintech",
+      "estimate revisions",
+      "Zacks Rank",
+      "VGM Score",
+      "F5 Networks",
+      "FFIV",
+      "Internet - Software industry"
     ],
     "insights": [
       {
-        "ticker": "FFIV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company is accused of making materially false and misleading statements about its security capabilities while concealing a significant security breach. Investors allegedly purchased securities at artificially inflated prices due to these omissions, resulting in investor harm and a federal securities class action lawsuit."
-      }
-    ]
-  },
-  {
-    "id": "4322822aa95d8b6fd9eaeed093a682fb5e181cfb010bd0fa1c52228fb13b9791",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "LEVI & KORSINSKY, LLP: REVENUE GUIDANCE REDUCTION AND CUSTOMER IMPACT CHALLENGES AT ISSUE IN F5, INC. LITIGATION",
-    "author": "Levi & Korsinsky, Llp",
-    "published_utc": "2026-02-12T22:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/02/12/3237733/3080/en/LEVI-KORSINSKY-LLP-REVENUE-GUIDANCE-REDUCTION-AND-CUSTOMER-IMPACT-CHALLENGES-AT-ISSUE-IN-F5-INC-LITIGATION.html",
-    "tickers": [
-      "FFIV"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/d91bd4e6-7d18-43f7-a479-4f992242a82a",
-    "description": "F5, Inc. stock declined approximately 25% following disclosures of an undisclosed security breach that significantly impacted operations. The company revised fiscal 2026 revenue guidance from mid-single digit growth to 0-4%, citing operational challenges including reduced sales, elongated sales cycles, and increased remediation costs. A securities class action has been filed alleging management misrepresented the company's security capabilities as 'best-in-class' while knowing its systems had been compromised.",
-    "keywords": [
-      "security breach",
-      "revenue guidance reduction",
-      "class action lawsuit",
-      "stock decline",
-      "operational impact",
-      "customer trust",
-      "remediation costs"
-    ],
-    "insights": [
+        "ticker": "TOST",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue, ARR, net income, and adjusted EBITDA all grew strongly, management raised full-year guidance, estimates are trending upward, and the stock holds an aggregate VGM Score of A. Offsetting factors include a Zacks Rank #3 (Hold), a modest share price decline of about 0.8% over the month, and negative hardware gross profit."
+      },
       {
         "ticker": "FFIV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Significant stock price decline (~25%), dramatic downward revenue guidance revision (mid-single digits to 0-4%), undisclosed security breach causing operational challenges, reduced sales/renewals, elongated sales cycles, and allegations of management misrepresentation regarding security capabilities. These factors collectively indicate serious operational and reputational damage."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Revenue grew 13.3% and EPS was roughly flat year over year, but expected current-quarter EPS declines 2.5%, consensus estimates slipped 0.2%, the Zacks Rank is #3 (Hold), and the VGM Score is D, indicating mixed but not strongly positive or negative signals."
       }
     ]
   }

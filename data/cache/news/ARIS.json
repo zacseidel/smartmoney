@@ -1,5 +1,50 @@
 [
   {
+    "id": "70e371b2f1139e1eff1740fb4469c3fe32357f6dca2deff9cf6f4b351b9da979",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "New Strong Sell Stocks for October 12th",
+    "author": "Na",
+    "published_utc": "2026-10-12T08:16:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3004666/new-strong-sell-stocks-for-october-12th?cid=CS-ZC-FT-tale_of_the_tape|new_zacks_5_rank_stocks-3004666",
+    "tickers": [
+      "ARIS",
+      "AVNW",
+      "ICAGY"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/c4/146.jpg",
+    "description": "Three stocks were added to the Zacks Rank #5 (Strong Sell) list due to downward earnings revisions over the last 60 days. Aris Mining Corporation, Aviat Networks, and International Consolidated Airlines Group all experienced consensus estimate reductions, with earnings forecasts revised down by 5.4% to 8.9%.",
+    "keywords": [
+      "earnings revisions",
+      "strong sell",
+      "CPI",
+      "PPI",
+      "Q3 earnings season",
+      "stock ratings"
+    ],
+    "insights": [
+      {
+        "ticker": "ARIS",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Added to Zacks Rank #5 (Strong Sell) list with 5.8% downward earnings revision over 60 days, indicating deteriorating financial outlook."
+      },
+      {
+        "ticker": "AVNW",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Added to Zacks Rank #5 (Strong Sell) list with 8.9% downward earnings revision over 60 days, the largest decline among the three stocks mentioned."
+      },
+      {
+        "ticker": "ICAGY",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Added to Zacks Rank #5 (Strong Sell) list with 5.4% downward earnings revision over 60 days, reflecting weakened earnings expectations."
+      }
+    ]
+  },
+  {
     "id": "3701761295ae51835e934171ac9983d7cfd00be1be83f7f64bc4cc0ac9ce72a2",
     "publisher": {
       "name": "Benzinga",
@@ -187,56 +232,6 @@
         "ticker": "MURA",
         "sentiment": "neutral",
         "sentiment_reasoning": "Being investigated for proposed sale to XOMA Royalty Corporation at $2.035 per share with potential additional $0.205 per share"
-      }
-    ]
-  },
-  {
-    "id": "edc1ef95363642a4bf13786feb7fec37f4e634732ba69420ce66a8c8d25f7059",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Reminds Shareholders of Upcoming Merger Deadlines \u2013 AMWD, PHLT, ARIS, and MURA",
-    "author": "Juan Monteverde",
-    "published_utc": "2025-09-28T21:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/09/28/3157387/0/en/HAREHOLDER-ALERT-The-M-A-Class-Action-Firm-Reminds-Shareholders-of-Upcoming-Merger-Deadlines-AMWD-PHLT-ARIS-and-MURA.html",
-    "tickers": [
-      "AMWD",
-      "PHLT",
-      "ARIS",
-      "MURA"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/24626dc5-f31d-44f3-bc2e-52e339e1a9d1",
-    "description": "Law firm Monteverde & Associates is investigating merger activities for several companies, including American Woodmark, Performant Healthcare, Aris Water Solutions, and Mural Oncology, alerting shareholders about upcoming voting deadlines.",
-    "keywords": [
-      "merger",
-      "shareholder",
-      "class action",
-      "M&A",
-      "stock"
-    ],
-    "insights": [
-      {
-        "ticker": "AMWD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Proposed merger with MasterBrand, Inc. with defined stock exchange terms"
-      },
-      {
-        "ticker": "PHLT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Proposed sale with defined cash per share value"
-      },
-      {
-        "ticker": "ARIS",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Proposed sale with option of common units or cash per share"
-      },
-      {
-        "ticker": "MURA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Proposed sale with defined cash per share and potential additional compensation"
       }
     ]
   }

@@ -1,16 +1,16 @@
 {
   "ticker": "GM",
-  "name": "General Motors Company",
+  "name": "General Motors Company Common Stock",
   "market": "stocks",
   "locale": "us",
-  "primary_exchange": "XNYS",
+  "primary_exchange": "XNAS",
   "type": "CS",
   "active": true,
   "currency_name": "usd",
   "cik": "0001467858",
   "composite_figi": "BBG000NDYB67",
   "share_class_figi": "BBG001SM1DK6",
-  "market_cap": 71754516218.09999,
+  "market_cap": 75328963473.9,
   "phone_number": "313.667.1500",
   "address": {
     "address1": "1240 WOODWARD AVENUE",
@@ -18,7 +18,7 @@
     "state": "MI",
     "postal_code": "48265"
   },
-  "description": "General Motors Co. emerged from the bankruptcy of General Motors Corp. (old GM) in July 2009. GM has eight brands and operates under three segments: GM North America, GM International, and GM Financial. The United States now has four brands instead of eight under old GM. The company regained its US market share leadership in 2022, after losing it to Toyota due to the chip shortage in 2021. 2025 US share was 17.4%, up 60 basis points from 2024. The Cruise autonomous vehicle arm, which GM now owns outright, previously operated driverless geofenced AV robotaxi services in San Francisco and other cities, but after a 2023 accident, GM decided that it will focus on personal AVs. GM Financial became the company's captive finance arm in 2010 via the purchase of AmeriCredit.",
+  "description": "General Motors Co. emerged from the bankruptcy of General Motors Corp. (old GM) in July 2009. GM has eight brands and operates under three segments: GM North America, GM International, and GM Financial. The United States now has four brands instead of eight under old GM. The company regained its US market share leadership in 2022, after losing it to Toyota due to the chip shortage in 2021. 2025 US share was 17.4%, up 60 basis points from 2024. The Cruise autonomous vehicle arm, which GM now owns outright, previously operated driverless geofenced AV robotaxi services in San Francisco and other cities, but after a 2023 accident, GM decided to focus on personal AVs. GM Financial became the company's captive finance arm in 2010 via the purchase of AmeriCredit.",
   "sic_code": "3711",
   "sic_description": "MOTOR VEHICLES & PASSENGER CAR BODIES",
   "ticker_root": "GM",
@@ -26,9 +26,10 @@
   "total_employees": 156000,
   "list_date": "2010-11-18",
   "branding": {
-    "logo_url": "https://api.polygon.io/v1/reference/company-branding/Z20uY29t/images/2025-04-04_logo.svg",
-    "icon_url": "https://api.polygon.io/v1/reference/company-branding/Z20uY29t/images/2025-04-04_icon.png"
+    "logo_url": "https://api.polygon.io/v1/reference/company-branding/Z20uY29t/images/2026-12-01_logo.svg",
+    "icon_url": "https://api.polygon.io/v1/reference/company-branding/Z20uY29t/images/2026-12-01_icon.jpeg"
   },
-  "weighted_shares_outstanding": 901665195,
+  "share_class_shares_outstanding": 843549423,
+  "weighted_shares_outstanding": 843549423,
   "round_lot": 100
 }

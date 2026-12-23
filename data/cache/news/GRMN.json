@@ -1,203 +1,313 @@
 [
   {
-    "id": "dfa47e41ec8e078780228f5d24a40c9b25342d638b778358c526a7a3fcb44a5f",
+    "id": "b7ea2dc491c9f91f658715ad73ea0200b6c0c9eff286867b6b48fc8eb0ffeb66",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Sky Aircraft Maintenance Named Authorized Garmin Aviation Dealer",
+    "title": "The Nasdaq Is in a Correction. 3 Consumer Stocks to Buy and Hold Through the Volatility.",
+    "author": "Micah Zimmerman",
+    "published_utc": "2026-12-17T02:00:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/16/the-nasdaq-is-in-a-correction-3-consumer-stocks-to-buy-and-hold-through-the-volatility/?source=iedfolrf0000001",
+    "tickers": [
+      "GRMN",
+      "LOGI",
+      "NFLX"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F17593b1cb5f940fce09d5c95e64348633ca98c33-5400x3600.jpg&w=1200&op=resize",
+    "description": "The Nasdaq Composite is roughly 15% below its October record and the S&P 500 and Dow have entered correction territory, but the author argues that everyday consumer businesses are resilient. He recommends Garmin, Logitech, and Netflix, citing Garmin's record revenue and large cash pile, Logitech's eleven straight quarters of growth and debt-free balance sheet, and Netflix's pricing power and manageable net debt. Each faces risks, including tariffs and margin pressure for Garmin, a chip supplier disruption for Logitech, and slowing viewing hours and a trimmed ad forecast for Netflix. The author suggests buying gradually with dollar-cost averaging rather than all at once.",
+    "keywords": [
+      "Nasdaq correction",
+      "stock market volatility",
+      "consumer stocks",
+      "Garmin",
+      "Logitech",
+      "Netflix",
+      "dollar-cost averaging",
+      "free cash flow",
+      "tariffs",
+      "chip shortage",
+      "streaming",
+      "long-term investing"
+    ],
+    "insights": [
+      {
+        "ticker": "GRMN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Record third-quarter revenue of $1.99 billion, operating income up 34%, raised 2026 outlook, about $4.1 billion in cash with no borrowings, and free cash flow covering the dividend. Concerns include a 20% drop in automaker sales and tariff refunds boosting margins that may not repeat."
+      },
+      {
+        "ticker": "LOGI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Sales rose 3% to $1.22 billion, marking eleven straight quarters of growth, with 19 new products launched and no debt on the balance sheet. The main risk is a chip supplier factory closure expected to reduce sales by $70 million to $80 million, though the impact is expected to be largely resolved by the fourth quarter."
+      },
+      {
+        "ticker": "NFLX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Third-quarter revenue rose 12% to $12.9 billion, churn improved, customers accepted price increases, and it won World Cup broadcast rights. Concerns include slowing viewing-hour growth and a trimmed 2026 ad revenue forecast, but the author views its balance sheet as strong with about $12 billion expected in free cash flow."
+      }
+    ]
+  },
+  {
+    "id": "25e47d0596e9ceecbe32d54f777beffb5534b0547cf87e113474562dbadc6183",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Breakfast News: Anthropic CEO\u2019s Take on AI",
+    "author": "Tmf Breakfast News (The Motley Fool)",
+    "published_utc": "2026-12-14T12:30:02Z",
+    "article_url": "https://www.fool.com/investing/breakfast-news/2026/12/14/breakfast-news/?source=iedfolrf0000001",
+    "tickers": [
+      "ANT",
+      "AAPL",
+      "ORCL",
+      "ORCLpD",
+      "NVDA",
+      "MU",
+      "GRMN",
+      "ABVX",
+      "TTC",
+      "ABM",
+      "ACN",
+      "CTAS",
+      "NKE"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fmisc-assets%2Fdownload.png&w=1200&op=resize",
+    "description": "Anthropic CEO Dario Amodei, in a 60 Minutes interview, said nobody fully understands AI models, that AI is accelerating AI development, that no current model is too dangerous to release, and that AI could cure disease, while warning that a US slowdown could let China win the AI race. Anthropic's stock dipped about 3.5% pre-market as a post-IPO lockup expired. Bloomberg reports Apple may launch a record number of new products in 2027, timed to the iPhone's 20th anniversary, including possible AI devices, though its success depends on Siri. Oracle, Micron, Abivax, Toro, ABM, Accenture, Cintas, and Nike report earnings this week. Garmin has returned about 166% since being recommended, driven by strong cash flow and offsetting business segments.",
+    "keywords": [
+      "Anthropic",
+      "Dario Amodei",
+      "AI safety",
+      "AI development",
+      "China AI race",
+      "Apple",
+      "iPhone",
+      "Siri",
+      "Oracle",
+      "Micron",
+      "Garmin",
+      "earnings",
+      "IPO lockup",
+      "Nvidia",
+      "memory chips"
+    ],
+    "insights": [
+      {
+        "ticker": "ANT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The CEO's optimistic comments on AI's potential and the stock's pre-market dip tied to a lockup expiration point in mixed directions, and the article offers no clear financial verdict beyond a Hidden Gems recommendation."
+      },
+      {
+        "ticker": "AAPL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Reports of a record number of new products in 2027 and a possible strong upgrade cycle support optimism, though rising memory costs and dependence on Siri add uncertainty."
+      },
+      {
+        "ticker": "ORCL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The company targets 30%-34% revenue growth, but negative free cash flow from heavy capital spending and debt levels are concerns, so investors are simply awaiting its earnings report."
+      },
+      {
+        "ticker": "ORCLpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The company targets 30%-34% revenue growth, but negative free cash flow from heavy capital spending and debt levels are concerns, so investors are simply awaiting its earnings report."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Nvidia is mentioned mainly as a context point for Oracle's first Vera systems deliveries, with no direct assessment of its own performance."
+      },
+      {
+        "ticker": "MU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue surged 379% year over year to $54.2 billion in the last quarter of fiscal 2026, and management guided to roughly $61.5 billion for the next quarter."
+      },
+      {
+        "ticker": "GRMN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The stock has returned about 166% since recommendation, with $1.6 billion in operating cash flow and offsetting segments supporting steady growth, and Team Rule Breakers expects it to reach $529.82 within five years."
+      },
+      {
+        "ticker": "ABVX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article only notes an upcoming earnings report and a Rule Breakers recommendation, without providing a substantive performance assessment."
+      },
+      {
+        "ticker": "TTC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article mentions only that the dividend-focused company will post an update, with no details on performance."
+      },
+      {
+        "ticker": "ABM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article mentions only an upcoming update from this dividend recommendation, with no performance details."
+      },
+      {
+        "ticker": "ACN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article notes only an upcoming update from this Team Hidden Gems recommendation, with no performance details."
+      },
+      {
+        "ticker": "CTAS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article notes only an upcoming update from this Team Hidden Gems recommendation, with no performance details."
+      },
+      {
+        "ticker": "NKE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article notes only an upcoming after-hours update from this Team Hidden Gems recommendation, with no performance details."
+      }
+    ]
+  },
+  {
+    "id": "1b862b8d4a132a7371ae9f45089dddb2a242c746fa4f9b7c91b4bc6a03e01e46",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Outlook 2027: 5 Stocks to Watch Next Year",
+    "author": "Tracey Ryniec And John Blank",
+    "published_utc": "2026-12-11T19:56:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3044930/outlook-2027-5-stocks-to-watch-next-year?cid=CS-ZC-FT-market_edge-3044930",
+    "tickers": [
+      "ENTG",
+      "KVYO",
+      "GRMN",
+      "BP",
+      "PANW"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/74/780.jpg",
+    "description": "Zacks Market Edge Podcast Episode #509 hosts Tracey Ryniec and John Blank discuss 2027 outlook, including recession risk (Fed rate hikes historically signal recession in 12-24 months, though none followed 2022 hikes; GDP growth expected around 2.1% next year) and whether the AI rally is over after a sell-off despite strong earnings. They highlight five stocks: Entegris (trade the swings, not buy-and-hold, given strong expected earnings growth), Klaviyo (beaten-down software name seen as potential value), Garmin (record revenue, debt-free, at all-time highs), BP (cheap at 5.2x forward P/E with a 4.6% dividend, though earnings expected to fall next year), and Palo Alto Networks (strong YTD gains but stretched at 106x forward P/E).",
+    "keywords": [
+      "recession 2027",
+      "AI trade",
+      "AI revolution",
+      "Federal Reserve",
+      "rate hiking cycle",
+      "GDP growth",
+      "semiconductors",
+      "software stocks",
+      "oil prices",
+      "cybersecurity",
+      "value investing",
+      "Zacks Market Edge"
+    ],
+    "insights": [
+      {
+        "ticker": "ENTG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Zacks Rank #1 (Strong Buy) with expected earnings growth of 58.9% this year and 28.6% next year, though the stock fell 21% in five sessions and the advice is to trade rather than hold."
+      },
+      {
+        "ticker": "KVYO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Zacks Rank #2 (Buy) with expected earnings growth of 32.8% in 2026 and 25.8% in 2027; the stock is down 35% year-to-date and seen as undervalued, though software is pressured by AI replacement fears."
+      },
+      {
+        "ticker": "GRMN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Zacks Rank #2 (Buy) with record 2025 revenue of $7.25 billion, expected 12.5% revenue growth in 2026, 25.9% earnings growth, a debt-free balance sheet, and shares up 37% year-to-date at all-time highs."
+      },
+      {
+        "ticker": "BP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cheap at a 5.2 forward P/E with a 4.6% dividend yield and strong Q3 2026 free cash flow, but earnings are expected to jump 200.7% in 2026 on high oil prices before falling 27.9% next year."
+      },
+      {
+        "ticker": "PANW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong momentum with shares up 138.4% year-to-date and expected earnings growth of 10.9% in fiscal 2027, but a forward P/E of 106 is considered stretched, so the outlook is mixed."
+      }
+    ]
+  },
+  {
+    "id": "1f53c2002caf754cef25ab88b7ad95887aebdf8b6fa8f8e18b374b4952c17a86",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Garmin (GRMN) Down 0.1% Since Last Earnings Report: Can It Rebound?",
     "author": "Na",
-    "published_utc": "2026-06-15T01:37:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/15/3311483/0/en/Sky-Aircraft-Maintenance-Named-Authorized-Garmin-Aviation-Dealer.html",
+    "published_utc": "2026-11-27T15:30:26Z",
+    "article_url": "https://www.zacks.com/stock/news/3036670/garmin-grmn-down-0-1-since-last-earnings-report-can-it-rebound?cid=CS-ZC-FT-realtime_blog-3036670",
     "tickers": [
       "GRMN"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/6542a789-596a-40ee-ba21-e0bf6d02286b",
-    "description": "Sky Aircraft Maintenance, an FAA-certified Part 145 Repair Station in Lexington, NC, has been named an authorized Garmin Aviation dealer. This designation enables SAM to provide factory-authorized sales, installation, and support for Garmin avionics solutions, including the G5000 integrated flight deck retrofit program and wireless cockpit technologies for business and private aircraft operators.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default254.jpg",
+    "description": "Garmin reported Q3 2026 pro forma earnings of $2.76 per share, beating consensus estimates by 15.97%, with net sales rising 12% to $1.99 billion. The company raised its full-year 2026 revenue guidance to $8.15 billion and pro forma earnings to $10.80 per share. Strong performance in Fitness and Outdoor segments, driven by wearables and adventure watches, offset weakness in Auto OEM. Garmin received a Zacks Rank #2 (Buy) rating with upward estimate revisions.",
     "keywords": [
-      "avionics modernization",
-      "Garmin dealer",
-      "aircraft maintenance",
-      "G5000 retrofit",
-      "flight deck upgrade",
-      "FAA-certified",
-      "business aircraft"
+      "earnings beat",
+      "guidance raise",
+      "wearables",
+      "adventure watches",
+      "Fitness segment",
+      "Outdoor segment",
+      "Marine segment",
+      "Aviation segment",
+      "gross margin expansion",
+      "cash flow",
+      "share buyback"
     ],
     "insights": [
       {
         "ticker": "GRMN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Garmin is positioned as a trusted industry leader in aviation avionics with advanced products and integrated flight deck solutions. The expansion of authorized dealers through Sky Aircraft Maintenance demonstrates growing market reach and demand for Garmin's modernization offerings."
+        "sentiment_reasoning": "Garmin exceeded Q3 earnings estimates by 15.97%, achieved 39% year-over-year earnings growth, raised full-year 2026 guidance on both revenue and earnings, expanded gross margins by 420 basis points, and demonstrated strong momentum across Fitness, Outdoor, Marine, and Aviation segments. The company also returned significant cash to shareholders through dividends and buybacks."
       }
     ]
   },
   {
-    "id": "f0055dd81629e189f1db4e326288aba7b1da126a41727022c947da864749cfad",
+    "id": "eba417ee5f1580b58e3a39740605596fa45c7eb2ddb2cbc9cfadad6d60a4bb68",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Garmin shareholders approve quarterly dividend through March 2027",
-    "author": "Prnewswire",
-    "published_utc": "2026-06-05T15:45:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/06/n53033021/garmin-shareholders-approve-quarterly-dividend-through-march-2027?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Can Wearables & Mac Revenues Add Fresh Momentum to Apple Stock Ahead?",
+    "author": "Not Specified",
+    "published_utc": "2026-11-24T12:29:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3034292/can-wearables-mac-revenues-add-fresh-momentum-to-apple-stock-ahead?cid=CS-ZC-FT-analyst_blog|quick_take-3034292",
     "tickers": [
+      "AAPL",
+      "HPQ",
       "GRMN"
     ],
-    "image_url": "https://cdn.benzinga.com/files/imagecache/bz2_opengraph_meta_image_400x300/sites/all/themes/bz2/images/bz-icon.png",
-    "description": "Garmin Ltd. shareholders approved a cash dividend of $4.20 per share payable in four equal quarterly installments of $1.05 through March 2027. The first installment will be paid on June 26, 2026, with subsequent payments scheduled for September, December 2026, and March 2027.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/94/53.jpg",
+    "description": "Apple enters the holiday quarter with strong Mac momentum, posting 24% revenue growth to $10.8B in fiscal Q4, while its Wearables segment declined 8%. The company expects fiscal Q1 revenue growth of 7-10% but faces margin pressure from higher memory costs. New product launches including MacBook Pro with PROLED display and refreshed wearables aim to drive demand, though supply constraints and valuation concerns remain.",
     "keywords": [
-      "dividend approval",
-      "quarterly dividend",
-      "shareholder meeting",
-      "cash dividend",
-      "investor returns"
+      "Apple Mac revenue growth",
+      "Wearables segment decline",
+      "Holiday quarter outlook",
+      "Memory cost pressure",
+      "Product launches",
+      "Supply constraints",
+      "Gross margin pressure"
     ],
     "insights": [
       {
-        "ticker": "GRMN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The approval of a substantial $4.20 per share annual dividend demonstrates shareholder confidence and the company's financial strength and commitment to returning capital to investors. Consistent dividend payments through March 2027 indicate stable cash flows and management confidence in future performance."
-      }
-    ]
-  },
-  {
-    "id": "b276a23448783ba7fd3802617581948055692412b3215e8f541728a431a5bd18",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Pet Tech Market Projected to Reach $44.71 Billion by 2035 as AI-Powered Pet Health Monitoring and Smart Wearables Gain Momentum Worldwide | SNS Insider",
-    "author": "Sns Insider",
-    "published_utc": "2026-06-03T06:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/03/3305791/0/en/Pet-Tech-Market-Projected-to-Reach-44-71-Billion-by-2035-as-AI-Powered-Pet-Health-Monitoring-and-Smart-Wearables-Gain-Momentum-Worldwide-SNS-Insider.html",
-    "tickers": [
-      "GRMN"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/d6272c2e-d204-41b8-b545-a6e2e24f85c2",
-    "description": "The global pet tech market is expected to grow from $12.47 billion in 2025 to $44.71 billion by 2035 at a 13.62% CAGR. Growth is driven by pet humanization, AI-enabled health monitoring, GPS tracking adoption, and preventive care solutions. Smart collars and GPS trackers currently dominate, while smart litter systems and AI/ML analytics are fastest-growing segments. The U.S. market is projected to reach $18.30 billion by 2035, with North America leading at 36.35% market share.",
-    "keywords": [
-      "pet tech market",
-      "AI-powered pet health monitoring",
-      "GPS tracking",
-      "smart wearables",
-      "pet humanization",
-      "IoT devices",
-      "subscription-based services",
-      "smart collars",
-      "telehealth for pets",
-      "predictive pet healthcare"
-    ],
-    "insights": [
-      {
-        "ticker": "GRMN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key player in pet tech market with GPS tracking solutions; positioned to benefit from 13.62% CAGR market growth and dominance of GPS technology segment (42.98% market share)"
-      }
-    ]
-  },
-  {
-    "id": "4a53973981a9659f5806435f91f4f2c550a08c7d59a8778a591baaa9d9061dbe",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "AI's Second Wind Is Here \u2014 Weiss Ratings Plus Report Cites 303% Historical Average and 2026 Data Signals Pointing Beyond the First AI Cycle",
-    "author": "Weiss Ratings, Llc",
-    "published_utc": "2026-04-11T21:45:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/11/3272126/0/en/AI-s-Second-Wind-Is-Here-Weiss-Ratings-Plus-Report-Cites-303-Historical-Average-and-2026-Data-Signals-Pointing-Beyond-the-First-AI-Cycle.html",
-    "tickers": [
-      "FTI",
-      "GRMN",
-      "AME"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/7b54c346-1880-440e-9477-fb12d826bcfd",
-    "description": "Weiss Ratings Plus released research suggesting artificial intelligence market activity is entering a second phase focused on infrastructure buildout rather than the initial wave of platform companies. The platform identifies emerging opportunities in data centers, power generation, industrial automation, and specialized applications across sectors that did not participate in the first AI cycle's gains. The service evaluates 15,000 stocks daily using a quantitative methodology with a reported 22-year track record showing a 303% average historical gain.",
-    "keywords": [
-      "artificial intelligence",
-      "second wave AI",
-      "infrastructure investment",
-      "stock ratings",
-      "quantitative methodology",
-      "industrial automation",
-      "data centers"
-    ],
-    "insights": [
-      {
-        "ticker": "FTI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rated as Buy by Weiss Ratings Plus with 'Excellent' Reward Rating and 'Good' Risk Rating. Described as deploying robotics and automation in subsea and surface operations, positioned to benefit from second-phase AI infrastructure buildout."
-      },
-      {
-        "ticker": "GRMN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rated as Buy by Weiss Ratings Plus with 'Excellent' marks across growth, efficiency, and solvency metrics. Noted as outperforming sector across gross margins, operating profit, net income, and cash flow with AI-powered wireless devices."
-      },
-      {
-        "ticker": "AME",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rated as Buy by Weiss Ratings Plus. Described as providing AI-enhanced electronic sensors and industrial applications with operating margins approximately twice the sector median and accelerating growth in recent quarters."
-      }
-    ]
-  },
-  {
-    "id": "97cb5bb70705290e3ef0092e073be2f2e016016e43e46aa3def1c677b38ce0dc",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Automatic Dependent Surveillance-Broadcast (ADS-B) Market Projected to Hit USD 13.04 Billion by 2035 Driven by Next-Gen Air Traffic Needs \u2013 SNS Insider",
-    "author": "Sns Insider",
-    "published_utc": "2026-04-06T08:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/06/3268298/0/en/Automatic-Dependent-Surveillance-Broadcast-ADS-B-Market-Projected-to-Hit-USD-13-04-Billion-by-2035-Driven-by-Next-Gen-Air-Traffic-Needs-SNS-Insider.html",
-    "tickers": [
-      "GRMN",
-      "HON",
-      "LHX",
-      "RTX"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/d6272c2e-d204-41b8-b545-a6e2e24f85c2",
-    "description": "The global ADS-B market is expected to grow from USD 2.09 billion in 2025 to USD 13.04 billion by 2035, driven by regulatory mandates, NextGen air traffic modernization, and increasing demand for real-time aircraft tracking. The U.S. dominates with 76.42% of North America's market share, while Asia Pacific is projected to grow fastest at 22.47% CAGR. Key growth areas include ADS-B In systems, airport surface surveillance, and UAV traffic management.",
-    "keywords": [
-      "ADS-B technology",
-      "air traffic control",
-      "aircraft surveillance",
-      "aviation modernization",
-      "regulatory compliance",
-      "NextGen",
-      "UAV traffic management",
-      "avionics"
-    ],
-    "insights": [
-      {
-        "ticker": "GRMN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Received FAA TSO and STC approval for GNX 375 GPS/ADS-B navigator in 2024, enabling single-box compliance for general aviation and expanding position in growing retrofit market."
-      },
-      {
-        "ticker": "HON",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Announced certification progress on next-generation Compact Multi-Mode Receiver with integrated ADS-B In processing in 2025, targeting business jet and regional turboprop operators with cost-optimized upgrade solutions."
-      },
-      {
-        "ticker": "LHX",
+        "ticker": "AAPL",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as major company in ADS-B market but no specific recent developments or achievements mentioned in the article."
+        "sentiment_reasoning": "Mixed signals: Strong Mac revenue growth (24% YoY) and refreshed product lineup provide positive momentum, but Wearables segment declined 8%, gross margins are pressured by higher memory costs, supply constraints limit growth, and the stock trades at a premium valuation (36.39X forward P/E vs sector 14.95X). Zacks rates it as Hold (#3 Rank)."
       },
       {
-        "ticker": "RTX",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as major company in ADS-B market but no specific recent developments or achievements mentioned in the article."
+        "ticker": "HPQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "HP's Personal Systems revenues grew 18% YoY to $11.8B in fiscal Q3 2026, mirroring Apple's Mac growth momentum, though operating margins declined slightly."
+      },
+      {
+        "ticker": "GRMN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Garmin's fitness segment revenues grew 16% in Q3 2026, driven by wearables demand, and the company raised its 2026 revenue outlook to $8.15B, contrasting favorably with Apple's 8% wearables decline."
       }
     ]
   }

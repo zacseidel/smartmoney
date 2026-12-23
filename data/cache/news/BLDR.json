@@ -1,342 +1,199 @@
 [
   {
-    "id": "0cfaecb5bf030eea4d4125feb6d3216a56207538532dddea27e226f58b8ad6cc",
+    "id": "139dc46df3cf1208e8adf891eb15f11a674b5d5f0de52b711affa1173a3ee394",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "10 War-Beaten Stocks Rally Monday On Trump Truce Talk\u2014Despite Iran Denial",
-    "author": "Piero Cingari",
-    "published_utc": "2026-03-23T14:36:43Z",
-    "article_url": "https://www.benzinga.com/news/politics/26/03/51408181/trump-iran-pause-hormuz-reopening-trade-war-beaten-stocks-surging?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "CCL",
-      "NCLH",
-      "RCL",
-      "BLDR",
-      "UAL",
-      "LUV",
-      "DHI",
-      "PPG",
-      "NEM",
-      "UPS",
-      "F",
-      "FpB",
-      "FpC",
-      "FpD",
-      "GDX",
-      "ITB",
-      "JETS",
-      "SPY",
-      "QQQ"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/23/Trump-Offered-Conflicting-Explanations.jpeg?width=1200&height=800&fit=crop",
-    "description": "Markets rallied sharply on Monday following President Trump's announcement of a five-day halt to U.S. military strikes on Iranian energy infrastructure and claims of productive peace talks, despite Iran's swift denial of any negotiations. The S&P 500 gained 1.64%, with stocks hardest hit by the Middle East conflict\u2014particularly cruise operators, airlines, and homebuilders\u2014experiencing the strongest rebounds. Gold miners and construction-related ETFs also performed well amid the relief rally.",
-    "keywords": [
-      "Trump",
-      "Iran",
-      "peace talks",
-      "Middle East conflict",
-      "relief rally",
-      "cruise operators",
-      "airlines",
-      "homebuilders",
-      "gold miners"
-    ],
-    "insights": [
-      {
-        "ticker": "CCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cruise operator rallied 7.71% on Monday as one of the stocks hardest hit by the conflict, benefiting from Trump's truce announcement and relief from airspace closures and fuel cost surges."
-      },
-      {
-        "ticker": "NCLH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cruise operator surged 8.39% on Monday, rebounding sharply after falling 23% since the start of the month due to Middle East airspace closures."
-      },
-      {
-        "ticker": "RCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cruise operator gained 7.37% on Monday as part of the relief rally for war-impacted stocks following Trump's peace talk announcement."
-      },
-      {
-        "ticker": "BLDR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Building materials company rose 5.55% (3.92% by 9:40 a.m. ET) as homebuilding and construction sectors rebounded, having fallen 22.12% month-to-date."
-      },
-      {
-        "ticker": "UAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Airline stock gained 5.25% on Monday as airlines benefited from the truce announcement, rebounding from a 15.38% month-to-date decline."
-      },
-      {
-        "ticker": "LUV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Airline rallied 4.57% on Monday, recovering from a 19.65% month-to-date decline due to Middle East conflict impacts."
-      },
-      {
-        "ticker": "DHI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Homebuilder gained 4.45% on Monday as the homebuilding sector rebounded, having declined 17% month-to-date."
-      },
-      {
-        "ticker": "PPG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Chemical company rose 5.07% on Monday as part of the broad relief rally, recovering from a 21.13% month-to-date decline."
-      },
-      {
-        "ticker": "NEM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gold mining company gained 4.71% on Monday as gold miners were among the best performers, rebounding from a 26.16% month-to-date decline."
-      },
-      {
-        "ticker": "UPS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Logistics company rose 3.29% on Monday as part of the relief rally, recovering from a 17.33% month-to-date decline."
-      },
-      {
-        "ticker": "F",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Auto manufacturer gained 3.81% on Monday as part of the broad market relief rally."
-      },
-      {
-        "ticker": "FpB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Auto manufacturer gained 3.81% on Monday as part of the broad market relief rally."
-      },
-      {
-        "ticker": "FpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Auto manufacturer gained 3.81% on Monday as part of the broad market relief rally."
-      },
-      {
-        "ticker": "FpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Auto manufacturer gained 3.81% on Monday as part of the broad market relief rally."
-      },
-      {
-        "ticker": "GDX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gold mining ETF was the best-performing sector, gaining 5.35% on Monday as investors sought safe-haven assets amid geopolitical uncertainty."
-      },
-      {
-        "ticker": "ITB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Homebuilding ETF gained 4.21% on Monday as construction-related stocks rebounded from war-related declines."
-      },
-      {
-        "ticker": "JETS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Airlines ETF rose 4.61% on Monday as airline stocks rallied on the truce announcement and relief from airspace closure impacts."
-      },
-      {
-        "ticker": "SPY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Broad market ETF gained 2.04% on Monday as the S&P 500 rallied 1.64% on Trump's peace talk announcement."
-      },
-      {
-        "ticker": "QQQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Tech-heavy ETF gained 2.14% on Monday as the Nasdaq-100 added 1.95% in the relief rally."
-      }
-    ]
-  },
-  {
-    "id": "68f3dc446832e4f3045a9a0939da7b4fba90b13af4f708ae9fc028d82330f2eb",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Judah Spinner Increases BlackBird Financial's Stake in Builders FirstSource by 900%",
-    "author": "Globe Newswire",
-    "published_utc": "2026-03-10T15:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/03/10/3253075/0/en/Judah-Spinner-Increases-BlackBird-Financial-s-Stake-in-Builders-FirstSource-by-900.html",
+    "title": "Is Trending Stock Builders FirstSource, Inc. (BLDR) a Buy Now?",
+    "author": "Na",
+    "published_utc": "2026-12-22T13:00:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3048813/is-trending-stock-builders-firstsource-inc-bldr-a-buy-now?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks_v1-3048813",
     "tickers": [
       "BLDR"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/b9a5401d-29c0-4be3-80d3-a6ec5e3b32c5",
-    "description": "Judah Spinner's BlackBird Financial announced a dramatic 900% increase in its investment in Builders FirstSource, purchasing shares at $90-$100 amid housing market weakness. Spinner views the stock decline as a rare opportunity, citing industry consolidation, higher-margin product mix expansion, shareholder-friendly capital allocation, and a secular tailwind from America's housing shortage as key investment drivers.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default25.jpg",
+    "description": "Builders FirstSource (BLDR) has drawn attention from Zacks.com users and fallen 17.2% over the past month, versus a 0.1% decline in the Zacks S&P 500 composite and a 19.6% drop in its Zacks Building Products - Retail industry. Current-quarter EPS is expected at $0.66, down 41.1% year over year, and the current fiscal year consensus of $3.85 implies a 44.1% decline, with the next fiscal year estimate of $2.51 down 34.8%. Revenue estimates also point to declines for the current and next fiscal years. The company missed EPS estimates in three of the last four quarters, though it beat on EPS in the latest quarter by 34.82% and topped revenue estimates twice in the last four quarters. The stock earns a Zacks Value Style Score of A, indicating a discount to peers, and a Zacks Rank #3 (Hold), suggesting in-line performance with the broader market near term.",
     "keywords": [
       "Builders FirstSource",
-      "BlackBird Financial",
-      "value investing",
-      "housing market",
-      "industry consolidation",
-      "share buybacks",
-      "building materials distribution"
-    ],
-    "insights": [
-      {
-        "ticker": "BLDR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Spinner's substantial 900% increase in investment position signals strong conviction. The article highlights multiple positive catalysts: industry consolidation reducing competition, shift to higher-margin value-added products, aggressive shareholder-friendly buybacks, and a secular tailwind from America's housing shortage. The investor views current prices as a significant discount to long-term intrinsic value."
-      }
-    ]
-  },
-  {
-    "id": "5966174874c44c4bc3f941118e753e58aeff1412184355e5486eaafe6a35d529",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Clio Asset Management Liquidates $4 Million Builders FirstSource (NYSE: BLDR) Position: Should Investors Sell Too?",
-    "author": "Josh Kohn-Lindquist",
-    "published_utc": "2025-10-27T16:28:38Z",
-    "article_url": "https://www.fool.com/coverage/filings/2025/10/27/clio-asset-management-liquidates-usd4-million-builders-firstsource-nyse-bldr-position-should-investors-sell-too/?source=iedfolrf0000001",
-    "tickers": [
       "BLDR",
-      "ORLY",
-      "AZO"
-    ],
-    "image_url": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/aaf61483fecd9fa696f1fa9729d5b3cee5982c2e-1199x691.png?w=1199&h=691",
-    "description": "Clio Asset Management completely sold its entire stake in Builders FirstSource during Q3 2025, representing a 2.7% reduction in its reportable assets. The sale comes amid ongoing housing market challenges and consecutive quarterly sales growth declines.",
-    "keywords": [
-      "housing market",
-      "building materials",
-      "stock liquidation",
-      "investment strategy"
+      "Zacks Rank",
+      "earnings estimates",
+      "revenue growth",
+      "building products",
+      "valuation",
+      "EPS surprise",
+      "Hold rating",
+      "construction supply"
     ],
     "insights": [
       {
         "ticker": "BLDR",
         "sentiment": "negative",
-        "sentiment_reasoning": "Stock has declined 34% over the past year, experiencing 12 consecutive quarters of sales growth declines, and trades above historical valuation averages despite market challenges"
-      },
-      {
-        "ticker": "ORLY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Remains a top holding for Clio Asset Management, representing 19.9% of their assets under management"
-      },
-      {
-        "ticker": "AZO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Second largest holding for Clio Asset Management, representing 12.0% of their assets under management"
+        "sentiment_reasoning": "The stock fell 17.2% over the past month, and consensus EPS and revenue estimates for the current and next fiscal years point to steep year-over-year declines. Its Zacks Rank #3 (Hold) signals only in-line near-term performance, and it beat EPS estimates just once in the last four quarters. The A valuation grade and recent upward quarterly EPS estimate revision provide some offsetting support, so the overall view is cautious rather than strongly bearish."
       }
     ]
   },
   {
-    "id": "35910bc525e7af45a7ffdbd907bd8d8f9a168f967d17c30d65d0cc5d80a29dae",
+    "id": "4bc40d35f4dd9cbf5ede544c2a3ccc218136c511064c95c68418611278fc0df1",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Housing Market Sends Signs Of Life\u2014Are Homebuilder Stocks Finally a Buy?",
-    "author": "Piero Cingari",
-    "published_utc": "2025-10-16T16:17:42Z",
-    "article_url": "https://www.benzinga.com/real-estate/25/10/48256024/homebuilder-stocks-october-2025-housing-market-trends-mortgage-rates-today",
+    "title": "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
+    "author": "Na",
+    "published_utc": "2026-12-17T15:01:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047155/5-broker-liked-stocks-amid-fed-s-renewed-monetary-tightening?cid=CS-ZC-FT-analyst_blog|rw-3047155",
     "tickers": [
-      "PHM",
-      "DHI",
-      "LEN",
-      "LEN.B",
-      "BLDR",
-      "HD",
-      "LOW",
-      "ITB"
+      "CBRL",
+      "APTV",
+      "AAL",
+      "ALK",
+      "BLDR"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2025/10/16/homebuilders-ai2.png?width=1200&height=800&fit=crop",
-    "description": "The U.S. housing market shows early signs of recovery with improved builder sentiment, driven by potential Federal Reserve rate cuts and declining mortgage rates, though significant affordability challenges remain.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/74/190.jpg",
+    "description": "The Federal Reserve raised interest rates by 25 basis points, a widely expected move, as persistent inflation, subdued consumer confidence, geopolitical uncertainty, and a technology sell-off unsettled markets and raised doubts about the sustainability of the AI-driven rally. The article argues investors should stay invested and consider broker-favored stocks, selected through a screen based on upward earnings estimate revisions, low price-to-sales ratios, minimum price and volume thresholds, and market capitalization. Highlighted picks include Cracker Barrel (Zacks Rank #1, strong estimate upgrades), Aptiv (consistent earnings beats, Versigent separation supporting debt reduction), American Airlines (solid leisure demand offset by high debt), Alaska Air Group (Hawaiian integration and loyalty growth), and Builders FirstSource (acquisitions, market-share gains, and productivity initiatives, though it has missed earnings more often than it has beaten them).",
     "keywords": [
-      "housing market",
-      "mortgage rates",
-      "homebuilder stocks",
+      "broker recommendations",
+      "earnings estimate revisions",
       "Federal Reserve",
-      "affordability"
-    ],
-    "insights": [
-      {
-        "ticker": "PHM",
-        "sentiment": "neutral/positive",
-        "sentiment_reasoning": "Year-to-date stock gain of 12.8%, leading homebuilder performance with improved market sentiment"
-      },
-      {
-        "ticker": "DHI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Modest year-to-date stock gain of 8.9%, reflecting cautious optimism in housing market"
-      },
-      {
-        "ticker": "LEN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 11.2% year-to-date, indicating ongoing challenges in housing market"
-      },
-      {
-        "ticker": "LEN.B",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 11.2% year-to-date, indicating ongoing challenges in housing market"
-      },
-      {
-        "ticker": "BLDR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 12.7% year-to-date, reflecting continued market difficulties"
-      },
-      {
-        "ticker": "HD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Remains in negative territory for the year, impacted by housing market challenges"
-      },
-      {
-        "ticker": "LOW",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Remains in negative territory for the year, reflecting ongoing housing market pressures"
-      },
-      {
-        "ticker": "ITB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Up 3% this week but only 1.7% year-to-date, indicating modest market recovery"
-      }
-    ]
-  },
-  {
-    "id": "161ee793089ae3d3efb879928f7fc53d4337a3a552cf09c815a4aa5a2b5c1632",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "Potential Rate Cuts Could Benefit These Firms",
-    "author": "Nathan Reiff",
-    "published_utc": "2025-09-08T16:20:00Z",
-    "article_url": "https://www.investing.com/analysis/potential-rate-cuts-could-benefit-these-firms-200666561",
-    "tickers": [
-      "BLDR",
-      "PHM",
-      "GXO"
-    ],
-    "amp_url": "https://m.investing.com/analysis/potential-rate-cuts-could-benefit-these-firms-200666561?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "The Federal Reserve is expected to cut interest rates in September 2025, potentially benefiting companies in homebuilding, logistics, and construction sectors. Three firms stand out as potential beneficiaries: Builders FirstSource, PulteGroup, and GXO Logistics.",
-    "keywords": [
       "interest rates",
-      "Federal Reserve",
-      "rate cuts",
-      "homebuilding",
-      "logistics",
-      "housing market"
+      "inflation",
+      "market volatility",
+      "AI rally",
+      "technology sell-off",
+      "stock screen",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "CBRL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Holds a Zacks Rank #1 (Strong Buy) and its current-year consensus earnings estimate has been revised up 41.7% over the past 60 days, signaling strong analyst confidence."
+      },
+      {
+        "ticker": "APTV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expansion into robotics, data centers and industrial markets, the Versigent separation aiding debt reduction and buybacks, and a strong earnings beat record (above consensus in each of the last four quarters, averaging 7.3%) support a favorable view, tempered by a Zacks Rank #3 (Hold)."
+      },
+      {
+        "ticker": "AAL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong leisure travel demand and network expansion are positives, but high fuel costs and high debt levels offset them, and the company has a mixed earnings record with a Zacks Rank #3 (Hold)."
+      },
+      {
+        "ticker": "ALK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Supportive demand, Hawaiian Airlines integration, fleet renewal, and the Atmos Rewards loyalty platform support growth, and the company beat earnings estimates in three of the last four quarters, though it carries a Zacks Rank #3."
+      },
+      {
+        "ticker": "BLDR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Acquisitions, market-share gains, digital investments, and positive cash flow are constructive, but the company missed earnings estimates three of the last four quarters with an average miss of 4.8%, and it carries a Zacks Rank #3 (Hold)."
+      }
+    ]
+  },
+  {
+    "id": "cebdb0beed036c92071906714babdff61488c59873f7ae5c76becc1166de1adc",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Builders FirstSource, Inc. (BLDR) is Attracting Investor Attention: Here is What You Should Know",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-24T13:00:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3034374/builders-firstsource-inc-bldr-is-attracting-investor-attention-here-is-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks_v1-3034374",
+    "tickers": [
+      "BLDR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default340.jpg",
+    "description": "Builders FirstSource (BLDR) has attracted investor attention recently, outperforming the S&P 500 by 11.5% over the past month. However, the company faces significant headwinds with earnings expected to decline 44.1% in the current fiscal year and revenues projected to fall 5.4%. While earnings estimates have been revised upward 25.2% in the last 30 days and the stock trades at a valuation discount to peers, the Zacks Rank #3 (Hold) rating suggests the stock may perform in line with the broader market in the near term.",
+    "keywords": [
+      "construction supply",
+      "earnings decline",
+      "valuation discount",
+      "revenue contraction",
+      "estimate revisions",
+      "Zacks Rank"
     ],
     "insights": [
       {
         "ticker": "BLDR",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Flat year-to-date performance, potential for growth if housing market improves with lower interest rates, but currently experiencing revenue challenges"
-      },
+        "sentiment_reasoning": "Mixed signals: positive relative performance (+1.3% vs S&P 500's -10.2%), upward earnings estimate revisions (+25.2%), and attractive valuation (Grade A) are offset by significant fundamental deterioration (earnings down 44.1%, revenues down 5.4%), weak surprise history, and Zacks Rank #3 (Hold) rating suggesting market-level performance ahead."
+      }
+    ]
+  },
+  {
+    "id": "b3fdaea5f97c93af0dc1d7e41a4015d265c6fa43b81f695bca4a6962730632e3",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Builders FirstSource, Inc. (BLDR) Is a Trending Stock: Facts to Know Before Betting on It",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-13T13:00:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3029352/builders-firstsource-inc-bldr-is-a-trending-stock-facts-to-know-before-betting-on-it?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks_v1-3029352",
+    "tickers": [
+      "BLDR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default142.jpg",
+    "description": "Builders FirstSource (BLDR) has gained 12% over the past month, outperforming the S&P 500. However, the company faces significant headwinds with earnings expected to decline 44.1% year-over-year for the current fiscal year and 33.8% for the next fiscal year. Revenue is also projected to decline 5.4% and 3.2% respectively. The stock holds a Zacks Rank #3 (Hold) rating, suggesting it may perform in line with the broader market in the near term.",
+    "keywords": [
+      "construction supply",
+      "earnings decline",
+      "revenue forecast",
+      "valuation",
+      "Zacks Rank",
+      "building products"
+    ],
+    "insights": [
       {
-        "ticker": "PHM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 28% year-to-date, strong land position, diversified housing market services, and potential to benefit from lower mortgage rates"
-      },
+        "ticker": "BLDR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While the stock has recently outperformed the market (+12% in one month), fundamental metrics are concerning with significant year-over-year earnings declines (-44.1% current year, -33.8% next year) and revenue contractions (-5.4% and -3.2%). The Zacks Rank #3 (Hold) rating and B valuation grade suggest the stock is fairly valued but lacks strong catalysts for outperformance, warranting a neutral stance."
+      }
+    ]
+  },
+  {
+    "id": "752ffd7039694eae39375cc1d161212cdd6b08429f4777cb732fd136d163b672",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "If You Invested $1000 in Builders FirstSource a Decade Ago, This is How Much It'd Be Worth Now",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-13T12:30:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3029291/if-you-invested-1000-in-builders-firstsource-a-decade-ago-this-is-how-much-it-d-be-worth-now?cid=CS-ZC-FT-fundamental_analysis|investing_$1000-3029291",
+    "tickers": [
+      "BLDR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default202.jpg",
+    "description": "A $1,000 investment in Builders FirstSource (BLDR) made in November 2016 would be worth $5,808.70 as of November 2026, representing a 480.87% gain and significantly outperforming the S&P 500's 250.78% return. However, the company recently reported declining earnings and sales year-over-year due to weak housing demand and competitive pricing, though it has benefited from acquisitions and market-share gains.",
+    "keywords": [
+      "Builders FirstSource",
+      "stock performance",
+      "10-year investment return",
+      "housing market",
+      "building materials supplier",
+      "earnings decline",
+      "S&P 500 comparison"
+    ],
+    "insights": [
       {
-        "ticker": "GXO",
+        "ticker": "BLDR",
         "sentiment": "positive",
-        "sentiment_reasoning": "Up 19% year-to-date, record revenue, strong organic growth, and potential financial benefits from lower interest rates due to high leverage"
+        "sentiment_reasoning": "Despite recent quarterly challenges with declining earnings and sales, BLDR has delivered exceptional long-term returns (480.87% over 10 years), significantly outperforming the S&P 500. The stock is up 12% over the past four weeks with improving analyst estimates, and the company benefits from acquisitions, market-share gains, and cost savings initiatives that support future growth."
       }
     ]
   }

@@ -1,418 +1,574 @@
 [
   {
-    "id": "7f836e8a2334d7907127c5e83f8800e31bb8e7b813d85c5f43be8656b9d63116",
+    "id": "fb678c58d11a122dda9e451bfd46f0b21d18dbadd2e4678473a4c08278daacac",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Stock Market Today: Nasdaq 100 Slips As Broadcom Plunges, Bitcoin Hits 4-Month Lows",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-04T17:09:46Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/06/53010252/stock-market-today-nasdaq-tech-stocks-drop-broadcom-bitcoin-falls?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Realty Income Builds Private Capital: Can Fees Lift Earnings?",
+    "author": "Na",
+    "published_utc": "2026-11-26T14:28:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3035917/realty-income-builds-private-capital-can-fees-lift-earnings?cid=CS-ZC-FT-analyst_blog|quick_take-3035917",
     "tickers": [
-      "AVGO",
-      "CRWD",
-      "CIEN",
-      "FIVE",
-      "PVH",
-      "BX",
-      "OWL",
-      "CAI",
-      "TEM",
-      "XLV",
-      "XLF",
-      "XLK",
-      "SMH",
-      "KRE",
-      "IBB"
+      "O",
+      "PLD",
+      "OWL"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/04/Broadcom-Headquarters-Main-Entrance-Sign_2.jpeg",
-    "description": "The Nasdaq 100 fell 0.7% as chip stocks stumbled, with Broadcom cratering 15% despite beating earnings due to weak AI-chip revenue guidance. The Dow Jones rallied 1.7% on defensive and financial strength, while the S&P 500 remained flat. Bitcoin hit a 4-month low at $61,310. Other tech stocks like CrowdStrike, Ciena, and Five Below also declined despite beating estimates, reflecting a 'beat-and-bleed' market dynamic. Healthcare and financial stocks led gains.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/c0/69308.jpg",
+    "description": "Realty Income's private capital platform reached $3 billion in fee-earning equity under management in Q3 2026, with management fee income rising 18.8% to $3.8 million. Through partnerships with Apollo, KKR, and GIC, the company is diversifying funding sources and generating recurring fee income. However, growth depends on fundraising success and investment returns, while fee income remains modest relative to overall AFFO.",
     "keywords": [
-      "Broadcom",
-      "Nasdaq 100",
-      "chip stocks",
-      "AI revenue guidance",
-      "Bitcoin",
-      "market selloff",
-      "beat-and-bleed",
-      "tech stocks",
-      "financial stocks"
+      "private capital platform",
+      "fee-earning assets",
+      "management fees",
+      "net lease",
+      "institutional capital",
+      "AFFO growth",
+      "fundraising"
     ],
     "insights": [
       {
-        "ticker": "AVGO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock plunged 15% despite beating adjusted earnings estimates ($2.44 EPS) due to disappointing AI-chip revenue outlook that fell short of market expectations."
-      },
-      {
-        "ticker": "CRWD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 7.2% after post-close earnings report, exemplifying the 'beat-and-bleed' market dynamic where strong results fail to impress investors."
-      },
-      {
-        "ticker": "CIEN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 18.4% despite beating EPS estimates ($1.64 vs expected), posting 40% YoY revenue growth, and raising full-year guidance to $6.3B, indicating investor skepticism."
-      },
-      {
-        "ticker": "FIVE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 13.3% despite posting strong adjusted EPS ($2.22 vs $1.69 estimate) and lifting annual forecast, as investors questioned guidance durability given tariff assumptions."
-      },
-      {
-        "ticker": "PVH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Plunged 20.9% (worst Russell 1000 performer) after beating Q1 earnings but cutting full-year revenue outlook to flat due to Middle East headwinds and tariff effects."
-      },
-      {
-        "ticker": "BX",
+        "ticker": "O",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rose 7.8%, recovering from prior session's slump as financial stocks rallied on defensive leadership and alternative-asset strength."
+        "sentiment_reasoning": "The company achieved significant growth in its private capital platform with $3B in fee-earning equity, 18.8% increase in management fees, and reduced reliance on public equity issuances (19% vs. 47% historical average). However, sentiment is tempered by modest fee income relative to overall AFFO and dependence on future fundraising success."
+      },
+      {
+        "ticker": "PLD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Prologis demonstrated solid performance with strategic capital revenues increasing 9.3% year-over-year to $164 million in Q3 2026, showing a well-established and growing capital management business."
       },
       {
         "ticker": "OWL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 7.1% in sympathy with broader financial and alternative-asset sector rally."
-      },
-      {
-        "ticker": "CAI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 11.7% as healthcare-AI names surged, benefiting from precision-diagnostics sector strength."
-      },
-      {
-        "ticker": "TEM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 9.4% alongside other healthcare-AI stocks as precision-diagnostics sector rallied."
-      },
-      {
-        "ticker": "XLV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Led all sector groups with a 2.8% gain, reflecting strong defensive positioning and healthcare strength."
-      },
-      {
-        "ticker": "XLF",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 2.6%, closely trailing healthcare as financial stocks rallied on defensive and alternative-asset leadership."
-      },
-      {
-        "ticker": "XLK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 2% as chip selloff rippled across the technology sector."
-      },
-      {
-        "ticker": "SMH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 2.3% in the worst showing among industry groups due to broad chip sector weakness."
-      },
-      {
-        "ticker": "KRE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 2.8% as financial stocks rallied on defensive leadership."
-      },
-      {
-        "ticker": "IBB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 2.5% as healthcare sector outperformed."
+        "sentiment_reasoning": "Blue Owl showed strong momentum with net lease assets under management reaching $56 billion and net lease management fees increasing 38.1% year-over-year to $70.4 million, demonstrating significant earnings potential from institutional capital management."
       }
     ]
   },
   {
-    "id": "9e901ef75b726471e6db677cc37b383e4afa954f0bf935e258425e814f5a2fa8",
+    "id": "257f073b76ed407720311347d3c4d8e5a48e0290ea36f678724344520f2780d5",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "INVESTIGATION NOTICE: Girard Sharp Law Firm Encourages Former Investors of Blue Owl Capital Corp. III (NYSE: OBDE) Who Received Shares of Blue Owl Capital Corp. (NYSE: OBDC), and Former Investors of Blue Owl Technology Finance Corp. II Who Received Shares of Blue Owl Technology Finance Corp. (NYSE: OTF), to Contact the Firm",
-    "author": "Girard Sharp Llp",
-    "published_utc": "2026-06-04T10:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/04/3306589/0/en/INVESTIGATION-NOTICE-Girard-Sharp-Law-Firm-Encourages-Former-Investors-of-Blue-Owl-Capital-Corp-III-NYSE-OBDE-Who-Received-Shares-of-Blue-Owl-Capital-Corp-NYSE-OBDC-and-Former-Inve.html",
+    "title": "Here's Why Blue Owl Capital Inc. (OWL) is a Strong Growth Stock",
+    "author": "Na",
+    "published_utc": "2026-11-17T13:45:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3031076/here-s-why-blue-owl-capital-inc-owl-is-a-strong-growth-stock?cid=CS-ZC-FT-fundamental_analysis|zacks_education_growth_score-3031076",
     "tickers": [
-      "OBDC",
-      "OTF",
       "OWL"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/34635de4-34bf-4072-a717-fc3161ac1038",
-    "description": "Girard Sharp LLP is investigating potential securities claims on behalf of former investors in Blue Owl Capital Corp. III and Blue Owl Technology Finance Corp. II who received shares in merger transactions. Blue Owl Capital's shares have declined over 21% since January 2025, while Blue Owl Technology's shares have fallen over 30% since June 2025. The investigation focuses on potential undisclosed issues with the funds' investment portfolios.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default112.jpg",
+    "description": "Blue Owl Capital Inc. (OWL), a global alternative asset manager, receives a #3 (Hold) rating with a VGM Score of B. The company shows strong growth prospects with a B Growth Style Score and forecasted 6% year-over-year earnings growth. Six analysts revised earnings estimates higher in the last 60 days, with a consensus estimate of $0.89 per share and a +4.6% average earnings surprise.",
     "keywords": [
-      "securities investigation",
-      "class action",
       "Blue Owl Capital",
-      "Blue Owl Technology",
-      "merger",
-      "share price decline",
-      "investor claims"
+      "alternative asset manager",
+      "Zacks Rank",
+      "Style Scores",
+      "earnings growth",
+      "investment strategy"
     ],
     "insights": [
       {
-        "ticker": "OBDC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Share price declined over 21% since merger completion on January 13, 2025, with investigation into potential undisclosed portfolio issues suggesting investor losses and potential securities violations."
-      },
-      {
-        "ticker": "OTF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Share price declined over 30% since NYSE listing on June 13, 2025, with investigation into potential undisclosed portfolio issues indicating significant investor losses and potential securities violations."
-      },
-      {
         "ticker": "OWL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "As the external manager of both affected funds facing investigations, the firm's reputation and potential liability exposure are negatively impacted by the securities investigations."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Despite a Hold rating, OWL demonstrates positive fundamentals with a B VGM Score, B Growth Style Score, 6% forecasted earnings growth, six recent upward earnings revisions, and a +4.6% average earnings surprise, suggesting solid growth potential for investors."
       }
     ]
   },
   {
-    "id": "72a11158de3310f9e0aea1fe570c66e11bc16bca006d3bedeedb8378726ee396",
+    "id": "2acba414c7ac8da034848c0a9a84bab778d489e226bad0de8c5cb95fee7764ba",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "INVESTIGATION NOTICE: Girard Sharp Law Firm Encourages Former Investors of Blue Owl Capital Corp. III (NYSE: OBDE) Who Received Shares of Blue Owl Capital Corp. (NYSE: OBDC), and Former Investors of Blue Owl Technology Finance Corp. II Who Received Shares of Blue Owl Technology Finance Corp. (NYSE: OTF), to Contact the Firm",
-    "author": "Girard Sharp Llp",
-    "published_utc": "2026-05-27T10:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/27/3301703/0/en/INVESTIGATION-NOTICE-Girard-Sharp-Law-Firm-Encourages-Former-Investors-of-Blue-Owl-Capital-Corp-III-NYSE-OBDE-Who-Received-Shares-of-Blue-Owl-Capital-Corp-NYSE-OBDC-and-Former-Inve.html",
+    "title": "Here's Why Blue Owl Capital Inc. (OWL) is a Strong Momentum Stock",
+    "author": "Na",
+    "published_utc": "2026-11-16T13:50:05Z",
+    "article_url": "https://www.zacks.com/stock/news/3030281/here-s-why-blue-owl-capital-inc-owl-is-a-strong-momentum-stock?cid=CS-ZC-FT-fundamental_analysis|zacks_education_momentum_score-3030281",
     "tickers": [
-      "OBDC",
-      "OTF",
       "OWL"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/34635de4-34bf-4072-a717-fc3161ac1038",
-    "description": "Girard Sharp LLP is investigating potential securities claims on behalf of former investors in Blue Owl Capital Corp. III and Blue Owl Technology Finance Corp. II who received shares in their respective merger counterparts. Blue Owl Capital's shares have declined over 21% since January 2025, while Blue Owl Technology's shares have fallen over 30% since their June 2025 NYSE listing. The investigation focuses on potential undisclosed issues with the funds' investment portfolios.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default31.jpg",
+    "description": "Zacks Premium offers investment research tools including Style Scores (Value, Growth, Momentum, and VGM) designed to work alongside the Zacks Rank system to help investors identify stocks with the best performance potential. Blue Owl Capital Inc. (OWL) is highlighted as a stock to watch with a #3 Hold rank and B-rated VGM and Momentum scores, showing 10.2% gains over four weeks with upward earnings revisions.",
     "keywords": [
-      "securities investigation",
-      "merger",
-      "share price decline",
-      "investment portfolio",
-      "class action",
-      "specialty finance"
+      "Zacks Rank",
+      "Style Scores",
+      "investment research",
+      "stock rating system",
+      "earnings estimates",
+      "momentum investing",
+      "value investing",
+      "growth investing"
     ],
     "insights": [
       {
-        "ticker": "OBDC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Share price declined over 21% since merger completion on January 13, 2025, and is subject to securities investigation regarding potential undisclosed portfolio issues."
-      },
-      {
-        "ticker": "OTF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Share price declined over 30% since NYSE listing on June 13, 2025, and is subject to securities investigation regarding potential undisclosed portfolio issues."
-      },
-      {
         "ticker": "OWL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "As the external manager of both investigated funds, the firm faces reputational risk and potential liability from the securities investigations into its managed entities."
+        "sentiment": "positive",
+        "sentiment_reasoning": "OWL demonstrates positive momentum with 10.2% gains over four weeks, upward earnings revisions from six analysts, and strong Style Scores (B-rated Momentum and VGM scores). The company shows consistent earnings surprises averaging +4.6%, making it a recommended stock to watch despite its neutral #3 Hold rank."
       }
     ]
   },
   {
-    "id": "e00a97075c52ff22446d301b595cbab099d8dddbb8c33f1a3af39428456aff91",
+    "id": "ea94e32692a8c2df40fbfac076adffbf1aea95ef38e927426c2cffb2e1107420",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "JPMorgan Chase Says It Is Comfortable With $50 Billion in Private Credit Exposure. Should Investors Be?",
-    "author": "Reuben Gregg Brewer",
-    "published_utc": "2026-05-26T00:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/25/jpmorgan-chase-says-it-is-comfortable-with-50-bill/?source=iedfolrf0000001",
+    "title": "Affiliated Managers Group (AMG) Earnings Expected to Grow: What to Know Ahead of Q3 Release",
+    "author": "Zacks.Com",
+    "published_utc": "2026-10-26T13:00:08Z",
+    "article_url": "https://www.zacks.com/stock/news/3014926/affiliated-managers-group-amg-earnings-expected-to-grow-what-to-know-ahead-of-q3-release?cid=CS-ZC-FT-fundamental_analysis|yseop_template_9-3014926",
     "tickers": [
-      "AMJB",
-      "JPM",
-      "JPMpC",
-      "JPMpD",
-      "JPMpJ",
-      "JPMpK",
-      "JPMpL",
-      "JPMpM",
-      "VYLD",
-      "BLK",
-      "DIVB",
+      "AMG",
+      "MGR",
+      "MGRB",
+      "MGRD",
+      "MGRE",
+      "OWL"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default72.jpg",
+    "description": "Affiliated Managers Group is expected to report Q3 2026 earnings of $8.70 per share, representing a 42.6% year-over-year increase, with revenues projected at $625.72 million, up 18.5%. The company has a positive Earnings ESP of +1.00% combined with a Zacks Rank #2, suggesting a likely earnings beat. AMG has beaten consensus EPS estimates in all four of the last quarters.",
+    "keywords": [
+      "earnings",
+      "Q3 2026",
+      "earnings beat",
+      "Earnings ESP",
+      "Zacks Rank",
+      "asset manager",
+      "revenue growth",
+      "EPS surprise"
+    ],
+    "insights": [
+      {
+        "ticker": "AMG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong earnings growth expected (+42.6% YoY), positive Earnings ESP of +1.00% combined with Zacks Rank #2 indicates likely earnings beat, and company has beaten consensus estimates in all four recent quarters."
+      },
+      {
+        "ticker": "MGR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong earnings growth expected (+42.6% YoY), positive Earnings ESP of +1.00% combined with Zacks Rank #2 indicates likely earnings beat, and company has beaten consensus estimates in all four recent quarters."
+      },
+      {
+        "ticker": "MGRB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong earnings growth expected (+42.6% YoY), positive Earnings ESP of +1.00% combined with Zacks Rank #2 indicates likely earnings beat, and company has beaten consensus estimates in all four recent quarters."
+      },
+      {
+        "ticker": "MGRD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong earnings growth expected (+42.6% YoY), positive Earnings ESP of +1.00% combined with Zacks Rank #2 indicates likely earnings beat, and company has beaten consensus estimates in all four recent quarters."
+      },
+      {
+        "ticker": "MGRE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong earnings growth expected (+42.6% YoY), positive Earnings ESP of +1.00% combined with Zacks Rank #2 indicates likely earnings beat, and company has beaten consensus estimates in all four recent quarters."
+      },
+      {
+        "ticker": "OWL",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Negative Earnings ESP of -1.50% combined with Zacks Rank #4 (Sell) makes earnings beat prediction difficult; flat EPS expectations YoY and company surpassed estimates only once in last four quarters."
+      }
+    ]
+  },
+  {
+    "id": "97cd7562c54c27df813ee0501efeaa99dfa518326f7c75ad12c4b69ece4c4c42",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Blue Owl Capital Inc. (OWL) Reports Next Week: What Awaits?",
+    "author": "Na",
+    "published_utc": "2026-10-22T13:00:28Z",
+    "article_url": "https://www.zacks.com/stock/news/3012811/blue-owl-capital-inc-owl-reports-next-week-what-awaits?cid=CS-ZC-FT-fundamental_analysis|yseop_template_9-3012811",
+    "tickers": [
       "OWL",
-      "WFC",
-      "WFCpA",
-      "WFCpC",
-      "WFCpD",
-      "WFCpL",
-      "WFCpY",
-      "WFCpZ",
-      "C",
-      "CpN",
-      "CpR"
+      "BKLN",
+      "CGW",
+      "CQQQ",
+      "CUT",
+      "DIVG",
+      "DWAS",
+      "EELV",
+      "EEMO",
+      "GRPZ",
+      "IBBQ",
+      "IDHQ",
+      "IDMO",
+      "IPKW",
+      "IVZ",
+      "KBWB",
+      "KBWD",
+      "KBWP",
+      "KLMT",
+      "PBD",
+      "PBTP",
+      "PBUS",
+      "PCEF",
+      "PCY",
+      "PGX",
+      "PIE",
+      "PIO",
+      "PIZ",
+      "PSCC",
+      "PSCD",
+      "PSCE",
+      "PSCF",
+      "PSCH",
+      "PSCI",
+      "PSCM",
+      "PSCT",
+      "PSCU",
+      "PVI",
+      "PWZ",
+      "PZT",
+      "QOWZ",
+      "QQMG",
+      "QQQJ",
+      "QQQM",
+      "QQQS",
+      "QVML",
+      "QVMM",
+      "QVMS",
+      "RDIV",
+      "RWJ",
+      "RWK",
+      "RWL",
+      "SATO",
+      "SOXQ",
+      "SPHB",
+      "SPHD",
+      "SPMO",
+      "TAN",
+      "VRP",
+      "XMLV",
+      "XSHD"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F869076%2F24_10_24-four-hands-holding-puzzle-pieces-together-_mf-dload-gettyimages-1077988806-1199x800-cfc1e94.jpg&w=1200&op=resize",
-    "description": "JPMorgan Chase maintains $50 billion in private credit exposure despite concerns in the sector, with competitors BlackRock and Blue Owl limiting withdrawals from private credit funds. CEO Jamie Dimon argues the exposure is manageable given JPMorgan's $821 billion market cap and diversified portfolio, noting the $1.8 trillion private credit market is smaller than mortgage and investment-grade bond markets. While BDC investors should be cautious, JPMorgan's scale and diversification make the exposure less risky.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default188.jpg",
+    "description": "Blue Owl Capital (OWL) is expected to report flat earnings with modest 2.4% revenue growth for Q3 2026, but a negative Earnings ESP of -1.50% combined with a Zacks Rank #4 makes an earnings beat unlikely. Similarly, Invesco (IVZ) faces a -0.19% Earnings ESP despite expected 21.3% EPS growth, making it difficult to predict an earnings beat despite a Zacks Rank #3.",
     "keywords": [
-      "private credit",
-      "JPMorgan Chase",
-      "business development companies",
-      "credit risk",
-      "financial exposure",
-      "market sentiment",
-      "leveraged loans"
+      "earnings preview",
+      "Q3 2026",
+      "earnings surprise",
+      "Earnings ESP",
+      "Zacks Rank",
+      "consensus estimates",
+      "revenue growth"
     ],
     "insights": [
       {
-        "ticker": "AMJB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "JPMorgan's $50 billion private credit exposure is presented as manageable and well-positioned relative to its $821 billion market cap and $1.5 trillion in total loans. The bank's diversification and scale provide adequate cushion against private credit market risks."
-      },
-      {
-        "ticker": "JPM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "JPMorgan's $50 billion private credit exposure is presented as manageable and well-positioned relative to its $821 billion market cap and $1.5 trillion in total loans. The bank's diversification and scale provide adequate cushion against private credit market risks."
-      },
-      {
-        "ticker": "JPMpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "JPMorgan's $50 billion private credit exposure is presented as manageable and well-positioned relative to its $821 billion market cap and $1.5 trillion in total loans. The bank's diversification and scale provide adequate cushion against private credit market risks."
-      },
-      {
-        "ticker": "JPMpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "JPMorgan's $50 billion private credit exposure is presented as manageable and well-positioned relative to its $821 billion market cap and $1.5 trillion in total loans. The bank's diversification and scale provide adequate cushion against private credit market risks."
-      },
-      {
-        "ticker": "JPMpJ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "JPMorgan's $50 billion private credit exposure is presented as manageable and well-positioned relative to its $821 billion market cap and $1.5 trillion in total loans. The bank's diversification and scale provide adequate cushion against private credit market risks."
-      },
-      {
-        "ticker": "JPMpK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "JPMorgan's $50 billion private credit exposure is presented as manageable and well-positioned relative to its $821 billion market cap and $1.5 trillion in total loans. The bank's diversification and scale provide adequate cushion against private credit market risks."
-      },
-      {
-        "ticker": "JPMpL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "JPMorgan's $50 billion private credit exposure is presented as manageable and well-positioned relative to its $821 billion market cap and $1.5 trillion in total loans. The bank's diversification and scale provide adequate cushion against private credit market risks."
-      },
-      {
-        "ticker": "JPMpM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "JPMorgan's $50 billion private credit exposure is presented as manageable and well-positioned relative to its $821 billion market cap and $1.5 trillion in total loans. The bank's diversification and scale provide adequate cushion against private credit market risks."
-      },
-      {
-        "ticker": "VYLD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "JPMorgan's $50 billion private credit exposure is presented as manageable and well-positioned relative to its $821 billion market cap and $1.5 trillion in total loans. The bank's diversification and scale provide adequate cushion against private credit market risks."
-      },
-      {
-        "ticker": "BLK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "BlackRock has limited withdrawals from a large private credit fund, signaling concerns about the sector and suggesting management is taking defensive measures amid investor nervousness."
-      },
-      {
-        "ticker": "DIVB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "BlackRock has limited withdrawals from a large private credit fund, signaling concerns about the sector and suggesting management is taking defensive measures amid investor nervousness."
-      },
-      {
         "ticker": "OWL",
         "sentiment": "negative",
-        "sentiment_reasoning": "Blue Owl has limited withdrawals from some of its private business development companies, indicating caution about private credit market conditions and investor sentiment."
+        "sentiment_reasoning": "Negative Earnings ESP of -1.50% combined with Zacks Rank #4 (Sell) suggests low probability of beating consensus EPS estimate of $0.22. Company has only beaten estimates once in last four quarters, indicating weak earnings surprise history."
       },
       {
-        "ticker": "WFC",
+        "ticker": "BKLN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Wells Fargo has $36 billion in private credit exposure, less than JPMorgan but more than Citigroup. Mentioned as a peer comparison without specific concerns raised."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "WFCpA",
+        "ticker": "CGW",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Wells Fargo has $36 billion in private credit exposure, less than JPMorgan but more than Citigroup. Mentioned as a peer comparison without specific concerns raised."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "WFCpC",
+        "ticker": "CQQQ",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Wells Fargo has $36 billion in private credit exposure, less than JPMorgan but more than Citigroup. Mentioned as a peer comparison without specific concerns raised."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "WFCpD",
+        "ticker": "CUT",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Wells Fargo has $36 billion in private credit exposure, less than JPMorgan but more than Citigroup. Mentioned as a peer comparison without specific concerns raised."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "WFCpL",
+        "ticker": "DIVG",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Wells Fargo has $36 billion in private credit exposure, less than JPMorgan but more than Citigroup. Mentioned as a peer comparison without specific concerns raised."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "WFCpY",
+        "ticker": "DWAS",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Wells Fargo has $36 billion in private credit exposure, less than JPMorgan but more than Citigroup. Mentioned as a peer comparison without specific concerns raised."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "WFCpZ",
+        "ticker": "EELV",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Wells Fargo has $36 billion in private credit exposure, less than JPMorgan but more than Citigroup. Mentioned as a peer comparison without specific concerns raised."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "C",
+        "ticker": "EEMO",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Citigroup has the lowest private credit exposure at $22 billion among the major banks discussed. Mentioned as a peer comparison without specific concerns raised."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "CpN",
+        "ticker": "GRPZ",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Citigroup has the lowest private credit exposure at $22 billion among the major banks discussed. Mentioned as a peer comparison without specific concerns raised."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "CpR",
+        "ticker": "IBBQ",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Citigroup has the lowest private credit exposure at $22 billion among the major banks discussed. Mentioned as a peer comparison without specific concerns raised."
-      }
-    ]
-  },
-  {
-    "id": "4572c89984881f34eb0046c200e2c3863c3be680df9a89223c0bcb3630c1cbaf",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "INVESTIGATION NOTICE: Girard Sharp Law Firm Encourages Former Investors of Blue Owl Capital Corp. III (NYSE: OBDE) Who Received Shares of Blue Owl Capital Corp. (NYSE: OBDC), and Former Investors of Blue Owl Technology Finance Corp. II Who Received Shares of Blue Owl Technology Finance Corp. (NYSE: OTF), to Contact the Firm",
-    "author": "Girard Sharp Llp",
-    "published_utc": "2026-05-21T10:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/21/3299105/0/en/INVESTIGATION-NOTICE-Girard-Sharp-Law-Firm-Encourages-Former-Investors-of-Blue-Owl-Capital-Corp-III-NYSE-OBDE-Who-Received-Shares-of-Blue-Owl-Capital-Corp-NYSE-OBDC-and-Former-Inve.html",
-    "tickers": [
-      "OBDC",
-      "OTF",
-      "OWL"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/34635de4-34bf-4072-a717-fc3161ac1038",
-    "description": "Girard Sharp LLP is investigating potential securities claims on behalf of former investors of Blue Owl Capital Corp. III and Blue Owl Technology Finance Corp. II who received shares in merger transactions. Blue Owl Capital's shares have declined over 21% since January 2025, while Blue Owl Technology's shares have fallen over 30% since its June 2025 NYSE listing. The investigation focuses on potential undisclosed issues with the funds' investment portfolios.",
-    "keywords": [
-      "securities investigation",
-      "merger",
-      "share price decline",
-      "Blue Owl Capital",
-      "Blue Owl Technology",
-      "investor claims",
-      "portfolio issues"
-    ],
-    "insights": [
-      {
-        "ticker": "OBDC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Share price declined over 21% since merger completion on January 13, 2025, and is subject to securities investigation regarding potential undisclosed portfolio issues."
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "OTF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Share price declined over 30% since NYSE listing on June 13, 2025, and is subject to securities investigation regarding potential undisclosed portfolio issues."
+        "ticker": "IDHQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       },
       {
-        "ticker": "OWL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "As the external manager of both investigated funds, the firm faces reputational risk and potential liability from the securities investigations into its managed entities."
+        "ticker": "IDMO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "IPKW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "IVZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "KBWB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "KBWD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "KBWP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "KLMT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PBD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PBTP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PBUS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PCEF",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PCY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PGX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PIE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PIO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PIZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PSCC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PSCD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PSCE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PSCF",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PSCH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PSCI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PSCM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PSCT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PSCU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PVI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PWZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "PZT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "QOWZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "QQMG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "QQQJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "QQQM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "QQQS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "QVML",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "QVMM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "QVMS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "RDIV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "RWJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "RWK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "RWL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "SATO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "SOXQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "SPHB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "SPHD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "SPMO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "TAN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "VRP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "XMLV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
+      },
+      {
+        "ticker": "XSHD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Despite strong expected EPS growth of 21.3% and 17.3% revenue growth, negative Earnings ESP of -0.19% combined with Zacks Rank #3 (Hold) makes earnings beat prediction inconclusive. However, company has surpassed estimates three times in last four quarters, providing some positive historical context."
       }
     ]
   }

@@ -1,292 +1,348 @@
 [
   {
-    "id": "5bf43ef6dd3ee0ba769e810e2b3519b1566a3990df77131ed820b3f925db3747",
+    "id": "ac31fcc9ac2cd71d0340a75226e0c7785b15b737e977140dd98d33c657d9fdf9",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "What It Realistically Takes to Retire By 50",
-    "author": "Dana George",
-    "published_utc": "2026-06-19T04:30:00Z",
-    "article_url": "https://www.fool.com/retirement/2026/06/19/what-it-realistically-takes-to-retire-by-50/?source=iedfolrf0000001",
-    "tickers": [
-      "VONG",
-      "QQQ"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F874911%2Fretire2.jpg&w=1200&op=resize",
-    "description": "Retiring by age 50 requires careful planning rather than luck. Key steps include estimating annual retirement expenses, accounting for inflation and healthcare costs before Medicare eligibility, establishing penalty-free withdrawal accounts, building an emergency fund, and automating savings contributions. The article emphasizes that early retirement typically demands years of frugality and potentially part-time work to stay on track.",
-    "keywords": [
-      "early retirement",
-      "retirement planning",
-      "savings strategy",
-      "healthcare costs",
-      "emergency fund",
-      "retirement accounts",
-      "financial planning"
-    ],
-    "insights": [
-      {
-        "ticker": "VONG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a potential investment option for index investors in the context of SpaceX inclusion in Russell 1000 Index, presented as informational without endorsement or criticism."
-      },
-      {
-        "ticker": "QQQ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced in a related article headline about historical performance, mentioned neutrally as an investment tracking vehicle without sentiment."
-      }
-    ]
-  },
-  {
-    "id": "aeddbde78720aa448abd13e184cc712be9e1218004a24d7f9295a75c75760cc0",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Nasdaq 100 Rallies, Oil Sinks To $75 On Iran Peace Deal: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-18T16:33:55Z",
-    "article_url": "https://www.benzinga.com/markets/market-summary/26/06/53283834/nasdaq-100-rallied-intel-apple-deal-oil-sinks-on-iran-peace-deal?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "INTC",
-      "AAPL",
-      "AMD",
-      "AVGO",
-      "MRVL",
-      "ALAB",
-      "SNDK",
-      "ACN",
-      "CTSH",
-      "GLOB",
-      "EPAM",
-      "G",
-      "QQQ",
-      "SMH"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/18/Oil-Derricks-Silhouette--Double-Exposure.jpeg",
-    "description": "U.S. stocks rebounded Thursday with the Nasdaq 100 leading gains on a semiconductor rally fueled by an Intel-Apple chip manufacturing partnership. Oil prices tumbled 2.2% to $75/barrel following a U.S.-Iran peace deal and Strait of Hormuz reopening. The S&P 500 rose 1.2% while the Russell 2000 fell 0.7% amid mixed market performance.",
-    "keywords": [
-      "Iran peace deal",
-      "oil prices",
-      "semiconductor rally",
-      "Intel-Apple partnership",
-      "Nasdaq 100",
-      "tech stocks",
-      "consulting sector decline"
-    ],
-    "insights": [
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 9.8% following announcement of Apple partnership to design and build chips in America, extending its strong 400%+ run since 2025 government investment"
-      },
-      {
-        "ticker": "AAPL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Benefited from semiconductor sector rally and positive sentiment from Intel partnership announcement, though modest 0.49% gain reflects broader tech strength"
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 3.9% in sympathy with Intel's surge and broader semiconductor sector strength"
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 4.24% as semiconductor peers rallied on Intel-Apple deal and AI-silicon momentum"
-      },
-      {
-        "ticker": "MRVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 12.1% riding the AI-silicon rally and semiconductor sector strength"
-      },
-      {
-        "ticker": "ALAB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added 11.5% benefiting from AI-silicon rally and semiconductor sector momentum"
-      },
-      {
-        "ticker": "SNDK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 11.0% on strength in memory pricing within the semiconductor sector"
-      },
-      {
-        "ticker": "ACN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Plunged 17.4% after cutting fiscal-year revenue-growth guidance due to cautious enterprise spending and slowdown in U.S. federal business"
-      },
-      {
-        "ticker": "CTSH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 10.4% on Accenture's negative guidance read-across affecting the entire digital-consulting cohort"
-      },
-      {
-        "ticker": "GLOB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 9.9% due to Accenture's cautious outlook impacting the consulting sector"
-      },
-      {
-        "ticker": "EPAM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Lost 9.8% as consulting sector repriced following Accenture's revenue guidance cut"
-      },
-      {
-        "ticker": "G",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 8.7% on Accenture's negative read-across to the IT services and consulting industry"
-      },
-      {
-        "ticker": "QQQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 1.5% (2.17% shown in data) as Nasdaq 100 outperformed on semiconductor rally and tech sector strength"
-      },
-      {
-        "ticker": "SMH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 5.4% pacing all industries on Intel-Apple deal and broader semiconductor sector momentum"
-      }
-    ]
-  },
-  {
-    "id": "03a99e768c8d4a60ac068cdad7414adf661ae502a5c08b87722fa35ad9a573ca",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Forget The June Fed Pause: Citadel Warns 'Second-Round Effects' Will Force A September Rate Hike",
-    "author": "Rishabh Mishra",
-    "published_utc": "2026-06-18T11:33:40Z",
-    "article_url": "https://www.benzinga.com/markets/economic-data/26/06/53271236/forget-the-june-fed-pause-citadel-warns-second-round-effects-will-force-a-september-rate-hi?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026",
+    "author": "Na",
+    "published_utc": "2026-12-23T12:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3049499/5-artificial-intelligence-etfs-that-have-surpassed-nasdaq-100-in-2026?cid=CS-ZC-FT-etf_news_and_commentary-3049499",
     "tickers": [
       "SPY",
       "QQQ",
-      "DIA"
+      "AIQ",
+      "IGPT",
+      "CHAT",
+      "WTAI",
+      "THNQ",
+      "NVDA"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/18/Fed-Wording-With-Up-And-Down-Arrow-On-Us_0.jpeg",
-    "description": "Citadel Securities warns that despite the Fed's June pause on interest rates, underlying economic indicators suggest a more aggressive monetary policy ahead. The firm predicts 'second-round effects' from supply shocks, easy financial conditions, and a massive AI capex cycle will force rate hikes starting in September 2026, with consecutive hikes expected through March 2027. Markets are currently underpricing this hawkish pivot.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/0b/2042.jpg",
+    "description": "Wall Street has been volatile in 2026, with the S&P 500 (SPY) up about 6.5% and the Nasdaq-100 (QQQ) up about 10.6% year to date as of Dec. 18. Concerns over the sustainability of the AI trade, uncertain returns on massive AI investments, high interest rates, geopolitical tensions, energy-driven inflation, and tougher AI financing conditions have weighed on sentiment. Analysts expect AI capital expenditure to keep rising in 2027 but at a slower pace, constrained by financing costs, power, permitting, labor shortages, and political opposition. Five AI-focused ETFs (AIQ, IGPT, CHAT, WTAI, THNQ) have outperformed QQQ in 2026.",
     "keywords": [
-      "Federal Reserve",
-      "interest rate hike",
-      "monetary policy",
-      "inflation",
-      "second-round effects",
-      "supply chain disruption",
-      "AI capex cycle",
-      "Taylor Rule",
-      "economic projections"
+      "AI ETFs",
+      "Nasdaq-100",
+      "QQQ",
+      "AI capital expenditure",
+      "AI financing",
+      "interest rates",
+      "data centers",
+      "hyperscaler spending",
+      "NVIDIA",
+      "AI returns",
+      "market volatility"
     ],
     "insights": [
       {
         "ticker": "SPY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Equity markets face headwinds from anticipated rate hikes; SPY closed down 1.25% on Wednesday and premarket showed modest gains, reflecting uncertainty about future Fed tightening"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The ETF gained about 6.5% year to date, a modest return that lagged the tech-heavy Nasdaq-100, reflecting a mixed market backdrop."
       },
       {
         "ticker": "QQQ",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tech-heavy index vulnerable to rate hikes; QQQ declined 1.01% on Wednesday despite premarket gains, as higher rates negatively impact growth and AI-related valuations"
+        "sentiment": "positive",
+        "sentiment_reasoning": "The ETF rose about 10.6% year to date, a solid gain, though the article uses it as a benchmark that the highlighted AI ETFs outperformed."
       },
       {
-        "ticker": "DIA",
+        "ticker": "AIQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "It gained 15.1% year to date and outperformed the Nasdaq-100, with $9.0 billion in assets under management."
+      },
+      {
+        "ticker": "IGPT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "It posted a 29.0% year-to-date gain, well above the Nasdaq-100, signaling strong performance despite the volatile backdrop."
+      },
+      {
+        "ticker": "CHAT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "It gained 25.5% year to date and outperformed the Nasdaq-100, with $1.41 billion in assets under management."
+      },
+      {
+        "ticker": "WTAI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "It rose 16% year to date, outperforming the Nasdaq-100, though its gain is smaller than several peers."
+      },
+      {
+        "ticker": "THNQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "It gained 29.4% year to date, the strongest return among the highlighted funds, outperforming the Nasdaq-100."
+      },
+      {
+        "ticker": "NVDA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Dow tracker showed modest movements (0.99% gain Wednesday, 0.30% premarket), reflecting mixed sentiment as large-cap stocks balance growth concerns with rate hike expectations"
+        "sentiment_reasoning": "Analysts expect its revenue growth to slow from 96% this fiscal year to 72% next year and 27% the following year, a strong but decelerating outlook."
       }
     ]
   },
   {
-    "id": "d5aa370ad3fd208df507cb1b8b362bac30678a5233d6a1b5cb46468875d4bfc8",
+    "id": "a3221f9c64c86efdaa3aecb8ee0c8cb3b19bf8fbd2c02ff4717dbd6f0e3a4330",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Want to Invest in SpaceX? These 2 Unstoppable ETFs Could Be Your Ticket.",
-    "author": "David Dierking",
-    "published_utc": "2026-06-17T18:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/17/want-invest-spacex-unstoppable-etf-qqq-vti/?source=iedfolrf0000001",
+    "title": "Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027",
+    "author": "Geoffrey Seiler",
+    "published_utc": "2026-12-22T15:00:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/prediction-the-invesco-qqq-trust-will-be-the-top-performing-index-etf-in-2027/?source=iedfolrf0000001",
     "tickers": [
-      "SPCX",
-      "VTI",
-      "QQQ"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F874460%2Fgettyimages-1076049888.jpg&w=1200&op=resize",
-    "description": "SpaceX has begun public trading following a historic IPO. While the S&P 500 has a 12-month waiting period before adding SpaceX, other indexes will include it sooner. The Vanguard Total Stock Market ETF (VTI) and Invesco QQQ ETF (QQQ) are recommended as two effective ways to gain indirect exposure to SpaceX, with expected weightings around 3% in each fund.",
-    "keywords": [
-      "SpaceX IPO",
-      "ETF inclusion",
-      "index rules",
-      "indirect exposure",
-      "VTI",
       "QQQ",
-      "S&P 500"
+      "VUG",
+      "VTV",
+      "VOO",
+      "SPCX",
+      "ANT"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3e0174d614ec9c3e0367f10f77c758241c710647-1280x720.jpg&w=1200&op=resize",
+    "description": "Geoffrey Seiler predicts the Invesco QQQ Trust will be the top-performing index ETF in 2027 after its uneven 2026, which saw it up just over 2% as of Dec. 15. He argues growth stocks historically rebound strongly after underperforming value stocks, citing 2017 and 2023 as examples. He also highlights that QQQ has outperformed the S&P 500 and growth ETFs over recent multi-year periods, and that the Nasdaq-100 fast-entry addition of SpaceX and the upcoming addition of Anthropic give the fund an edge due to their growth potential.",
+    "keywords": [
+      "Invesco QQQ Trust",
+      "Nasdaq-100",
+      "growth stocks",
+      "value stocks",
+      "SpaceX",
+      "Anthropic",
+      "index ETF",
+      "2027 prediction",
+      "fast-entry provisions",
+      "frontier AI"
     ],
     "insights": [
       {
-        "ticker": "SPCX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "SpaceX completed the largest IPO in history and is being positioned as a strong investment opportunity. The article highlights it as a technological innovator with significant growth potential, though noting expected volatility."
-      },
-      {
-        "ticker": "VTI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recommended as the next best option for SpaceX exposure after S&P 500 ETFs. Tracks CRSP index with faster inclusion timeline (5 trading days) and gradual allocation strategy to minimize market disruption."
-      },
-      {
         "ticker": "QQQ",
         "sentiment": "positive",
-        "sentiment_reasoning": "Recommended as a thematically appropriate choice for SpaceX investment, housing technological innovators. Offers easy liquidity and accessibility despite a longer 15-trading-day waiting period for inclusion."
+        "sentiment_reasoning": "The author predicts QQQ will be the top-performing index ETF in 2027, citing historical growth-stock rebounds, strong multi-year returns versus the S&P 500 and growth ETFs, and the inclusion of SpaceX and Anthropic."
+      },
+      {
+        "ticker": "VUG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Used as a benchmark for growth stocks; it outperformed the value ETF in most years from 2010 to 2025 and is cited as a comparison, but its returns trail QQQ over recent periods."
+      },
+      {
+        "ticker": "VTV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the value benchmark that outperformed growth in 2016 and 2022 but lagged growth in most other years, with no explicit recommendation."
+      },
+      {
+        "ticker": "VOO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cited as a comparison point with solid returns (18.6% three-year average) but trailing QQQ's performance, with no explicit recommendation."
+      },
+      {
+        "ticker": "SPCX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Described as a top-10 QQQ holding and one of the most exciting large-cap growth stocks, with potential for big gains from reusable rockets and AI infrastructure build-out."
+      },
+      {
+        "ticker": "ANT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Described as the leading frontier AI model company with parabolic growth, and projected to be a top-five QQQ holding upon its addition to the Nasdaq-100."
       }
     ]
   },
   {
-    "id": "5146d34a1cb408f84847430ea3967203f941b28b4e2b4a99af617b374c08fe00",
+    "id": "c21cdf38a2f83b85cfc6c980ee8501179010849a54b2981e875204e306b5b103",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "5 Dividend ETFs That Beat the S&P 500 in 2026",
+    "author": "Na",
+    "published_utc": "2026-12-22T12:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048686/5-dividend-etfs-that-beat-the-s-p-500-in-2026?cid=CS-ZC-FT-etf_news_and_commentary-3048686",
+    "tickers": [
+      "SCHD",
+      "VYM",
+      "LVHI",
+      "FDL",
+      "SPYD",
+      "SPY",
+      "QQQ"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b2/190720.webp",
+    "description": "Market volatility in 2026, driven by AI sustainability concerns, geopolitical tensions, energy-led inflation, higher interest rates, and AI financing difficulties, has boosted interest in dividend ETFs as a steadier source of income. As of Dec. 18, 2026, SPY was up about 6.5% and QQQ about 10.6% year to date. Several dividend ETFs outperformed the S&P 500 (yielding 1.36%), including SCHD (up 23.3%, 3.09% yield), FDL (up 13.0%, 3.95% yield), LVHI (up 11.6%, 4.01% yield), VYM (up 9.1%, 2.97% yield), and SPYD (up 8.7%, 4.35% yield).",
+    "keywords": [
+      "dividend ETFs",
+      "high yield",
+      "S&P 500",
+      "market volatility",
+      "AI boom",
+      "interest rates",
+      "inflation",
+      "geopolitical tensions",
+      "outperformance",
+      "2026"
+    ],
+    "insights": [
+      {
+        "ticker": "SCHD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 23.3% year to date, the best performer among the funds listed, with a 3.09% yield and low 0.06% expense ratio, tracking high-dividend U.S. companies with consistent payment records and strong fundamentals."
+      },
+      {
+        "ticker": "VYM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 9.1% year to date, outperforming the S&P 500, with a 2.97% yield and a very low 0.04% expense ratio, offering broad exposure to above-average dividend payers."
+      },
+      {
+        "ticker": "LVHI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 11.6% year to date, with the highest yield at 4.01%, focusing on developed international stocks with low volatility, which appeals in a bumpy market, though its 0.40% expense ratio is higher."
+      },
+      {
+        "ticker": "FDL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 13.0% year to date, outperforming the S&P 500, with a 3.95% yield, selecting stocks with proven dividend consistency and sustainability."
+      },
+      {
+        "ticker": "SPYD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 8.7% year to date, outperforming the S&P 500, with a high 4.35% yield and low 0.07% expense ratio, holding the top 80 highest-yielding S&P 500 dividend payers."
+      },
+      {
+        "ticker": "SPY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Up about 6.5% year to date, trailing the other funds and the QQQ, serving as the benchmark for comparison and reflecting broader market volatility."
+      },
+      {
+        "ticker": "QQQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Up 10.6% year to date, a stronger gain than SPY but driven by a tech-heavy portfolio exposed to AI sustainability concerns, and it is not a dividend fund."
+      }
+    ]
+  },
+  {
+    "id": "46292839e0ae7635f2ecbc38c841a814af549bd75d567511734e8f8de3750068",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Should Invesco NASDAQ Next Gen 100 ETF (QQQJ) Be on Your Investing Radar?",
+    "author": "Na",
+    "published_utc": "2026-12-22T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3048625/should-invesco-nasdaq-next-gen-100-etf-qqqj-be-on-your-investing-radar?cid=CS-ZC-FT-style_box_etf-3048625",
+    "tickers": [
+      "QQQJ",
+      "VUG",
+      "QQQ",
+      "EBAY",
+      "NTRA",
+      "RVMD"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default21.jpg",
+    "description": "QQQJ, the Invesco NASDAQ Next Gen 100 ETF, launched in October 2020 and passively tracks large-cap growth stocks outside the NASDAQ-100. It has about $1.17 billion in assets, a 0.15% expense ratio, and a 0.75% dividend yield. Its largest sector is Information Technology (about 29.3%), and its top 10 holdings make up about 19.6% of assets. The ETF has returned about 18.89% year to date and 17.23% over the past year, with a beta of 1.13. It holds a Zacks ETF Rank of 2 (Buy). The article compares it with VUG and QQQ, which track similar indexes, and notes that growth stocks tend to be more volatile and may lag value stocks over the long term.",
+    "keywords": [
+      "QQQJ",
+      "Invesco NASDAQ Next Gen 100 ETF",
+      "Large Cap Growth",
+      "style box",
+      "passive ETF",
+      "expense ratio",
+      "sector exposure",
+      "top holdings",
+      "beta",
+      "Zacks ETF Rank",
+      "VUG",
+      "QQQ",
+      "growth stocks",
+      "value stocks"
+    ],
+    "insights": [
+      {
+        "ticker": "QQQJ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article cites a Zacks ETF Rank of 2 (Buy), strong returns of about 18.89% year to date and 17.23% over one year, and a low 0.15% expense ratio, and calls it an excellent option for large-cap growth exposure."
+      },
+      {
+        "ticker": "VUG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a comparable alternative tracking a similar index. It has $217.90 billion in assets and a very low 0.03% expense ratio, but the article gives no explicit recommendation."
+      },
+      {
+        "ticker": "QQQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a similar-index alternative with $473.22 billion in assets and a 0.18% expense ratio, which is higher than QQQJ and VUG. The article makes no explicit recommendation."
+      },
+      {
+        "ticker": "EBAY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed only as the largest single holding, at about 2.51% of total assets, with no company-specific performance or outlook discussed."
+      },
+      {
+        "ticker": "NTRA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named only as one of the fund's top holdings, with no company-specific commentary or performance data provided."
+      },
+      {
+        "ticker": "RVMD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named only as one of the fund's top holdings, with no company-specific commentary or performance data provided."
+      }
+    ]
+  },
+  {
+    "id": "eeddb93624b7ae61b20ad3eefeacb379bd3ee753fbd6a317db1518e525df1840",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "SpaceX Might Soon Be Joining This Ultra-Popular Vanguard ETF. Is It a Buy Right Now?",
+    "title": "The S&P 500 Is Flashing a Stock Market Warning. Here's Where I'd Put My Money in 2027.",
     "author": "David Dierking",
-    "published_utc": "2026-06-17T14:33:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/17/spacex-join-popular-vanguard-etf-vti-is-it-a-buy/?source=iedfolrf0000001",
+    "published_utc": "2026-12-22T06:45:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/sp-500-flashing-stock-market-warning-where-id-put-money-in-2027/?source=iedfolrf0000001",
     "tickers": [
-      "SPCX",
-      "VTI",
-      "QQQ"
+      "VOO",
+      "QQQ",
+      "XLK",
+      "RSP"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F874462%2Fgettyimages-1076049888.jpg&w=1200&op=resize",
-    "description": "SpaceX began public trading on June 12, 2026, with a market cap around $2.5 trillion. While the S&P 500 won't fast-track its inclusion due to a 12-month waiting period, the Vanguard Total Stock Market ETF could add SpaceX within five trading days based on its index methodology. However, SpaceX's weighting in VTI is expected to be minimal at around 3%, so it shouldn't be a deciding factor for investors considering the fund.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7049343614728b556dd4fa44e1a206ae507153da-2121x1414.jpg&w=1200&op=resize",
+    "description": "The S&P 500 is heavily concentrated in mega-cap tech, with its top 10 stocks making up over 35% of the index, nearly double their 2015 share. Tech has struggled recently, with QQQ down 17% and XLK off nearly 25% from their highs, which has held the S&P 500 (via VOO) only narrowly positive for 2026. Energy, consumer staples, healthcare, and real estate have gained over 10% this year, and the equal-weight index RSP is up nearly 10%. The author expects S&P 500 earnings growth to stay strong into 2027, with valuations near multi-year lows, but flags risks such as sticky inflation, Fed rate hikes, and tepid job growth. He recommends keeping the S&P 500 as a core holding while adding equal-weight exposure to diversify.",
     "keywords": [
-      "SpaceX IPO",
-      "ETF inclusion",
-      "Vanguard Total Stock Market ETF",
-      "index methodology",
-      "market cap",
-      "stock allocation"
+      "S&P 500",
+      "index concentration",
+      "diversification",
+      "equal-weight ETF",
+      "mega-cap tech",
+      "earnings growth",
+      "valuations",
+      "inflation",
+      "Federal Reserve",
+      "2027 outlook",
+      "ETF investing"
     ],
     "insights": [
       {
-        "ticker": "SPCX",
+        "ticker": "VOO",
         "sentiment": "neutral",
-        "sentiment_reasoning": "While SpaceX had a strong IPO debut with a 20% first-day gain and $2.5 trillion market cap, the article emphasizes that its impact on VTI will be minimal with only ~3% weighting. The article advises investors to buy VTI for its core portfolio benefits, not for SpaceX exposure, suggesting a measured outlook."
-      },
-      {
-        "ticker": "VTI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights VTI's strengths as a high-quality, ultra-low-cost fund providing broad U.S. stock market coverage. It praises Vanguard's conservative operational approach and ability to manage portfolio changes with minimal turnover and tax impact, making it suitable for long-term investors."
+        "sentiment_reasoning": "The author would keep exposure given earnings growth and low valuations, but notes it is only narrowly positive for 2026 because of tech weakness and recommends reconsidering the allocation."
       },
       {
         "ticker": "QQQ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "QQQ is mentioned as a popular ETF that could include SpaceX after 15 trading days based on Nasdaq-100 index methodology. No specific positive or negative commentary is provided about the fund itself."
+        "sentiment": "negative",
+        "sentiment_reasoning": "Down 17% from its high as the mega-cap tech holdings it tracks have struggled, and the author doubts tech can regain market leadership given downside risks to earnings forecasts."
+      },
+      {
+        "ticker": "XLK",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Off nearly 25% and heavily weighted in tech, which the author expects to remain volatile, with more downside than upside in earnings revisions."
+      },
+      {
+        "ticker": "RSP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up nearly 10% in 2026 with broader sector exposure, and the author believes undervalued defensive and smaller company stocks deserve extra portfolio weight as earnings growth spreads beyond tech."
       }
     ]
   }

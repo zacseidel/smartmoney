@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-25",
-  "n_total": 147,
-  "n_matched": 145,
-  "match_rate": 98.6,
+  "generated": "2026-12-23",
+  "n_total": 152,
+  "n_matched": 149,
+  "match_rate": 98.0,
   "members": {
     "aderholt-robert-b": {
       "bioguide": "A000055",
@@ -1681,39 +1681,11 @@
       ]
     },
     "hern-kevin": {
-      "bioguide": "H001082",
+      "bioguide": "T000493",
       "match_method": "state+district",
-      "matched_name": "Kevin Hern",
-      "committees": [
-        {
-          "id": "HSWM",
-          "name": "House Committee on Ways and Means",
-          "type": "house",
-          "is_sub": false,
-          "title": null
-        },
-        {
-          "id": "HSWM05",
-          "name": "House Committee on Ways and Means: Tax",
-          "type": "house",
-          "is_sub": true,
-          "title": null
-        },
-        {
-          "id": "HSWM02",
-          "name": "House Committee on Ways and Means: Health",
-          "type": "house",
-          "is_sub": true,
-          "title": null
-        }
-      ],
-      "industries": [
-        "Banks",
-        "Diversified Financials",
-        "Health Care Equipment & Services",
-        "Insurance",
-        "Pharmaceuticals & Biotech"
-      ]
+      "matched_name": "Mark Tedford",
+      "committees": [],
+      "industries": []
     },
     "jackson-jonathan": {
       "bioguide": "J000309",
@@ -1761,6 +1733,13 @@
           "type": "house",
           "is_sub": true,
           "title": null
+        },
+        {
+          "id": "HSFA17",
+          "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
+          "type": "house",
+          "is_sub": true,
+          "title": "Ranking Member"
         }
       ],
       "industries": [
@@ -2491,8 +2470,8 @@
           "title": null
         },
         {
-          "id": "HSFA17",
-          "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
+          "id": "HSFA13",
+          "name": "House Committee on Foreign Affairs: Middle East and North Africa",
           "type": "house",
           "is_sub": true,
           "title": "Ranking Member"
@@ -2800,6 +2779,13 @@
         {
           "id": "HSAP10",
           "name": "House Committee on Appropriations: Energy and Water Development and Related Agencies",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSFA17",
+          "name": "House Committee on Foreign Affairs: Oversight and Intelligence",
           "type": "house",
           "is_sub": true,
           "title": null
@@ -8938,43 +8924,11 @@
       ]
     },
     "armstrong-alan": {
-      "bioguide": "A000383",
-      "match_method": "last_name",
-      "matched_name": "Alan Armstrong",
-      "committees": [
-        {
-          "id": "SSHR",
-          "name": "Senate Committee on Health, Education, Labor, and Pensions",
-          "type": "senate",
-          "is_sub": false,
-          "title": null
-        },
-        {
-          "id": "SSHR11",
-          "name": "Senate Committee on Health, Education, Labor, and Pensions: Employment and Workplace Safety",
-          "type": "senate",
-          "is_sub": true,
-          "title": null
-        },
-        {
-          "id": "SSHR12",
-          "name": "Senate Committee on Health, Education, Labor, and Pensions: Primary Health and Retirement Security",
-          "type": "senate",
-          "is_sub": true,
-          "title": null
-        },
-        {
-          "id": "SLIA",
-          "name": "Senate Committee on Indian Affairs",
-          "type": "senate",
-          "is_sub": false,
-          "title": null
-        }
-      ],
-      "industries": [
-        "Health Care Equipment & Services",
-        "Pharmaceuticals & Biotech"
-      ]
+      "bioguide": null,
+      "match_method": "unmatched",
+      "matched_name": null,
+      "committees": [],
+      "industries": []
     },
     "liccardo-sam-t": {
       "bioguide": "L000607",
@@ -9399,6 +9353,378 @@
         "Energy",
         "Materials",
         "Utilities"
+      ]
+    },
+    "onder-robert-for": {
+      "bioguide": "O000177",
+      "match_method": "state+district",
+      "matched_name": "Robert F. Onder, Jr.",
+      "committees": [
+        {
+          "id": "HSPW",
+          "name": "House Committee on Transportation and Infrastructure",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSJU",
+          "name": "House Committee on the Judiciary",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSED",
+          "name": "House Committee on Education and Workforce",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSPW05",
+          "name": "House Committee on Transportation and Infrastructure: Aviation",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSJU01",
+          "name": "House Committee on the Judiciary: Immigration Integrity, Security, and Enforcement",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSJU13",
+          "name": "House Committee on the Judiciary: Oversight",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSPW02",
+          "name": "House Committee on Transportation and Infrastructure: Water Resources and Environment",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSPW13",
+          "name": "House Committee on Transportation and Infrastructure: Economic Development, Public Buildings, and Emergency Management",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSED13",
+          "name": "House Committee on Education and Workforce: Higher Education and Workforce Development",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSJU10",
+          "name": "House Committee on the Judiciary: The Constitution and Limited Government",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSED02",
+          "name": "House Committee on Education and Workforce: Health, Employment, Labor, and Pensions",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        }
+      ],
+      "industries": [
+        "Capital Goods",
+        "Health Care Equipment & Services",
+        "Materials",
+        "Pharmaceuticals & Biotech",
+        "Transportation",
+        "Utilities"
+      ]
+    },
+    "paul-rand": {
+      "bioguide": "P000603",
+      "match_method": "last_name",
+      "matched_name": "Rand Paul",
+      "committees": [
+        {
+          "id": "SSFR",
+          "name": "Senate Committee on Foreign Relations",
+          "type": "senate",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "SSFR09",
+          "name": "Senate Committee on Foreign Relations: Africa and Global Health Policy",
+          "type": "senate",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "SSFR01",
+          "name": "Senate Committee on Foreign Relations: Europe and Regional Security Cooperation",
+          "type": "senate",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "SSFR15",
+          "name": "Senate Committee on Foreign Relations: Multilateral International Development, Multilateral Institutions, and International Economic, Energy, and Environmental Policy",
+          "type": "senate",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "SSFR14",
+          "name": "Senate Committee on Foreign Relations: State Department and USAID Management, International Operations, and Bilateral International Development",
+          "type": "senate",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "SSHR",
+          "name": "Senate Committee on Health, Education, Labor, and Pensions",
+          "type": "senate",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "SSHR09",
+          "name": "Senate Committee on Health, Education, Labor, and Pensions: Education and the American Family",
+          "type": "senate",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "SSHR12",
+          "name": "Senate Committee on Health, Education, Labor, and Pensions: Primary Health and Retirement Security",
+          "type": "senate",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "SSGA",
+          "name": "Senate Committee on Homeland Security and Governmental Affairs",
+          "type": "senate",
+          "is_sub": false,
+          "title": "Chairman"
+        },
+        {
+          "id": "SSGA01",
+          "name": "Senate Committee on Homeland Security and Governmental Affairs: Permanent Subcommittee on Investigations",
+          "type": "senate",
+          "is_sub": true,
+          "title": "Ex Officio"
+        },
+        {
+          "id": "SSGA20",
+          "name": "Senate Committee on Homeland Security and Governmental Affairs: Disaster Management, District of Columbia, and Census",
+          "type": "senate",
+          "is_sub": true,
+          "title": "Ex Officio"
+        },
+        {
+          "id": "SSGA22",
+          "name": "Senate Committee on Homeland Security and Governmental Affairs: Border Management, Federal Workforce, and Regulatory Affairs",
+          "type": "senate",
+          "is_sub": true,
+          "title": "Ex Officio"
+        },
+        {
+          "id": "SSSB",
+          "name": "Senate Committee on Small Business and Entrepreneurship",
+          "type": "senate",
+          "is_sub": false,
+          "title": null
+        }
+      ],
+      "industries": [
+        "Energy",
+        "Health Care Equipment & Services",
+        "Materials",
+        "Pharmaceuticals & Biotech",
+        "Utilities"
+      ]
+    },
+    "meng-grace": {
+      "bioguide": "M001188",
+      "match_method": "state+district",
+      "matched_name": "Grace Meng",
+      "committees": [
+        {
+          "id": "HSAP",
+          "name": "House Committee on Appropriations",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSAP19",
+          "name": "House Committee on Appropriations: Commerce, Justice, Science, and Related Agencies",
+          "type": "house",
+          "is_sub": true,
+          "title": "Ranking Member"
+        },
+        {
+          "id": "HSAP04",
+          "name": "House Committee on Appropriations: National Security, Department of State, and Related Programs",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        }
+      ],
+      "industries": []
+    },
+    "messmer-mark": {
+      "bioguide": "M001233",
+      "match_method": "state+district",
+      "matched_name": "Mark B. Messmer",
+      "committees": [
+        {
+          "id": "HSAG",
+          "name": "House Committee on Agriculture",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSAS",
+          "name": "House Committee on Armed Services",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSED",
+          "name": "House Committee on Education and Workforce",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSAG29",
+          "name": "House Committee on Agriculture: Livestock, Dairy, and Poultry",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSAG22",
+          "name": "House Committee on Agriculture: Commodity Markets, Digital Assets, and Rural Development",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSAG14",
+          "name": "House Committee on Agriculture: Conservation, Research, and Biotechnology",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSAS29",
+          "name": "House Committee on Armed Services: Strategic Forces",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSED14",
+          "name": "House Committee on Education and Workforce: Early Childhood, Elementary, and Secondary Education",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSAS03",
+          "name": "House Committee on Armed Services: Readiness",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSED10",
+          "name": "House Committee on Education and Workforce: Workforce Protections",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        }
+      ],
+      "industries": [
+        "Capital Goods",
+        "Food & Staples Retailing",
+        "Food, Beverage & Tobacco",
+        "Materials"
+      ]
+    },
+    "timmons-william-r": {
+      "bioguide": "T000480",
+      "match_method": "state+district",
+      "matched_name": "William R. Timmons IV",
+      "committees": [
+        {
+          "id": "HSGO",
+          "name": "House Committee on Oversight and Government Reform",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSBA",
+          "name": "House Committee on Financial Services",
+          "type": "house",
+          "is_sub": false,
+          "title": null
+        },
+        {
+          "id": "HSGO06",
+          "name": "House Committee on Oversight and Government Reform: Military and Foreign Affairs",
+          "type": "house",
+          "is_sub": true,
+          "title": "Chairman"
+        },
+        {
+          "id": "HSBA21",
+          "name": "House Committee on Financial Services: Digital Assets, Financial Technology, and Artificial Intelligence",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSBA20",
+          "name": "House Committee on Financial Services: Financial Institutions",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSGO16",
+          "name": "House Committee on Oversight and Government Reform: Delivering on Government Efficiency",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        },
+        {
+          "id": "HSBA04",
+          "name": "House Committee on Financial Services: Housing and Insurance",
+          "type": "house",
+          "is_sub": true,
+          "title": null
+        }
+      ],
+      "industries": [
+        "Banks",
+        "Capital Goods",
+        "Diversified Financials",
+        "Insurance",
+        "Real Estate"
       ]
     }
   },

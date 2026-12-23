@@ -1,138 +1,245 @@
 [
   {
-    "id": "1d635fae2e5b9ed29b048eefdfad9814b51cea4299690481d0024d25da43b786",
+    "id": "3117d0b5c40f750750ff7d00a267cd74c7e71dad6cd29e89ccf4a1bd7289ee04",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Qnity Taps NVIDIA To Optimize Semiconductor Performance",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-03-19T10:56:41Z",
-    "article_url": "https://www.benzinga.com/markets/large-cap/26/03/51349011/qnity-taps-nvidia-to-optimize-semiconductor-performance?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "The Zacks Analyst Blog Highlights FormFactor, Qnity, D-Wave and Quantinuum",
+    "author": "Na",
+    "published_utc": "2026-12-11T06:24:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3044366/the-zacks-analyst-blog-highlights-formfactor-qnity-d-wave-and-quantinuum?cid=CS-ZC-FT-press_releases-3044366",
+    "tickers": [
+      "FORM",
+      "Q",
+      "QBTS",
+      "QNT"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/8b/706.jpg",
+    "description": "Zacks highlights four AI and quantum stocks for 2027: FormFactor and Qnity Electronics for AI semiconductor exposure, and D-Wave Quantum and Quantinuum for pure-play quantum computing. Gartner projects AI spending of $3.64 trillion in 2027 versus quantum computing revenue of $1.1 billion, and memory shortages could persist. FormFactor benefits from rising chip testing demand, Qnity from advanced semiconductor materials, D-Wave from strong bookings growth and commercial adoption, and Quantinuum from revenue surges and its planned Sol system.",
+    "keywords": [
+      "AI stocks",
+      "quantum computing",
+      "semiconductors",
+      "HBM",
+      "advanced packaging",
+      "Zacks Rank",
+      "2027 outlook",
+      "semiconductor testing",
+      "semiconductor materials",
+      "memory shortage"
+    ],
+    "insights": [
+      {
+        "ticker": "FORM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Positioned to benefit from rising demand for semiconductor testing as AI processors and HBM grow more complex; carries a Zacks Rank #1 (Strong Buy) and expected earnings growth of 154.6% in 2026 and 29.4% in 2027."
+      },
+      {
+        "ticker": "Q",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Offers exposure to advanced semiconductor materials needed for AI accelerators; expected 2026 revenue and earnings growth of 21.4% and 49.3%, its 2026 earnings estimate rose 12 cents over 30 days, and it carries a Zacks Rank #1."
+      },
+      {
+        "ticker": "QBTS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Q3 2026 revenue rose 21% year over year, nine-month bookings surged 611%, and a NTT DOCOMO application showed practical results; carries a Zacks Rank #2 (Buy) with expected 2026 earnings growth of 74.8%."
+      },
+      {
+        "ticker": "QNT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Q3 2026 revenue surged 233% year over year, Nexus platform expanded to 215 organizations, it raised its 2026 revenue outlook, holds $1.94 billion in cash, and its 2026 earnings estimate improved 15 cents; carries a Zacks Rank #2 (Buy)."
+      }
+    ]
+  },
+  {
+    "id": "7f1ae306022ac6a3084a6d9103177fc78e2f9df48d7e82188dade39e4029873d",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "2027 Tech Catalysts: 4 AI and Quantum Stocks to Buy for Solid Gains",
+    "author": "Na",
+    "published_utc": "2026-12-10T19:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3044201/2027-tech-catalysts-4-ai-and-quantum-stocks-to-buy-for-solid-gains?cid=CS-ZC-FT-analyst_blog|investment_ideas-3044201",
+    "tickers": [
+      "FORM",
+      "Q",
+      "QBTS",
+      "QNT"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/63/173536.webp",
+    "description": "The article argues that AI infrastructure demand, including bottlenecks in memory, advanced packaging and semiconductor manufacturing, could create opportunities in 2027, while quantum computing is an emerging, longer-term theme. It highlights FormFactor (semiconductor testing) and Qnity Electronics (advanced semiconductor materials) as AI-related picks, and D-Wave Quantum and Quantinuum as quantum computing picks, citing strong revenue growth, bookings, Zacks Rank rankings and expected earnings growth for each.",
+    "keywords": [
+      "AI infrastructure",
+      "semiconductor testing",
+      "high-bandwidth memory",
+      "advanced packaging",
+      "quantum computing",
+      "Gartner forecast",
+      "Zacks Rank",
+      "FormFactor",
+      "Qnity Electronics",
+      "D-Wave Quantum",
+      "Quantinuum",
+      "2027 outlook"
+    ],
+    "insights": [
+      {
+        "ticker": "FORM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Positioned to benefit from rising demand for semiconductor testing as AI processors and HBM production expand. It holds a Zacks Rank #1 (Strong Buy) and is expected to report 154.6% earnings growth in 2026 and 29.4% in 2027."
+      },
+      {
+        "ticker": "Q",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Offers exposure to advanced semiconductor materials needed for AI accelerators and advanced packaging. Zacks Consensus expects 2026 revenue and earnings growth of 21.4% and 49.3%, the 2026 estimate has risen 12 cents over 30 days, and it holds a Zacks Rank #1."
+      },
+      {
+        "ticker": "QBTS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Third-quarter 2026 revenue rose 21% year over year, nine-month bookings surged 611%, and remaining performance obligations jumped sharply. It holds a Zacks Rank #2 (Buy) and is expected to grow 2026 earnings 74.8% on 48.2% revenue growth, though the company is still early in commercialization."
+      },
+      {
+        "ticker": "QNT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Third-quarter 2026 revenue surged 233%, its Nexus platform expanded to 215 organizations, and it raised its 2026 revenue outlook with $1.94 billion in cash. It holds a Zacks Rank #2 and its 2026 estimates have improved 15 cents over 60 days, though its Sol system milestone is still a future catalyst."
+      }
+    ]
+  },
+  {
+    "id": "0f23db63db3c8790a7a6d394b3d3e85c53afd682483910480a0aa19c8ee9aa8a",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "ACMR's Wafer Cleaning Business Rebounds: Can New Products Fuel Growth?",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-27T12:43:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3036404/acmr-s-wafer-cleaning-business-rebounds-can-new-products-fuel-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3036404",
+    "tickers": [
+      "ACMR",
+      "LRCX",
+      "Q"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default333.jpg",
+    "description": "ACM Research's semiconductor cleaning equipment business showed Q3 2026 growth with revenues up 16.1% to $210.7 million, driven by SPM adoption and new product applications. However, nine-month revenues remained flat, raising sustainability concerns. The company plans to ship over 20 SPM tools with enhanced recycling capabilities, but must demonstrate consistent demand amid growing competition.",
+    "keywords": [
+      "semiconductor cleaning equipment",
+      "wafer fabrication",
+      "SPM technology",
+      "sulfuric acid recycling",
+      "market share gains",
+      "wet-cleaning systems"
+    ],
+    "insights": [
+      {
+        "ticker": "ACMR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Q3 showed strong 16.1% revenue growth in cleaning equipment, but nine-month flat performance raises questions about sustainability. New SPM products and expanded applications are positive, but competition and qualification requirements present headwinds. Zacks Rank #3 (Hold) reflects mixed outlook."
+      },
+      {
+        "ticker": "LRCX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong 61.6% year-over-year systems revenue growth in Q3 2026, with advanced EOS wet-cleaning platform benefiting from growing semiconductor manufacturing complexity and demand for wafer fabrication equipment."
+      },
+      {
+        "ticker": "Q",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Semiconductor Technologies segment revenues grew 15% year-over-year to $797 million in Q3 2026, with adjusted operating EBITDA increasing from $240 million to $285 million, demonstrating strong performance in specialty cleaning chemistries."
+      }
+    ]
+  },
+  {
+    "id": "22a07aa6d41b2affdef4cf0b2077b1ce4b53b387ad2468f771d83d623e26bf38",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Qnity Q3 Earnings Call Highlights AI Demand and Higher Outlook",
+    "author": "Na",
+    "published_utc": "2026-11-05T14:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3024410/qnity-q3-earnings-call-highlights-ai-demand-and-higher-outlook?cid=CS-ZC-FT-analyst_blog_plus|earnings_call_takeaways-3024410",
+    "tickers": [
+      "Q"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default145.jpg",
+    "description": "Qnity Electronics raised its 2026 revenue guidance to $5.77B-$5.83B, driven by strong AI infrastructure demand and advanced semiconductor materials. The company reported Q3 revenue of $1.56B (beating consensus of $1.48B) with adjusted gross margin expanding 270 bps to 47.8%. AI-driven interconnect platforms grew over 50% while advanced-node products rose 25% year-over-year, with management targeting gross margins exceeding 50% long-term.",
+    "keywords": [
+      "AI demand",
+      "semiconductor materials",
+      "advanced packaging",
+      "gross margin expansion",
+      "revenue guidance raise",
+      "interconnect solutions",
+      "advanced nodes",
+      "capacity expansion"
+    ],
+    "insights": [
+      {
+        "ticker": "Q",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company raised full-year 2026 revenue guidance by $200M, beat Q3 earnings and revenue consensus estimates, demonstrated strong 50%+ growth in AI-driven interconnect platforms, expanded gross margins by 270 bps, and management expressed confidence in multiyear demand opportunities tied to AI adoption and semiconductor technology transitions."
+      }
+    ]
+  },
+  {
+    "id": "0ced197d0311ebff7202666176fbd23dbe5fa4352cd10d8456a2a99b2c791dc4",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Qnity Electronics to Report Q3 Earnings: Is a Beat in Store?",
+    "author": "Na",
+    "published_utc": "2026-11-02T12:37:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3020316/qnity-electronics-to-report-q3-earnings-is-a-beat-in-store?cid=CS-ZC-FT-analyst_blog|earnings_preview-3020316",
     "tickers": [
       "Q",
-      "NVDA",
-      "CSD"
+      "AME",
+      "VRNS",
+      "AMD"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/19/Stuttgart--Germany---12-01-2025-Person-H.jpeg?width=1200&height=800&fit=crop",
-    "description": "Qnity Electronics announced a strategic partnership with NVIDIA to accelerate materials research for next-generation AI and high-performance computing. The company also disclosed a $61.5 million investment in a new advanced semiconductor research facility in Taiwan, expected to begin operations in early 2027. Qnity shares rose 0.46% in premarket trading, outperforming the broader tech sector.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/30/172914.webp",
+    "description": "Qnity Electronics is projected to report Q3 2026 earnings of $1.18 per share (up 16.8% YoY) and revenues of $1.48 billion (up 16.3% YoY) on Nov. 4. The company, formed from DuPont's spin-off, is expected to benefit from AI-driven demand, stronger fab utilization, and advanced-node growth across its Semiconductor Technologies and Interconnect Solutions segments. With a positive Earnings ESP of +0.85% and Zacks Rank #3, the model predicts an earnings beat.",
     "keywords": [
+      "Q3 2026 earnings",
+      "AI-driven demand",
       "semiconductor",
-      "AI materials research",
-      "NVIDIA partnership",
-      "Taiwan facility expansion",
-      "high-performance computing",
-      "strategic collaboration"
+      "earnings beat",
+      "fab utilization",
+      "advanced nodes",
+      "interconnect solutions"
     ],
     "insights": [
       {
         "ticker": "Q",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company announced a strategic partnership with NVIDIA for AI materials development, a $61.5 million Taiwan facility investment, and demonstrated stock strength with premarket gains outperforming the tech sector. Strong Buy analyst rating with $119.50 price target supports positive outlook."
+        "sentiment_reasoning": "Company is expected to beat earnings estimates with projected 16.8% EPS growth and 16.3% revenue growth YoY. Strong fundamentals driven by AI demand, improved fab utilization, and advanced-node growth. Positive Earnings ESP (+0.85%) and Zacks Rank #3 support earnings beat prediction. Historical track record of beating estimates in four consecutive quarters."
       },
       {
-        "ticker": "NVDA",
+        "ticker": "AME",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Positive Earnings ESP of +0.37% combined with Zacks Rank #1 (Strong Buy) indicates favorable conditions for earnings beat. Q3 2026 earnings consensus of $2.12 per share represents 12.2% growth YoY."
+      },
+      {
+        "ticker": "VRNS",
         "sentiment": "neutral",
-        "sentiment_reasoning": "NVIDIA is mentioned as a technology partner providing open technologies for the collaboration. While the partnership is positive for Qnity, there is no specific information about direct benefits or impact to NVIDIA's business in this article."
+        "sentiment_reasoning": "While the company has a strong Earnings ESP of +9.09% and Zacks Rank #3, the consensus earnings estimate of 3 cents per share represents a 50% year-over-year decline, indicating underlying business challenges despite potential for beating estimates."
       },
       {
-        "ticker": "CSD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "ETF holds significant weight in Qnity Electronics. While Qnity's positive news could benefit the fund, the article notes this is company-specific performance rather than broader market-driven gains."
-      }
-    ]
-  },
-  {
-    "id": "a4389ba0db311c8305346ab5672da418b9398be2b3a391e099019cffd7d63dce",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Qnity Electronics CFO Matt Harbaugh Steps Down Immediately",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-01-16T12:49:27Z",
-    "article_url": "https://www.benzinga.com/trading-ideas/movers/26/01/49961438/qnity-electronics-cfo-matt-harbaugh-steps-down-immediately?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "Q"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/01/16/Stuttgart--Germany---12-01-2025-Person-H.jpeg?width=1200&height=800&fit=crop",
-    "description": "Qnity Electronics CFO Matt Harbaugh has stepped down immediately due to health reasons. Mike Goss, the company's Principal Accounting Officer and Controller, has been named Interim CFO. The company confirmed its full-year 2025 guidance with projected Net Sales of approximately $4.7 billion and Adjusted Pro Forma Operating EBITDA of around $1.4 billion. Shares were trading slightly higher in premarket trading.",
-    "keywords": [
-      "CFO resignation",
-      "leadership change",
-      "interim CFO",
-      "financial guidance",
-      "health reasons",
-      "executive transition"
-    ],
-    "insights": [
-      {
-        "ticker": "Q",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While the CFO departure could be viewed negatively, the company's confirmation of full-year guidance and the appointment of an experienced interim CFO with strong background (14 years at DuPont, prior experience at Ernst & Young) mitigates concerns. The stock trading slightly higher in premarket (+0.73%) and technical indicators showing bullish momentum suggest market confidence in the transition."
-      }
-    ]
-  },
-  {
-    "id": "e9b0357e0e5d0cdfa8ef615506be0db8bc1f31dc73bc2e4356aec96b4a812228",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "Wall Street Analysts Are Most Bullish on These 3 Stock Market Sectors in 2026",
-    "author": "Dave Kovaleski",
-    "published_utc": "2026-01-06T21:16:00Z",
-    "article_url": "https://www.investing.com/analysis/wall-street-analysts-are-most-bullish-on-these-3-stock-market-sectors-in-2026-200672787",
-    "tickers": [
-      "MSFT",
-      "AMZN",
-      "AVGO",
-      "META",
-      "Q"
-    ],
-    "amp_url": "https://m.investing.com/analysis/wall-street-analysts-are-most-bullish-on-these-3-stock-market-sectors-in-2026-200672787?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Wall Street analysts are most bullish on Information Technology, Energy, and Communication Services sectors in 2026, according to FactSet analysis of nearly 12,700 U.S. stocks. 57.5% of stocks have Buy ratings, the highest since February 2022. Tech giants like Microsoft, Amazon, Broadcom, and Meta are among stocks with high buy ratings, while Consumer Staples and Utilities have the lowest buy percentages.",
-    "keywords": [
-      "analyst ratings",
-      "bullish sectors 2026",
-      "Information Technology",
-      "Energy sector",
-      "Communication Services",
-      "buy ratings",
-      "S&P 500"
-    ],
-    "insights": [
-      {
-        "ticker": "MSFT",
+        "ticker": "AMD",
         "sentiment": "positive",
-        "sentiment_reasoning": "Listed among household names with high buy ratings from Wall Street analysts"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Mentioned as a household name with high buy ratings from Wall Street analysts"
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a stock with high buy ratings from Wall Street analysts"
-      },
-      {
-        "ticker": "META",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed among household names with high buy ratings from Wall Street analysts"
-      },
-      {
-        "ticker": "Q",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Has 100% buy rating from analysts with 23% upside potential based on median price target"
+        "sentiment_reasoning": "Positive Earnings ESP of +3.49% combined with Zacks Rank #3 suggests earnings beat potential. Q3 2026 earnings consensus of $1.94 per share represents strong 61.7% growth YoY, indicating robust business performance."
       }
     ]
   }

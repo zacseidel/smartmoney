@@ -1,322 +1,202 @@
 [
   {
-    "id": "edfc22ec686bf9318715e4536037377e4af2e418a60d5b8b76d07f3c1d162721",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "S&P 500, Nasdaq 100, Russell 2000 Smash Records As Hormuz Reopens: What's Moving Markets Friday?",
-    "author": "Piero Cingari",
-    "published_utc": "2026-04-17T17:05:41Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/04/51892444/hormuz-reopens-oil-crashes-stocks-records-airlines-cruise-lines-markets-friday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "ALK",
-      "UAL",
-      "RCL",
-      "CCL",
-      "NCLH",
-      "MAR",
-      "BKNG",
-      "PCLN",
-      "NFLX",
-      "LYB",
-      "DOW",
-      "CF",
-      "FANG",
-      "APA",
-      "CHRD",
-      "MSTR",
-      "STRC",
-      "STRD",
-      "STRF",
-      "STRK",
-      "ESAB",
-      "YETI",
-      "JETS",
-      "ITB",
-      "GDX",
-      "XLE",
-      "XOP",
-      "OIH",
-      "AMLP"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/04/17/The-Strait-Of-Hormuz-Pinned-On-A-Map--Ap.jpeg?width=1200&height=800&fit=crop",
-    "description": "U.S. stock markets surged to all-time highs on Friday following Iran's announcement to reopen the Strait of Hormuz for commercial vessels. Crude oil prices crashed over 10%, easing stagflation concerns. The S&P 500, Nasdaq 100, and Russell 2000 all hit record highs, with the Nasdaq extending its winning streak to 13 sessions. Airlines and travel stocks rallied on lower fuel costs, while energy and chemical stocks declined sharply due to plummeting oil prices.",
-    "keywords": [
-      "Strait of Hormuz",
-      "crude oil prices",
-      "all-time highs",
-      "airline stocks",
-      "energy stocks",
-      "stagflation",
-      "interest rate cuts"
-    ],
-    "insights": [
-      {
-        "ticker": "ALK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 13.6% as airlines benefit from plummeting fuel costs following the Hormuz reopening and crude oil price collapse"
-      },
-      {
-        "ticker": "UAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 9.7% due to lower jet fuel costs benefiting the airline industry"
-      },
-      {
-        "ticker": "RCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 10.4% as cruise lines benefit from lower fuel costs and reduced energy input expenses"
-      },
-      {
-        "ticker": "CCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied sharply alongside other cruise lines benefiting from lower fuel costs"
-      },
-      {
-        "ticker": "NCLH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied sharply as cruise industry benefits from plummeting oil prices reducing operational costs"
-      },
-      {
-        "ticker": "MAR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 4.5% as travel and hospitality sector benefits from lower energy costs and reduced stagflation concerns"
-      },
-      {
-        "ticker": "BKNG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 4.25% alongside other travel names benefiting from lower energy costs"
-      },
-      {
-        "ticker": "PCLN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 4.25% alongside other travel names benefiting from lower energy costs"
-      },
-      {
-        "ticker": "NFLX",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 9.1% after second-quarter revenue guidance fell short of Wall Street expectations, despite beating Q1 EPS estimates"
-      },
-      {
-        "ticker": "LYB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 12.1% as chemical producers sold off due to lower crude oil prices reducing input costs and margins"
-      },
-      {
-        "ticker": "DOW",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 11.8% as chemical producer faces margin pressure from collapsing crude oil prices"
-      },
-      {
-        "ticker": "CF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 10.7% as chemical producer impacted by lower energy input costs reducing profitability"
-      },
-      {
-        "ticker": "FANG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 7.1% as energy producer faces lower revenues from 13% crude oil price collapse"
-      },
-      {
-        "ticker": "APA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 9.7% as oil and gas exploration company suffers from plummeting crude oil prices"
-      },
-      {
-        "ticker": "CHRD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 9.4% as energy producer impacted by crude oil price collapse following Hormuz reopening"
-      },
-      {
-        "ticker": "MSTR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 13.63% as top gainer, benefiting from broader market rally and Bitcoin's 4.5% gain to $78,000"
-      },
-      {
-        "ticker": "STRC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 13.63% as top gainer, benefiting from broader market rally and Bitcoin's 4.5% gain to $78,000"
-      },
-      {
-        "ticker": "STRD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 13.63% as top gainer, benefiting from broader market rally and Bitcoin's 4.5% gain to $78,000"
-      },
-      {
-        "ticker": "STRF",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 13.63% as top gainer, benefiting from broader market rally and Bitcoin's 4.5% gain to $78,000"
-      },
-      {
-        "ticker": "STRK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 13.63% as top gainer, benefiting from broader market rally and Bitcoin's 4.5% gain to $78,000"
-      },
-      {
-        "ticker": "ESAB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 10.66% as industrial company benefits from lower energy costs and broad market rally"
-      },
-      {
-        "ticker": "YETI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 10.06% as consumer discretionary stock benefits from lower inflation expectations and broad market gains"
-      },
-      {
-        "ticker": "JETS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Soared 6.8% as airlines benefit from sharply lower jet fuel costs following crude oil price collapse"
-      },
-      {
-        "ticker": "ITB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 5.6% on lower interest rates and reduced energy input costs benefiting construction sector"
-      },
-      {
-        "ticker": "GDX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 4.4% as gold prices climbed 1.8% to $4,873 per ounce on weakening Treasury yields and dollar"
-      },
-      {
-        "ticker": "XLE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 4.2% as worst performing sector due to crude oil price collapse hammering oil producers and service companies"
-      },
-      {
-        "ticker": "XOP",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Cratered 6.5% as oil and gas exploration companies face lower revenues from crude price collapse"
-      },
-      {
-        "ticker": "OIH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 2.1% as oil services sector impacted by plummeting crude oil prices"
-      },
-      {
-        "ticker": "AMLP",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 1.7% as midstream energy partnerships affected by lower oil prices"
-      }
-    ]
-  },
-  {
-    "id": "a20317f6ebbfd181a0d3a5bbcd675d9162a0b74a09f62f6707b48a9ce67645c7",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "ESAB Targets $5 Billion TAM Growth Through Eddyfi Buyout",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-02-02T18:27:22Z",
-    "article_url": "https://www.benzinga.com/m-a/26/02/50310557/esab-targets-5-billion-tam-growth-through-eddyfi-buyout?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "ESAB"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/02/02/Gothenburg--Sweden---August-24-2020-Logo.jpeg?width=1200&height=800&fit=crop",
-    "description": "ESAB Corporation announced the acquisition of Canada-based Eddyfi Technologies for $1.45 billion to expand its total addressable market by approximately $5 billion. The deal, expected to close mid-2026, will create a comprehensive workflow solution spanning fabrication, inspection and monitoring. Eddyfi is projected to generate $270 million in revenue and $80 million in adjusted EBITDA in 2026, with $20 million in anticipated synergies. However, ESAB shares declined 7.84% following the announcement, and FY26 EPS guidance came in below consensus expectations.",
-    "keywords": [
-      "acquisition",
-      "M&A",
-      "total addressable market expansion",
-      "synergies",
-      "guidance",
-      "aerospace and defense",
-      "inspection technology"
-    ],
-    "insights": [
-      {
-        "ticker": "ESAB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "While the acquisition strategically expands ESAB's TAM by $5 billion and positions it as a comprehensive solution provider, the stock declined 7.84% on the announcement. Additionally, FY26 core EPS guidance of $5.70-5.90 fell below consensus expectations of $5.94, indicating investor concerns about near-term profitability despite long-term strategic benefits."
-      }
-    ]
-  },
-  {
-    "id": "9368f3c909c86b3c2ae2f3420bd144e4fb6ad4164d54a16abf8623fac812ab35",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "ESAB (ESAB) Q2 Revenue Jumps 6%",
-    "author": "Jesterai",
-    "published_utc": "2025-08-06T23:18:51Z",
-    "article_url": "https://www.fool.com/data-news/2025/08/06/esab-esab-q2-revenue-jumps-6/?source=iedfolrf0000001",
-    "tickers": [
-      "ESAB"
-    ],
-    "image_url": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-    "description": "ESAB reported Q2 2025 revenue of $715.6 million, exceeding analyst estimates. The company saw strong performance in EMEA and Asia-Pacific regions, while experiencing volume declines in the Americas. Management raised full-year guidance and continues to focus on strategic acquisitions and gas control segment growth.",
-    "keywords": [
-      "ESAB",
-      "fabrication technology",
-      "welding equipment",
-      "Q2 earnings",
-      "acquisitions"
-    ],
-    "insights": [
-      {
-        "ticker": "ESAB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mixed financial performance with revenue exceeding expectations, strong international growth, but weak organic sales in Americas and cautious market outlook"
-      }
-    ]
-  },
-  {
-    "id": "391c135542c811fdf21ecf583609e4f2e9717302d9ebf6c808eb69160d976cc9",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Aluminum Welding Market to Reach $6.2 Billion, Globally, by 2030 at 5.8% CAGR: Allied Market Research",
-    "author": "Allied Market Research",
-    "published_utc": "2024-10-03T08:46:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2024/10/03/2957495/0/en/Aluminum-Welding-Market-to-Reach-6-2-Billion-Globally-by-2030-at-5-8-CAGR-Allied-Market-Research.html",
-    "tickers": [
-      "ESAB"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/9c430095-89f7-48b4-b8f0-e1f4ed1a5660",
-    "description": "The aluminum welding market is expected to grow significantly due to increased demand for lightweight materials, technological advancements, and growth in industries like automotive and marine. However, availability of alternative materials and skill gaps in the workforce may hinder the market's growth.",
-    "keywords": [
-      "aluminum welding",
-      "lightweight materials",
-      "automotive",
-      "marine",
-      "alternative materials",
-      "skill gaps"
-    ],
-    "insights": [
-      {
-        "ticker": "ESAB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company is mentioned as one of the leading players in the aluminum welding market, indicating its strong position and potential to benefit from the market growth."
-      }
-    ]
-  },
-  {
-    "id": "pmDjGgGq0qPZC28uHFUV7j-hiLAscdrl-sC_lcaEAf0",
+    "id": "8e88aae7da93cf3f4ffb02e28c8ca9259243a2c4e1e5804fca592f724cf52c73",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "SKFRY vs. ESAB: Which Stock Should Value Investors Buy Now?",
-    "author": "Zacks Equity Research",
-    "published_utc": "2024-06-26T15:40:13Z",
-    "article_url": "https://www.zacks.com/stock/news/2293802/skfry-vs-esab-which-stock-should-value-investors-buy-now",
+    "title": "New Strong Sell Stocks for December 10th",
+    "author": "Na",
+    "published_utc": "2026-12-10T08:08:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3043508/new-strong-sell-stocks-for-december-10th?cid=CS-ZC-FT-tale_of_the_tape|new_zacks_5_rank_stocks-3043508",
     "tickers": [
-      "SKFRY",
+      "ESAB",
+      "BROS",
+      "ERO"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/83/587.jpg",
+    "description": "Three stocks were added to the Zacks Rank #5 (Strong Sell) List today: ESAB Corporation, Dutch Bros Inc., and Ero Copper Corp. In each case, the Zacks Consensus Estimate for current-year earnings has been revised downward over the last 60 days, by 2.4%, 6.1%, and 7.2% respectively.",
+    "keywords": [
+      "Zacks Rank #5",
+      "Strong Sell",
+      "earnings estimate revisions",
+      "ESAB Corporation",
+      "Dutch Bros",
+      "Ero Copper",
+      "consensus estimate",
+      "stock rating"
+    ],
+    "insights": [
+      {
+        "ticker": "ESAB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Added to the Zacks Rank #5 (Strong Sell) list because the Zacks Consensus Estimate for current-year earnings was revised 2.4% downward over the last 60 days, signaling declining analyst earnings expectations."
+      },
+      {
+        "ticker": "BROS",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Added to the Zacks Rank #5 (Strong Sell) list because the Zacks Consensus Estimate for current-year earnings was revised 6.1% downward over the last 60 days, indicating weakening earnings expectations."
+      },
+      {
+        "ticker": "ERO",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Added to the Zacks Rank #5 (Strong Sell) list because the Zacks Consensus Estimate for current-year earnings was revised 7.2% downward over the last 60 days, the steepest cut among the three, signaling deteriorating earnings outlook."
+      }
+    ]
+  },
+  {
+    "id": "caae0648c156d5008c268a44d5c314f8b3275b51a17faae957e748941a94a284",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Esab (ESAB) Q3 Earnings Lag Estimates",
+    "author": "Na",
+    "published_utc": "2026-11-04T11:50:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3022650/esab-esab-q3-earnings-lag-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3022650",
+    "tickers": [
+      "ESAB",
+      "CENX"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default271.jpg",
+    "description": "Esab reported quarterly earnings of $1.30 per share, missing the consensus estimate of $1.33, though revenues slightly exceeded expectations at $786.8 million. The company has underperformed the S&P 500 by 31.9% year-to-date. With unfavorable estimate revision trends, Esab received a Zacks Rank #4 (Sell) rating, suggesting near-term underperformance. Century Aluminum, from the same industry, is expected to report results on November 5 with significant year-over-year earnings growth projected.",
+    "keywords": [
+      "earnings miss",
+      "Zacks Rank #4 Sell",
+      "estimate revisions",
+      "Metal Products industry",
+      "underperformance",
+      "welding equipment"
+    ],
+    "insights": [
+      {
+        "ticker": "ESAB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Missed EPS consensus estimate ($1.30 vs $1.33 expected), down 31.9% year-to-date versus S&P 500 gains of 10.6%, unfavorable estimate revision trends, and assigned Zacks Rank #4 (Sell) rating indicating expected near-term underperformance."
+      },
+      {
+        "ticker": "CENX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expected to report significant year-over-year earnings growth of +1640% with revenues up 57% from year-ago quarter, though results are pending release on November 5."
+      }
+    ]
+  },
+  {
+    "id": "36618350bb0d2f836c92b0a302b2ab0e601a2cd8734c29446656d1d37e297275",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "TriMas (TRS) Q3 Earnings Match Estimates",
+    "author": "Na",
+    "published_utc": "2026-10-29T13:30:08Z",
+    "article_url": "https://www.zacks.com/stock/news/3018643/trimas-trs-q3-earnings-match-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3018643",
+    "tickers": [
+      "TRS",
       "ESAB"
     ],
-    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default12.jpg",
-    "description": "SKFRY vs. ESAB: Which Stock Is the Better Value Option?"
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default41.jpg",
+    "description": "TriMas (TRS) reported quarterly earnings of $0.50 per share, matching consensus estimates but down from $0.61 a year ago. Revenue of $178.74 million slightly exceeded expectations but declined from $269.26 million year-over-year. The stock has gained 11% year-to-date, underperforming the S&P 500's 13.1% gain. With mixed estimate revisions, TriMas received a Zacks Rank #3 (Hold) rating, suggesting near-term performance in line with the market.",
+    "keywords": [
+      "earnings report",
+      "TriMas",
+      "quarterly results",
+      "revenue decline",
+      "Zacks Rank",
+      "Metal Products industry",
+      "earnings estimates"
+    ],
+    "insights": [
+      {
+        "ticker": "TRS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "TriMas met EPS consensus estimates but showed year-over-year earnings decline (from $0.61 to $0.50). While revenue slightly beat expectations, it declined significantly year-over-year. The Zacks Rank #3 (Hold) rating and mixed estimate revisions indicate expected market-in-line performance with no clear positive or negative catalyst."
+      },
+      {
+        "ticker": "ESAB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Esab has not yet reported earnings but is expected to post results on November 4. While revenue is expected to grow 13.6% year-over-year, EPS estimates have been revised 5.7% lower over the last 30 days, suggesting tempered expectations despite revenue growth."
+      }
+    ]
+  },
+  {
+    "id": "fc74b308f17817b7ed284fca38d015a43ba070ad72018e769d5a4933c802a22d",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Esab (ESAB) Earnings Expected to Grow: What to Know Ahead of Next Week's Release",
+    "author": "Zacks.Com",
+    "published_utc": "2026-10-28T13:00:28Z",
+    "article_url": "https://www.zacks.com/stock/news/3017146/esab-esab-earnings-expected-to-grow-what-to-know-ahead-of-next-week-s-release?cid=CS-ZC-FT-fundamental_analysis|yseop_template_9-3017146",
+    "tickers": [
+      "ESAB"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default164.jpg",
+    "description": "Esab is expected to report Q3 2026 earnings of $1.33 per share (up 0.8% YoY) with revenues of $780.72 million (up 13.6% YoY) on November 4. However, the company carries a negative Earnings ESP of -2.72% and a Zacks Rank #4, making it unlikely to beat consensus estimates. Recent estimate revisions have been downward, and the stock is not considered a compelling earnings-beat candidate.",
+    "keywords": [
+      "earnings report",
+      "Q3 2026",
+      "welding equipment",
+      "earnings surprise",
+      "estimate revisions",
+      "Zacks Rank",
+      "Earnings ESP"
+    ],
+    "insights": [
+      {
+        "ticker": "ESAB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Negative Earnings ESP of -2.72%, Zacks Rank #4 (Sell), downward estimate revisions of 5.7% over the last 30 days, and a history of missing consensus estimates (2 beats in last 4 quarters) make it unlikely to beat earnings expectations. The article explicitly states Esab 'doesn't appear a compelling earnings-beat candidate.'"
+      }
+    ]
+  },
+  {
+    "id": "ffd384b011ed05df7e9740d91ef50ab13fdef6163373f0479943547ddd8bf6f7",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Kaiser Aluminum (KALU) Misses Q3 Earnings Estimates",
+    "author": "Na",
+    "published_utc": "2026-10-21T22:50:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3012309/kaiser-aluminum-kalu-misses-q3-earnings-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3012309",
+    "tickers": [
+      "KALU",
+      "ESAB"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default105.jpg",
+    "description": "Kaiser Aluminum reported Q3 2026 earnings of $1.89 per share, missing the consensus estimate of $2.08, representing a -9.14% surprise. However, revenues of $1.21 billion exceeded expectations by 2.13%. The stock has outperformed the S&P 500 by 20.1% year-to-date but carries a Zacks Rank #3 (Hold) rating. The Metal Products - Procurement and Fabrication industry ranks in the bottom 25% of Zacks industries, which could pressure future performance.",
+    "keywords": [
+      "earnings miss",
+      "Kaiser Aluminum",
+      "Q3 2026",
+      "revenue beat",
+      "Zacks Rank",
+      "Metal Products industry",
+      "earnings estimate revisions"
+    ],
+    "insights": [
+      {
+        "ticker": "KALU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mixed results with EPS miss (-9.14%) offset by revenue beat (+2.13%). Strong year-to-date stock performance (+32.8%) but assigned Hold rating due to mixed estimate revision trends and weak industry positioning (bottom 25% of industries)."
+      },
+      {
+        "ticker": "ESAB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Upcoming earnings expected November 4 with modest EPS growth of +1.5% year-over-year. Consensus estimate revised 3.9% lower in last 30 days, indicating weakening expectations. Revenue expected to grow 14% but operates in the same weak industry as Kaiser."
+      }
+    ]
   }
 ]

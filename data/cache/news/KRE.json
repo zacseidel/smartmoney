@@ -1,333 +1,528 @@
 [
   {
-    "id": "7f836e8a2334d7907127c5e83f8800e31bb8e7b813d85c5f43be8656b9d63116",
+    "id": "aea4a8bf873e67c3b9e8f84307e0bd2f31d432199b9c321d2d08a7126bb68806",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Stock Market Today: Nasdaq 100 Slips As Broadcom Plunges, Bitcoin Hits 4-Month Lows",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-04T17:09:46Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/06/53010252/stock-market-today-nasdaq-tech-stocks-drop-broadcom-bitcoin-falls?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "AVGO",
-      "CRWD",
-      "CIEN",
-      "FIVE",
-      "PVH",
-      "BX",
-      "OWL",
-      "CAI",
-      "TEM",
-      "XLV",
-      "XLF",
-      "XLK",
-      "SMH",
-      "KRE",
-      "IBB"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/04/Broadcom-Headquarters-Main-Entrance-Sign_2.jpeg",
-    "description": "The Nasdaq 100 fell 0.7% as chip stocks stumbled, with Broadcom cratering 15% despite beating earnings due to weak AI-chip revenue guidance. The Dow Jones rallied 1.7% on defensive and financial strength, while the S&P 500 remained flat. Bitcoin hit a 4-month low at $61,310. Other tech stocks like CrowdStrike, Ciena, and Five Below also declined despite beating estimates, reflecting a 'beat-and-bleed' market dynamic. Healthcare and financial stocks led gains.",
-    "keywords": [
-      "Broadcom",
-      "Nasdaq 100",
-      "chip stocks",
-      "AI revenue guidance",
-      "Bitcoin",
-      "market selloff",
-      "beat-and-bleed",
-      "tech stocks",
-      "financial stocks"
-    ],
-    "insights": [
-      {
-        "ticker": "AVGO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock plunged 15% despite beating adjusted earnings estimates ($2.44 EPS) due to disappointing AI-chip revenue outlook that fell short of market expectations."
-      },
-      {
-        "ticker": "CRWD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 7.2% after post-close earnings report, exemplifying the 'beat-and-bleed' market dynamic where strong results fail to impress investors."
-      },
-      {
-        "ticker": "CIEN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 18.4% despite beating EPS estimates ($1.64 vs expected), posting 40% YoY revenue growth, and raising full-year guidance to $6.3B, indicating investor skepticism."
-      },
-      {
-        "ticker": "FIVE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 13.3% despite posting strong adjusted EPS ($2.22 vs $1.69 estimate) and lifting annual forecast, as investors questioned guidance durability given tariff assumptions."
-      },
-      {
-        "ticker": "PVH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Plunged 20.9% (worst Russell 1000 performer) after beating Q1 earnings but cutting full-year revenue outlook to flat due to Middle East headwinds and tariff effects."
-      },
-      {
-        "ticker": "BX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 7.8%, recovering from prior session's slump as financial stocks rallied on defensive leadership and alternative-asset strength."
-      },
-      {
-        "ticker": "OWL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 7.1% in sympathy with broader financial and alternative-asset sector rally."
-      },
-      {
-        "ticker": "CAI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 11.7% as healthcare-AI names surged, benefiting from precision-diagnostics sector strength."
-      },
-      {
-        "ticker": "TEM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 9.4% alongside other healthcare-AI stocks as precision-diagnostics sector rallied."
-      },
-      {
-        "ticker": "XLV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Led all sector groups with a 2.8% gain, reflecting strong defensive positioning and healthcare strength."
-      },
-      {
-        "ticker": "XLF",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 2.6%, closely trailing healthcare as financial stocks rallied on defensive and alternative-asset leadership."
-      },
-      {
-        "ticker": "XLK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 2% as chip selloff rippled across the technology sector."
-      },
-      {
-        "ticker": "SMH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 2.3% in the worst showing among industry groups due to broad chip sector weakness."
-      },
-      {
-        "ticker": "KRE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 2.8% as financial stocks rallied on defensive leadership."
-      },
-      {
-        "ticker": "IBB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 2.5% as healthcare sector outperformed."
-      }
-    ]
-  },
-  {
-    "id": "1d8be1d37e2bdd41ed24797f0e4efb292182ac8262949633aac42ca5811906e5",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Something Rare Is Powering The Russell 2000's Record Run, And AI Is The Reason",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-27T17:09:24Z",
-    "article_url": "https://www.benzinga.com/markets/economic-data/26/05/52817966/russell-2000-record-high-ai-small-caps?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "IWM",
-      "KRE",
-      "BE",
-      "AAOI",
-      "STRL",
-      "CRDO",
-      "DOCN",
-      "MU",
-      "NVDA"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/27/Russell-2000-Index--Text-On-Notebook-Wit.jpeg",
-    "description": "The Russell 2000 index is reaching record highs driven by AI-related stocks rather than regional banks, which historically led small-cap rallies. Technology and industrial stocks account for over 70% of the index's year-to-date gains, with semiconductor, optical equipment, and data-center infrastructure companies surging. The AI trade has moved downstream to suppliers and builders supporting data-center buildout.",
-    "keywords": [
-      "Russell 2000",
-      "AI infrastructure",
-      "small-cap stocks",
-      "semiconductors",
-      "data centers",
-      "regional banks divergence"
-    ],
-    "insights": [
-      {
-        "ticker": "IWM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Index up 18% year-to-date through May 27, 2026, reaching record highs driven by strong performance in technology and industrial sectors"
-      },
-      {
-        "ticker": "KRE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Regional banks remain stuck below 2022 peaks with only 11% gains in 2026, no longer driving small-cap rallies but not collapsing either"
-      },
-      {
-        "ticker": "BE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Fuel-cell maker supplying power to AI data centers surged 233.60% year-to-date, largest contributor to IWM returns"
-      },
-      {
-        "ticker": "AAOI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Optical components manufacturer for data-center networking gained 416.61% year-to-date, benefiting from AI infrastructure buildout"
-      },
-      {
-        "ticker": "STRL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Data-center infrastructure builder climbed 152.17% year-to-date, riding the AI physical buildout wave"
-      },
-      {
-        "ticker": "CRDO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "High-speed connectivity chip designer gained 49.62% year-to-date, benefiting from AI infrastructure demand"
-      },
-      {
-        "ticker": "DOCN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cloud platform focused on AI inference surged 223.98% year-to-date, among the leaders in the AI trade"
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Memory chip manufacturer mentioned as part of the AI-driven earnings story supporting market gains"
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "AI chip leader mentioned as investors are now diversifying beyond NVIDIA to other AI infrastructure suppliers"
-      }
-    ]
-  },
-  {
-    "id": "87b45b3000a61ff55b99c8703893e8cff1897ba852e6659226f2149568bcea68",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "This Regional Bank's Chief Accounting Officer Just Sold 2,000 Shares for $76,000",
-    "author": "Sarah Sidlow",
-    "published_utc": "2026-05-19T12:05:21Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/05/19/this-regional-bank-s-chief-accounting-officer-just-sold-2-000-shares-for-usd76-000/?source=iedfolrf0000001",
+    "title": "Should You Invest in the State Street SPDR S&P Regional Banking ETF (KRE)?",
+    "author": "N/A",
+    "published_utc": "2026-12-22T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3048628/should-you-invest-in-the-state-street-spdr-s-p-regional-banking-etf-kre?cid=CS-ZC-FT-sector_etf-3048628",
     "tickers": [
       "KRE",
-      "HTH"
+      "FDIQ",
+      "IAT",
+      "UCB",
+      "PB",
+      "VLY",
+      "VLYPN",
+      "VLYPO",
+      "VLYPP"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5a835a403d8e07011d119675ff444b39fb510d2f-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Keith Bornemann, Chief Accounting Officer at Hilltop Holdings Inc., sold 2,000 shares for $76,000 on May 5, 2026, reducing his direct ownership by 20.18%. The sale aligns with his historical trading patterns and reflects a gradual reduction in his stake over time. Hilltop Holdings reported strong Q1 2026 results with earnings beating consensus estimates, though the regional banking sector remains volatile.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default24.jpg",
+    "description": "This Zacks report profiles the State Street SPDR S&P Regional Banking ETF (KRE), a passively managed fund launched in 2006 that tracks the S&P Regional Banks Select Industry Index. It has over $4.53 billion in assets, a 0.35% expense ratio, and a 2.63% trailing dividend yield, with about 100% exposure to financials and about 169 holdings. KRE lost 6.63% over the past year, has a three-year standard deviation of 25.76%, and carries a Zacks ETF Rank of 4 (Sell). The report suggests investors consider alternatives such as FDIQ and IAT instead.",
     "keywords": [
-      "insider trading",
-      "regional banking",
-      "Hilltop Holdings",
-      "Chief Accounting Officer",
-      "stock sale",
-      "financial services"
-    ],
-    "insights": [
-      {
-        "ticker": "KRE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The ETF has returned 8.5% since January 1, 2026, underperforming Hilltop Holdings' 11.26% return. The regional banking sector remains complex and risky due to concentration risk and historical crises, though it shows modest positive performance year-to-date."
-      },
-      {
-        "ticker": "HTH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The insider sale is routine and consistent with historical patterns, showing controlled liquidity management rather than a loss of confidence. Q1 2026 earnings beat consensus estimates with strong net interest income and lower credit loss provisions. However, the regional banking sector remains inherently volatile and risky, with the stock up 11.26% YTD but facing sector-wide challenges."
-      }
-    ]
-  },
-  {
-    "id": "81e98fc522760c1e6aa45c6caf12213c12d67c01841ae726cc3012e7cb61421f",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Strategic Value Bank Partners Opens $11.6 Million Position in OceanFirst Financial Ahead of Merger",
-    "author": "Andy Gould",
-    "published_utc": "2026-04-28T20:35:31Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/04/28/strategic-value-bank-partners-opens-usd11-6-million-position-in-oceanfirst-financial-ahead-of-merger/?source=iedfolrf0000001",
-    "tickers": [
-      "OCFC",
-      "FFIC",
-      "KRE"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc1631655103f7157a9e8d36ebaec7d6a2cfb7675-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Strategic Value Bank Partners acquired 627,333 shares of OceanFirst Financial (OCFC) worth $11.6 million in Q1 2026, representing 6.1% of the fund's AUM. The purchase was made with knowledge of OceanFirst's pending all-stock merger with Flushing Financial, expected to close by June 1, 2026. The combined entity is projected to deliver 16% EPS accretion by 2027 with $23 billion in assets.",
-    "keywords": [
-      "merger arbitrage",
-      "regional banking",
-      "all-stock merger",
-      "EPS accretion",
-      "community bank",
-      "regulatory approval"
-    ],
-    "insights": [
-      {
-        "ticker": "OCFC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong Q1 2026 earnings beat, 11% YoY net interest income growth, fifth consecutive quarter of growth, and compelling merger projections with 16% EPS accretion by 2027 support positive outlook. Institutional investor confidence demonstrated by Strategic Value's $11.6M position."
-      },
-      {
-        "ticker": "FFIC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Merger with OceanFirst expected to close by June 1, 2026 with all regulatory approvals obtained. Combined entity projects significant scale ($23 billion in assets) and EPS accretion, benefiting Flushing shareholders."
-      },
-      {
-        "ticker": "KRE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a diversified alternative for regional banking exposure with equal-weighted methodology. No specific positive or negative catalyst; presented as a sector-level investment option."
-      }
-    ]
-  },
-  {
-    "id": "e389160014ef12006956b59750ab3fd0a831dd06f49249391b6310d9edf3f441",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "PNC Prepping for Its Best Year\u2014Is Anyone Noticing?",
-    "author": "Peter Frank",
-    "published_utc": "2026-04-08T16:17:00Z",
-    "article_url": "https://www.investing.com/analysis/pnc-prepping-for-its-best-yearis-anyone-noticing-200678073",
-    "tickers": [
-      "PNC",
-      "FRBA",
-      "KRE"
-    ],
-    "amp_url": "https://m.investing.com/analysis/pnc-prepping-for-its-best-yearis-anyone-noticing-200678073?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "PNC Financial Services posted record 2025 results with $7 billion in consolidated income (up 17.5%) and EPS of $16.59 (up 21%). The bank is expanding westward through its FirstBank acquisition ($27 billion in assets, 95 branches) and projects 8% loan growth and 11% revenue growth for 2026. Despite strong fundamentals, a 3%+ dividend yield, and analyst support (consensus price target $238.28), PNC stock has faced sector headwinds amid economic uncertainty, trading around $210 per share.",
-    "keywords": [
-      "regional banking",
-      "earnings growth",
-      "M&A acquisition",
+      "KRE",
+      "regional banks",
+      "sector ETF",
+      "passively managed ETF",
+      "financials sector",
+      "expense ratio",
+      "Zacks ETF Rank",
+      "S&P Regional Banks Select Industry Index",
       "dividend yield",
-      "interest rates",
-      "balance sheet strength",
-      "bank consolidation"
+      "standard deviation"
     ],
     "insights": [
+      {
+        "ticker": "KRE",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The article gives KRE a Zacks ETF Rank of 4 (Sell), describes it as not a great choice, reports a 6.63% one-year loss, and calls it a high-risk choice given its 25.76% standard deviation. Its low 0.35% expense ratio and large asset base are the main positives."
+      },
+      {
+        "ticker": "FDIQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article presents FDIQ as one of the better alternatives in the financials ETF space. It has the same 0.35% expense ratio as KRE but a much smaller asset base of $42.67 million."
+      },
+      {
+        "ticker": "IAT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article presents IAT as one of the better alternatives to KRE. It has $727.18 million in assets, though its 0.37% expense ratio is slightly higher than KRE's."
+      },
+      {
+        "ticker": "UCB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "UCB is mentioned only as a top holding, accounting for about 1.19% of KRE's total assets, with no company-specific performance commentary."
+      },
+      {
+        "ticker": "PB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PB is mentioned only as a holding in KRE's top positions, with no company-specific performance commentary."
+      },
+      {
+        "ticker": "VLY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "VLY is mentioned only as a holding in KRE's top positions, with no company-specific performance commentary."
+      },
+      {
+        "ticker": "VLYPN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "VLY is mentioned only as a holding in KRE's top positions, with no company-specific performance commentary."
+      },
+      {
+        "ticker": "VLYPO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "VLY is mentioned only as a holding in KRE's top positions, with no company-specific performance commentary."
+      },
+      {
+        "ticker": "VLYPP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "VLY is mentioned only as a holding in KRE's top positions, with no company-specific performance commentary."
+      }
+    ]
+  },
+  {
+    "id": "7d3e8858b51523375a177861eebd5a292b40c9baa344dd763d4103f83d527022",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Bank Stocks Are Beaten Down: 3 to Buy Right Now",
+    "author": "Bram Berkowitz",
+    "published_utc": "2026-12-21T23:30:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/21/bank-stocks-are-beaten-down-3-to-buy-right-now/?source=iedfolrf0000001",
+    "tickers": [
+      "AMJB",
+      "JPM",
+      "JPMpC",
+      "JPMpD",
+      "JPMpJ",
+      "JPMpK",
+      "JPMpL",
+      "JPMpM",
+      "VYLD",
+      "FCNCA",
+      "AXP",
+      "KRE"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23d8297f50d1a57b5f9f0fc8c785a81485b8ccd7-3999x2661.jpg&w=1200&op=resize",
+    "description": "Bank stocks have fallen sharply since August, with the State Street SPDR S&P Regional Banking ETF entering a bear market. Key fears include AI-driven cyberattacks forcing higher cybersecurity spending and a Federal Reserve that has raised rates twice in 2026 with further hikes expected in 2027, which could trigger a recession and loan losses. The author argues the sell-off is overdone because banks can absorb higher security costs and are better capitalized than before the Great Recession. He recommends three stocks: JPMorgan Chase, a systemically important bank with strong profitability and scale to fund technology spending; First Citizens BancShares, a bank that profits by buying troubled banks at discounts; and American Express, a premium credit card lender with affluent customers, strong brand, and solid credit quality.",
+    "keywords": [
+      "bank stocks",
+      "sell-off",
+      "cybersecurity",
+      "artificial intelligence",
+      "Federal Reserve",
+      "interest rates",
+      "recession",
+      "JPMorgan Chase",
+      "First Citizens BancShares",
+      "American Express",
+      "private credit",
+      "tangible book value"
+    ],
+    "insights": [
+      {
+        "ticker": "AMJB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it a fortress due to its size, systemic importance, flight-to-safety status, roughly 20% return on tangible equity, strong capital, and ability to absorb rising technology and cybersecurity costs."
+      },
+      {
+        "ticker": "JPM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it a fortress due to its size, systemic importance, flight-to-safety status, roughly 20% return on tangible equity, strong capital, and ability to absorb rising technology and cybersecurity costs."
+      },
+      {
+        "ticker": "JPMpC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it a fortress due to its size, systemic importance, flight-to-safety status, roughly 20% return on tangible equity, strong capital, and ability to absorb rising technology and cybersecurity costs."
+      },
+      {
+        "ticker": "JPMpD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it a fortress due to its size, systemic importance, flight-to-safety status, roughly 20% return on tangible equity, strong capital, and ability to absorb rising technology and cybersecurity costs."
+      },
+      {
+        "ticker": "JPMpJ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it a fortress due to its size, systemic importance, flight-to-safety status, roughly 20% return on tangible equity, strong capital, and ability to absorb rising technology and cybersecurity costs."
+      },
+      {
+        "ticker": "JPMpK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it a fortress due to its size, systemic importance, flight-to-safety status, roughly 20% return on tangible equity, strong capital, and ability to absorb rising technology and cybersecurity costs."
+      },
+      {
+        "ticker": "JPMpL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it a fortress due to its size, systemic importance, flight-to-safety status, roughly 20% return on tangible equity, strong capital, and ability to absorb rising technology and cybersecurity costs."
+      },
+      {
+        "ticker": "JPMpM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it a fortress due to its size, systemic importance, flight-to-safety status, roughly 20% return on tangible equity, strong capital, and ability to absorb rising technology and cybersecurity costs."
+      },
+      {
+        "ticker": "VYLD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it a fortress due to its size, systemic importance, flight-to-safety status, roughly 20% return on tangible equity, strong capital, and ability to absorb rising technology and cybersecurity costs."
+      },
+      {
+        "ticker": "FCNCA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author praises its proven strategy of acquiring failed or struggling banks at discounts, which boosted tangible book value, and expects management to keep executing, making the recent sell-off an opportunity."
+      },
+      {
+        "ticker": "AXP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author highlights its strong brand, affluent and resilient customer base, subscription fees, raised 2026 guidance, revenue and card member growth, and strong credit quality, saying long-term investors can buy with confidence."
+      },
+      {
+        "ticker": "KRE",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The article notes it fell into a bear market during the bank stock rout driven by cyberattack and Federal Reserve concerns, though the author views the sell-off as overdone."
+      }
+    ]
+  },
+  {
+    "id": "8fb384313530de146bd306d929733c97965637fdc48bf611ec0644d3d2704319",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Which Bank ETF Is the Better Buy: State Street\u2019s Regional Banking KRE or First Trust\u2019s FTXO?",
+    "author": "Sara Appino",
+    "published_utc": "2026-11-15T16:23:18Z",
+    "article_url": "https://www.fool.com/coverage/etfs/2026/11/15/which-bank-etf-is-the-better-buy-state-street-s-regional-banking-kre-or-first-trust-s-ftxo/?source=iedfolrf0000001",
+    "tickers": [
+      "KRE",
+      "FTXO",
+      "AMJB",
+      "JPM",
+      "JPMpC",
+      "JPMpD",
+      "JPMpJ",
+      "JPMpK",
+      "JPMpL",
+      "JPMpM",
+      "VYLD",
+      "WFC",
+      "WFCpA",
+      "WFCpC",
+      "WFCpD",
+      "WFCpL",
+      "WFCpY",
+      "WFCpZ",
+      "USB",
+      "USBpA",
+      "USBpH",
+      "USBpP",
+      "USBpQ",
+      "USBpR",
+      "USBpS"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F497213577468110e4ae04f3160ed91a99378c474-1280x853.jpg&w=1200&op=resize",
+    "description": "The article compares two banking ETFs: State Street's KRE (regional banking focus with 167 holdings) and First Trust's FTXO (mega-cap heavy with 50 holdings). KRE is recommended as the better choice for most long-term investors due to its lower 0.35% expense ratio, higher 2.2% dividend yield, broader diversification, and stronger 1-year performance of 22% versus FTXO's 16.6%. FTXO suits investors betting on mega-bank outperformance but carries concentration risk.",
+    "keywords": [
+      "regional banking ETF",
+      "KRE",
+      "FTXO",
+      "expense ratio",
+      "dividend yield",
+      "portfolio diversification",
+      "mega-cap banks",
+      "financial sector"
+    ],
+    "insights": [
+      {
+        "ticker": "KRE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the better buy with lower costs (0.35% expense ratio), higher dividend yield (2.2%), broader diversification (167 holdings), stronger recent performance (22% 1-year return), and lower volatility (0.86 beta). Suitable for most long-term investors seeking regional banking exposure."
+      },
+      {
+        "ticker": "FTXO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Presented as a viable alternative for specific investor profiles willing to accept higher costs (0.6% expense ratio), lower dividend yield (1.9%), and concentration risk (50 holdings) in exchange for mega-cap bank exposure. Better suited for investors betting on large bank outperformance."
+      },
+      {
+        "ticker": "AMJB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (7.81%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank concentration discussion."
+      },
+      {
+        "ticker": "JPM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (7.81%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank concentration discussion."
+      },
+      {
+        "ticker": "JPMpC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (7.81%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank concentration discussion."
+      },
+      {
+        "ticker": "JPMpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (7.81%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank concentration discussion."
+      },
+      {
+        "ticker": "JPMpJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (7.81%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank concentration discussion."
+      },
+      {
+        "ticker": "JPMpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (7.81%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank concentration discussion."
+      },
+      {
+        "ticker": "JPMpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (7.81%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank concentration discussion."
+      },
+      {
+        "ticker": "JPMpM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (7.81%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank concentration discussion."
+      },
+      {
+        "ticker": "VYLD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (7.81%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank concentration discussion."
+      },
+      {
+        "ticker": "WFC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding (8.07%) in FTXO. No specific performance commentary provided; included as part of the concentration risk discussion."
+      },
+      {
+        "ticker": "WFCpA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding (8.07%) in FTXO. No specific performance commentary provided; included as part of the concentration risk discussion."
+      },
+      {
+        "ticker": "WFCpC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding (8.07%) in FTXO. No specific performance commentary provided; included as part of the concentration risk discussion."
+      },
+      {
+        "ticker": "WFCpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding (8.07%) in FTXO. No specific performance commentary provided; included as part of the concentration risk discussion."
+      },
+      {
+        "ticker": "WFCpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding (8.07%) in FTXO. No specific performance commentary provided; included as part of the concentration risk discussion."
+      },
+      {
+        "ticker": "WFCpY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding (8.07%) in FTXO. No specific performance commentary provided; included as part of the concentration risk discussion."
+      },
+      {
+        "ticker": "WFCpZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding (8.07%) in FTXO. No specific performance commentary provided; included as part of the concentration risk discussion."
+      },
+      {
+        "ticker": "USB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (8.02%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank holdings."
+      },
+      {
+        "ticker": "USBpA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (8.02%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank holdings."
+      },
+      {
+        "ticker": "USBpH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (8.02%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank holdings."
+      },
+      {
+        "ticker": "USBpP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (8.02%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank holdings."
+      },
+      {
+        "ticker": "USBpQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (8.02%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank holdings."
+      },
+      {
+        "ticker": "USBpR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (8.02%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank holdings."
+      },
+      {
+        "ticker": "USBpS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major holding (8.02%) in FTXO. No specific performance commentary provided; included as part of the mega-cap bank holdings."
+      }
+    ]
+  },
+  {
+    "id": "dd4d37e59b3045f5421026cf0c67ba57c5fa071d41bc97b7c132729c632315fe",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "SPDR S&P Regional Banking ETF vs. iShares U.S. Regional Banks ETF: Higher Interest Rates Are Exposing a Critical Difference for 2027",
+    "author": "Rj Fulton",
+    "published_utc": "2026-11-11T10:30:01Z",
+    "article_url": "https://www.fool.com/coverage/etfs/2026/11/11/spdr-s-and-p-regional-banking-etf-vs-ishares-u-s-regional-banks-etf-higher-interest-rates-are-exposing-a-critical-difference-for-2027/?source=iedfolrf0000001",
+    "tickers": [
+      "KRE",
+      "IAT",
+      "USB",
+      "USBpA",
+      "USBpH",
+      "USBpP",
+      "USBpQ",
+      "USBpR",
+      "USBpS",
+      "PNC",
+      "TFC",
+      "TFCpI",
+      "TFCpO",
+      "TFCpR"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe782451fcb7901ca92b74c083a50e2ea213ffe74-3300x1856.jpg&w=1200&op=resize",
+    "description": "The article compares two regional banking ETFs\u2014KRE (SPDR S&P Regional Banking ETF) and IAT (iShares U.S. Regional Banks ETF)\u2014highlighting how elevated interest rates and economic conditions could create different outcomes for each fund heading into 2027. KRE offers broader diversification across 167 smaller regional banks, while IAT concentrates nearly 40% of its portfolio in three larger institutions. The analyst recommends IAT as the better choice due to its exposure to larger, more established banks with stronger deposit franchises and greater resources to navigate economic uncertainty, though KRE could outperform if lending accelerates.",
+    "keywords": [
+      "regional banking ETFs",
+      "interest rates",
+      "bank diversification",
+      "deposit costs",
+      "credit quality",
+      "2027 outlook",
+      "financial sector"
+    ],
+    "insights": [
+      {
+        "ticker": "KRE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The fund offers broader diversification across 167 smaller regional banks with lower expense ratio (0.35%), but faces headwinds from elevated interest rates and credit risks. It could outperform if lending accelerates, but is considered less favorable than IAT in the current environment."
+      },
+      {
+        "ticker": "IAT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the better buy due to concentration in larger, more established institutions (US Bancorp, PNC, Truist) with broader deposit franchises, diversified revenue streams, and greater resources to navigate economic uncertainty. Offers higher dividend yield (2.87%) and better positioned for elevated interest rate environment."
+      },
+      {
+        "ticker": "USB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Largest holding in IAT at 15.12%, representing a major established regional bank with resources to navigate prolonged economic uncertainty and elevated interest rates."
+      },
+      {
+        "ticker": "USBpA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Largest holding in IAT at 15.12%, representing a major established regional bank with resources to navigate prolonged economic uncertainty and elevated interest rates."
+      },
+      {
+        "ticker": "USBpH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Largest holding in IAT at 15.12%, representing a major established regional bank with resources to navigate prolonged economic uncertainty and elevated interest rates."
+      },
+      {
+        "ticker": "USBpP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Largest holding in IAT at 15.12%, representing a major established regional bank with resources to navigate prolonged economic uncertainty and elevated interest rates."
+      },
+      {
+        "ticker": "USBpQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Largest holding in IAT at 15.12%, representing a major established regional bank with resources to navigate prolonged economic uncertainty and elevated interest rates."
+      },
+      {
+        "ticker": "USBpR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Largest holding in IAT at 15.12%, representing a major established regional bank with resources to navigate prolonged economic uncertainty and elevated interest rates."
+      },
+      {
+        "ticker": "USBpS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Largest holding in IAT at 15.12%, representing a major established regional bank with resources to navigate prolonged economic uncertainty and elevated interest rates."
+      },
       {
         "ticker": "PNC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Record 2025 earnings (17.5% income growth, 21% EPS growth), strong balance sheet (10.6% Tier 1 capital ratio), strategic westward expansion via FirstBank acquisition, increased dividends and buybacks, and analyst consensus Buy rating with $238.28 price target support positive outlook despite current sector volatility."
+        "sentiment_reasoning": "Second-largest holding in IAT at 14.69%, a dominant established player with broader deposit franchises and diversified revenue streams to handle current economic conditions."
       },
       {
-        "ticker": "FRBA",
+        "ticker": "TFC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Acquisition by PNC closed in January 2026, adding $27 billion in assets and 95 branches, strategically expanding PNC's national footprint westward and expected to be accretive with $1 per share contribution to earnings by year-end 2026."
+        "sentiment_reasoning": "Third-largest holding in IAT at 9.79%, representing a major established regional bank with greater resources and stability in the current elevated interest rate environment."
       },
+      {
+        "ticker": "TFCpI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Third-largest holding in IAT at 9.79%, representing a major established regional bank with greater resources and stability in the current elevated interest rate environment."
+      },
+      {
+        "ticker": "TFCpO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Third-largest holding in IAT at 9.79%, representing a major established regional bank with greater resources and stability in the current elevated interest rate environment."
+      },
+      {
+        "ticker": "TFCpR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Third-largest holding in IAT at 9.79%, representing a major established regional bank with greater resources and stability in the current elevated interest rate environment."
+      }
+    ]
+  },
+  {
+    "id": "dd376223650beb12c1c3f336e8b580c31f096805e486219d900e39297eaf3ba7",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Is State Street SPDR S&P Regional Banking ETF (KRE) a Strong ETF Right Now?",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-03T10:20:01Z",
+    "article_url": "https://www.zacks.com/stock/news/3021376/is-state-street-spdr-s-p-regional-banking-etf-kre-a-strong-etf-right-now?cid=CS-ZC-FT-smart_beta_etf-3021376",
+    "tickers": [
+      "KRE",
+      "FDIQ",
+      "IAT"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default82.jpg",
+    "description": "The State Street SPDR S&P Regional Banking ETF (KRE) is analyzed as a smart beta ETF with $4.01 billion in assets and a low 0.35% expense ratio. With 169 holdings focused on regional banks, KRE has gained 15.6% year-to-date and 25.57% over 12 months, but carries high risk with a standard deviation of 26.63%. The article suggests it may not be suitable for outperformance seekers and recommends considering alternatives like IAT or traditional market cap-weighted ETFs.",
+    "keywords": [
+      "regional banking ETF",
+      "smart beta",
+      "financials sector",
+      "expense ratio",
+      "dividend yield",
+      "risk assessment",
+      "ETF alternatives"
+    ],
+    "insights": [
       {
         "ticker": "KRE",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Sector experienced volatility in early 2026: up 13% by early February on rate optimism, but down ~10% by April due to inflation, recession concerns, and geopolitical tensions, creating headwinds despite individual bank strength."
+        "sentiment_reasoning": "The ETF shows solid performance (15.6% YTD, 25.57% 12-month) and low costs (0.35% expense ratio), but is explicitly stated as 'not suitable' for outperformance seekers. High risk profile (26.63% standard deviation) and the recommendation to consider alternatives suggest a cautious, neutral stance rather than endorsement."
+      },
+      {
+        "ticker": "FDIQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as an alternative option with comparable 0.35% expense ratio but significantly smaller asset base ($43.38 million), presented without strong endorsement or criticism."
+      },
+      {
+        "ticker": "IAT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Presented as an alternative to KRE with slightly higher expense ratio (0.37%) but larger asset base ($646.39 million), offered as a comparable option without clear preference indicated."
       }
     ]
   }

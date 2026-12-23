@@ -1,259 +1,307 @@
 [
   {
-    "id": "e424f617f774705c74adb57e64cfd1d05c9e81e9d33acc958d9c4f5c438b6844",
+    "id": "dfeeb78717d514d37b1ee2e3148d5158a349ce878a862889e1c563ba7f77a49e",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "TinyML AI Chipset Shipments to Top 4.1 Billion by 2031 as Embedded AI Scales Across Industrial IoT",
-    "author": "Abi Research",
-    "published_utc": "2026-06-18T12:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/18/3314098/0/en/TinyML-AI-Chipset-Shipments-to-Top-4-1-Billion-by-2031-as-Embedded-AI-Scales-Across-Industrial-IoT.html",
+    "title": "2026 Automotive AI Large Model Technology Research Report | Multi-Agent Systems and Edge AI Efficiency Unlock Scalable Vehicle Intelligence Opportunities",
+    "author": "Globe Newswire",
+    "published_utc": "2026-12-21T17:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/21/3425476/28124/en/2026-automotive-ai-large-model-technology-research-report-multi-agent-systems-and-edge-ai-efficiency-unlock-scalable-vehicle-intelligence-opportunities.html",
     "tickers": [
-      "QCOM",
-      "AAPL",
-      "AMD",
-      "INTC",
-      "XIACF"
+      "XIACF",
+      "BYDDY",
+      "GELHY",
+      "LI"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/b2504449-ef14-41b7-b036-7b19dea47a19",
-    "description": "ABI Research forecasts TinyML AI chipset shipments will reach 4.1 billion units by 2031 with revenue exceeding $7.8 billion, growing at 37% CAGR. NPUs show fastest growth at 90% CAGR while MCUs lead the segment. Asia-Pacific will exceed 721 million shipments. Premium smartphones remain resilient while mid-to-low-priced models face pressure from higher DRAM costs. Heterogeneous SoC architectures gain traction as vendors optimize AI workloads across CPUs, GPUs, and NPUs.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "A 2026 research report on automotive AI large models finds the industry shifting from parameter-scale competition toward scenario-specific optimization, engineering efficiency and system-wide performance. It outlines three paths to reduce computational overhead (model, reasoning framework, and operator/compiler optimization), highlights MoE and attention variants such as Xiaomi's Hybrid SWA and MoE routing designs from Xiaomi, BYD and Geely, and notes growing interest in non-autoregressive models. It also describes multi-agent 'hub + expert' architectures, including FAW's agent-based engine ECU and Li Auto's StreamingClaw proactive in-vehicle agent, with competitive advantage expected to depend on how well OEMs integrate models, agents, hardware and services.",
     "keywords": [
-      "TinyML",
-      "AI chipsets",
+      "automotive AI",
+      "large models",
+      "multi-agent systems",
       "edge AI",
-      "cloud inference",
-      "NPUs",
-      "MCUs",
-      "smartphone dynamics",
-      "SoC architecture",
-      "AI workloads",
-      "far-edge deployment"
+      "MoE",
+      "KV cache",
+      "quantization",
+      "non-autoregressive models",
+      "in-vehicle agents",
+      "functional safety",
+      "intelligent cockpit",
+      "autonomous driving"
     ],
     "insights": [
       {
-        "ticker": "QCOM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Explicitly mentioned as a vendor optimizing heterogeneous SoC architectures for AI workloads, positioning it well in the growing AI chipset market with architectural advantages."
-      },
-      {
-        "ticker": "AAPL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Highlighted as a vendor optimizing AI workloads across heterogeneous architectures; premium smartphones remain resilient, supporting Apple's strong market position."
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Mentioned as a vendor optimizing heterogeneous SoC architectures for AI efficiency, positioning it favorably in the growing cloud and edge AI markets."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Named among vendors optimizing AI workloads across CPUs, GPUs, and NPUs, benefiting from the shift toward heterogeneous architectures in AI deployment."
-      },
-      {
         "ticker": "XIACF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Explicitly mentioned as reducing 2026 sales forecasts due to near-term pressure from higher DRAM prices affecting mid-to-low-priced smartphone segments."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Xiaomi's MiMo V2.5 series reportedly cuts KVCache storage to about 1/7 and improves end-to-end Prefill performance by roughly 40%, and its CoME and ZipVoice-Dialog architectures are cited as leading examples of efficient automotive AI."
+      },
+      {
+        "ticker": "BYDDY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "BYD's EMoE architecture with an independent scenario router is highlighted as a differentiated routing strategy that accelerates model convergence."
+      },
+      {
+        "ticker": "GELHY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Geely's task and modality aware routing using a Top 1 strategy is described as a valid approach, but the article offers no performance results to judge its impact."
+      },
+      {
+        "ticker": "LI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Li Auto's StreamingClaw and TrajHF are showcased as advanced proactive agent and NAR planning technologies enabling continuous perception and in-vehicle services."
       }
     ]
   },
   {
-    "id": "05435618719df4d3c2bd2b0cada5c642ccde5c14a7bd035a9c77048f7ccd3607",
+    "id": "8e474ae72f124abc90534d4bc8752fcd6fba7bee6b3e1c888d6faa7b896f7195",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Tesla's China Sales Just Snapped a 2-Month Slump With a 22% Jump. Is the Turnaround Real?",
-    "author": "Daniel Sparks",
-    "published_utc": "2026-06-09T23:26:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/09/teslas-china-sales-just-snapped-a-2-month-slump-wi/?source=iedfolrf0000001",
+    "title": "Broadcom vs. Qualcomm: Which Technology Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-11-25T16:32:01Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/11/25/broadcom-vs-qualcomm-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
     "tickers": [
-      "BYDDY",
+      "AVGO",
+      "QCOM",
+      "AAPL",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "META",
+      "METAM",
+      "BX",
+      "MRVL",
       "XIACF"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F873740%2Ftsla-stock.png&w=1200&op=resize",
-    "description": "Tesla's China retail sales jumped 22.5% year-over-year in May, breaking a two-month decline and marking the first gain since February. The rebound was driven by a refreshed Model Y lineup and aggressive financing incentives. However, year-to-date sales remain down 8% compared to the same period last year, and the company faces intense competition from domestic rivals like BYD and Xiaomi. Analysts question whether the recovery is sustainable or merely driven by temporary promotional offers.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F62fe5ad403ac7cdc09a9fe81c28aa73b8fabe4bc-1290x860.jpg&w=1200&op=resize",
+    "description": "Broadcom and Qualcomm represent two different paths in the semiconductor industry. Broadcom is focused on AI infrastructure and data centers with projected revenue doubling to $230 billion by 2027, while Qualcomm dominates mobile connectivity but faces headwinds in its core handset business. Despite similar forward P/E ratios, Broadcom's stronger growth trajectory and AI exposure make it the recommended buy for 2027, though both companies carry concentration risks with major customers.",
     "keywords": [
-      "China sales",
-      "electric vehicles",
-      "Model Y",
-      "financing incentives",
-      "market competition",
-      "year-over-year growth",
-      "valuation concerns"
+      "semiconductor stocks",
+      "AI infrastructure",
+      "data center chips",
+      "mobile connectivity",
+      "customer concentration risk",
+      "valuation comparison",
+      "hyperscale customers"
     ],
     "insights": [
       {
-        "ticker": "BYDDY",
+        "ticker": "AVGO",
         "sentiment": "positive",
-        "sentiment_reasoning": "BYD is mentioned as the domestic market leader that continues to sell far more cars than Tesla in China, indicating strong competitive positioning in the world's largest auto market."
+        "sentiment_reasoning": "Strong AI-driven growth with projected revenue doubling to $230 billion by 2027, major deals with Samsung and Apple, high gross margins (66.54%), and forward P/E of 15.8x below S&P 500 average. Recommended as the better buy for 2027."
+      },
+      {
+        "ticker": "QCOM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Lower valuation with P/S ratio of 3.7x and similar forward P/E of 15.5x, but facing headwinds from weak mobile phone business and Chinese demand decline. AI phone prospects with OpenAI partnership are speculative and uncertain."
+      },
+      {
+        "ticker": "AAPL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a major customer for both Broadcom ($30 billion chip commitment) and Qualcomm, representing significant revenue concentration risk for both semiconductor companies."
+      },
+      {
+        "ticker": "GOOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as one of six hyperscale customers increasing long-term orders from Broadcom for AI infrastructure, indicating positive demand but also concentration risk."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as one of six hyperscale customers increasing long-term orders from Broadcom for AI infrastructure, indicating positive demand but also concentration risk."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as one of six hyperscale customers increasing long-term orders from Broadcom for AI infrastructure, indicating positive demand but also concentration risk."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as one of six hyperscale customers increasing long-term orders from Broadcom for AI infrastructure, indicating positive demand but also concentration risk."
+      },
+      {
+        "ticker": "META",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as one of six hyperscale customers driving Broadcom's AI-related growth, representing both opportunity and concentration risk."
+      },
+      {
+        "ticker": "METAM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as one of six hyperscale customers driving Broadcom's AI-related growth, representing both opportunity and concentration risk."
+      },
+      {
+        "ticker": "BX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Joint venture partner with Broadcom in financing frontier AI labs to purchase Broadcom equipment; represents both growth opportunity and financial risk if clients fail to repay loans."
+      },
+      {
+        "ticker": "MRVL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as an established competitor that Qualcomm faces as it expands into automotive and data center markets."
       },
       {
         "ticker": "XIACF",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Xiaomi's YU7 model overtook the Model Y as China's best-selling electric SUV earlier in the year, demonstrating strong market traction and competitive advantage in the EV segment."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as a major mobile customer for Qualcomm, representing revenue concentration risk."
       }
     ]
   },
   {
-    "id": "23f0ef352b87dab8c5e74e72d377837a67954caf315020dd665c27f025b30c4b",
+    "id": "688424e2d47a5eab47c2397df63cb37a712cbd24e804375fd995246a97f2212a",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "China's Trade Surplus Exceeds $1T: Time to Rebalance Your ETF Portfolio?",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-18T13:47:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3031756/china-s-trade-surplus-exceeds-1t-time-to-rebalance-your-etf-portfolio?cid=CS-ZC-FT-etf_news_and_commentary-3031756",
+    "tickers": [
+      "CQQQ",
+      "DRGN",
+      "CNQQ",
+      "MAGC",
+      "PDD",
+      "XIACF"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/86/181753.webp",
+    "description": "China's trade surplus reached $1.043 trillion in the first 10 months of 2026, driven by strong semiconductor and high-tech exports amid the global AI boom. However, the surplus masks structural weaknesses including weak domestic consumption and a prolonged property downturn. While export-oriented sectors and tech stocks may benefit short-term, geopolitical trade tensions and sustainability concerns pose risks for investors.",
+    "keywords": [
+      "China trade surplus",
+      "semiconductor exports",
+      "AI boom",
+      "Chinese tech stocks",
+      "ETF portfolio",
+      "domestic consumption",
+      "trade tensions",
+      "export-oriented sectors"
+    ],
+    "insights": [
+      {
+        "ticker": "CQQQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Positioned to benefit from China's strong semiconductor and high-tech export growth driven by AI boom; offers exposure to 219 IT securities with competitive fee structure of 65 bps."
+      },
+      {
+        "ticker": "DRGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Directly exposed to generative AI-related activities and Chinese companies benefiting from AI infrastructure boom; low fee structure at 39 bps supports returns."
+      },
+      {
+        "ticker": "CNQQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Provides exposure to Chinese technology and innovation sectors capitalizing on export strength and AI-driven growth; top holding Tencent is globally diversified."
+      },
+      {
+        "ticker": "MAGC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Offers exposure to largest and most innovative Chinese tech stocks benefiting from export surge; however, smaller asset base ($11.9M) presents liquidity considerations."
+      },
+      {
+        "ticker": "PDD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Top holding in CQQQ with 12.53% allocation; owns Temu, a globally successful e-commerce platform generating massive international sales across 90+ markets."
+      },
+      {
+        "ticker": "XIACF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Top holding in DRGN and MAGC; highly export-oriented with smartphone shipments ranked #3 globally for 24 consecutive quarters, well-positioned for export growth."
+      }
+    ]
+  },
+  {
+    "id": "7ab7aa6925a16287baa793c78f6567997fa5be7c557976fd91d151d8ba2f450b",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Smartphones Market Worth USD 739.23 Billion by 2031 with Android Segment Holding 69.21% Market Share and AI Adoption Accelerates Growth, Reports Mordor Intelligence",
-    "author": "Mordor Intelligence",
-    "published_utc": "2026-06-01T07:48:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/01/3304061/0/en/Smartphones-Market-Worth-USD-739-23-Billion-by-2031-with-Android-Segment-Holding-69-21-Market-Share-and-AI-Adoption-Accelerates-Growth-Reports-Mordor-Intelligence.html",
+    "title": "Saudi Arabia Air Purifier Market Size, Share, Trends, and Forecast 2026-2034 | Smart HEPA Adoption and Vision 2030 Projects Drive 7.06% CAGR and US$369.22 Million Opportunity",
+    "author": "Researchandmarkets.Com",
+    "published_utc": "2026-10-06T08:53:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/10/06/3375230/28124/en/saudi-arabia-air-purifier-market-size-share-trends-and-forecast-2026-2034-smart-hepa-adoption-and-vision-2030-projects-drive-7-06-cagr-and-us-369-22-million-opportunity.html",
     "tickers": [
-      "AAPL",
+      "PHG",
+      "XIACF"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "Saudi Arabia's air purifier market is projected to grow from US$199.82 million in 2025 to US$369.22 million by 2034, with a CAGR of 7.06%. Growth is driven by increasing awareness of indoor air quality, frequent dust storms, rapid urbanization, respiratory health concerns, and Vision 2030 infrastructure projects. Portable HEPA purifiers dominate the market, with Riyadh and Jeddah leading regional demand. Key challenges include high purchase prices, filter replacement costs, and consumer knowledge gaps.",
+    "keywords": [
+      "air purifier market",
+      "Saudi Arabia",
+      "HEPA filtration",
+      "Vision 2030",
+      "smart home technology",
+      "indoor air quality",
+      "dust storms",
+      "respiratory health",
+      "market forecast 2026-2034"
+    ],
+    "insights": [
+      {
+        "ticker": "PHG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Launched Series 4200i Air Purifier (January 2026) with NanoProtect HEPA filtration and Wi-Fi-enabled monitoring, indicating active product development and market engagement in Saudi Arabia."
+      },
+      {
+        "ticker": "XIACF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expanded portfolio with Smart Air Purifier 5 Pro (October 2025) featuring smart home integration and enhanced CADR performance, demonstrating continued market presence and innovation."
+      }
+    ]
+  },
+  {
+    "id": "85f60f27d09981cd649e8539cf075862c83da87880145844eff8d26cf746a384",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Global Power Bank Market Strategic Analysis and Technology Forecast, 2026 to 2031 | USB-C PD 3.1, Qi2, and Solid-State Batteries Unlock High-Margin Growth",
+    "author": "Researchandmarkets.Com",
+    "published_utc": "2026-10-01T08:58:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/10/01/3372628/28124/en/global-power-bank-market-strategic-analysis-and-technology-forecast-2026-to-2031-usb-c-pd-3-1-qi2-and-solid-state-batteries-unlock-high-margin-growth.html",
+    "tickers": [
       "XIACF",
-      "GOOG",
-      "GOOGL"
+      "LNVGY"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/416870ff-5134-4fb2-8605-50f7b688dd33",
-    "description": "The global smartphones market is projected to grow from USD 609.29 billion in 2026 to USD 739.23 billion by 2031, with a CAGR of 3.94%. Growth is driven by increasing 5G adoption, AI-powered features, foldable innovations, and expanding smartphone penetration in emerging markets. Android is expected to maintain 69.21% market share, while premium devices and on-device AI capabilities are shaping consumer upgrade decisions.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "The global power bank market is evolving from a commoditized segment into an advanced ecosystem driven by USB-C PD 3.1, Qi2 wireless charging, and solid-state battery technology. Valued at USD 11.2-18.6 billion in 2026, the market is projected to grow at 2.5-4.2% CAGR through 2031. Premium high-wattage products and advanced thermal management systems are gaining share, with Asia Pacific leading at 35-45% market share. Key opportunities include solid-state battery commercialization and enterprise mobility demand, while challenges include thermal control, battery safety, e-waste regulation, and geopolitical supply chain disruptions.",
     "keywords": [
-      "smartphones market",
-      "5G adoption",
-      "artificial intelligence",
-      "Android",
-      "foldable devices",
-      "premium smartphones",
-      "emerging markets",
-      "on-device AI",
-      "market growth"
+      "power bank market",
+      "USB-C PD 3.1",
+      "Qi2 wireless charging",
+      "solid-state batteries",
+      "portable charging",
+      "battery management systems",
+      "gallium nitride",
+      "enterprise mobility",
+      "supply chain resilience"
     ],
     "insights": [
       {
-        "ticker": "AAPL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Apple benefits from the premium smartphone segment growth and AI-powered feature adoption, which are key market drivers. The company's iOS ecosystem and premium positioning align with the market's shift toward higher-value devices and advanced AI capabilities."
-      },
-      {
         "ticker": "XIACF",
         "sentiment": "positive",
-        "sentiment_reasoning": "Xiaomi is highlighted as a major competitor in the smartphones market and specifically in the Middle East and Africa region. The company's focus on affordable 5G devices aligns with the market's expansion into emerging economies."
+        "sentiment_reasoning": "Xiaomi leverages large-scale procurement and ecosystem integration to offer high-capacity products at competitive prices, positioning it well to capture market share in the growing power bank segment."
       },
       {
-        "ticker": "GOOG",
+        "ticker": "LNVGY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Google benefits from the AI adoption trend in smartphones, as on-device AI capabilities and AI-powered features are key market drivers. The company's AI technology integration in Android devices supports market growth."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Google benefits from the AI adoption trend in smartphones, as on-device AI capabilities and AI-powered features are key market drivers. The company's AI technology integration in Android devices supports market growth."
-      }
-    ]
-  },
-  {
-    "id": "c8c2aaa6561331603d8b28405af24bdbb9b48a5216589a99f9a36f54962a3bf5",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Elon Musk's Tesla Launches Affordable Financing Plan After Dropping Out Of China's Top EV 10 Makers",
-    "author": "Badar Shaikh",
-    "published_utc": "2026-05-13T09:51:48Z",
-    "article_url": "https://www.benzinga.com/markets/tech/26/05/52515630/elon-musks-tesla-launches-affordable-financing-plan-after-dropping-out-of-chinas-top-ev-10-makers?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "TSLA",
-      "BYDDY",
-      "GELHY",
-      "ZGJLY",
-      "XIACF"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/13/Focused-Shot-Capturing-Elon-Musk-Alongsi.jpeg?width=1200&height=800&fit=crop",
-    "description": "Tesla has dropped out of China's top 10 EV makers as its April retail sales fell to 25,956 units, down 50% from March. In response, Tesla launched an affordable financing plan in China with 0.92% annualized interest rates for Model 3, Model Y, and Model Y L vehicles. BYD leads the Chinese EV market with 182,025 units sold in April.",
-    "keywords": [
-      "Tesla",
-      "China EV market",
-      "electric vehicles",
-      "financing plan",
-      "sales decline",
-      "BYD",
-      "market competition"
-    ],
-    "insights": [
-      {
-        "ticker": "TSLA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tesla dropped out of China's top 10 EV makers with April retail sales falling 50% compared to March and 9% year-over-year. The company is resorting to aggressive financing incentives to stimulate demand, indicating competitive pressure and weakening market position in a key market."
-      },
-      {
-        "ticker": "BYDDY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "BYD leads the Chinese EV market with 182,025 units in April, though this represents a 32.3% year-over-year decline. While maintaining market leadership, the overall market contraction suggests neutral sentiment despite competitive dominance."
-      },
-      {
-        "ticker": "GELHY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Geely ranks among China's top 5 EV makers but no specific sales data or performance metrics are provided in the article, warranting a neutral sentiment."
-      },
-      {
-        "ticker": "ZGJLY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Leapmotor ranks among China's top 5 EV makers but no specific sales data or performance metrics are provided in the article, warranting a neutral sentiment."
-      },
-      {
-        "ticker": "XIACF",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Xiaomi ranks among China's top 5 EV makers but no specific sales data or performance metrics are provided in the article, warranting a neutral sentiment."
-      }
-    ]
-  },
-  {
-    "id": "d164382d371f5e2e08253027529e22c4717313db4ad4879ed5e36640f099ac3d",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "X Square Robot Sets 35-Day Timeline For Robots To Arrive In Homes",
-    "author": "Bamboo Works",
-    "published_utc": "2026-04-23T16:21:57Z",
-    "article_url": "https://www.benzinga.com/Opinion/26/04/52007524/x-square-robot-sets-35-day-timeline-for-robots-to-arrive-in-homes?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "BABA",
-      "MPNGY",
-      "XIACF"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/04/23/-23-4-2026-10054-thebambooworks-com.jpeg?width=1200&height=800&fit=crop",
-    "description": "X Square Robot, a Chinese embodied AI startup, unveiled its Wall-B foundational model designed to deploy general-purpose robots in homes within 35 days. The model uses integrated training for perception, language, and action, trained on real-world data to handle unpredictable home environments. The company is backed by major investors including Alibaba, Meituan, Xiaomi, and ByteDance.",
-    "keywords": [
-      "embodied AI",
-      "robotics",
-      "foundational model",
-      "home automation",
-      "real-world deployment",
-      "general-purpose robots"
-    ],
-    "insights": [
-      {
-        "ticker": "BABA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a backer/investor in X Square Robot. While this indicates confidence in the technology, the article provides no direct impact on Alibaba's operations or financials."
-      },
-      {
-        "ticker": "MPNGY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as an investor in X Square Robot, but no direct business implications or operational impact mentioned in the article."
-      },
-      {
-        "ticker": "XIACF",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as a backer of X Square Robot, suggesting strategic interest in robotics, but no specific business outcomes or partnerships detailed."
+        "sentiment_reasoning": "Lenovo positions portable power products as extensions of its ThinkPad and Yoga ecosystems for enterprise customers, capturing the valuable laptop charging segment with certified USB-C PD charging."
       }
     ]
   }

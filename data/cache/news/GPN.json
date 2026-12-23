@@ -1,378 +1,231 @@
 [
   {
-    "id": "1a7bb16e64c9e16f49d6b6aab82650ef643eda5d607edf4786a90e3e4dd040cd",
+    "id": "fb72fa34e84672f45eb44c85f2ef11cf4e903b7a33ab606c1460d373d110bfa8",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "S&P 500, Nasdaq 100 Drop From Records As Rate-Hike Bets Build, Oil Climbs: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-03T17:25:47Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/06/52980840/stocks-retreat-records-rate-hike-bets-oil-climbs-iran-markets-wednesday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Fiserv's Banking Platform Incidents Fall 75%: A Sign of a Rebound?",
+    "author": "Na",
+    "published_utc": "2026-12-21T15:52:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048453/fiserv-s-banking-platform-incidents-fall-75-a-sign-of-a-rebound?cid=CS-ZC-FT-analyst_blog|rank_focused-3048453",
     "tickers": [
-      "VOO",
-      "MSFT",
-      "NVDA",
-      "AMZN",
-      "MRVL",
-      "GME",
-      "GME.WS",
-      "ACHC",
-      "GPN",
-      "GTM",
-      "AUR",
-      "AUROW",
-      "ASTS",
-      "XLE"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/03/Oil-Pump-Jacks-And-Refinery-Silhouettes-.jpeg",
-    "description": "U.S. stock markets retreated from record highs on Wednesday as stronger-than-expected economic data and rising Treasury yields revived concerns about potential Federal Reserve rate hikes. The S&P 500 fell 0.6%, the Nasdaq 100 dropped 0.5%, and the Russell 2000 underperformed with a 1.2% decline. Energy stocks led gains as oil prices climbed on Iranian tensions and falling U.S. crude inventories, while technology and financial sectors struggled. Bitcoin fell for the fourth consecutive session.",
-    "keywords": [
-      "rate hike",
-      "Treasury yields",
-      "stock market decline",
-      "oil prices",
-      "technology stocks",
-      "energy sector",
-      "economic data"
-    ],
-    "insights": [
-      {
-        "ticker": "VOO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "ETF fell 0.6% as broader S&P 500 index declined due to rate-hike concerns and rising Treasury yields"
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock fell 3.4% as rising yields hammered large growth names within the Magnificent Seven"
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock dropped 3.0% as higher Treasury yields negatively impacted growth-oriented technology stocks"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock lost 2.4% as rising yields pressured large-cap growth stocks"
-      },
-      {
-        "ticker": "MRVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock surged 5% and rallied over 50% in three sessions after Nvidia CEO praised it as potential trillion-dollar company"
-      },
-      {
-        "ticker": "GME",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock jumped 7.2% after approving $2.0 billion share buyback and submitting bid to acquire eBay, following record-profit quarter"
-      },
-      {
-        "ticker": "GME.WS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock jumped 7.2% after approving $2.0 billion share buyback and submitting bid to acquire eBay, following record-profit quarter"
-      },
-      {
-        "ticker": "ACHC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock rose 7.1% on multiple analyst upgrades with higher price targets citing stronger first-quarter volumes"
-      },
-      {
-        "ticker": "GPN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock sank 12.6% due to deal concerns and broad fintech weakness"
-      },
-      {
-        "ticker": "GTM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock dropped 11.4% after slashing full-year revenue guidance, cutting 20% of staff, and receiving downgrades from major analysts"
-      },
-      {
-        "ticker": "AUR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock fell 9.9% as rising Treasury yields hit high-beta, pre-revenue companies hardest amid concerns over cash burn and execution risk"
-      },
-      {
-        "ticker": "AUROW",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock fell 9.9% as rising Treasury yields hit high-beta, pre-revenue companies hardest amid concerns over cash burn and execution risk"
-      },
-      {
-        "ticker": "ASTS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock dropped 7.9% as traders took profits after a 54% surge over the past month ahead of mid-June satellite launches"
-      },
-      {
-        "ticker": "XLE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "ETF climbed 2.1% as crude oil extended its rally on Iranian tensions and falling U.S. crude inventories"
-      }
-    ]
-  },
-  {
-    "id": "87f7efc732c07d7d63ab4b7fd77c138c2c5e73aa3adcf0353c388588cd8193a4",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Payment Gateway Market Opportunity Report 2026: Drivers, Trends, and Forecasts 2025-2035 - Growing Blockchain and Cryptocurrency Integration and Emerging Markets with Underbanked Populations",
-    "author": "Researchandmarkets.Com",
-    "published_utc": "2026-05-25T09:36:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/25/3300539/28124/en/Payment-Gateway-Market-Opportunity-Report-2026-Drivers-Trends-and-Forecasts-2025-2035-Growing-Blockchain-and-Cryptocurrency-Integration-and-Emerging-Markets-with-Underbanked-Popula.html",
-    "tickers": [
-      "PYPL",
-      "MA",
-      "V",
-      "FIS",
       "FISV",
       "GPN",
-      "USB",
-      "USBpA",
-      "USBpH",
-      "USBpP",
-      "USBpQ",
-      "USBpR",
-      "USBpS",
-      "ADYEY"
+      "CPAY"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/12f5452d-fe47-4a9b-a55e-6d46cc434c9c",
-    "description": "The global payment gateway market is projected to grow from USD 32.7 billion in 2025 to USD 116.7 billion by 2035, at a CAGR of 14.1%. Growth is driven by rapid digital payment adoption, e-commerce expansion, mobile penetration, and increasing demand for secure transactions. Hosted payment gateways lead with 52.3% market share, while card-based payments capture 47%. Key opportunities include blockchain integration and emerging markets with underbanked populations.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/be/1935.jpg",
+    "description": "Fiserv (FISV) cut client-impacting incidents 75% year over year in Q3 2026 and reported 17% lower year-to-date core banking attrition and over 50% client-win growth, with CEO Takis Georgakopoulos saying attrition has peaked. However, organic revenues fell 6%, 10% and 5% across Q1-Q3 2026, and adjusted revenues and core account counts also declined. Management expects revenue benefits within 9-12 months and low-single-digit banking revenue growth in 2H 2027. FISV has gained 6.3% over three months, lagging its industry's 15.1% rally, and trades at a 6.18 forward P/E, above Global Payments but below Corpay. The company holds a Zacks Rank #3 (Hold).",
     "keywords": [
-      "payment gateway market",
-      "digital payments",
-      "e-commerce",
-      "blockchain integration",
-      "cryptocurrency",
-      "cross-border payments",
-      "fraud detection",
-      "tokenization",
-      "mobile payments",
-      "emerging markets"
+      "Fiserv",
+      "FISV",
+      "core banking attrition",
+      "client wins",
+      "platform stability",
+      "organic revenue decline",
+      "CoreAdvance",
+      "Pinnacle Bancorp",
+      "Flagstar Bank",
+      "Finxact",
+      "forward P/E",
+      "Zacks Rank"
     ],
     "insights": [
-      {
-        "ticker": "PYPL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key global player in the payment gateway market with strong competitive positioning. Benefits from the projected 14.1% CAGR market growth and increasing digital payment adoption worldwide."
-      },
-      {
-        "ticker": "MA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key player in the dominant cards segment (47% market share, USD 15.4 billion). Benefits from global card network infrastructure and established consumer confidence in card-based transactions."
-      },
-      {
-        "ticker": "V",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Major player in the cards segment with global acceptance and established infrastructure. Positioned to benefit from continued dominance of card-based payments across online and offline channels."
-      },
-      {
-        "ticker": "FIS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key market player investing in cloud-based infrastructure and AI technologies to improve processing speed and operational efficiency in payment gateway solutions."
-      },
       {
         "ticker": "FISV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Major player in the payment gateway market with focus on advanced security technologies and cross-border payment capabilities supporting global commerce expansion."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Operational gains such as a 75% drop in incidents, lower attrition, and stronger client wins signal stabilization, but persistent organic and adjusted revenue declines and a lagging three-month share price performance leave the revenue outlook unproven, supporting a neutral view and the Zacks Hold rank."
       },
       {
         "ticker": "GPN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key competitor investing in API-driven platforms and strategic partnerships to expand service ecosystems and improve scalability across industries."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a competitor that gained 3.9% over the past three months and trades at a lower forward P/E of 5.42 than Fiserv, with no further performance details provided, so the article offers no clear directional signal."
       },
       {
-        "ticker": "USB",
+        "ticker": "CPAY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Key player in the U.S. payment gateway market, which is valued at USD 9.8 billion and expected to grow at 12.4% CAGR through 2035."
-      },
-      {
-        "ticker": "USBpA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key player in the U.S. payment gateway market, which is valued at USD 9.8 billion and expected to grow at 12.4% CAGR through 2035."
-      },
-      {
-        "ticker": "USBpH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key player in the U.S. payment gateway market, which is valued at USD 9.8 billion and expected to grow at 12.4% CAGR through 2035."
-      },
-      {
-        "ticker": "USBpP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key player in the U.S. payment gateway market, which is valued at USD 9.8 billion and expected to grow at 12.4% CAGR through 2035."
-      },
-      {
-        "ticker": "USBpQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key player in the U.S. payment gateway market, which is valued at USD 9.8 billion and expected to grow at 12.4% CAGR through 2035."
-      },
-      {
-        "ticker": "USBpR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key player in the U.S. payment gateway market, which is valued at USD 9.8 billion and expected to grow at 12.4% CAGR through 2035."
-      },
-      {
-        "ticker": "USBpS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key player in the U.S. payment gateway market, which is valued at USD 9.8 billion and expected to grow at 12.4% CAGR through 2035."
-      },
-      {
-        "ticker": "ADYEY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key global player with strong competitive positioning in the rapidly growing payment gateway market driven by digital transformation and cross-border commerce."
+        "sentiment_reasoning": "Corpay gained 20% over the past three months, outpacing Fiserv and the industry, though its forward P/E of 14.9 is higher than Fiserv's, indicating strong recent momentum with a richer valuation."
       }
     ]
   },
   {
-    "id": "e2fb55a5c37754ea5227e44b3926e00824ef8b26351cbaf66ed312b63a07ff9a",
+    "id": "4203aba3bdbdf2b858d3bb2a98bb2d6e073843ffbccfff37ad814df25d2a3da1",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Shift4\u2019s Explosive Growth Comes With High-Stakes Risk",
-    "author": "Peter Frank",
-    "published_utc": "2026-04-29T14:14:00Z",
-    "article_url": "https://www.investing.com/analysis/shift4s-explosive-growth-comes-with-highstakes-risk-200679379",
+    "title": "Should You Buy, Sell or Hold GPN Stock at 5.37X Forward Earnings?",
+    "author": "Na",
+    "published_utc": "2026-12-14T14:56:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3045201/should-you-buy-sell-or-hold-gpn-stock-at-5-37x-forward-earnings?cid=CS-ZC-FT-analyst_blog|rank_focused-3045201",
     "tickers": [
-      "FOUR",
-      "FOURpA",
-      "V",
-      "PYPL",
-      "FISV",
+      "GPN",
+      "RELY",
+      "SEZL",
+      "EVTC"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/cc/1727.jpg",
+    "description": "Global Payments (GPN) trades at a forward P/E of 5.37, well below the industry average of 17.8, as its Genius point-of-sale platform gains traction and integration of the Worldpay acquisition progresses. The company raised its cost-synergy target to $650 million by 2028, and its three segments posted broad revenue growth in the third quarter. It also expects more than $2 billion in shareholder returns in 2026. Offsetting these strengths are elevated operating costs, including acquisition-related amortization, and a rising debt load, with long-term debt reaching $21.1 billion and interest expense nearly doubling year over year. The article also highlights Remitly, Sezzle and EVERTEC as better-ranked business services stocks, citing upward estimate revisions and strong earnings growth.",
+    "keywords": [
+      "Global Payments",
+      "GPN",
+      "Worldpay acquisition",
+      "Genius platform",
+      "forward P/E",
+      "cost synergies",
+      "operating expenses",
+      "debt burden",
+      "interest expense",
+      "share repurchases",
+      "Zacks Rank",
+      "business services",
+      "agentic commerce",
+      "AI payments"
+    ],
+    "insights": [
+      {
+        "ticker": "GPN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong commercial momentum from Genius bookings, broad segment revenue growth, a raised synergy target, a low valuation (5.37X forward P/E) and large shareholder returns support a positive view. Rising operating costs and a growing debt burden and interest expense temper this optimism."
+      },
+      {
+        "ticker": "RELY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "It holds a Zacks Rank #1 (Strong Buy), has seen an upward 2026 earnings estimate revision, beat earnings in all of the last four quarters with a 314% average surprise, and expects 21.7% revenue growth."
+      },
+      {
+        "ticker": "SEZL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "It carries a Zacks Rank #2 (Buy), has had four upward 2026 earnings estimate revisions in 60 days, beat earnings in each of the last four quarters, and projects 42.4% revenue growth."
+      },
+      {
+        "ticker": "EVTC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "It carries a Zacks Rank #2 (Buy), projects 12.2% earnings growth and 17.2% revenue growth for 2026, and beat earnings in three of the last four quarters."
+      }
+    ]
+  },
+  {
+    "id": "8b9b2696f3e2acdb477a681c05ef0c127433e0e3502dbb81dc0f9c80dc6be8da",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Global Payments Has a $650 Million Cost-Savings Goal. Will It Be Enough?",
+    "author": "Rick Orford",
+    "published_utc": "2026-11-26T15:27:52Z",
+    "article_url": "https://www.fool.com/investing/2026/11/26/global-payments-has-a-usd650-million-cost-savings-goal-will-it-be-enoug/?source=iedfolrf0000001",
+    "tickers": [
       "GPN"
     ],
-    "amp_url": "https://m.investing.com/analysis/shift4s-explosive-growth-comes-with-highstakes-risk-200679379?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Shift4 Payments is experiencing explosive growth with 27% payment volume increase and 46% growth in gross revenue less network fees in 2025, driven by aggressive international expansion including the $2.6 billion Global Blue acquisition. However, the company carries $4.6 billion in debt and $2.7 billion in goodwill, with GAAP net income declining despite operational improvements. Management's guidance came in below analyst expectations, causing a 16% stock drop, though analysts maintain a mixed outlook with an average price target 60% above current trading levels.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffd33a88a5627e812f62488bea05d2969eef7fb5c-1280x720.jpg&w=1200&op=resize",
+    "description": "Global Payments lost its buyout catalyst but maintains a $650 million annual cost-savings target and a strong merchant payments franchise. The stock faces valuation questions due to high long-term debt and a low P/E ratio tied to adjusted earnings, leaving investors to determine if it's a bargain or a costly trap.",
     "keywords": [
+      "Global Payments",
+      "cost savings",
       "payment processing",
-      "international expansion",
-      "acquisition strategy",
-      "debt leverage",
-      "growth vs. profitability",
-      "financial risk"
+      "merchant payments",
+      "valuation",
+      "buyout",
+      "debt",
+      "P/E ratio"
     ],
     "insights": [
       {
-        "ticker": "FOUR",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Company demonstrates strong operational growth (27% payment volume growth, 46% revenue growth) and impressive cash flow generation ($500M adjusted free cash flow), but faces significant headwinds including high debt levels ($4.6B), declining GAAP earnings, missed guidance expectations, and integration risks from aggressive acquisitions. The stock is suitable only for risk-tolerant investors seeking high growth with volatility."
-      },
-      {
-        "ticker": "FOURpA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Company demonstrates strong operational growth (27% payment volume growth, 46% revenue growth) and impressive cash flow generation ($500M adjusted free cash flow), but faces significant headwinds including high debt levels ($4.6B), declining GAAP earnings, missed guidance expectations, and integration risks from aggressive acquisitions. The stock is suitable only for risk-tolerant investors seeking high growth with volatility."
-      },
-      {
-        "ticker": "V",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitor with greater name recognition than Shift4, but no specific performance data or analysis provided in the article."
-      },
-      {
-        "ticker": "PYPL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a competitor with stronger brand recognition than Shift4, but no specific performance metrics or analysis included."
-      },
-      {
-        "ticker": "FISV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a competitive payments giant with significant resources, but no detailed analysis or performance data included."
-      },
-      {
         "ticker": "GPN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a major competitor in the financial sector with substantial resources, but no specific performance metrics discussed."
+        "sentiment_reasoning": "The article presents a mixed outlook. While the company has positive factors (strong merchant payments franchise, $650M cost-savings goal, expected shareholder returns), these are offset by concerns about high long-term debt, low P/E tied to adjusted earnings, and the loss of buyout catalyst. The article frames this as a valuation question rather than a clear buy or sell."
       }
     ]
   },
   {
-    "id": "ea752211dffe33b4e0fc05abf7aa5a90ccab9db31c003796dc30153664588194",
+    "id": "97d8ee5cdb2c601448747af3ee75bb828dfb08373bda77103e55874b13acee82",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "3 Different Fintech Giants: Turnaround, Stability, or Risky Bet?",
-    "author": "Peter Frank",
-    "published_utc": "2026-04-14T21:17:00Z",
-    "article_url": "https://www.investing.com/analysis/3-different-fintech-giants-turnaround-stability-or-risky-bet-200678430",
+    "title": "Are Options Traders Betting on a Big Move in Global Payments Stock?",
+    "author": "Na",
+    "published_utc": "2026-11-23T15:31:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3033964/are-options-traders-betting-on-a-big-move-in-global-payments-stock?cid=CS-ZC-FT-tale_of_the_tape|options-3033964",
     "tickers": [
-      "FISV",
-      "GPN",
-      "FIS"
-    ],
-    "amp_url": "https://m.investing.com/analysis/3-different-fintech-giants-turnaround-stability-or-risky-bet-200678430?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "The article analyzes three major fintech payment processors with distinct profiles: Fiserv faces a turnaround challenge with stock near 8-year lows despite strong cash flow; Global Payments pursues a complex transformation with its $24 billion Worldpay acquisition; and FIS offers stability with predictable growth and an attractive 4% dividend yield. Each company represents different risk-reward profiles within the booming payments industry.",
-    "keywords": [
-      "fintech",
-      "payments processing",
-      "digital payments",
-      "acquisition",
-      "dividend",
-      "turnaround",
-      "financial infrastructure"
-    ],
-    "insights": [
-      {
-        "ticker": "FISV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock trades near 8-year lows despite strong fundamentals; disappointing Q3 results led to management changes; 2026 guidance below expectations with only 1-3% organic revenue growth; analyst consensus is Hold with modest price targets in low-to-mid $70s, suggesting limited near-term upside."
-      },
-      {
-        "ticker": "GPN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Complex story with mixed signals; $24 billion Worldpay acquisition offers growth potential but carries integration risks; adjusted earnings up 11% but GAAP results declined; analyst sentiment is lukewarm with Hold consensus and modest price targets in upper $80s; stock recently hit 52-week low despite optimistic 2026 projections."
-      },
-      {
-        "ticker": "FIS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Most balanced profile with predictable 5% revenue growth and 10% EPS growth; strong cash flow generation with 19% increase; attractive 4% dividend yield with recent 10% increase; Wall Street consensus is Moderate Buy with average price target of $69.67 representing ~50% upside; positioned as most stable income play in the sector."
-      }
-    ]
-  },
-  {
-    "id": "9f160078c5750fc9ad03cc0279db2d879a1880a3b6460a8201ca4f3016f8aec2",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "YouLinc Launches Referral Partner Generation Platform for B2B Professionals on LinkedIn",
-    "author": "Youlinc Digital Llc",
-    "published_utc": "2026-04-09T22:38:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/09/3271479/0/en/YouLinc-Launches-Referral-Partner-Generation-Platform-for-B2B-Professionals-on-LinkedIn.html",
-    "tickers": [
-      "PAYX",
       "GPN"
     ],
-    "image_url": "https://www.globenewswire.com/news-release/2026/04/09/3271479/0/en/YouLinc-Launches-Referral-Partner-Generation-Platform-for-B2B-Professionals-on-LinkedIn.html",
-    "description": "YouLinc Digital LLC, founded in 2025 and headquartered in Frisco, Texas, announced the launch of its referral partner generation platform on LinkedIn. The platform helps B2B professionals systematically identify and build relationships with complementary partners. Early metrics show a 21% acceptance rate for connection requests and 16% reply rate, targeting industries including financial services, insurance, payroll, and professional services. The platform is already being used by organizations such as Paychex, Auris, InKind, Jimmy John's, Global Payments, and Farmers Insurance.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/12/4038.jpg",
+    "description": "Global Payments Inc. (GPN) is drawing attention from options traders due to elevated implied volatility on January 15, 2027 put options, suggesting market expectations for significant price movement. Despite the options market pricing in a major move, the company maintains a Zacks Rank #1 (Strong Buy) rating with analysts recently raising earnings estimates from a loss of 38 cents to a profit of $4.27 per share over the last 60 days.",
     "keywords": [
-      "referral partner generation",
-      "LinkedIn platform",
-      "B2B professionals",
-      "relationship-driven growth",
-      "campaign automation",
-      "business development"
+      "implied volatility",
+      "options trading",
+      "earnings estimates",
+      "Zacks Rank",
+      "put options",
+      "stock volatility"
     ],
     "insights": [
       {
-        "ticker": "PAYX",
+        "ticker": "GPN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Paychex is listed as an early adopter of YouLinc's platform, indicating adoption of innovative business development tools to enhance referral partner networks."
-      },
+        "sentiment_reasoning": "Company holds Zacks Rank #1 (Strong Buy) status with significant positive analyst revisions over 60 days, moving from estimated loss to $4.27 EPS profit. High implied volatility in options market suggests trader confidence in upcoming significant price movement, potentially indicating bullish sentiment despite the volatility."
+      }
+    ]
+  },
+  {
+    "id": "2e19b5883a0cf5eed9e2af989063f63e27887a02883e7a3c0e5aa04960ca21da",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Global Payments Bets on AI and Visa to Win More Transactions",
+    "author": "Na",
+    "published_utc": "2026-11-10T12:40:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3027033/global-payments-bets-on-ai-and-visa-to-win-more-transactions?cid=CS-ZC-FT-analyst_blog|company_news_corporate_actions-3027033",
+    "tickers": [
+      "GPN",
+      "SEZL",
+      "WEX",
+      "EVTC"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b1/188.jpg",
+    "description": "Global Payments Inc. (GPN) has integrated Visa's Intelligent Data Exchange (IDX) API into its Adaptive Authentication platform to improve payment authorization rates and reduce false declines for merchants in the US and Canada. The enhancement, powered by AI, has historically delivered 4-6% approval rate improvements and is expected to boost transaction volumes, merchant retention, and revenues.",
+    "keywords": [
+      "payment authentication",
+      "approval rates",
+      "false declines",
+      "Visa IDX API",
+      "merchant retention",
+      "transaction volumes",
+      "AI-powered platform"
+    ],
+    "insights": [
       {
         "ticker": "GPN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Global Payments is mentioned as a user of the YouLinc platform, suggesting investment in relationship-driven growth strategies and modern sales infrastructure."
+        "sentiment_reasoning": "GPN's integration of Visa IDX API strengthens its competitive position, improves merchant experience through higher approval rates (4-6% gains), reduces false declines, and is expected to drive higher transaction volumes and revenue growth. The company's stock has outperformed the industry by 22.5% over six months."
+      },
+      {
+        "ticker": "SEZL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Sezzle holds a Zacks Rank #1 (Strong Buy) with four upward earnings revisions in 60 days, consistent earnings beats (16.8% average surprise), and strong projected 2026 revenue growth of 42.4% year-over-year."
+      },
+      {
+        "ticker": "WEX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "WEX carries a Zacks Rank #2 (Buy) with nine upward earnings revisions in 60 days, consistent earnings beats (5.6% average surprise), and projected 2026 revenue growth of 11.5% year-over-year."
+      },
+      {
+        "ticker": "EVTC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "EVERTEC holds a Zacks Rank #2 (Buy) with projected 2026 earnings improvement of 10.5% year-over-year and 17.2% revenue growth, though with slightly more mixed earnings beat history (3 of 4 quarters)."
       }
     ]
   }

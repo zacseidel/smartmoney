@@ -1,351 +1,370 @@
 [
   {
-    "id": "f85e0108c6f5d116b0c157d1a88f1036242e05b708d7d499db4763aee609009f",
+    "id": "98d2c10d7c3c2ae69f6c19d2846228bfce66dccf58d1f8dee364ace5dd69dbb2",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+    "author": "Marc Guberti",
+    "published_utc": "2026-12-23T09:09:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/23/got-usd5-000-1-artificial-intelligence-ai-memory-etf-to-buy-hand-over-fist-in-2027/?source=iedfolrf0000001",
+    "tickers": [
+      "DRAM",
+      "MU",
+      "SNDK",
+      "SKHY",
+      "SMH",
+      "NVDA",
+      "TSM",
+      "AVGO"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6b40c1523f2278c08dd38b94dcbc3e4c131288c1-2000x1200.jpg&w=1200&op=resize",
+    "description": "The article argues that the Roundhill Memory ETF (DRAM) is a top pick for 2027 because AI infrastructure build-out is driving surging memory-chip demand. Unlike broader semiconductor ETFs such as VanEck's SMH, which are diluted by GPU and equipment makers, DRAM holds only memory companies, led by Samsung, SK Hynix, and Micron, which together make up over 70% of the fund. Memory makers like Micron and Sandisk have signed multiyear customer deals and reported triple-digit revenue growth, high margins, and large buybacks. The author acknowledges memory prices will eventually fall but says that may take years. DRAM charges a 0.65% expense ratio and is up more than 50% this year.",
+    "keywords": [
+      "Roundhill Memory ETF",
+      "AI memory chips",
+      "DRAM ETF",
+      "Micron",
+      "Sandisk",
+      "Samsung",
+      "SK Hynix",
+      "semiconductor ETFs",
+      "AI infrastructure",
+      "memory prices",
+      "multiyear customer deals",
+      "stock buybacks"
+    ],
+    "insights": [
+      {
+        "ticker": "DRAM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author calls it the top memory ETF to buy in 2027, citing pure exposure to the memory trade, a reasonable 0.65% expense ratio, and gains of more than 50% year to date."
+      },
+      {
+        "ticker": "MU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Micron posted 366% year-over-year revenue growth with high margins, expanded its buyback authorization by $36 billion, and has signed multiyear customer deals, outpacing the S&P 500."
+      },
+      {
+        "ticker": "SNDK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Sandisk reported 378% revenue growth and repurchased $5 billion in shares, and has secured multiyear customer deals, outpacing the S&P 500 this year."
+      },
+      {
+        "ticker": "SKHY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "SK Hynix is a top holding of the memory ETF and is part of the memory makers benefiting from AI-driven demand, though the article offers no company-specific financial data."
+      },
+      {
+        "ticker": "SMH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article notes SMH holds Micron but is diluted by Nvidia, TSMC, and Broadcom, making it a less direct memory play than DRAM, without judging it outright negative."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Nvidia is mentioned only as a top holding of SMH, a non-memory semiconductor company, with no specific evaluation in the article."
+      },
+      {
+        "ticker": "TSM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "TSMC is mentioned only as a top holding of SMH, a non-memory chip company, with no specific evaluation in the article."
+      },
+      {
+        "ticker": "AVGO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Broadcom is mentioned only as a top holding of SMH and is not evaluated in the article, though the author disclosed a position in it."
+      }
+    ]
+  },
+  {
+    "id": "b959285a372b4b4e67d09f538953493f42184a37913ffc8f8e71081976574a94",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "My 10 Top Stocks to Buy in 2027",
+    "author": "Jennifer Saibil",
+    "published_utc": "2026-12-23T02:00:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/my-10-top-stocks-to-buy-in-2027/?source=iedfolrf0000001",
+    "tickers": [
+      "AVGO",
+      "NU",
+      "TJX",
+      "COHR",
+      "TGT",
+      "LMND",
+      "TSM",
+      "O",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "MELI"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2b939634bdc194883e6c243248c53d2b03cf89a8-2000x1200.jpg&w=1200&op=resize",
+    "description": "Motley Fool analyst Jennifer Saibil recommends a mix of AI, value, growth, and dividend stocks for 2027 amid market uncertainty and fears around AI stocks. Picks include Broadcom, Nu Holdings, TJX, Coherent, Target, Lemonade, Taiwan Semiconductor, Realty Income, Alphabet, and MercadoLibre, which she views as offering protection and long-term growth. She advises holding strong stocks and preparing for a possible 2027 market crash.",
+    "keywords": [
+      "stocks to buy 2027",
+      "S&P 500",
+      "AI stocks",
+      "dividend stocks",
+      "value stocks",
+      "growth stocks",
+      "market crash",
+      "portfolio diversification",
+      "P/E ratio",
+      "fintech",
+      "semiconductors",
+      "REIT"
+    ],
+    "insights": [
+      {
+        "ticker": "AVGO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose 97% year over year in fiscal Q4 2026 and it has multi-year deals with Alphabet and Anthropic, though its 42x trailing earnings multiple is considered not cheap."
+      },
+      {
+        "ticker": "NU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue grew 37% year over year with 3.7 million new accounts added and a P/E of about 16, despite the stock being down 24% this year on regulatory and credit concerns."
+      },
+      {
+        "ticker": "TJX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Described as recession-proof with comparable sales up 4% and adjusted EPS up 5%, plus a dividend that has grown 270% over 10 years."
+      },
+      {
+        "ticker": "COHR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Pro forma revenue rose 56% year over year on high data center demand for optical equipment, and it trades at only 19x trailing earnings, though it is a long-established company with other segments."
+      },
+      {
+        "ticker": "TGT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The stock is up 71% this year with three straight quarters of comparable sales growth, a P/E of 15, and a 55-year dividend growth streak, though it remains 38% below its high."
+      },
+      {
+        "ticker": "LMND",
+        "sentiment": "positive",
+        "sentiment_reasoning": "In-force premium growth accelerated to 34% for the twelfth straight quarter, and the company is nearing profitability, which could make 2027 a breakout year."
+      },
+      {
+        "ticker": "TSM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue grew 42% year over year in the third quarter, it partners with major chipmakers as a foundry, and it trades at 15x next year's earnings."
+      },
+      {
+        "ticker": "O",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Offers a 5.6% dividend yield, monthly dividends for over 56 years, and quarterly dividend increases for more than 29 years, with leases to essential retail chains."
+      },
+      {
+        "ticker": "GOOG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose 25% year over year with Google Cloud revenue up 103%, and the stock trades at a P/E of 15 despite being 30% below its high."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose 25% year over year with Google Cloud revenue up 103%, and the stock trades at a P/E of 15 despite being 30% below its high."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose 25% year over year with Google Cloud revenue up 103%, and the stock trades at a P/E of 15 despite being 30% below its high."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose 25% year over year with Google Cloud revenue up 103%, and the stock trades at a P/E of 15 despite being 30% below its high."
+      },
+      {
+        "ticker": "MELI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue grew 45% year over year in the third quarter, and the stock is down 27% this year on profit declines from investment, which the author sees as a buying opportunity."
+      }
+    ]
+  },
+  {
+    "id": "04865ccdec2d506f5df66ce29e4ab17c67b4ee0cf1ef374e010956ab913dfb39",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Intel vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
+    "author": "Erin Kennedy",
+    "published_utc": "2026-12-23T02:00:02Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/22/intel-vs-qualcomm-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+    "tickers": [
+      "INTC",
+      "QCOM",
+      "AAPL",
+      "NVDA",
+      "TSM",
+      "VOO"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6d8480bac1241c31cd7b8f61f8e4f0f291a7c05c-2560x1707.jpg&w=1200&op=resize",
+    "description": "Intel grew revenue about 12.1% to roughly $59.9 billion over the 12 months ended Sept. 26, 2026, but posted a GAAP net loss of about $12 billion, and its foundry build-out is costly. Qualcomm's revenue slipped about 2.6% to $43.1 billion, yet it earned about $13.6 billion in GAAP net income with a 31.6% net margin, and it trades at a lower forward P/E (about 16.8 versus Intel's 38). The author prefers Qualcomm for 2027 but notes that the S&P 500 ETF is a reasonable alternative, since both chipmakers lagged the index over the past decade.",
+    "keywords": [
+      "Intel",
+      "Qualcomm",
+      "semiconductors",
+      "foundry",
+      "net income",
+      "net loss",
+      "free cash flow",
+      "forward P/E",
+      "customer concentration",
+      "AI chips",
+      "patent licensing",
+      "S&P 500 ETF"
+    ],
+    "insights": [
+      {
+        "ticker": "INTC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Revenue grew 12.1%, but the company posted a GAAP net loss of about $12 billion, carries a costly foundry build-out, faces intense AI and data center competition, has high customer concentration, and suspended its dividend in 2024. The author does not find it attractive."
+      },
+      {
+        "ticker": "QCOM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "It remains profitable with a 31.6% net margin, about $8.7 billion in free cash flow, a more reasonable valuation, and a modest dividend. It has also outperformed Intel over the past decade. Risks include revenue decline, reliance on a few handset customers, and China exposure, but the author prefers it for 2027."
+      },
+      {
+        "ticker": "AAPL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Apple is named as one of Qualcomm's largest customers, accounting for at least 10% of revenue. Its shift to internal modems is cited as a risk to Qualcomm, so the mention is neutral with no direct view on Apple's stock."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Nvidia is cited as a leading rival to Intel in data center and AI chips. The article does not give a direct view on Nvidia's stock, so the mention is neutral."
+      },
+      {
+        "ticker": "TSM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "TSMC is named as a third-party foundry that Intel depends on for leading-edge production. This is a dependency risk for Intel rather than a direct assessment of TSMC, so the mention is neutral."
+      },
+      {
+        "ticker": "VOO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author says the chart makes a decent argument for this ETF, and both chipmakers have lagged the S&P 500 over the past decade. It is presented as a reasonable alternative to picking individual chip stocks."
+      }
+    ]
+  },
+  {
+    "id": "6004914708e445605bbd6dddbae8910753776acb7605d741c33ac2c1098e6518",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "TSM Earnings Tomorrow: Can Strong AI Demand Boost Q3 Results?",
+    "title": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights",
     "author": "Na",
-    "published_utc": "2026-10-14T18:00:00Z",
-    "article_url": "https://www.zacks.com/stock/news/3007443/tsm-earnings-tomorrow-can-strong-ai-demand-boost-q3-results?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3007443",
+    "published_utc": "2026-12-22T21:45:05Z",
+    "article_url": "https://www.zacks.com/stock/news/3049338/tsmc-tsm-suffers-a-larger-drop-than-the-general-market-key-insights?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6-3049338",
     "tickers": [
-      "TSM",
-      "INTC",
-      "AVGO"
-    ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/56/159061.webp",
-    "description": "Taiwan Semiconductor (TSMC) is set to report Q3 2026 results with expected revenues of $45.62 billion, up 37.8% year-over-year, driven by robust AI chip demand and advanced process technologies. The company raised 2026 capex guidance to $60-$64 billion, though margin pressure from 2nm expansion and overseas facilities is anticipated. Despite a Zacks Rank #1 rating, TSMC carries a negative Earnings ESP of -0.67%, warranting caution ahead of results.",
-    "keywords": [
-      "TSMC earnings",
-      "Q3 2026 results",
-      "AI chip demand",
-      "semiconductor",
-      "advanced process technology",
-      "capital expenditure",
-      "gross margin pressure"
-    ],
-    "insights": [
-      {
-        "ticker": "TSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong year-over-year revenue growth (37.8%), robust AI-driven demand, industry-leading process technologies, consistent earnings beats, and Zacks Rank #1 rating support positive outlook. However, negative Earnings ESP (-0.67%) and margin pressure from capex investments introduce some caution."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Intel shows modest growth with 25% YoY revenue increase in Q2 2026 and 31% growth in foundry operations, but lags TSMC's momentum. Positioned as a competitor but without the same AI-driven tailwinds."
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Exceptional performance with 86% YoY revenue growth and 221% surge in AI semiconductor revenues demonstrates strong positioning in the AI chip market, outpacing broader semiconductor growth."
-      }
-    ]
-  },
-  {
-    "id": "e822abe1040b4e980733a589ae6458931753eab8dc6aadbfadd6d23f6f407003",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Applied Materials vs. Intel: Which Technology Stock Is a Better Buy in 2026?",
-    "author": "Mike Schwenk",
-    "published_utc": "2026-10-14T16:24:01Z",
-    "article_url": "https://www.fool.com/coverage/better-buy/2026/10/14/applied-materials-vs-intel-which-technology-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
-    "tickers": [
-      "AMAT",
-      "INTC",
-      "TSM",
-      "NVDA"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6621189b4e7cb9d45edf69f837eb152de0833686-1200x800.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Applied Materials and Intel represent different points in the semiconductor supply chain. Applied Materials reported strong fiscal 2025 results with $28.4B revenue, 24.7% net margin, and $5.7B free cash flow, with Q3 2026 showing 25% revenue growth. Intel faced challenges with negative free cash flow in 2025, a $12.5B noncash charge in Q2 2026, and significant shareholder dilution from $23B in new stock sales. The analyst favors Applied Materials as the better buy but recommends dollar-cost averaging due to cyclical industry risks, while Intel's turnaround depends on its unprofitable foundry business becoming profitable.",
-    "keywords": [
-      "semiconductor equipment",
-      "chipmaker",
-      "foundry business",
-      "free cash flow",
-      "shareholder dilution",
-      "government investment",
-      "cyclical industry"
-    ],
-    "insights": [
-      {
-        "ticker": "AMAT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong financial performance with 24.7% net margin, $5.7B free cash flow in fiscal 2025, and 25% revenue growth in latest quarter. Analyst recommends it as the better buy despite cyclical risks and China exposure concerns."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Negative free cash flow of $4.9B in 2025, unprofitable foundry business, $12.5B noncash charge in Q2 2026, and significant shareholder dilution from $23B stock sale in August 2026. Turnaround remains uncertain and dependent on foundry profitability."
-      },
-      {
-        "ticker": "TSM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a partner in Applied Materials' innovation partnership for AI chip development announced in May 2026, but no specific financial or operational details provided."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as having agreed to invest $5B in Intel stock in September 2025, but this is contextual information about Intel's capital raising rather than commentary on Nvidia's own performance."
-      }
-    ]
-  },
-  {
-    "id": "6e4962222ffb2c0ce63a5c10cf0d703aa4415e09ea747cc95faf74fb184fafea",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "As Big Tech Designs Its Own AI Chips, the Companies Behind the Scenes Win",
-    "author": "Chris Neiger",
-    "published_utc": "2026-10-14T09:07:00Z",
-    "article_url": "https://www.fool.com/investing/2026/10/14/as-big-tech-designs-its-own-ai-chips-the-companies/?source=iedfolrf0000001",
-    "tickers": [
-      "AVGO",
-      "MRVL",
-      "TSM",
-      "NVDA",
-      "AMD",
-      "INTC",
-      "GOOG",
-      "GOOGL",
-      "GOOGM",
-      "GOOGN",
-      "MSFT",
-      "AMZN"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F890517%2Fgettyimages-1461323126-1200x675-128554e.jpg&w=1200&op=resize",
-    "description": "As major tech companies like Alphabet, Microsoft, and Amazon develop custom AI processors instead of relying solely on GPUs, semiconductor designers and manufacturers are positioned to benefit significantly. Custom processors are growing 45% annually compared to 16% for GPUs, with companies like Broadcom, Marvell, and Taiwan Semiconductor Manufacturing capturing substantial market share and revenue growth.",
-    "keywords": [
-      "custom AI chips",
-      "semiconductor manufacturers",
-      "GPU alternatives",
-      "cloud computing",
-      "AI processors",
-      "tech infrastructure"
-    ],
-    "insights": [
-      {
-        "ticker": "AVGO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Secured multiyear deal with Alphabet through 2031; management projects AI semiconductor revenue reaching $56B this year and over $100B next year; stock has attractive forward P/E ratio of 19"
-      },
-      {
-        "ticker": "MRVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Custom chip designer for Amazon's Trainium and Microsoft's Maia processors; secured $2B investment from Nvidia; positioned with two leading cloud computing platforms"
-      },
-      {
-        "ticker": "TSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Manufactures ~73% of world's processors and ~90% of most advanced processors; Q2 sales up 36% to $40B; earnings up 77%; benefits regardless of GPU vs. custom processor market dynamics"
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While benefiting from Marvell partnership, faces potential long-term market share erosion as custom processors grow 45% annually vs. GPUs at 16%; remains dominant but facing headwinds"
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Won $60B deal with Meta; has agreements with OpenAI and Anthropic; Q2 sales up 50% to $11.5B; earnings per share up 246%"
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Foundry business lost $2.1B in Q2 with only $293M from outside customers; projected sales growth of just 15% next year; success remains uncertain despite government support"
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Google Cloud segment growing 82% with $24.8B in Q2 sales; investing heavily in custom TPUs and securing major semiconductor deals to enhance AI services"
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Google Cloud segment growing 82% with $24.8B in Q2 sales; investing heavily in custom TPUs and securing major semiconductor deals to enhance AI services"
-      },
-      {
-        "ticker": "GOOGM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Google Cloud segment growing 82% with $24.8B in Q2 sales; investing heavily in custom TPUs and securing major semiconductor deals to enhance AI services"
-      },
-      {
-        "ticker": "GOOGN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Google Cloud segment growing 82% with $24.8B in Q2 sales; investing heavily in custom TPUs and securing major semiconductor deals to enhance AI services"
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Azure cloud platform surpassed $100B annual revenue for first time; developing custom Maia AI processors; positioned as leading cloud computing platform"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "One of two leading cloud computing platforms; developing custom Trainium processors; positioned to benefit from custom chip efficiency gains"
-      }
-    ]
-  },
-  {
-    "id": "706f4369a21deee7842bf34cb3605042cd7e1bbf09ff8fda6d109ce4a39af4f5",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Prediction: $5,000 Invested in Taiwan Semiconductor Could Be Worth This Much by 2030",
-    "author": "Stefon Walters",
-    "published_utc": "2026-10-14T05:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/10/14/prediction-5000-invested-in-taiwan-semiconductor-c/?source=iedfolrf0000001",
-    "tickers": [
-      "TSM",
-      "AAPL",
-      "NVDA",
-      "AVGO",
-      "AMZN",
-      "MSFT",
-      "GOOG",
-      "GOOGL",
-      "GOOGM",
-      "GOOGN",
-      "META"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F890832%2Ftsm.png&w=1200&op=resize",
-    "description": "Taiwan Semiconductor Manufacturing (TSMC) is positioned for strong growth through 2030, with analyst predictions suggesting a $5,000 investment could grow to $8,000. TSMC's virtual monopoly on advanced AI chip manufacturing, commanding 73% of the foundry market and over 95% of advanced AI chips, combined with expanding profit margins and consistent earnings growth, supports the bullish outlook. The company's dominance in supplying chips to major AI hyperscalers provides a lucrative position regardless of which company leads the AI race.",
-    "keywords": [
-      "TSMC",
-      "semiconductor manufacturing",
-      "AI chips",
-      "foundry market",
-      "pricing power",
-      "profit margins",
-      "earnings growth",
-      "AI infrastructure"
-    ],
-    "insights": [
-      {
-        "ticker": "TSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "TSMC is highlighted as having a virtual monopoly on advanced AI chip manufacturing with 95%+ market share, expanding margins (gross margin increased from 54.1% to 67.7%), strong earnings growth (198% over three years), and pricing power. The analyst predicts 60% returns by 2030 based on feasible 15.6% annual EPS growth, supported by ongoing AI infrastructure buildout."
-      },
-      {
-        "ticker": "AAPL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Apple is mentioned as a chip designer that relies on TSMC for manufacturing, but the article does not provide specific analysis or sentiment regarding Apple's stock performance or outlook."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Nvidia is mentioned as a chip designer dependent on TSMC for manufacturing, but no specific analysis or investment recommendation is provided regarding Nvidia itself."
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Broadcom is mentioned as a chip designer relying on TSMC, but receives no specific analysis or sentiment assessment in the article."
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Amazon is mentioned as an AI hyperscaler building data centers with TSMC chips, but no direct investment analysis is provided."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Microsoft is mentioned as an AI hyperscaler building data centers with TSMC chips, but no direct investment analysis is provided."
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Alphabet is mentioned as an AI hyperscaler building data centers with TSMC chips, but no direct investment analysis is provided."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Alphabet is mentioned as an AI hyperscaler building data centers with TSMC chips, but no direct investment analysis is provided."
-      },
-      {
-        "ticker": "GOOGM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Alphabet is mentioned as an AI hyperscaler building data centers with TSMC chips, but no direct investment analysis is provided."
-      },
-      {
-        "ticker": "GOOGN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Alphabet is mentioned as an AI hyperscaler building data centers with TSMC chips, but no direct investment analysis is provided."
-      },
-      {
-        "ticker": "META",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Meta is mentioned as an AI hyperscaler building data centers with TSMC chips, but no direct investment analysis is provided."
-      }
-    ]
-  },
-  {
-    "id": "e6b39b9d9f2597acc3915780a623667a98ee5021bdd7863c628d634e5824f90f",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Applied Materials vs. Advanced Micro Devices: Which Semiconductor Stock Is a Better Buy in 2026?",
-    "author": "Sara Appino",
-    "published_utc": "2026-10-13T11:04:27Z",
-    "article_url": "https://www.fool.com/coverage/better-buy/2026/10/13/applied-materials-vs-advanced-micro-devices-which-semiconductor-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
-    "tickers": [
-      "AMAT",
-      "AMD",
-      "INTC",
-      "NVDA",
       "TSM"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F79608842a77ed20870515224fa77dcca44907a75-2000x1333.jpg%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The article compares Applied Materials, which manufactures semiconductor equipment, and Advanced Micro Devices (AMD), which designs high-performance processors. While both benefit from AI demand, AMD is recommended as the better buy due to its direct competition in the AI chip market, six consecutive quarters of above-30% growth, and strategic partnerships with major AI companies. Applied Materials is viewed as a solid diversified play but lacks AMD's central position in the AI boom.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default44.jpg",
+    "description": "TSMC (TSM) closed at $347.09, down 3.06% in the latest session, underperforming the S&P 500's 0.42% loss and the Nasdaq's 1.08% decline. Over the prior month the stock had lost 1.53%, lagging the Computer and Technology sector's 12.26% gain. Analysts expect TSMC's upcoming earnings of $5.17 per share (up 64.65% year over year) on revenue of $52.88 billion (up 56.77%). Full-year consensus calls for $17.36 EPS (+63%) and $172.5 billion in revenue (+40.9%). EPS estimates were flat over the past 30 days, and TSMC holds a Zacks Rank #3 (Hold). It trades at a Forward P/E of 20.62, in line with its industry, and a PEG ratio of 0.71.",
     "keywords": [
-      "semiconductor stocks",
-      "AI chips",
-      "data center",
-      "GPU",
-      "chip manufacturing",
-      "valuation comparison",
-      "export controls"
+      "TSMC",
+      "TSM",
+      "stock performance",
+      "earnings estimates",
+      "Zacks Rank",
+      "Forward P/E",
+      "PEG ratio",
+      "Semiconductor - Circuit Foundry",
+      "Computer and Technology sector",
+      "S&P 500",
+      "Nasdaq",
+      "Dow"
     ],
     "insights": [
       {
-        "ticker": "AMAT",
+        "ticker": "TSM",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Described as a well-run business with healthy orders and positive outlook, but faces headwinds including high customer concentration, export control risks, and a $252 million settlement. Trades at lower valuation multiples but lacks direct exposure to the core AI chip market."
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recommended as the clear winner with six consecutive quarters of above-30% growth, doubled data center revenue in Q2 2026, strategic partnerships with OpenAI and Anthropic, and positioned as the primary alternative to Nvidia in the AI chip market. Directly competing for the biggest prize in semiconductors."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only in context of a partnership expansion with Applied Materials in October 2026; no substantive analysis provided."
-      },
+        "sentiment_reasoning": "The stock fell 3.06% and has lagged the sector and S&P 500, but earnings and revenue are projected to grow strongly. EPS estimates were flat over 30 days, the Zacks Rank is #3 (Hold), and valuation is in line with the industry, so the overall outlook is balanced."
+      }
+    ]
+  },
+  {
+    "id": "d2191759286f8c79145610202f730ec5cfc85d49a4ba97dea0de56bcef5ac814",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "AI Chip Export Control Bills Sink Semiconductors. Here's What Investors Should Do Next.",
+    "author": "Danny Vena, Cpa",
+    "published_utc": "2026-12-22T18:40:12Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/ai-chip-export-control-bills-sink-semiconductors-here-s-what-investors-should-do-next/?source=iedfolrf0000001",
+    "tickers": [
+      "NVDA",
+      "AVGO",
+      "MU",
+      "SNDK",
+      "TSM",
+      "ASML"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb4f1b049862f4d9f1a374f6ae0dfc0e9e3e6a0a6-6016x4016.jpg&w=1200&op=resize",
+    "description": "The U.S. Congress overwhelmingly passed three bills (AI Overwatch Act, MATCH Act, and Chip Security Act) to tighten AI chip exports and curb smuggling to China and other adversaries, with the House voting 331-0 and the Senate passing the package unanimously. The legislation, expected to be signed by President Trump, sparked sell-offs in AI chip stocks, with Nvidia down about 5%, Broadcom, Micron, and Sandisk also falling, and TSMC and ASML dragged lower. Investors fear the laws will slow AI adoption, but the author argues the long-term outlook remains strong, citing McKinsey's projection that the AI semiconductor market could reach $2.3 trillion by 2030, and recommends diversifying across AI stocks and using dollar-cost averaging.",
+    "keywords": [
+      "AI chips",
+      "export controls",
+      "semiconductors",
+      "AI Overwatch Act",
+      "MATCH Act",
+      "Chip Security Act",
+      "China",
+      "smuggling",
+      "Nvidia",
+      "stock market volatility",
+      "AI adoption",
+      "dollar-cost averaging"
+    ],
+    "insights": [
       {
         "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as AMD's primary competitor in the AI chip market and as a competitive threat to AMD, but not directly analyzed in the article."
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares fell about 4-5% on the day as the bills were widely expected to be signed, following the reported affair involving its CEO and a diversion scheme to China, and investors feared the restrictions would slow AI chip demand."
+      },
+      {
+        "ticker": "AVGO",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Stock fell about 3-4% alongside other AI semiconductor makers, as investors worried the export restrictions would weigh on AI chip demand and industry growth."
+      },
+      {
+        "ticker": "MU",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares dropped roughly 3.6-4.1% in the sell-off of AI-linked chip stocks driven by fears of slower AI adoption."
+      },
+      {
+        "ticker": "SNDK",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares were among the steepest decliners, down about 6-7%, reflecting broad investor concern over the chip export legislation."
       },
       {
         "ticker": "TSM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as AMD's primary third-party manufacturer for wafer fabrication; no direct analysis provided."
+        "sentiment": "negative",
+        "sentiment_reasoning": "As the world's largest contract chipmaker, its shares fell about 3.6-4.4% as the downdraft spread beyond chip designers to manufacturers."
+      },
+      {
+        "ticker": "ASML",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares fell about 4.5-5% after the company warned the laws would worsen AI chip shortages and encourage China to develop its own chipmaking technology."
       }
     ]
   }

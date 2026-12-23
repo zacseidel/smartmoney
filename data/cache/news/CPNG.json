@@ -1,381 +1,232 @@
 [
   {
-    "id": "51031ffaf32ff231df32e6af7f7adbe8d57832efed0fb621b00214ebe75965f2",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Chips Lead Nasdaq 100 Rebound, Oracle Sinks 11%: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-11T17:14:37Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/06/53149689/semiconductors-memory-nasdaq-100-rebound-oracle-sinks-markets-thursday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "INTC",
-      "LRCX",
-      "KLAC",
-      "AMAT",
-      "SNDK",
-      "CPNG",
-      "ALB",
-      "ALBpA",
-      "ORCL",
-      "ORCLpD",
-      "CRM",
-      "GDDY",
-      "PTC",
-      "CHWY",
-      "EFX",
-      "Z",
-      "ZG",
-      "SMH",
-      "SOXX",
-      "IGV"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/11/3d-Render-Closeup-Of-Computer-Keyboard-W.jpeg",
-    "description": "The Nasdaq 100 rose 1.1% on Thursday, led by semiconductor equipment makers rallying on positive analyst upgrades and AI data-center demand outlook. However, Oracle plunged 11.6% despite record earnings, citing a $40 billion financing plan and 162% increase in capital spending for AI infrastructure. Software stocks broadly declined while small caps and chip-related equities outperformed.",
-    "keywords": [
-      "semiconductor equipment",
-      "AI data-center",
-      "capital spending",
-      "chip stocks",
-      "software selloff",
-      "tech rally"
-    ],
-    "insights": [
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America double-upgraded the stock with soaring CPU orders driving approximately 6% gain"
-      },
-      {
-        "ticker": "LRCX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cantor Fitzgerald raised price target from $320 to $425; stock surged 8.6% on semiconductor equipment demand"
-      },
-      {
-        "ticker": "KLAC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Price target increased to $2,500 from $2,000; jumped 8.1% on semiconductor equipment strength"
-      },
-      {
-        "ticker": "AMAT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Target raised to $650 from $575; climbed 7.0% on AI data-center demand and supply constraints"
-      },
-      {
-        "ticker": "SNDK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America raised price objective to $2,100 from $1,550 citing NAND supply tightening; surged 7.4%"
-      },
-      {
-        "ticker": "CPNG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "South Korea's privacy regulator issued record fine below feared maximum; stock up 11.3% as largest large-cap winner"
-      },
-      {
-        "ticker": "ALB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Lithium names rallied on Citi call for price recovery; climbed 7.7%"
-      },
-      {
-        "ticker": "ALBpA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Lithium names rallied on Citi call for price recovery; climbed 7.7%"
-      },
-      {
-        "ticker": "ORCL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Despite record fiscal Q4 earnings, plunged 11.6% due to $40 billion financing plan, $20 billion equity offering, and 162% capital spending increase to $55.7 billion for AI infrastructure, resulting in deeply negative free cash flow"
-      },
-      {
-        "ticker": "ORCLpD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Despite record fiscal Q4 earnings, plunged 11.6% due to $40 billion financing plan, $20 billion equity offering, and 162% capital spending increase to $55.7 billion for AI infrastructure, resulting in deeply negative free cash flow"
-      },
-      {
-        "ticker": "CRM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell more than 3% as software peer following Oracle's guidance and capital spending concerns"
-      },
-      {
-        "ticker": "GDDY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 5.5% as software sector declined following Oracle's disappointing guidance"
-      },
-      {
-        "ticker": "PTC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 6.3% as software stocks broadly declined on Oracle's capital spending concerns"
-      },
-      {
-        "ticker": "CHWY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 5.8%, extending losses from Wednesday's Q1 report that beat revenue/earnings but included cautious guidance and analyst downgrades"
-      },
-      {
-        "ticker": "EFX",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 6.2% among notable large-cap losers on the day"
-      },
-      {
-        "ticker": "Z",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 5.5% among notable large-cap losers"
-      },
-      {
-        "ticker": "ZG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 5.5% among notable large-cap losers"
-      },
-      {
-        "ticker": "SMH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied over 3% on broad semiconductor equipment strength and positive analyst upgrades"
-      },
-      {
-        "ticker": "SOXX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied over 3% on semiconductor equipment sector strength"
-      },
-      {
-        "ticker": "IGV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 1.3% as worst-performing industry group due to software sector selloff"
-      }
-    ]
-  },
-  {
-    "id": "67a48734d5c8e85a4463c647d9b1190b97b46fa428c7f99b73695655f8eb809c",
+    "id": "b29a0f5329598f565c872cdff1724bdae7b71378b7491da9a798143f68c51476",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Will SpaceX, Aiming for the Biggest IPO Ever, Soar After June 12? History Offers an Answer That's Remarkably Clear.",
-    "author": "Adria Cimino",
-    "published_utc": "2026-06-07T09:05:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/07/will-spacex-aiming-for-the-biggest-ipo-ever-soar-a/?source=iedfolrf0000001",
+    "title": "Booking vs. Coupang: Which Consumer Platform Is Seeing the Better Revenue Trend?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-22T19:25:01Z",
+    "article_url": "https://www.fool.com/coverage/charts/2026/12/22/booking-vs-coupang-which-consumer-platform-is-seeing-the-better-revenue-trend/?source=iedfolrf0000001",
     "tickers": [
-      "META",
-      "BABA",
-      "UBER",
-      "RIVN",
-      "DIDIY",
-      "CPNG",
-      "ARM",
-      "CRWV"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F873077%2Fgettyimages-ab63034-1200x933-4de46e9-1.jpg&w=1200&op=resize",
-    "description": "SpaceX is set to launch what could be the largest IPO ever on June 12, 2026, with a valuation of $1.77 trillion. While the company has impressive achievements in rocket launches, satellite internet (Starlink), and AI, historical data shows that 8 of the top 10 largest U.S. IPOs declined in their first year of trading. The article suggests cautious investors may want to wait for better entry points, while aggressive investors might view SpaceX as an early opportunity.",
-    "keywords": [
-      "SpaceX IPO",
-      "largest IPO",
-      "Elon Musk",
-      "Starlink",
-      "rocket launches",
-      "artificial intelligence",
-      "IPO performance",
-      "investment strategy"
-    ],
-    "insights": [
-      {
-        "ticker": "META",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Mentioned as one of the top 10 largest IPOs with a -31% return in its first 12 months, illustrating the historical pattern of large IPOs underperforming in their first year."
-      },
-      {
-        "ticker": "BABA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Cited as a top 10 largest IPO that declined -30% in its first 12 months, supporting the article's thesis that mega-IPOs typically underperform initially."
-      },
-      {
-        "ticker": "UBER",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Listed among top 10 IPOs with a -21% first-year return, reinforcing the pattern of large IPO underperformance."
-      },
-      {
-        "ticker": "RIVN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Included in the top 10 largest IPOs with a -67% first-year return, exemplifying significant losses for mega-IPO investors."
-      },
-      {
-        "ticker": "DIDIY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Cited as a top 10 IPO with the worst performance at -79% in its first year, demonstrating extreme downside risk for large IPOs."
-      },
-      {
-        "ticker": "CPNG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Listed among top 10 IPOs with a -65% first-year return, further supporting the cautionary narrative about mega-IPO performance."
-      },
-      {
-        "ticker": "ARM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Mentioned as an exception to the trend, with a +189% return in its first 12 months, showing that some large IPOs can significantly outperform."
-      },
-      {
-        "ticker": "CRWV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Referenced as a recent AI-focused IPO that surged over 300% in its first few months, suggesting potential for strong performance in high-growth sectors."
-      }
-    ]
-  },
-  {
-    "id": "9200444bcb65fc1bfd2489424c000d106e06ad5b1999ffea5bc33e8d24430f28",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "What to Know About This Fund's $194 Million Exit From a China Logistics Stock",
-    "author": "Jonathan Ponciano",
-    "published_utc": "2026-05-31T18:33:16Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/05/31/what-to-know-about-this-fund-s-usd194-million-exit-from-a-china-logistics-stock/?source=iedfolrf0000001",
-    "tickers": [
-      "YMM",
-      "NU",
+      "BKNG",
+      "PCLN",
       "CPNG"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1a599f395be31e2f508c3aa7decb988f9ce983b7-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Kontiki Capital Management sold its entire 20.38 million share stake in Full Truck Alliance (YMM) for approximately $193.84 million. Despite solid operational metrics including 5.5% revenue growth and 33% surge in transaction service revenue, the stock has underperformed, declining 24% over the past year. The fund's exit raises questions about whether the company can convert its growing network into faster earnings growth, as net income fell 22% year-over-year.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fcharts%2Fproduction%2Fprocessed%2Fbkng-cpng%2Fquarter%2Frevenue%2Fbar%2Fprimary%2Fstandard%2Flimit-8%2Flatest%2Fbkng-cpng_quarter_revenue_bar_primary_standard_limit8.png&w=1200&op=resize",
+    "description": "This article compares the revenue trends of Booking Holdings and Coupang over eight quarters. Booking's revenue peaked in the quarter ended September 30, 2025, and rose in only four of seven sequential quarters, though its seasonality is strong with Q3 as its best period. Coupang's revenue exceeded Booking's in every quarter examined and rose in four of seven sequential quarters, with steadier demand supported by groceries and restaurant delivery. The author concludes Coupang currently looks like the stronger company on revenue, while noting Booking's latest quarter was reduced by about $900 million due to a potential FTC judgment over pricing practices.",
     "keywords": [
-      "fund exit",
-      "China logistics",
-      "Full Truck Alliance",
-      "digital freight platform",
-      "stock underperformance",
-      "earnings decline",
-      "institutional selling"
+      "Booking Holdings",
+      "Coupang",
+      "revenue trend",
+      "seasonality",
+      "quarterly revenue",
+      "online travel",
+      "e-commerce",
+      "FTC judgment",
+      "Rocket Fresh",
+      "revenue comparison"
     ],
     "insights": [
       {
-        "ticker": "YMM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock down 24% over the past year significantly underperforming S&P 500; major fund completely exited position; net income fell 22% year-over-year despite revenue growth; muted growth outlook from management; disconnect between operational improvements and shareholder returns"
+        "ticker": "BKNG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Revenue peaked in Q3 2025 and rose in only four of seven sequential quarters, and the latest quarter was reduced by about $900 million from a potential FTC judgment. However, its seasonality is strong and predictable, with a growing year-over-year pattern in several quarters, and it is expanding through new partnerships and AI booking features, so the outlook is mixed."
       },
       {
-        "ticker": "NU",
+        "ticker": "PCLN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as top holding of Kontiki Capital ($469.10 million, 32.9% of AUM) but no specific news or performance data provided in article"
+        "sentiment_reasoning": "Revenue peaked in Q3 2025 and rose in only four of seven sequential quarters, and the latest quarter was reduced by about $900 million from a potential FTC judgment. However, its seasonality is strong and predictable, with a growing year-over-year pattern in several quarters, and it is expanding through new partnerships and AI booking features, so the outlook is mixed."
       },
       {
         "ticker": "CPNG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as second-largest holding of Kontiki Capital ($223.90 million, 15.7% of AUM) but no specific news or performance data provided in article"
+        "sentiment": "positive",
+        "sentiment_reasoning": "Coupang reported higher revenue than Booking in all eight quarters examined, showed steadier quarter-to-quarter demand supported by repeat grocery and restaurant delivery, and is growing year over year. The article describes it as the stronger company on revenue, though its revenue also rose in only four of seven sequential quarters."
       }
     ]
   },
   {
-    "id": "43a32c6dc75e87ec801fd6291f86a17afab60067ff2a97c98626edb2cf499ccc",
+    "id": "4caa2bb97f722d6c5e540002960d469ed55de62c307e9851950196222c7bd9bc",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Missed Out on Nvidia? Here's 1 AI Stock You Can Buy Right Now.",
-    "author": "Brett Schafer",
-    "published_utc": "2026-05-31T16:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/31/missed-out-on-nvidia-heres-1-ai-stock-you-can-buy/?source=iedfolrf0000001",
+    "title": "Advance Auto Parts vs. Coupang: Which Retail Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-16T13:34:05Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/16/advance-auto-parts-vs-coupang-which-retail-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
     "tickers": [
-      "CPNG",
-      "NVDA",
-      "MU",
-      "AMZN"
+      "AAP",
+      "CPNG"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F871942%2Fai7.jpg&w=1200&op=resize",
-    "description": "Coupang, a South Korean e-commerce platform, is presented as an undervalued AI stock opportunity. The company is integrating AI across warehouses, advertising, fintech, and food delivery, while launching its Coupang Intelligent Cloud. With 24 million active customers and $35 billion in annual revenue, the stock trades at a low valuation relative to growth potential, potentially benefiting from increased consumer spending driven by semiconductor industry bonuses.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F69f40bb519d54a304eecf520684b3cc6b62d3251-1290x860.jpg&w=1200&op=resize",
+    "description": "The article compares Advance Auto Parts (AAP), a U.S. auto parts retailer in a multi-year turnaround, with Coupang (CPNG), a South Korean e-commerce platform growing into new services and Taiwan. AAP has about 50% professional installer sales and a GAAP net income of about $100 million, but its debt is high and free cash flow was negative. Coupang grew revenue about 7% to roughly $36 billion but posted a GAAP net loss of about $1.4 billion, faces regulatory scrutiny and a 2025 data breach, and trades at a forward P/E near 73x. Analysts expect AAP's earnings to rise sharply, while Coupang is expected to return to profit in 2027. The author favors AAP as a speculative 'flyer' at a forward P/E of about 14x, versus the S&P 500's average of about 17x, while noting the choice depends on risk tolerance.",
     "keywords": [
-      "AI stocks",
+      "Advance Auto Parts",
+      "Coupang",
+      "retail stocks",
+      "turnaround",
+      "forward P/E",
+      "valuation",
+      "professional installers",
+      "WOW membership",
+      "Farfetch",
       "e-commerce",
       "South Korea",
-      "warehouse automation",
-      "undervalued",
-      "growth potential",
-      "semiconductor boom"
+      "net income",
+      "debt-to-equity",
+      "free cash flow",
+      "2027 outlook",
+      "regulatory risk"
     ],
     "insights": [
       {
-        "ticker": "CPNG",
+        "ticker": "AAP",
         "sentiment": "positive",
-        "sentiment_reasoning": "Positioned as an undervalued AI stock with strong growth catalysts including AI integration across multiple business segments, expansion into Taiwan with 100%+ YoY growth, customer loyalty, and potential consumer spending boost from semiconductor industry bonuses. Valuation appears attractive relative to projected revenue growth."
+        "sentiment_reasoning": "The author calls AAP worth a speculative 'flyer' for 2027 because its turnaround is making solid progress, net income is projected to rise sharply (with 2027 net income expected to double), and its forward P/E of about 14x is below the S&P 500 average. Concerns remain over high debt, negative free cash flow, weak recent sales, and an uneven turnaround, so the view is cautiously optimistic."
       },
       {
-        "ticker": "NVDA",
+        "ticker": "CPNG",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a past winner with premium valuations and major downside risks if AI spending boom slows. Used as a comparison point rather than a current recommendation."
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a recent AI stock winner that has already delivered significant gains, suggesting limited upside opportunity at current valuations."
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a business model comparison for Coupang's e-commerce marketplace structure, not as an investment recommendation."
+        "sentiment_reasoning": "Coupang has strong market dominance, growing revenue, and expected recovery to profit in 2027, and the author says it appears to have put most recent troubles behind it. However, shares trade at a steep forward P/E of about 73x, the company posted a large GAAP net loss, and it faces regulatory investigations and data-breach litigation, so the article does not favor it over AAP."
       }
     ]
   },
   {
-    "id": "c753cd875fd0cc7f7f40d80996d09f7c0852a825ed0b7d0a249ecdb39d2ebb1a",
+    "id": "d0ba8d1e4ea6d4fe6f61d43146a5bcfeb8b61f6c6cfa81babb9458a26894d50d",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Coupang, Inc. (CPNG) is Attracting Investor Attention: Here is What You Should Know",
+    "author": "Na",
+    "published_utc": "2026-12-16T13:00:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3046241/coupang-inc-cpng-is-attracting-investor-attention-here-is-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks_v1-3046241",
+    "tickers": [
+      "CPNG"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default29.jpg",
+    "description": "Coupang (CPNG) has gained 24.2% over the past month, outperforming the Zacks S&P 500 composite's -8.7% decline and the Zacks Internet - Commerce industry's -5.7% loss. Earnings estimates are unchanged over the past 30 days: the current quarter is expected to show a loss of $0.09 per share, the current fiscal year a loss of $0.60, and the next fiscal year a profit of $0.24. Revenue is projected to grow 19.6% in the current quarter and 8.8% for the current fiscal year. Coupang beat revenue and EPS estimates in its last reported quarter but has topped EPS consensus only three times in the last four quarters. It receives a Zacks Rank #3 (Hold), suggesting in-line performance with the broader market, and a Zacks Value Style Score of C, indicating it trades at par with peers.",
+    "keywords": [
+      "Coupang",
+      "CPNG",
+      "Zacks Rank",
+      "earnings estimate revisions",
+      "consensus estimate",
+      "revenue growth",
+      "Zacks Value Style Score",
+      "Internet - Commerce industry",
+      "stock valuation",
+      "Hold rating"
+    ],
+    "insights": [
+      {
+        "ticker": "CPNG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The stock rallied 24.2% in the past month and beat last quarter's revenue and EPS estimates, but earnings estimates are unchanged, it has losses projected for the current year, it beat EPS consensus only three times in four quarters, and it carries a Zacks Rank #3 (Hold) and a C valuation grade, suggesting in-line performance with the market."
+      }
+    ]
+  },
+  {
+    "id": "bc01945b55f2a451ec197e9ff4f7badd97e4abde3f194956455accf82e46acb1",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "3 Growth Stocks to Hold for the Next 20 Years",
-    "author": "Brett Schafer",
-    "published_utc": "2026-05-25T07:25:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/25/3-growth-stocks-to-hold-for-the-next-20-years/?source=iedfolrf0000001",
+    "title": "Coupang vs. MercadoLibre: Which International Consumer Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-15T17:16:01Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/15/coupang-vs-mercadolibre-which-international-consumer-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
     "tickers": [
-      "RELY",
       "CPNG",
-      "NU",
-      "AMZN",
-      "NFLX"
+      "MELI",
+      "AMZN"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F870268%2Fmeditate.jpg&w=1200&op=resize",
-    "description": "The article recommends three growth stocks for long-term 20-year portfolios: Remitly Global, a digital remittance disruptor with 25% revenue growth; Coupang, a South Korean e-commerce company down 70% from highs with Amazon-like potential; and Nu Holdings, a Latin American digital bank with 135 million customers and 42% revenue growth, all trading at attractive valuations.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F20bae7ad4d157f84baf346aa7e55b61bf1e1da85-6156x4104.jpg&w=1200&op=resize",
+    "description": "The article compares e-commerce rivals Coupang, which runs its own delivery network in Korea and Taiwan, and MercadoLibre, which pairs its marketplace with the Mercado Pago fintech arm across 18 Latin American countries. Coupang has higher reported losses and a 2026 hit from a distribution center fire and a data breach, but its WOW membership is at an all-time high and analysts expect a rebound in 2027. MercadoLibre shows much faster revenue growth and is expected to grow net income in 2027, but a proposed Brazilian digital tax could cut its profits by 7% to 14%. The author concludes that the tax risk is too high to ignore and favors Coupang, which trades at a premium but appears to be recovering.",
     "keywords": [
-      "growth stocks",
-      "long-term investing",
-      "digital disruption",
-      "remittances",
+      "Coupang",
+      "MercadoLibre",
       "e-commerce",
-      "digital banking",
-      "emerging markets"
+      "fintech",
+      "Mercado Pago",
+      "WOW membership",
+      "digital tax",
+      "Brazil",
+      "2027 outlook",
+      "consumer stocks",
+      "fulfillment network",
+      "data breach"
     ],
     "insights": [
       {
-        "ticker": "RELY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Leading market position in digital remittances with 37% send volume growth and 25% revenue growth. Expanding into new markets and services with significant untapped addressable market potential for sustained double-digit growth."
-      },
-      {
         "ticker": "CPNG",
         "sentiment": "positive",
-        "sentiment_reasoning": "Stock down 70% from highs presenting a bargain entry point. Revenue nearly doubled since IPO to $35 billion. Trading at only $28 billion market cap with recovery underway post-boycott and expected acceleration back to double-digit growth in 2026."
+        "sentiment_reasoning": "The author picks Coupang as the better 2027 buy. Its WOW membership recently hit an all-time high, the company appears to be recovering from its 2026 setbacks, and analysts expect sales to grow about 17% to $44 billion in 2027 with a return to profit. Its premium valuation and recent net loss temper the view."
       },
       {
-        "ticker": "NU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest bank by customer count in Latin America with 135 million active users. Growing 42% year-over-year in constant currency with attractive P/E ratio of 20. Strong unit economics with monthly revenue per customer at record $15.90."
+        "ticker": "MELI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "MercadoLibre shows strong growth, with revenue up about 46% year-on-year in the latest quarter and analysts expecting revenue to rise about 37% in 2027. However, margins are under pressure from higher energy costs, 2026 net income estimates have been revised down, and a proposed Brazilian digital tax could cut profits by 7% to 14%, which the author sees as too high a risk."
       },
       {
         "ticker": "AMZN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a historical benchmark for durable revenue growth over 20 years, used as comparison model for Coupang's potential rather than as a current recommendation."
+        "sentiment_reasoning": "Amazon is mentioned only as a well-funded competitor that MercadoLibre faces in a highly competitive market. The article offers no assessment of its performance or outlook."
+      }
+    ]
+  },
+  {
+    "id": "6c231b8154c388f4056edc87496039a7ffa827a966450bec4b36c50aebd2db93",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Chewy vs. Coupang: Which Stock Is a Better Buy for 2027?",
+    "author": "Sara Appino",
+    "published_utc": "2026-12-08T15:33:46Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/08/chewy-vs-coupang-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+    "tickers": [
+      "CHWY",
+      "CPNG"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F497213577468110e4ae04f3160ed91a99378c474-1280x853.jpg&w=1200&op=resize",
+    "description": "The article compares Chewy and Coupang as e-commerce investments. Chewy, a U.S. pet retailer, is profitable with about 5.9% revenue growth, a subscription-driven Autoship program, and a lower valuation (forward P/E 25.8x vs. 67.8x). Coupang, a South Korea and Taiwan e-commerce leader, has larger scale and faster revenue growth (7.4%) but posted a GAAP net loss of about $1.4 billion and a recent quarterly loss tied to a warehouse fire and its 2025 data breach. The author prefers Chewy for 2027 due to its profitability, loyal repeat customers, and growing pet health business.",
+    "keywords": [
+      "Chewy",
+      "Coupang",
+      "e-commerce",
+      "pet retail",
+      "Autoship",
+      "subscription model",
+      "valuation",
+      "forward P/E",
+      "net loss",
+      "data breach",
+      "South Korea",
+      "2027 investing"
+    ],
+    "insights": [
+      {
+        "ticker": "CHWY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Chewy is profitable with GAAP net income of about $273.7 million, grows revenue at a mid-single-digit pace, has a loyal Autoship base generating nearly 85% of sales, and trades at a lower valuation (forward P/E 25.8x, P/S 0.6x). The author explicitly picks it for 2027, though it faces competition, cut its outlook in June, and has modest margins."
       },
       {
-        "ticker": "NFLX",
+        "ticker": "CPNG",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as an example of a company that delivered 100-bagger returns through sustained double-digit growth, used as historical reference rather than current recommendation."
+        "sentiment_reasoning": "Coupang has the larger scale and faster revenue growth (about 7.4%) and has recovered customer count after its data breach. However, it posted a GAAP net loss of about $1.4 billion, a third consecutive quarterly operating loss, a premium valuation (forward P/E 67.8x), and ongoing regulatory and litigation risks, leading the author to favor Chewy instead."
       }
     ]
   }

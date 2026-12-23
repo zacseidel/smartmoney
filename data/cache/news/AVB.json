@@ -1,5 +1,98 @@
 [
   {
+    "id": "d9cefd21e0b4e03383372535686b9cab8c8ff1e1becf8b45440e468ea0a3af04",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Meet the Newest Stock in the S&P 500. It Soared 424% Since Its 2024 IPO, and It's a Buy Right Now, According to Wall Street",
+    "author": "Danny Vena, Cpa",
+    "published_utc": "2026-08-17T16:35:37Z",
+    "article_url": "https://www.fool.com/investing/2026/08/17/meet-the-newest-stock-in-the-s-and-p-500-it-soared-424-since-its-2024-ipo-and-it-s-a-buy-right-now-according-to-wall-street/?source=iedfolrf0000001",
+    "tickers": [
+      "RDDT",
+      "AVB"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F27f5457458ed53b231b566a9d418af4ea776d0d9-1200x800.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
+    "description": "Reddit has been added to the S&P 500 Index, joining as one of just 14 companies to achieve this milestone in 2026. Since its mid-2024 IPO, Reddit stock has surged 424%. The company reported strong Q2 results with 61% year-over-year revenue growth to $805 million and 178% EPS growth. Wall Street analysts remain bullish, with 21 of 33 analysts maintaining buy ratings and an average price target of $215, suggesting 21% upside potential. Despite trading at 40x current earnings, the stock's forward valuation of 23x earnings and human-powered content advantage in an AI-dominated market make it attractive to investors.",
+    "keywords": [
+      "S&P 500 inclusion",
+      "IPO performance",
+      "revenue growth",
+      "profitability",
+      "analyst ratings",
+      "human-created content",
+      "AI alternative",
+      "social media",
+      "advertising growth"
+    ],
+    "insights": [
+      {
+        "ticker": "RDDT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong financial performance with 61% YoY revenue growth, 178% EPS growth, and 8 consecutive quarters of 60%+ growth. S&P 500 inclusion validates the company. Majority of analysts (21 of 33) maintain buy ratings with average price target of $215 (21% upside). Unique human-powered content model provides competitive advantage in AI-dominated market. Daily and weekly active users growing at 18% and 24% respectively."
+      },
+      {
+        "ticker": "AVB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as the company being replaced by Reddit in the S&P 500 Index. No performance data or analysis provided in the article."
+      }
+    ]
+  },
+  {
+    "id": "01a96a8f60ad2dd0c92a1cbe140232c579bebbcc4ebe553e4c7ed6eafb2cdb1e",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Reddit Joins the S&P 500 Tuesday. Here's What History Says Could Come Next -- and What Investors Should Know.",
+    "author": "Daniel Sparks",
+    "published_utc": "2026-08-15T14:34:00Z",
+    "article_url": "https://www.fool.com/investing/2026/08/15/reddit-joins-the-sp-500-tuesday-heres-what-history/?source=iedfolrf0000001",
+    "tickers": [
+      "RDDT",
+      "AVB",
+      "EQR",
+      "TSLA"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F883741%2Frddt.png&w=1200&op=resize",
+    "description": "Reddit will join the S&P 500 on Tuesday, Aug. 18, replacing AvalonBay Communities. While the stock surged 13% on the announcement, historical research shows the index inclusion bump has shrunk significantly over decades\u2014from 7.4% in the 1990s to less than 1% in the 2010s. Reddit's strong revenue growth and profitability are offset by concerns about Google's AI-generated search answers reducing referral traffic, and the stock's 40x earnings valuation leaves little room for disappointment.",
+    "keywords": [
+      "S&P 500 inclusion",
+      "index addition",
+      "stock rally",
+      "search referral traffic",
+      "AI-generated answers",
+      "valuation concerns"
+    ],
+    "insights": [
+      {
+        "ticker": "RDDT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While the stock jumped 13% on S&P 500 inclusion news, historical data shows such rallies typically fade. Reddit has strong fundamentals (60%+ YoY revenue growth, profitable), but faces structural headwinds from Google's AI search answers reducing traffic. Trading at 40x earnings leaves limited margin for error."
+      },
+      {
+        "ticker": "AVB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Being removed from the S&P 500 due to acquisition by Equity Residential. Historical data shows deletions have minimal impact in recent years (0.6% in 2010s), so the removal itself is unlikely to significantly affect the stock."
+      },
+      {
+        "ticker": "EQR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Acquiring AvalonBay Communities, which is a neutral corporate action with no clear positive or negative implications mentioned in the article."
+      },
+      {
+        "ticker": "TSLA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Referenced as an exception to the declining S&P 500 inclusion effect, with a notable 2020 inclusion rally. Used as an example of when the index badge can still deliver significant value."
+      }
+    ]
+  },
+  {
     "id": "05710984d22f49415c7728d6df8353823623a298084c1dc0815ac1830beae023",
     "publisher": {
       "name": "The Motley Fool",
@@ -148,95 +241,6 @@
         "ticker": "AVB",
         "sentiment": "neutral",
         "sentiment_reasoning": "Mentioned as a top holding of Waterfall Asset Management ($12.28M, 10.7% of AUM) and recommended by The Motley Fool, but no specific news or analysis provided in the article."
-      }
-    ]
-  },
-  {
-    "id": "c5079c8b58002314fc85b8e5bb2f0448316b12ec2bc06916a184f131430894a4",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Waterfall Asset Management Takes Stake in National Storage Affiliates as Higher Rates Reshape REIT Growth",
-    "author": "Eric Trie",
-    "published_utc": "2026-03-01T00:35:13Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/02/28/waterfall-asset-management-takes-stake-in-national-storage-affiliates-as-higher-rates-reshape-reit-growth/?source=iedfolrf0000001",
-    "tickers": [
-      "NSA",
-      "NSApA",
-      "NSApB",
-      "CPT",
-      "AVB"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F37a7f80f063688ddbd3b84d74a534e9e7a0367b6-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "Waterfall Asset Management has initiated a new position in National Storage Affiliates Trust (NSA), purchasing 297,700 shares valued at $8.42 million. The investment comes as the self-storage REIT sector faces headwinds from cooling rent growth post-pandemic and elevated borrowing costs, making acquisition-driven growth more challenging.",
-    "keywords": [
-      "self-storage REIT",
-      "higher interest rates",
-      "acquisition growth",
-      "rent growth cooling",
-      "institutional investment",
-      "real estate investment trust"
-    ],
-    "insights": [
-      {
-        "ticker": "NSA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While Waterfall's investment signals confidence in the company, the article emphasizes structural headwinds including cooling post-pandemic demand, elevated borrowing costs, and slowing rent growth. The investment is positive but tempered by challenging market conditions that require disciplined capital allocation."
-      },
-      {
-        "ticker": "NSApA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While Waterfall's investment signals confidence in the company, the article emphasizes structural headwinds including cooling post-pandemic demand, elevated borrowing costs, and slowing rent growth. The investment is positive but tempered by challenging market conditions that require disciplined capital allocation."
-      },
-      {
-        "ticker": "NSApB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While Waterfall's investment signals confidence in the company, the article emphasizes structural headwinds including cooling post-pandemic demand, elevated borrowing costs, and slowing rent growth. The investment is positive but tempered by challenging market conditions that require disciplined capital allocation."
-      },
-      {
-        "ticker": "CPT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as Waterfall's top holding (12.1% of AUM), indicating confidence, but operates in the same self-storage sector facing similar headwinds of cooling demand and higher rates."
-      },
-      {
-        "ticker": "AVB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Second-largest holding for Waterfall (12.0% of AUM) and recommended by The Motley Fool, but faces similar real estate sector challenges from elevated interest rates affecting growth prospects."
-      }
-    ]
-  },
-  {
-    "id": "77967b3d675395e1623a39e53b31e9d13cc364a2ea16012170b23f24f8106f4a",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "If You'd Invested $1,000 in AvalonBay Communities (AVB) 5 Years Ago, Here's How Much You'd Have Today",
-    "author": "Matt Dilallo",
-    "published_utc": "2025-08-22T09:17:00Z",
-    "article_url": "https://www.fool.com/investing/2025/08/22/if-youd-invested-1000-in-avalonbay-communities-avb/?source=iedfolrf0000001",
-    "tickers": [
-      "AVB"
-    ],
-    "image_url": "https://g.foolcdn.com/editorial/images/827325/an-apartment-complex-with-the-dallas-skyline-in-the-background.jpg",
-    "description": "An investment of $1,000 in AvalonBay Communities five years ago would now be worth $1,490, representing an 8.3% average annual total return, driven by recovery in coastal rental markets and expansion into Sun Belt growth regions.",
-    "keywords": [
-      "real estate",
-      "REIT",
-      "apartment communities",
-      "rental housing",
-      "pandemic impact"
-    ],
-    "insights": [
-      {
-        "ticker": "AVB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong performance with 8.3% average annual return, high occupancy rates, steady rent growth, strategic market expansion, and consistent dividend payments"
       }
     ]
   }

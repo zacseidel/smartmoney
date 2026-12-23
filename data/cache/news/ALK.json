@@ -1,393 +1,223 @@
 [
   {
-    "id": "0471aabb558ce42a92f84878ea63616fe01236d2d331036b047dfd71d56ad791",
+    "id": "64e76acb407ed9ada945e314da00664fb03fee945542f6c69140f30394a9f3c8",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Here's Why Alaska Air Shares Popped Higher This Week",
-    "author": "Lee Samaha",
-    "published_utc": "2026-05-30T10:07:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/30/heres-why-alaska-air-shares-popped-higher-this-wee/?source=iedfolrf0000001",
+    "title": "Alaska Air Group (ALK) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+    "author": "Na",
+    "published_utc": "2026-12-22T22:15:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3049408/alaska-air-group-alk-sees-a-more-significant-dip-than-broader-market-some-facts-to-know?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3049408",
     "tickers": [
-      "ALK",
-      "LUV",
-      "DAL"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F872479%2Fgettyimages-1067793002-1201x800-5b2df79.jpg&w=1200&op=resize",
-    "description": "Alaska Air Group shares rose 12.7% this week as airline stocks climbed amid rising jet fuel costs. Southwest Airlines CEO's comments about successfully implementing seven consecutive fare increases without demand drops suggest airlines can offset fuel cost increases with higher prices. This positive trend could help Alaska Air recover from significant fuel cost headwinds that were expected to impact earnings.",
-    "keywords": [
-      "airline stocks",
-      "jet fuel prices",
-      "fare increases",
-      "earnings recovery",
-      "demand strength",
-      "Strait of Hormuz closure"
-    ],
-    "insights": [
-      {
-        "ticker": "ALK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock rose 12.7% this week. Management commentary from competitor Southwest suggests airlines can successfully pass fuel cost increases to customers through higher fares without losing demand, which could help Alaska Air offset its projected $3+ EPS impact from fuel costs in Q2."
-      },
-      {
-        "ticker": "LUV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "CEO's presentation revealed seven consecutive successful fare increases with no demand drop-off and growing confidence in covering fuel increases with revenue increases, indicating strong pricing power and demand resilience in the airline sector."
-      },
-      {
-        "ticker": "DAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Previously reported strong demand continuing from Q1 into Q2 despite rising fuel costs, demonstrating robust end-demand and pricing power in the airline industry."
-      }
-    ]
-  },
-  {
-    "id": "dfb7203a6069f6dfa8365fc88c2090f64ac10af29c671a8cd69e7c3ae509bce9",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "S&P 500 Rebounds Ahead Of Nvidia's Print, Oil Sinks 5% On Iran Truce Hopes: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-20T17:19:12Z",
-    "article_url": "https://www.benzinga.com/trading-ideas/movers/26/05/52699404/stocks-rebound-oil-sinks-5-percent-iran-truce-hopes-nvidia-markets-wednesday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "NVDA",
-      "AMD",
-      "LRCX",
-      "INTC",
-      "MU",
-      "ALAB",
-      "ENPH",
-      "W",
-      "ALK",
-      "XOM",
-      "CVX",
-      "CF",
-      "TGT",
-      "ADI",
-      "HAS",
-      "RDDT"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/20/Wall-Street-Still-Bets-On-Rally.jpeg",
-    "description": "U.S. stock markets rebounded midday Wednesday as oil prices fell over 5% on hopes of U.S.-Iran de-escalation. The S&P 500 climbed 0.9% to 7,418, with the Russell 2000 outperforming at +2.3%. Semiconductor stocks led gains ahead of Nvidia's earnings, while energy stocks declined. Airlines benefited from lower fuel costs, but energy companies and some earnings reporters faced headwinds.",
-    "keywords": [
-      "S&P 500",
-      "Nvidia earnings",
-      "oil prices",
-      "Iran negotiations",
-      "semiconductors",
-      "energy sector",
-      "airlines",
-      "Strait of Hormuz"
-    ],
-    "insights": [
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock climbed 2% ahead of quarterly earnings report, with semiconductor sector broadly rallying in anticipation of strong results"
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 8% as chip names rallied, positioning for positive read-through from Nvidia's earnings"
-      },
-      {
-        "ticker": "LRCX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 7% as semiconductor cohort positioned for upbeat Nvidia results"
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 5.6% as part of broad semiconductor sector strength ahead of Nvidia earnings"
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added 3.2% as chip sector rallied in anticipation of Nvidia earnings"
-      },
-      {
-        "ticker": "ALAB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 14.5% after Evercore ISI raised price target citing accelerating AI-connectivity demand"
-      },
-      {
-        "ticker": "ENPH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 11.1% in sympathy with clean-energy rebound following pre-order opening for new product"
-      },
-      {
-        "ticker": "W",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 10.7% after first-quarter earnings showed 7.4% revenue growth and return to active-customer growth"
-      },
-      {
-        "ticker": "ALK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 10.1% as airlines benefited from lower oil prices reducing jet fuel costs"
-      },
-      {
-        "ticker": "XOM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 2.3% as oil prices fell 5% on Iran de-escalation hopes"
-      },
-      {
-        "ticker": "CVX",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 1.8% as crude oil prices declined significantly on geopolitical de-escalation"
-      },
-      {
-        "ticker": "CF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 5.45% amid rising expectations of U.S.-Iran peace deal"
-      },
-      {
-        "ticker": "TGT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 3.9% despite beating EPS and revenue estimates, as investors focused on rising SG&A costs and lower operating margins"
-      },
-      {
-        "ticker": "ADI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 7% despite beating Q2 EPS and revenue estimates, as Q3 EPS guidance of $3 was viewed as light"
-      },
-      {
-        "ticker": "HAS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 7.5% as investors focused on second-quarter disruption from a cyber breach despite first-quarter EPS beat"
-      },
-      {
-        "ticker": "RDDT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 6.40% due to lingering downgrade pressure and concerns over ad-spend visibility"
-      }
-    ]
-  },
-  {
-    "id": "bc3ba53897080d620f4384d4f61727424a661ee0f1c81d4d4968128f31ecec1a",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Privium Fund Buys $15.97 Million Stake in Alaska Air Amid Fuel Cost Crisis",
-    "author": "Sara Appino",
-    "published_utc": "2026-05-05T19:17:48Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/05/05/privium-fund-buys-usd15-97-million-stake-in-alaska-air-amid-fuel-cost-crisis/?source=iedfolrf0000001",
-    "tickers": [
-      "ALK",
-      "VOO",
-      "MSFT"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa8dc9bdd81bcb1d3921f5c802e4640087b0081c9-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Privium Fund Management increased its Alaska Air Group position by 331,300 shares worth approximately $15.97 million in Q1 2026, making ALK its largest individual stock holding at 6.44% of fund AUM. The investment appears contrarian given Alaska Air's $193 million quarterly loss and suspended earnings guidance due to surging fuel costs from Middle East conflicts, which are expected to add $600 million in expenses this quarter.",
-    "keywords": [
-      "Alaska Air Group",
-      "fuel costs",
-      "airline stocks",
-      "Hawaiian Airlines acquisition",
-      "contrarian investment",
-      "quarterly loss",
-      "jet fuel prices"
-    ],
-    "insights": [
-      {
-        "ticker": "ALK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company posted a $193 million quarterly loss, suspended full-year earnings guidance, faces $600 million in additional fuel expenses this quarter, and is underperforming the S&P 500 by 48 percentage points over one year. While Privium's investment could be seen as contrarian betting on recovery, the fundamental challenges (high fuel costs, thin margins, integration risks from Hawaiian Airlines acquisition) present significant near-term headwinds."
-      },
-      {
-        "ticker": "VOO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as Privium Fund's largest holding at $71.67 million (36.3% of AUM), indicating strong confidence in broad market exposure and the S&P 500's performance as a core portfolio component."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Included in Privium Fund's top five holdings at $9.70 million (4.9% of AUM), reflecting confidence in the technology sector and the company's growth prospects."
-      }
-    ]
-  },
-  {
-    "id": "13c746ba130c2c5b326fd13be0cbc20714cea60c7e368b8fb1cddc0dd118aa2b",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Stock Market Today, May 1: JetBlue Airways Rises on News That Spirit Airlines Bailout May Not Happen",
-    "author": "Emma Newbery",
-    "published_utc": "2026-05-01T22:03:53Z",
-    "article_url": "https://www.fool.com/coverage/stock-market-today/2026/05/01/stock-market-today-may-1-jetblue-airways-rises-on-news-that-spirit-airlines-bailout-may-not-happen/?source=iedfolrf0000001",
-    "tickers": [
-      "JBLU",
-      "LUV",
       "ALK"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdbf4812d84ab78c74b512c7cb2e4d70bee11215c-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "JetBlue Airways stock rose 4.40% on May 1, 2026, as investors reacted positively to news that Spirit Airlines may not secure a $500 million government bailout. Despite missing Q1 earnings targets due to high fuel costs, JetBlue's turnaround plan to recapture fuel costs through pricing and efficiency measures was well-received. A potential Spirit Airlines shutdown could allow JetBlue to expand by acquiring key airport routes and gate slots.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default22.jpg",
+    "description": "Alaska Air Group (ALK) closed at $35.72, down 1.62% in the latest session, underperforming the S&P 500's 0.42% loss and the Nasdaq's 1.08% drop. The stock has fallen 2.18% over the past month, while the S&P 500 gained 6.24% and the Transportation sector rose 1.96%. Analysts expect quarterly EPS of -$2.06, a 579.07% decline year over year, on revenue of $4.08 billion, up 12.45%. Full-year consensus calls for EPS of -$5.05 and revenue of $15.77 billion. Consensus EPS estimates have fallen 2.81% over the past month, and the stock holds a Zacks Rank #3 (Hold). Its industry, Transportation - Airline, ranks in the top 39% of Zacks industries.",
     "keywords": [
-      "airline stocks",
-      "fuel prices",
-      "Middle East tensions",
-      "Spirit Airlines bailout",
-      "earnings miss",
-      "pricing strategy",
-      "airport routes"
+      "Alaska Air Group",
+      "ALK",
+      "Zacks Rank",
+      "earnings per share",
+      "consensus estimate",
+      "Transportation - Airline",
+      "Zacks Industry Rank",
+      "stock performance",
+      "earnings estimate revisions",
+      "S&P 500"
     ],
     "insights": [
       {
-        "ticker": "JBLU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock rose 4.40% due to potential competitor exit (Spirit Airlines bailout failure), which could provide expansion opportunities. Despite Q1 earnings miss, analyst price target was raised and the company's turnaround plan was positively received by Wall Street."
-      },
-      {
-        "ticker": "LUV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Stock closed up 2.22%, showing modest positive movement, but mixed sentiment across the airline group due to ongoing fuel price pressures from Middle East tensions."
-      },
-      {
         "ticker": "ALK",
         "sentiment": "negative",
-        "sentiment_reasoning": "Stock fell 1.43%, reflecting negative sentiment in the airline sector despite some peers gaining, likely due to high fuel costs and industry headwinds."
+        "sentiment_reasoning": "The stock fell 1.62% in the latest session and 2.18% over the past month, lagging the S&P 500's gains. Projected quarterly and full-year EPS show steep year-over-year declines, and consensus EPS estimates were revised downward 2.81% in the past month. The Zacks Rank of #3 (Hold) signals a neutral outlook rather than a strong buy or sell."
       }
     ]
   },
   {
-    "id": "05bccc93f0c6151d4530a287b84a5d2c9e72a7b6cb7924db929938fc7363f5b6",
+    "id": "4bc40d35f4dd9cbf5ede544c2a3ccc218136c511064c95c68418611278fc0df1",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Alaska Air Anticipates $600 Million In Increased Fuel Cost",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-04-21T17:06:41Z",
-    "article_url": "https://www.benzinga.com/markets/earnings/26/04/51948627/alaska-air-anticipates-600-million-in-increased-fuel-cost?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "5 Broker-Liked Stocks Amid Fed's Renewed Monetary Tightening",
+    "author": "Na",
+    "published_utc": "2026-12-17T15:01:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047155/5-broker-liked-stocks-amid-fed-s-renewed-monetary-tightening?cid=CS-ZC-FT-analyst_blog|rw-3047155",
+    "tickers": [
+      "CBRL",
+      "APTV",
+      "AAL",
+      "ALK",
+      "BLDR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/74/190.jpg",
+    "description": "The Federal Reserve raised interest rates by 25 basis points, a widely expected move, as persistent inflation, subdued consumer confidence, geopolitical uncertainty, and a technology sell-off unsettled markets and raised doubts about the sustainability of the AI-driven rally. The article argues investors should stay invested and consider broker-favored stocks, selected through a screen based on upward earnings estimate revisions, low price-to-sales ratios, minimum price and volume thresholds, and market capitalization. Highlighted picks include Cracker Barrel (Zacks Rank #1, strong estimate upgrades), Aptiv (consistent earnings beats, Versigent separation supporting debt reduction), American Airlines (solid leisure demand offset by high debt), Alaska Air Group (Hawaiian integration and loyalty growth), and Builders FirstSource (acquisitions, market-share gains, and productivity initiatives, though it has missed earnings more often than it has beaten them).",
+    "keywords": [
+      "broker recommendations",
+      "earnings estimate revisions",
+      "Federal Reserve",
+      "interest rates",
+      "inflation",
+      "market volatility",
+      "AI rally",
+      "technology sell-off",
+      "stock screen",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "CBRL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Holds a Zacks Rank #1 (Strong Buy) and its current-year consensus earnings estimate has been revised up 41.7% over the past 60 days, signaling strong analyst confidence."
+      },
+      {
+        "ticker": "APTV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expansion into robotics, data centers and industrial markets, the Versigent separation aiding debt reduction and buybacks, and a strong earnings beat record (above consensus in each of the last four quarters, averaging 7.3%) support a favorable view, tempered by a Zacks Rank #3 (Hold)."
+      },
+      {
+        "ticker": "AAL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong leisure travel demand and network expansion are positives, but high fuel costs and high debt levels offset them, and the company has a mixed earnings record with a Zacks Rank #3 (Hold)."
+      },
+      {
+        "ticker": "ALK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Supportive demand, Hawaiian Airlines integration, fleet renewal, and the Atmos Rewards loyalty platform support growth, and the company beat earnings estimates in three of the last four quarters, though it carries a Zacks Rank #3."
+      },
+      {
+        "ticker": "BLDR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Acquisitions, market-share gains, digital investments, and positive cash flow are constructive, but the company missed earnings estimates three of the last four quarters with an average miss of 4.8%, and it carries a Zacks Rank #3 (Hold)."
+      }
+    ]
+  },
+  {
+    "id": "714c92838e80d6db97517c24dc57ced7a0146c765e5615591e13b4cf91738f57",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "What\u2019s New on Florida\u2019s Historic Coast for 2027",
+    "author": "Na",
+    "published_utc": "2026-12-17T15:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/17/3423695/0/en/what-s-new-on-florida-s-historic-coast-for-2027.html",
+    "tickers": [
+      "UAL",
+      "ALK"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/06927f61-092f-4f2d-ae9a-2d032e7415eb",
+    "description": "Florida's Historic Coast (St. Augustine, Ponte Vedra and The Beaches) is expanding its appeal heading into 2027. Ponte Vedra Inn & Club is undergoing a multimillion-dollar oceanfront renovation ahead of its 2028 centennial, with its Sports Club open and its Surf Club due in spring 2027. The Kessler Collection has reopened the historic Casa Monica as Grand Bohemian Casa Monica, a 137-room luxury hotel with a new pool lounge and spa. New dining options include The Wharf Oyster Bar, a over-the-water seafood restaurant set for December 2026, and new chef hires at Asado Life, along with several other openings. New nonstop flights from United Airlines (San Francisco, starting March 29, 2027) and Alaska Airlines (Seattle, starting June 24, 2027) will connect Jacksonville International Airport to the West Coast.",
+    "keywords": [
+      "St. Augustine",
+      "Ponte Vedra",
+      "Florida's Historic Coast",
+      "resort renovation",
+      "luxury hotel",
+      "dining",
+      "MICHELIN",
+      "nonstop flights",
+      "United Airlines",
+      "Alaska Airlines",
+      "Jacksonville International Airport",
+      "tourism",
+      "2027"
+    ],
+    "insights": [
+      {
+        "ticker": "UAL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article announces new twice-weekly nonstop service between San Francisco and Jacksonville starting March 29, 2027, which expands its route network and gives it access to a new travel market."
+      },
+      {
+        "ticker": "ALK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article announces daily nonstop service between Seattle and Jacksonville starting June 24, 2027, which adds a new route and broadens its footprint in the Southeast."
+      }
+    ]
+  },
+  {
+    "id": "1de7f4a70829ed8d81e725868c391c6a8ded62a08559464f564667320ab0d8c3",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Alaska Air Group (ALK) Stock Falls Amid Market Uptick: What Investors Need to Know",
+    "author": "Na",
+    "published_utc": "2026-12-16T22:00:01Z",
+    "article_url": "https://www.zacks.com/stock/news/3046728/alaska-air-group-alk-stock-falls-amid-market-uptick-what-investors-need-to-know?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v2-3046728",
     "tickers": [
       "ALK",
-      "BAC",
-      "BACpB",
-      "BACpE",
-      "BACpK",
-      "BACpL",
-      "BACpM",
-      "BACpN",
-      "BACpO",
-      "BACpP",
-      "BACpQ",
-      "BACpS",
-      "BMLpG",
-      "BMLpH",
-      "BMLpJ",
-      "BMLpL",
-      "MERpK"
+      "TLSS"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/04/21/Everett--Wa--Usa---February-16--2024-Clo.jpeg?width=1200&height=800&fit=crop",
-    "description": "Alaska Air Group reported Q1 2026 losses of $1.68 per share, missing analyst expectations of $1.34, with sales of $3.30 billion slightly below the $3.31 billion estimate. The company suspended full-year guidance due to fuel price volatility and projects $600 million in additional fuel expenses for Q2, representing a $3.60 per share earnings impact. However, the company extended its co-branded credit card agreement with Bank of America, expected to accelerate loyalty program growth.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default10.jpg",
+    "description": "Alaska Air Group (ALK) closed at $36.64, down 3.38% in the latest session, lagging the S&P 500's 1.17% gain. The stock is up 4% over the past month, outperforming the Transportation sector's 6.79% loss and the S&P 500's 8.7% loss. Zacks consensus expects an upcoming quarterly EPS of -$2.05 (a 576.74% decline year over year) on revenue of $4.1 billion (up 12.95%). Full-year estimates call for EPS of -$5.05 and revenue of $15.79 billion. The Zacks Consensus EPS estimate has been unchanged over the last 30 days, and ALK holds a Zacks Rank #3 (Hold). The Transportation-Airline industry ranks in the bottom 42% of Zacks industries.",
     "keywords": [
-      "earnings miss",
-      "fuel costs",
-      "guidance suspension",
-      "credit card partnership",
-      "loyalty program",
-      "capacity growth",
-      "unit revenue"
+      "Alaska Air Group",
+      "ALK",
+      "Zacks Rank",
+      "earnings estimate",
+      "airline industry",
+      "Transportation sector",
+      "stock performance",
+      "consensus estimate",
+      "quarterly earnings",
+      "revenue forecast"
+    ],
+    "insights": [
+      {
+        "ticker": "ALK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The stock fell 3.38% in the latest session and faces a sharply projected year-over-year earnings decline (EPS of -$2.05 quarterly, -$5.05 full-year). However, it gained 4% over the past month, outperforming its sector, revenue is expected to grow, and the Zacks Rank is a neutral #3 (Hold) with unchanged estimates, so the overall picture is mixed."
+      },
+      {
+        "ticker": "TLSS",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The sector lost 6.79% over the past month, and the airline industry ranks in the bottom 42% of Zacks industries, signaling weak relative strength."
+      }
+    ]
+  },
+  {
+    "id": "50555e83e9c4a2f3b37f89683dd44ffee14b05b353d07d3e51bcfeb23f0fed96",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Alaska Air Group (ALK) Stock Moves -1.96%: What You Should Know",
+    "author": "Na",
+    "published_utc": "2026-12-10T22:00:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3044275/alaska-air-group-alk-stock-moves-1-96-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v2-3044275",
+    "tickers": [
+      "ALK"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default346.jpg",
+    "description": "Alaska Air Group (ALK) closed the latest session down 1.96% at $35.06, a smaller decline than the S&P 500's 2.91% loss, though it has fallen 12.84% over the past month versus the S&P 500's 3.74% drop. Analysts expect a steep year-over-year earnings decline, with quarterly EPS projected at -$2.05 and full-year EPS at -$5.04, while quarterly revenue is forecast to rise 13.27% to $4.11 billion and full-year revenue to $15.79 billion. The Zacks Consensus EPS estimate has fallen 10.7% over the past month, and the stock carries a Zacks Rank #3 (Hold), while its airline industry ranks in the bottom 30% of Zacks industries.",
+    "keywords": [
+      "Alaska Air Group",
+      "ALK",
+      "Zacks Rank",
+      "earnings estimates",
+      "airline industry",
+      "stock performance",
+      "consensus estimate",
+      "transportation sector"
     ],
     "insights": [
       {
         "ticker": "ALK",
         "sentiment": "negative",
-        "sentiment_reasoning": "Company missed Q1 earnings expectations, suspended full-year guidance due to fuel price volatility, projects $600 million in increased fuel costs impacting earnings by $3.60 per share, and stock declined 2.02% on the news. Weak Benzinga Edge profile noted across growth and momentum pillars."
-      },
-      {
-        "ticker": "BAC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BACpS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BMLpG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BMLpH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BMLpJ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "BMLpL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
-      },
-      {
-        "ticker": "MERpK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bank of America secured a multi-year extension of its co-branded credit card agreement with Alaska Air and became the single issuer of all co-brand credit cards for the Atmos Rewards program, positioning it to benefit from accelerated growth of Alaska's loyalty platform beyond the previously outlined $150 million in profit."
+        "sentiment_reasoning": "The stock fell 12.84% over the past month, sharply underperforming the Transportation sector's 0.82% gain. Consensus EPS estimates were cut 10.7% over the past month, and full-year EPS is projected to decline about 306.56%. The Zacks Rank of #3 (Hold) and the airline industry's bottom-30% ranking reinforce a cautious view, though the smaller daily decline than the market and projected revenue growth temper the outlook."
       }
     ]
   }

@@ -1,253 +1,200 @@
 [
   {
-    "id": "5e9d34bd324873c69e9f0063403a9923bb8de39227dce3c7f68a3abfd132fced",
+    "id": "32a89a983679651cf46ae66f6334cb1c8cebe824962ab496765579e8271713d7",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "EXCLUSIVE: Petrochemical Crunch From Iran War Isn't Hitting Hospitals Yet\u2014But Analysts Say Costs For Critical Medical Supplies Could Rise Within Weeks",
-    "author": "Eva Mathew",
-    "published_utc": "2026-03-25T12:01:10Z",
-    "article_url": "https://www.benzinga.com/news/health-care/26/03/51453024/strait-of-hormuz-medical-supply-costs?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "GMRS or AVTR: Which Is the Better Value Stock Right Now?",
+    "author": "Na",
+    "published_utc": "2026-12-16T15:40:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3046398/gmrs-or-avtr-which-is-the-better-value-stock-right-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3046398",
     "tickers": [
-      "BAX",
-      "AVTR",
-      "ICUI",
-      "AMCR"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/25/Health-Care-Insurance-Is-Smart-Financial.jpeg?width=1200&height=800&fit=crop",
-    "description": "The Iran-Israel conflict and potential Strait of Hormuz disruption are creating supply chain pressures on medical supplies through petrochemical derivatives. Key inputs like naphtha and methanol used in pharmaceutical packaging and drug synthesis are experiencing price increases. While hospitals haven't yet felt the impact, analysts expect cost pressures on IV bags, tubing, and other critical consumables to surface within 2-4 weeks as the disruption ripples through supply chains.",
-    "keywords": [
-      "Iran war",
-      "Strait of Hormuz",
-      "petrochemical disruption",
-      "medical supply chain",
-      "pharmaceutical packaging",
-      "IV bags",
-      "naphtha",
-      "methanol",
-      "healthcare costs"
-    ],
-    "insights": [
-      {
-        "ticker": "BAX",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Major producer of IV fluids and infusion systems directly exposed to petrochemical cost pressures and supply chain disruptions. Stock down 19.34% in the past month, indicating market concern about margin compression from rising input costs."
-      },
-      {
-        "ticker": "AVTR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Supplies high-purity chemicals and materials for biopharma manufacturing, making it vulnerable to methanol and naphtha price increases. Stock down 14.68% over the past month reflecting investor concerns about cost inflation."
-      },
-      {
-        "ticker": "ICUI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Manufactures IV infusion systems and consumables that are directly impacted by petrochemical supply disruptions and rising material costs. Stock down 16.6% over the past month."
-      },
-      {
-        "ticker": "AMCR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Produces sterile medical flexible packaging heavily dependent on naphtha and petrochemical derivatives. Stock fallen 20% in the last month, the largest decline among mentioned companies, reflecting significant market concern about margin pressure."
-      }
-    ]
-  },
-  {
-    "id": "46fc20c01ed3f29b0c6d23eb4e7728204507f4936162dc8a5e5b3e19f0de866a",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Looking For A Rebound? China Tech and Emerging Markets Top Oversold List",
-    "author": "Erica Kollmann",
-    "published_utc": "2026-03-04T17:41:39Z",
-    "article_url": "https://www.benzinga.com/trading-ideas/long-ideas/26/03/51043597/looking-for-a-rebound-china-tech-and-emerging-markets-top-oversold-list?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "KWEB",
-      "JD",
-      "FXI",
-      "SE",
-      "AVTR",
-      "NVO",
-      "TME",
-      "INDA",
-      "BABA"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/04/Financial-Concept--Relative-Strength-Ind.jpeg?width=1200&height=800&fit=crop",
-    "description": "Multiple China-focused stocks and emerging market ETFs have fallen into deeply oversold territory with exceptionally low RSI readings, potentially setting up for sharp rebounds if risk sentiment improves. The oversold list is dominated by Chinese internet and tech names alongside broader Asian and emerging market exposures, though investors are cautioned that low RSI alone is not a reliable trading signal.",
-    "keywords": [
-      "oversold",
-      "RSI",
-      "China tech",
-      "emerging markets",
-      "rebound",
-      "mean-reversion",
-      "ADR",
-      "e-commerce"
-    ],
-    "insights": [
-      {
-        "ticker": "KWEB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Deeply oversold with RSI of 18.32, indicating potential rebound opportunity, but no fundamental improvement mentioned; purely technical signal"
-      },
-      {
-        "ticker": "JD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Oversold with RSI of 24.42 and down 1.68% on the day; caught in downdraft affecting Chinese consumer and internet names"
-      },
-      {
-        "ticker": "FXI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Oversold with RSI of 24.99; reflects broad selling pressure on China benchmarks but no fundamental catalyst mentioned"
-      },
-      {
-        "ticker": "SE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Oversold with RSI of 27.32 but trading slightly higher with early bargain hunting signals; mixed technical indicators"
-      },
-      {
-        "ticker": "AVTR",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Oversold with RSI of 28.44; potential bounce if fundamentals stabilize, but no specific catalysts mentioned"
-      },
-      {
-        "ticker": "NVO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Despite oversold RSI of 29.09, stock up 3.79% on the day, signaling trader return and profit-taking recovery in diabetes and obesity-drug leader"
-      },
-      {
-        "ticker": "TME",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Oversold with RSI of 29.74 and down 1.09% on session; sharp retreat from recent highs with extreme momentum readings"
-      },
-      {
-        "ticker": "INDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Oversold with RSI of 29.75; selling pressure extends to broader emerging markets, though India noted as favored long-term growth story"
-      },
-      {
-        "ticker": "BABA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Deeply oversold with RSI of 22.48 and down 1.3%; under renewed pressure from China growth concerns and regulatory overhangs"
-      }
-    ]
-  },
-  {
-    "id": "d4a09903af062d5f9f6bd81262d241a41006bd213232bfe7d376dcac03ff6748",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Avantor Stock Down 46% This Past Year, but One Fund's $23 Million Bet Signals Turnaround Potential",
-    "author": "Jonathan Ponciano",
-    "published_utc": "2026-01-02T18:20:09Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/01/02/avantor-stock-down-46-this-past-year-but-one-fund-s-usd23-million-bet-signals-turnaround-potential/?source=iedfolrf0000001",
-    "tickers": [
+      "GMRS",
       "AVTR"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff5acfa2370b69ef05efd688fbbc9e56e546c0092-1401x1251.png%3Fw%3D1401%26h%3D1251&w=1200&op=resize",
-    "description": "Despite Avantor's stock declining 46% over the past year, Chicago-based Kinney Asset Management increased its position to 1.85 million shares worth $23.03 million, making it the fund's largest holding. The move signals confidence in the company's turnaround potential, as management authorizes a $500 million share repurchase program while the company navigates a reset with softer biopharma demand and a $785 million goodwill impairment.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default2.jpg",
+    "description": "The article compares GMR Solutions Inc. (GMRS) and Avantor, Inc. (AVTR), two Medical Services sector stocks, for value investors. GMRS holds a Zacks Rank #2 (Buy), reflecting positive earnings estimate revisions, while AVTR holds a Zacks Rank #3 (Hold). GMRS also looks cheaper on valuation metrics, with a forward P/E of 5.82, PEG of 0.14, and P/B of 0.66, versus AVTR's forward P/E of 15.98, PEG of 7.66, and P/B of 1.51. GMRS earns a Value grade of A compared with AVTR's C, so the article concludes GMRS is the superior value option.",
+    "keywords": [
+      "value investing",
+      "Zacks Rank",
+      "Style Scores",
+      "forward P/E",
+      "PEG ratio",
+      "P/B ratio",
+      "earnings estimate revisions",
+      "Medical Services sector",
+      "undervalued stocks"
+    ],
+    "insights": [
+      {
+        "ticker": "GMRS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "GMRS has a Zacks Rank #2 (Buy) driven by positive earnings estimate revisions, a Value grade of A, a low forward P/E of 5.82, a PEG ratio of 0.14, and a P/B ratio of 0.66, which together suggest it is undervalued with an improving earnings outlook."
+      },
+      {
+        "ticker": "AVTR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "AVTR has a Zacks Rank #3 (Hold) and a Value grade of C. Its forward P/E of 15.98, PEG ratio of 7.66, and P/B of 1.51 are higher than GMRS's, making it appear less attractive on valuation, though it is not rated as a sell."
+      }
+    ]
+  },
+  {
+    "id": "2aff5a95ee39f2dc8bfd002d8cff362e54abf0b37ef9683583bba17a6950ddb5",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Here's Why You Should Hold Avantor Stock in Your Portfolio for Now",
+    "author": "Not Specified",
+    "published_utc": "2026-12-02T16:27:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3038861/here-s-why-you-should-hold-avantor-stock-in-your-portfolio-for-now?cid=CS-ZC-FT-analyst_blog|rank_focused-3038861",
+    "tickers": [
+      "AVTR",
+      "GKOS",
+      "ISRG",
+      "WST"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/34/973.jpg",
+    "description": "Avantor (AVTR) is positioned for growth on its specialty product portfolio, improving e-commerce trends, and a Revival program that returned VWR and BMP to organic growth in Q3 2026. Margin contraction, inflation, and currency headwinds continue to limit near-term operating leverage, and the company's 2026 EPS outlook remains below 2025 levels. The article also highlights Glaukos, Intuitive Surgical, and West Pharmaceutical as better-ranked medical stocks that beat recent earnings estimates.",
     "keywords": [
       "Avantor",
-      "stock decline",
-      "institutional investment",
-      "turnaround potential",
-      "share repurchase",
-      "biopharma demand",
-      "goodwill impairment",
-      "mean reversion"
+      "AVTR",
+      "specialty products",
+      "Avantor Revival program",
+      "organic growth",
+      "e-commerce",
+      "margin pressure",
+      "inflation",
+      "currency headwinds",
+      "Zacks Rank",
+      "medical stocks",
+      "Glaukos",
+      "Intuitive Surgical",
+      "West Pharmaceutical Services"
     ],
     "insights": [
       {
         "ticker": "AVTR",
         "sentiment": "neutral",
-        "sentiment_reasoning": "While the stock has declined significantly (46% down), the article presents a balanced view highlighting both challenges (revenue decline, impairment, weak biopharma demand) and positive signals (strong cash generation, manageable leverage, share buyback authorization, and institutional confidence from Kinney Asset Management's substantial investment). The sentiment reflects cautious optimism about turnaround potential despite current headwinds."
+        "sentiment_reasoning": "Strong product portfolio, VWR and BMP organic growth, and cost transformation support growth, but Q3 adjusted EBITDA fell 4.1%, margins contracted 140 bps, guidance implies limited operating leverage, and FX headwinds persist. The Zacks Rank #3 (Hold) reflects this balance."
+      },
+      {
+        "ticker": "GKOS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Holds a Zacks Rank #1 (Strong Buy), reported Q3 2026 adjusted EPS of 47 cents (far above consensus) and revenue of $211 million (25% beat), with estimated 2026 earnings growth of 155.6% and a strong beat history."
+      },
+      {
+        "ticker": "ISRG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Holds a Zacks Rank #2 (Buy), beat Q3 2026 EPS and revenue estimates, has a long-term growth estimate of 15.5%, and has surpassed earnings estimates in each of the trailing four quarters."
+      },
+      {
+        "ticker": "WST",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Holds a Zacks Rank #2 (Buy), beat Q3 2026 EPS by 22% and revenue by 5.9%, has a long-term earnings growth estimate of 17.4%, and has beaten estimates in each of the trailing four quarters."
       }
     ]
   },
   {
-    "id": "b241bd007993bf0dd985ba105b949ea897a48b08ae360d6a246f3e90d7ac21c1",
+    "id": "6161f6c699c26b40a7cbe586b0799fafaa7112b4b301c2d7f4366df814aceaf2",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Portnoy Law Firm Announces Class Action on Behalf of Avantor, Inc. Investors",
-    "author": "Portnoy Law Firm",
-    "published_utc": "2025-12-29T14:45:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/12/29/3210996/0/en/Portnoy-Law-Firm-Announces-Class-Action-on-Behalf-of-Avantor-Inc-Investors.html",
+    "title": "Avantor, Inc. (AVTR) is a Great Momentum Stock: Should You Buy?",
+    "author": "Na",
+    "published_utc": "2026-10-30T15:00:05Z",
+    "article_url": "https://www.zacks.com/stock/news/3019870/avantor-inc-avtr-is-a-great-momentum-stock-should-you-buy?cid=CS-ZC-FT-fundamental_analysis|yseop_template_10-3019870",
     "tickers": [
       "AVTR"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/ea0dd9c0-6e41-4d5a-ad27-b277677af6df",
-    "description": "Avantor, Inc. faces a class action lawsuit alleging that company executives failed to disclose weakening competitive positioning and increased competitive intensity affecting its Laboratory Solutions business. The company cut guidance multiple times in 2025 after reporting weak organic sales growth. Stock prices fell significantly following each earnings announcement (16%, 15%, and 23% declines), with the third quarter results revealing that actual performance was worse than management's recent projections.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default36.jpg",
+    "description": "Avantor, Inc. (AVTR) has earned a Zacks Momentum Style Score of A and a #2 (Buy) rating. The stock has outperformed its industry significantly, rising 5.3% weekly and 50.95% annually compared to the S&P 500's 13.12% yearly gain. Recent positive earnings estimate revisions for both current and next fiscal year support the bullish outlook.",
     "keywords": [
-      "class action lawsuit",
-      "securities fraud",
-      "competitive intensity",
-      "guidance cuts",
-      "Laboratory Solutions",
-      "organic sales decline",
-      "stock price decline",
-      "disclosure failure"
+      "momentum investing",
+      "earnings estimate revisions",
+      "stock rating",
+      "price performance",
+      "trading volume"
     ],
     "insights": [
       {
         "ticker": "AVTR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company is facing a class action lawsuit for allegedly failing to disclose weakening competitive positioning. Multiple guidance cuts throughout 2025, significant stock price declines following earnings announcements, and management admissions of increased competitive intensity and reduced customer volumes indicate serious operational and financial deterioration."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong momentum indicators including A Momentum Style Score, #2 Buy rating, significant outperformance versus industry (5.3% weekly vs 1.19% industry) and S&P 500 (50.95% annual vs 13.12%), positive earnings estimate revisions over past two months, and above-average trading volume support bullish near-term prospects."
       }
     ]
   },
   {
-    "id": "70cbbf4917f7ad2f38925cf856ba4dd0cc7e46ffde289e7b454d782e52e40e80",
+    "id": "5ee80f96979cc5e84eddb51739e7c118b07bd572b908686d15133c272dad954c",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Lost Money on Avantor, Inc.(AVTR)? Join Class Action Suit Seeking Recovery \u2013 Contact Levi & Korsinsky",
-    "author": "Levi & Korsinsky, Llp",
-    "published_utc": "2025-12-26T21:56:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/12/26/3210653/3080/en/Lost-Money-on-Avantor-Inc-AVTR-Join-Class-Action-Suit-Seeking-Recovery-Contact-Levi-Korsinsky.html",
+    "title": "Avantor (AVTR) Upgraded to Buy: What Does It Mean for the Stock?",
+    "author": "Na",
+    "published_utc": "2026-10-30T15:00:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3019880/avantor-avtr-upgraded-to-buy-what-does-it-mean-for-the-stock?cid=CS-ZC-FT-fundamental_analysis|yseop_template_12_zacks_rank_upgrade-3019880",
     "tickers": [
-      "AVTR",
-      "CPNG",
-      "DEFT"
+      "AVTR"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/d91bd4e6-7d18-43f7-a479-4f992242a82a",
-    "description": "Levi & Korsinsky, LLP has filed class action securities lawsuits against Avantor, Inc. (AVTR), Coupang, Inc. (CPNG), and DeFi Technologies (DEFT) alleging securities fraud. Avantor investors claim the company made false statements about its competitive positioning and concealed negative effects from increased competition during March 5, 2024 to October 28, 2025. Investors who suffered losses during the relevant periods can join the lawsuits at no cost.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default254.jpg",
+    "description": "Avantor, Inc. (AVTR) received an upgrade to Zacks Rank #2 (Buy) based on upward trends in earnings estimates. The company is positioned in the top 20% of Zacks-covered stocks, suggesting potential for near-term stock price appreciation driven by improving business fundamentals and positive earnings estimate revisions.",
     "keywords": [
-      "class action lawsuit",
-      "securities fraud",
-      "investor losses",
-      "false statements",
-      "competitive positioning",
-      "lead plaintiff deadline"
+      "earnings estimates",
+      "earnings revisions",
+      "Zacks Rank",
+      "stock rating",
+      "buy rating",
+      "earnings outlook"
     ],
     "insights": [
       {
         "ticker": "AVTR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company is subject to securities fraud allegations involving false statements about competitive positioning and concealment of negative competitive effects, resulting in investor losses."
-      },
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company received an upgrade to Zacks Rank #2 (Buy) based on upward earnings estimate revisions over the past three months (0.8% increase). The upgrade reflects improving business fundamentals and positions the stock in the top 20% of covered stocks, suggesting potential for near-term price appreciation."
+      }
+    ]
+  },
+  {
+    "id": "72e39b6763e20eaa53b0c1d190f773caef941b8f3a75a0ed333eac19bac724ac",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Avantor, Inc. (AVTR) Surpasses Q3 Earnings and Revenue Estimates",
+    "author": "Na",
+    "published_utc": "2026-10-28T10:50:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3016747/avantor-inc-avtr-surpasses-q3-earnings-and-revenue-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3016747",
+    "tickers": [
+      "AVTR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default157.jpg",
+    "description": "Avantor (AVTR) reported Q3 2026 earnings of $0.22 per share, beating consensus estimates of $0.21, with revenues of $1.7 billion exceeding expectations by 3.53%. The company has outperformed the market by 49.5% year-to-date. However, it received a Zacks Rank #3 (Hold) rating due to mixed estimate revisions, suggesting near-term performance in line with the market. The Medical Services industry ranks in the bottom 40% of Zacks industries.",
+    "keywords": [
+      "earnings surprise",
+      "revenue beat",
+      "Zacks Rank Hold",
+      "Medical Services industry",
+      "estimate revisions",
+      "stock performance"
+    ],
+    "insights": [
       {
-        "ticker": "CPNG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company is subject to a class action securities lawsuit filed for alleged securities law violations, though specific details are not provided in the article excerpt."
-      },
-      {
-        "ticker": "DEFT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company is subject to a class action lawsuit for alleged securities law violations, indicating investor concerns and potential financial liability."
+        "ticker": "AVTR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While Avantor beat both EPS and revenue estimates with a 4.76% earnings surprise and strong year-to-date performance (+49.5%), the Zacks Rank #3 (Hold) rating and mixed estimate revision trends suggest limited near-term upside. The company's industry ranking in the bottom 40% also presents headwinds."
       }
     ]
   }

@@ -1,444 +1,376 @@
 [
   {
-    "id": "1fc7968a917819f1c91e2cc347ba4d56c3621fa32f392fa939505eee4f4ab89e",
+    "id": "4d8a0fce49803338316f94f3dba65f277de1f903ec0b0305d226c5e4de6dca97",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Consumer Tech News (May 25-29): Dell, IBM, CrowdStrike, Meta Lead Big Tech AI Push",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-05-31T13:53:24Z",
-    "article_url": "https://www.benzinga.com/markets/tech/26/05/52894213/consumer-tech-news-may-25-29-dell-ibm-crowdstrike-meta-lead-big-tech-ai-push?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "ServiceNow vs. Okta: Which Enterprise Software Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-11T20:00:00Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/11/servicenow-vs-okta-which-enterprise-software-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
     "tickers": [
-      "DELL",
-      "IBM",
-      "CRWD",
-      "META",
-      "ADSK",
-      "CRM",
-      "MDB",
-      "INTC",
-      "NVDA",
-      "CRWV",
+      "NOW",
       "OKTA",
-      "HPQ",
-      "SNPS",
-      "MRVL",
-      "PATH",
-      "WB",
-      "LI",
-      "XPEV",
-      "PLAB",
-      "S",
-      "TSLA",
-      "SPCE",
-      "RKLB",
-      "GM",
-      "HOOD",
-      "KC",
+      "MSFT",
+      "NVDA",
+      "ACN",
       "INFY",
-      "NBIS",
-      "SMCI",
-      "TSM",
-      "QCOM"
+      "ORCL",
+      "ORCLpD",
+      "SAP",
+      "CRM",
+      "WDAY",
+      "PANW",
+      "TEAM",
+      "DOCU"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/31/Tech-Bubble-Risk-And-Economic-Technology.jpeg",
-    "description": "Major tech companies drove AI innovation this week with strong earnings and strategic initiatives. Dell reported record Q1 revenue of $43.84B, significantly beating estimates, while IBM and Red Hat launched a $5B open-source security initiative. Meta expanded into paid subscriptions across its platforms, and CrowdStrike expanded its cybersecurity initiatives. Anthropic surpassed OpenAI as the world's most valuable startup at $965B valuation. Japanese banks gained access to OpenAI's GPT-5.5 model for cybersecurity defense.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbb22976410c6c828071b77d5cf9ae11f32c3771d-1672x941.jpg&w=1200&op=resize",
+    "description": "The article compares ServiceNow, an AI workflow platform with about 8,700 enterprise customers and roughly 22% revenue growth, with Okta, an identity security provider with over 20,000 customers, roughly 11% revenue growth, and higher net margins. Both face competition and risks, including ServiceNow's public sector investigations and Okta's past security breaches. The author favors ServiceNow because it trades at a forward P/E of 21.3x versus Okta's 52.3x, while still projecting strong 2027 net income growth.",
     "keywords": [
-      "AI infrastructure",
-      "earnings beat",
-      "cybersecurity",
-      "cloud computing",
-      "AI monetization",
-      "semiconductor demand",
-      "startup valuation"
+      "ServiceNow",
+      "Okta",
+      "enterprise software",
+      "AI platform",
+      "identity security",
+      "forward P/E",
+      "valuation",
+      "SaaS",
+      "agentic AI",
+      "2027 outlook"
     ],
     "insights": [
       {
-        "ticker": "DELL",
+        "ticker": "NOW",
         "sentiment": "positive",
-        "sentiment_reasoning": "Reported Q1 revenue of $43.84B, significantly exceeding analyst estimates of $35.45B, with adjusted EPS of $4.86 vs. expected $2.94. Secured a $9.7B Pentagon contract for Microsoft software licensing management."
-      },
-      {
-        "ticker": "IBM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched Project Lightwell, a $5B initiative to secure open-source software against AI-driven cyber threats, demonstrating strategic investment in emerging security needs."
-      },
-      {
-        "ticker": "CRWD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Expanding Project QuiltWorks initiative with major cyber insurance industry players, strengthening market position in cybersecurity solutions."
-      },
-      {
-        "ticker": "META",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Introducing paid subscriptions across Instagram, Facebook, WhatsApp, and Meta AI to unlock new AI-driven revenue streams and deepen monetization."
-      },
-      {
-        "ticker": "ADSK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reported Q1 earnings of $2.99 per share beating consensus of $2.84, and revenue of $1.93B exceeding estimates of $1.89B."
-      },
-      {
-        "ticker": "CRM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 revenue of $11.13B beat consensus of $11.05B, with adjusted EPS of $3.88 significantly exceeding estimates of $3.12."
-      },
-      {
-        "ticker": "MDB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 revenue of $687.62M beat estimates of $667.82M, with adjusted EPS of $1.32 exceeding consensus of $1.18."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched new Arc G-series processors for Windows handheld gaming PCs, expanding product portfolio in competitive gaming market."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "CEO announced plans to spend approximately $150B annually in Taiwan, demonstrating strong commitment to AI infrastructure expansion."
-      },
-      {
-        "ticker": "CRWV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched unified agentic AI capabilities for developing reliable AI agents, positioning itself in growing AI infrastructure market."
+        "sentiment_reasoning": "Revenue grew about 22% to roughly $15.4 billion, with consensus expecting 19% growth and an 85% jump in net income for 2027. Its forward P/E of 21.3x is much lower than Okta's, and the author chose it as the better buy despite volatility and competitive and investigation-related risks."
       },
       {
         "ticker": "OKTA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 earnings of 91 cents per share beat consensus of 85 cents, with revenue of $765M exceeding Street estimate of $751.88M."
+        "sentiment": "negative",
+        "sentiment_reasoning": "Revenue growth is slower at about 11%, and the forward P/E of 52.3x is considered too expensive. Stock-based compensation is a large share of operating cash flow, and past security breaches hurt its reputation, although strong AI-driven identity demand and rising profitability are positives."
       },
       {
-        "ticker": "HPQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 earnings of 86 cents beat consensus of 71 cents, with revenue of $14.41B exceeding estimate of $14.04B."
-      },
-      {
-        "ticker": "SNPS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 earnings of $3.35 per share beat estimate of $3.15, with revenue of $2.28B exceeding consensus of $2.25B."
-      },
-      {
-        "ticker": "MRVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 results narrowly topped estimates with earnings of 80 cents vs. consensus of 79 cents, and issued upbeat long-term growth projections tied to AI infrastructure demand."
-      },
-      {
-        "ticker": "PATH",
+        "ticker": "MSFT",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Q1 earnings of 15 cents missed Street estimate of 16 cents, though revenue of $418.38M beat consensus of $397.81M."
+        "sentiment_reasoning": "Microsoft is a ServiceNow technology partner and Okta's principal named competitor. The article presents it as both a partner and a competitive threat, without a clear directional view."
       },
       {
-        "ticker": "WB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 revenue of $421.3M exceeded analyst consensus estimate of $417.9M."
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Nvidia is mentioned only as a technology partner of ServiceNow, with no assessment of its own prospects."
       },
       {
-        "ticker": "LI",
-        "sentiment": "mixed",
-        "sentiment_reasoning": "Q1 revenue of $3.33B exceeded consensus of $3.14B, but adjusted net loss of 30 cents per ADS missed profit expectations of 7 cents."
-      },
-      {
-        "ticker": "XPEV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Q1 revenue of $1.89B declined 17.6% year-over-year and fell significantly below analyst consensus estimate of $3.13B."
-      },
-      {
-        "ticker": "PLAB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Non-GAAP net income of 42 cents per diluted share missed estimated 54 cents per share."
-      },
-      {
-        "ticker": "S",
-        "sentiment": "mixed",
-        "sentiment_reasoning": "Q1 adjusted earnings of 4 cents beat Street estimate of 2 cents, but revenue of $276.66M fell short of $277.31M consensus."
-      },
-      {
-        "ticker": "TSLA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reclaimed top spot in global BEV market during Q1 2026 according to Counterpoint Research, despite modest overall industry growth."
-      },
-      {
-        "ticker": "SPCE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Federal court granted preliminary approval of settlement resolving two longstanding shareholder derivative lawsuits."
-      },
-      {
-        "ticker": "RKLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Successfully passed System Requirements Review for Space Development Agency's Tracking Layer Tranche 3 constellation contract worth approximately $816M."
-      },
-      {
-        "ticker": "GM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Defense unit will supply battery-electric propulsion for new lunar terrain vehicle as part of NASA's Moonbase goals."
-      },
-      {
-        "ticker": "HOOD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched new AI-powered finance tools enabling autonomous agents to trade stocks and make purchases on behalf of users."
-      },
-      {
-        "ticker": "KC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 fiscal 2026 revenue rose year-over-year and topped analyst estimates as demand for AI-related cloud services accelerated."
+        "ticker": "ACN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Accenture is cited as a system integrator that helps ServiceNow win and implement deals, with no direct evaluation."
       },
       {
         "ticker": "INFY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Announced lineup of new AI-powered digital experiences for tennis fans in partnership with Roland-Garros, expanding AI applications."
-      },
-      {
-        "ticker": "NBIS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Shares rising in extended trading after Situational Awareness reported a 5.6% stake in the neocloud company."
-      },
-      {
-        "ticker": "SMCI",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Collaborating with Taiwanese authorities to prevent illicit diversion of server technology, addressing supply chain security concerns."
+        "sentiment_reasoning": "Infosys is named as a system integrator partner of ServiceNow, with no direct evaluation."
       },
       {
-        "ticker": "TSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Senior VP indicated rising electricity demand from AI is making energy efficiency a central priority for future chip development, positioning for AI growth."
+        "ticker": "ORCL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Oracle is listed as an intense competitor to ServiceNow, with no specific judgment on its performance."
       },
       {
-        "ticker": "QCOM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reached deal to supply TikTok parent ByteDance with ASICs for AI data centers, expanding AI infrastructure business."
+        "ticker": "ORCLpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Oracle is listed as an intense competitor to ServiceNow, with no specific judgment on its performance."
+      },
+      {
+        "ticker": "SAP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "SAP is named as an intense competitor to ServiceNow, with no specific judgment on its performance."
+      },
+      {
+        "ticker": "CRM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Salesforce is named as an intense competitor to ServiceNow, with no specific judgment on its performance."
+      },
+      {
+        "ticker": "WDAY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Workday is named as an intense competitor to ServiceNow, with no specific judgment on its performance."
+      },
+      {
+        "ticker": "PANW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Palo Alto Networks is mentioned as an app integration partner in Okta's Integration Network, with no direct evaluation."
+      },
+      {
+        "ticker": "TEAM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Atlassian is named as an app vendor in Okta's Integration Network, with no direct evaluation."
+      },
+      {
+        "ticker": "DOCU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Docusign is named as an app vendor in Okta's Integration Network, with no direct evaluation."
       }
     ]
   },
   {
-    "id": "9e01e052ef8e640be349c51a005b0a4547ee087ce00aeefda681dff839e1d33f",
+    "id": "669172ddd60bced7e9465b51e2e4bb4cf78c26bbae70f3a5f1db645b20e988a4",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Infosys Expands AI Push with Two Strategic Acquisitions",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-03-26T11:23:48Z",
-    "article_url": "https://www.benzinga.com/m-a/26/03/51477677/infosys-expands-ai-push-with-two-strategic-acquisitions?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Datadog vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-01T14:20:02Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/01/datadog-vs-servicenow-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
     "tickers": [
-      "SRUS",
+      "DDOG",
+      "NOW",
+      "ACN",
+      "INFY",
+      "MSFT",
+      "AMZN",
+      "DT",
+      "ESTC",
+      "CRM",
+      "ORCL",
+      "ORCLpD",
+      "SAP",
+      "WDAY"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2cfd4e56575e2cd8176d6b2470cde5d9e5e75c84-4500x3000.jpg&w=1200&op=resize",
+    "description": "The article compares Datadog, a fast-growing cloud observability and security platform, with ServiceNow, an enterprise AI workflow platform. Datadog grew revenue about 33% to roughly $4.3 billion but trades at a premium, with a forward P/E near 59.5x and a P/S ratio of 13.8x. ServiceNow grew revenue about 22% to roughly $15.4 billion at a much cheaper valuation, with a forward P/E near 23.4x and a P/S ratio of 6.2x. The author concludes that ServiceNow is the better buy for 2027, citing its GenAI opportunity, expected 19% revenue growth, and a sharp rebound in net income. Datadog's customer concentration, reportedly tied to OpenAI, and its high valuation are flagged as risks.",
+    "keywords": [
+      "Datadog",
+      "ServiceNow",
+      "technology stocks",
+      "2027 outlook",
+      "observability",
+      "workflow automation",
+      "generative AI",
+      "agentic AI",
+      "forward P/E",
+      "P/S ratio",
+      "customer concentration",
+      "SaaS",
+      "enterprise software",
+      "valuation"
+    ],
+    "insights": [
+      {
+        "ticker": "DDOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Datadog shows strong growth, rising profits, and broad customer demand, but the author says it trades at a premium valuation, carries customer concentration risk tied to OpenAI, and faces competition, so it is not the chosen pick."
+      },
+      {
+        "ticker": "NOW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author chooses ServiceNow for 2027 because it trades at a much cheaper valuation, is expected to grow revenue about 19% and net income about 85%, and has a promising GenAI and agentic AI opportunity, though its shares have been volatile."
+      },
+      {
+        "ticker": "ACN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Accenture is mentioned only as a global system integrator partner that supports ServiceNow's enterprise deployments, with no direct assessment of its prospects."
+      },
+      {
+        "ticker": "INFY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Infosys is mentioned only as a global system integrator partner supporting ServiceNow deployments, with no direct assessment of its prospects."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is named as a diversified competitor to Datadog, and the article offers no view on its investment merit."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Amazon is cited as a cloud infrastructure provider offering native tools that compete with Datadog, with no investment assessment given."
+      },
+      {
+        "ticker": "DT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Dynatrace is named as a specialized competitor to Datadog, with no investment assessment given."
+      },
+      {
+        "ticker": "ESTC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Elastic is named as a specialized competitor to Datadog, with no investment assessment given."
+      },
+      {
+        "ticker": "CRM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Salesforce is listed as a major enterprise software competitor to ServiceNow, with no investment assessment given."
+      },
+      {
+        "ticker": "ORCL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Oracle is listed as a major enterprise software competitor to ServiceNow, with no investment assessment given."
+      },
+      {
+        "ticker": "ORCLpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Oracle is listed as a major enterprise software competitor to ServiceNow, with no investment assessment given."
+      },
+      {
+        "ticker": "SAP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "SAP is listed as a major enterprise software competitor to ServiceNow, with no investment assessment given."
+      },
+      {
+        "ticker": "WDAY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Workday is named as a competitor to ServiceNow, with no investment assessment given."
+      }
+    ]
+  },
+  {
+    "id": "baa64ca2e2c27cfe1f0c3ff8d433d8760996db1038795c274ef9f5b3ef2cd60c",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Infosys: 3 Key Takeaways for Long-Term Investors",
+    "author": "The Motley Fool Team",
+    "published_utc": "2026-11-05T01:32:23Z",
+    "article_url": "https://www.fool.com/earnings/takeaways/2026/11/04/infosys-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "tickers": [
       "INFY"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/26/Infosys-Photo-by-Jonathan-Weiss-via-Shut.jpeg?width=1200&height=800&fit=crop",
-    "description": "Infosys announced two strategic acquisitions to strengthen its AI capabilities: Optimum Healthcare IT for ~$465 million to enhance healthcare cloud and digital transformation services, and Stratus for up to $95 million to bolster its insurance sector offerings, particularly in P&C insurance modernization and AI-driven claims automation. Both deals are expected to close in Q1 FY2027.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb4204f36ed605fc54d4ba32e2cb31d1dd892afd6-800x450.jpg&w=1200&op=resize",
+    "description": "Infosys reported Q2 FY2027 results with $5.2 billion in large deal wins and AI revenue reaching 10.5% of sales with 29% sequential growth. However, the company lowered full-year revenue growth guidance to 1-2% due to pricing pressure from competitive intensity and client demands for AI productivity gains, alongside softer discretionary spending in retail and high-tech segments.",
     "keywords": [
-      "AI acquisitions",
-      "healthcare IT",
-      "insurance technology",
-      "cloud transformation",
-      "digital modernization",
-      "claims automation"
+      "Infosys",
+      "Q2 FY2027 earnings",
+      "large deal wins",
+      "AI revenue growth",
+      "guidance cut",
+      "pricing pressure",
+      "revenue growth",
+      "discretionary spending"
     ],
     "insights": [
       {
-        "ticker": "SRUS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Acquisition strengthens Infosys' insurance sector capabilities, particularly in Guidewire Software expertise and P&C insurance modernization, positioning it to capitalize on growing AI adoption in claims automation and risk modeling."
-      },
-      {
         "ticker": "INFY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strategic acquisitions demonstrate aggressive expansion into high-growth AI markets (healthcare and insurance), positioning the company for future revenue growth. CEO commentary highlights differentiated value propositions, and the deals align with strong industry demand for AI solutions. However, stock is near 52-week lows and carries a Hold rating, suggesting near-term headwinds despite positive long-term positioning."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mixed signals: positive factors include strong large deal wins ($5.2B in Q2, $8.8B in H1 with 28% YoY growth) and robust AI revenue growth (29% sequential to 10.5% of total sales). However, these are offset by negative factors including guidance reduction to 1-2% growth, pricing pressure from competitive intensity, and softer discretionary spending in key segments. The company maintains operating margin targets, suggesting operational stability despite near-term headwinds."
       }
     ]
   },
   {
-    "id": "ff502e9dd2f64cd53e01f205fbc6b09d8775f981cd1408f96cc2c0204c82d18c",
+    "id": "c7fc156a172e7b04f7c2b9a233cac38b5997bf1919d146f3a9e4f38409268e79",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Infosys Launches AI-Powered Formula E Race Centre To Deepen Fan Engagement",
-    "author": "Nabaparna Bhattacharya",
-    "published_utc": "2026-03-20T15:01:47Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/03/51381355/infosys-launches-ai-powered-formula-e-race-centre-to-deepen-fan-engagement?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Company News for Oct 26, 2026",
+    "author": "Na",
+    "published_utc": "2026-10-26T08:59:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3014451/company-news-for-oct-26-2026?cid=CS-ZC-FT-corporate_summary-3014451",
     "tickers": [
+      "E",
       "INFY",
-      "INTC",
-      "CIBR",
-      "DEXC",
-      "KEMX"
+      "FCNCA"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/20/Infosys-Photo-by-Jonathan-Weiss-via-Shut.jpeg?width=1200&height=800&fit=crop",
-    "description": "Infosys has launched an AI-powered Race Centre for Formula E, powered by Infosys Topaz, to enhance fan engagement with real-time insights and interactive features. The company also announced a strategic partnership with Intel to optimize AI performance and scalability. Despite broader market weakness, Infosys shares are trading higher, though technical indicators show oversold conditions with mixed momentum signals.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3c/1948.jpg",
+    "description": "Several companies reported third-quarter and fiscal earnings results with mixed outcomes. SLB and Eni beat analyst expectations and saw stock gains, while Infosys missed estimates and declined. First Citizens BancShares significantly outperformed consensus forecasts.",
     "keywords": [
-      "AI-powered technology",
-      "Formula E partnership",
-      "Digital transformation",
-      "Fan engagement",
-      "Intel collaboration",
-      "Infosys Topaz",
-      "Enterprise AI deployment"
+      "earnings",
+      "Q3 2026",
+      "stock performance",
+      "analyst estimates",
+      "earnings beat",
+      "earnings miss"
     ],
     "insights": [
       {
+        "ticker": "E",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Posted adjusted earnings of $2.13 per share, surpassing the Zacks Consensus Estimate of $1.92. Shares surged 4.3% on the strong earnings performance."
+      },
+      {
         "ticker": "INFY",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Reported adjusted earnings of $0.20 per share, missing the Zacks Consensus Estimate of $0.21. Shares tumbled 6.6% following the earnings miss."
+      },
+      {
+        "ticker": "FCNCA",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company is expanding its digital innovation capabilities through high-profile partnerships (Formula E and Intel), demonstrating leadership in AI and sports technology. Stock is moving higher despite broader market downturn, indicating positive investor reception of these strategic initiatives."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strategic collaboration with Infosys to enhance enterprise AI deployments positions Intel's high-performance compute platforms as critical infrastructure for AI scaling, supporting its competitive positioning in the AI market."
-      },
-      {
-        "ticker": "CIBR",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as top ETF exposure for Infosys but no specific news or performance impact related to this article. Slight negative price movement (-0.91%) reflects broader market conditions."
-      },
-      {
-        "ticker": "DEXC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as ETF exposure for Infosys with no direct relevance to the announced initiatives. Negative performance (-2.29%) reflects broader emerging markets weakness."
-      },
-      {
-        "ticker": "KEMX",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as ETF exposure with no specific connection to the news. Negative performance (-2.98%) reflects broader emerging markets downturn."
+        "sentiment_reasoning": "Posted adjusted earnings of $55.37 per share, significantly beating the Zacks Consensus Estimate of $46.61. Shares jumped 8.2% on the substantial earnings outperformance."
       }
     ]
   },
   {
-    "id": "0a897f6b1a818d7dfd366fa8d9262242917efd4c63a99c5d6e13300934a8746c",
+    "id": "26d3e1ad011225919ee1a8e37e6a3227b8896a747b927b8e24f8889599d88dd3",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "$638 Bn Insurtech Market, 2035 - Collaborations Between Traditional Insurers and Insurtech Startups are Fueling Innovations and Expansion",
+    "title": "Global Insurtech Market Size, Share, Trends, and Forecast to 2035 | AI, Cloud, and Automation Drive 41.45% CAGR, Creating a USD 638 Billion Opportunity",
     "author": "Researchandmarkets.Com",
-    "published_utc": "2026-02-16T11:53:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/02/16/3238648/28124/en/638-Bn-Insurtech-Market-2035-Collaborations-Between-Traditional-Insurers-and-Insurtech-Startups-are-Fueling-Innovations-and-Expansion.html",
+    "published_utc": "2026-10-09T09:35:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/10/09/3377950/28124/en/global-insurtech-market-size-share-trends-and-forecast-to-2035-ai-cloud-and-automation-drive-41-45-cagr-creating-a-usd-638-billion-opportunity.html",
     "tickers": [
       "CLOV",
       "CTSH",
       "INFY",
-      "WIT"
+      "WIT",
+      "PEGA",
+      "OSCR"
     ],
     "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
-    "description": "The global insurtech market is projected to grow from $14 billion in 2026 to $638 billion by 2035, at a CAGR of 41.45%. Growth is driven by AI, blockchain, cloud computing, and machine learning technologies, with collaborations between traditional insurers and startups accelerating innovation. North America leads the market, while Asia is expected to grow faster. Health insurance, managed services, and cloud computing segments dominate, with healthcare sector showing highest future growth potential.",
+    "description": "The global insurtech market is expected to expand from USD 14 billion in 2026 to USD 638 billion by 2035, driven by adoption of AI, cloud computing, blockchain, machine learning, and IoT. Health insurtech leads market share, while North America dominates regionally with Asia expected to achieve higher growth rates. Strategic partnerships between traditional insurers and startups are fueling innovation and scalability.",
     "keywords": [
       "insurtech",
-      "market growth",
       "artificial intelligence",
       "cloud computing",
       "blockchain",
       "machine learning",
-      "digital transformation",
+      "IoT",
       "insurance technology",
-      "Asia expansion",
-      "healthcare insurance"
+      "digital transformation",
+      "claims processing",
+      "underwriting automation"
     ],
     "insights": [
       {
         "ticker": "CLOV",
         "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a leading company in the competitive landscape of the rapidly growing insurtech market with projected 41.45% CAGR through 2035, indicating strong industry tailwinds and market opportunity."
+        "sentiment_reasoning": "Mentioned as a leading insurtech company in the rapidly growing market projected to reach $638 billion by 2035, benefiting from increased adoption of AI and automation technologies."
       },
       {
         "ticker": "CTSH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a key player in the insurtech market, positioned to benefit from increasing demand for technology integration, cloud adoption, and digital transformation services in the insurance sector."
+        "sentiment_reasoning": "Listed as a key player in the insurtech market, positioned to benefit from growing demand for managed services and technology implementation across the insurance industry."
       },
       {
         "ticker": "INFY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Listed among leading insurtech companies, well-positioned to capitalize on the market's 41.45% CAGR growth and increasing demand for AI, cloud computing, and digital transformation services."
+        "sentiment_reasoning": "Included among leading insurtech solution providers, well-positioned to capture market growth driven by cloud adoption and digital transformation in insurance."
       },
       {
         "ticker": "WIT",
         "sentiment": "positive",
-        "sentiment_reasoning": "Included as a competitive player in the growing insurtech market, positioned to benefit from rising adoption of advanced technologies and collaborations between traditional insurers and tech providers."
-      }
-    ]
-  },
-  {
-    "id": "8423a55e67ba11fbae28320ff1fa2644dba9a7635b9c37c214e8dba7281f209f",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Automation COE Industry Research 2025 - Global Market Size, Share, Trends, Opportunities, and Forecasts, 2020-2024 & 2025-2030",
-    "author": "Researchandmarkets.Com",
-    "published_utc": "2026-01-28T09:56:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/01/28/3227315/28124/en/Automation-COE-Industry-Research-2025-Global-Market-Size-Share-Trends-Opportunities-and-Forecasts-2020-2024-2025-2030.html",
-    "tickers": [
-      "ACN",
-      "CTSH",
-      "IBM",
-      "INFY",
-      "WIT",
-      "HPE",
-      "HPEpC",
-      "CGEMY"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
-    "description": "The global Automation COE (Center of Excellence) market is valued at $465.52 million in 2024 and is projected to grow to $2.38 billion by 2030, driven by increasing demand for operational efficiency, cost reduction, and digital transformation across industries. Key drivers include the adoption of AI/ML technologies and enterprise-wide automation initiatives, though implementation complexity remains a significant challenge.",
-    "keywords": [
-      "Automation COE",
-      "robotic process automation",
-      "artificial intelligence",
-      "machine learning",
-      "operational efficiency",
-      "digital transformation",
-      "cost reduction",
-      "process standardization"
-    ],
-    "insights": [
-      {
-        "ticker": "ACN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key market player in the rapidly growing Automation COE market with 31.32% CAGR, positioning the company to benefit from increased enterprise demand for automation consulting and implementation services."
+        "sentiment_reasoning": "Listed as a major player in the insurtech ecosystem, positioned to benefit from increased investment in technology services and digital infrastructure."
       },
       {
-        "ticker": "CTSH",
+        "ticker": "PEGA",
         "sentiment": "positive",
-        "sentiment_reasoning": "Listed among key market players in a high-growth market segment, with strong potential to benefit from increased enterprise investments in automation COE implementation and governance services."
+        "sentiment_reasoning": "Mentioned as a key insurtech provider, likely to benefit from growing demand for automation, cloud-based platforms, and operational efficiency solutions."
       },
       {
-        "ticker": "IBM",
+        "ticker": "OSCR",
         "sentiment": "positive",
-        "sentiment_reasoning": "Key market player positioned to benefit from growing demand for AI, ML, and automation technologies that are central to Automation COE implementations across industries."
-      },
-      {
-        "ticker": "INFY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Major player in the Automation COE market with expertise in IT services and digital transformation, well-positioned to capture growth from enterprise automation initiatives."
-      },
-      {
-        "ticker": "WIT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key player in the expanding Automation COE market, with opportunities to grow through increased enterprise investments in automation and digital transformation."
-      },
-      {
-        "ticker": "HPE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a key market player, positioned to benefit from enterprise demand for cloud computing and infrastructure solutions that support Automation COE implementations."
-      },
-      {
-        "ticker": "HPEpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a key market player, positioned to benefit from enterprise demand for cloud computing and infrastructure solutions that support Automation COE implementations."
-      },
-      {
-        "ticker": "CGEMY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a major player in the expanding Automation COE market, well-positioned to capture growth from enterprises seeking centralized automation expertise and digital transformation services."
+        "sentiment_reasoning": "Featured as a leading health insurtech company in a market segment that currently holds the largest share and is experiencing strong growth."
       }
     ]
   }

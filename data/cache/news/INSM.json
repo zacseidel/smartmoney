@@ -1,396 +1,383 @@
 [
   {
-    "id": "97a3eb536fc53b032ac112b5aa29b71c9e4b2ccf446e052556cffd1386f8ed23",
+    "id": "45f089709b924b4b24b924643cb7404c8c1f2b7e8d47d46265f9b3528a8bc722",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Moderna vs. Sanofi: Which Stock Offers More Upside Potential?",
+    "author": "Na",
+    "published_utc": "2026-12-21T15:44:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048445/moderna-vs-sanofi-which-stock-offers-more-upside-potential?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3048445",
+    "tickers": [
+      "MRNA",
+      "SNY",
+      "MRK",
+      "REGN",
+      "NVAX",
+      "INSM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/21/594.jpg",
+    "description": "Moderna (MRNA) and Sanofi (SNY) both compete in respiratory vaccines, but they differ sharply in risk and valuation. Moderna is diversifying beyond COVID-19 with RSV and flu vaccines, a flu/COVID combination vaccine, and oncology candidates such as intismeran, developed with Merck, which showed positive phase III results in melanoma. However, COVID-19 vaccines still generate nearly all its product sales, it is not consistently profitable, and it trades at about 35x forward sales. Sanofi is driven by Dupixent, whose sales rose 34.5% in the first nine months of 2026, and by newer medicines and the planned $41 billion Insmed acquisition, which will weigh on near-term earnings. Sanofi trades at about 2.2x forward sales and pays a steady dividend. The article concludes Sanofi is the better pick, though Moderna holds a stronger Zacks Rank.",
+    "keywords": [
+      "Moderna",
+      "Sanofi",
+      "MRNA",
+      "SNY",
+      "respiratory vaccines",
+      "COVID-19 vaccine",
+      "influenza vaccine",
+      "combination vaccine",
+      "intismeran autogene",
+      "Merck",
+      "Keytruda",
+      "oncology",
+      "Dupixent",
+      "Regeneron",
+      "Insmed acquisition",
+      "Novavax",
+      "price-to-sales valuation",
+      "Zacks Rank",
+      "dividend",
+      "immunology",
+      "rare diseases",
+      "mFlusiva",
+      "mResvia"
+    ],
+    "insights": [
+      {
+        "ticker": "MRNA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Oncology pipeline and vaccine diversification offer significant upside, and estimates have improved, but heavy dependence on COVID-19 sales, continued losses, competition, and a steep valuation (about 35x forward sales) make it riskier. The article ranks Sanofi as the better pick."
+      },
+      {
+        "ticker": "SNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong Dupixent growth, rising sales of newer medicines, a diversified revenue base, a reasonable valuation (about 2.2x forward sales), rising 2026 and 2027 EPS estimates, and a consistent dividend support the case. Risks include Dupixent's 2031 U.S. patent expiry, vaccine pricing pressure, and near-term earnings dilution from the Insmed deal."
+      },
+      {
+        "ticker": "MRK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Merck co-develops intismeran with Moderna, and the combination with Keytruda showed positive phase III results in melanoma and a phase II interim signal in urothelial cancer, supporting its oncology franchise. The article also notes Merck's Enflonsia as a competitor to Sanofi's vaccine business."
+      },
+      {
+        "ticker": "REGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Regeneron co-develops Dupixent with Sanofi, the key driver of Sanofi's growth, and recently expanded its collaboration with Sanofi by adding four early-stage immunology programs."
+      },
+      {
+        "ticker": "NVAX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Novavax's partnership with Sanofi expands its COVID-19 presence through Nuvaxovid, and a Sanofi combination vaccine trial is ongoing. The article gives no clear view on its financial outlook, so the sentiment is neutral."
+      },
+      {
+        "ticker": "INSM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Sanofi plans to acquire Insmed for about $41 billion, adding marketed respiratory drugs and a phase III candidate that could strengthen Sanofi's growth. The deal is debt-financed and expected to weigh on near-term profitability, so the sentiment is neutral."
+      }
+    ]
+  },
+  {
+    "id": "c5593f47bf8fdd061a7e6917867c912c9fcdb736d00eee421c6f4357fd56bdaf",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Why Biotech Could Be the Next Big AI Trade in 2027: An ETF Perspective",
+    "author": "Na",
+    "published_utc": "2026-12-10T16:34:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3044141/why-biotech-could-be-the-next-big-ai-trade-in-2027-an-etf-perspective?cid=CS-ZC-FT-etf_news_and_commentary-3044141",
+    "tickers": [
+      "IBB",
+      "XBI",
+      "BBH",
+      "FBT",
+      "GILD",
+      "MRNA",
+      "AMGN",
+      "GMAB",
+      "SNY",
+      "INSM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/7b/850.jpg",
+    "description": "Biotech has outperformed the Nasdaq 100 in 2026, with the Nasdaq Biotechnology Index up 34.2% year to date versus 6.5% for the Nasdaq 100, and biotech equity funding rising 49% year over year in the first half. The article attributes the rally to AI-driven drug discovery, with rentosertib advancing to Phase III, and to big pharma's patent-cliff pressure, which is driving acquisitions such as Sanofi's $41 billion purchase of Insmed. It expects M&A and AI-related readouts to remain key themes in 2027 and highlights biotech ETFs (IBB, XBI, BBH, FBT) as diversified ways to gain exposure while reducing single-stock binary risk.",
+    "keywords": [
+      "biotech",
+      "AI drug discovery",
+      "patent cliff",
+      "biotech M&A",
+      "biotech ETFs",
+      "IBB",
+      "XBI",
+      "healthcare",
+      "2027 outlook",
+      "Phase III trials"
+    ],
+    "insights": [
+      {
+        "ticker": "IBB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The fund has risen 33.5% year to date, holds $12.03 billion in net assets, and offers diversified exposure to 243 U.S. biotech companies, which the article presents as a way to capture sector tailwinds while limiting company-specific risk."
+      },
+      {
+        "ticker": "XBI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The fund has rallied 31.6% year to date, has $10.86 billion in AUM, and holds 165 biotech stocks, which the article frames as a constructive way to benefit from the sector's momentum."
+      },
+      {
+        "ticker": "BBH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The fund has surged 41.3% year to date, which is the strongest return cited, though its concentrated 25-company portfolio and low trading volume add some caution."
+      },
+      {
+        "ticker": "FBT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The fund has gained 38.7% year to date and provides exposure to 30 leading biotech companies, supporting the article's view that the sector's rally is broad."
+      },
+      {
+        "ticker": "GILD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Gilead is only mentioned as the top holding of IBB at 8.74% of assets, with no company-specific performance or outlook discussed."
+      },
+      {
+        "ticker": "MRNA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Moderna is mentioned only as the top holding of XBI at 2.72% of assets, with no company-specific news or analysis provided."
+      },
+      {
+        "ticker": "AMGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Amgen is cited only as the largest holding of BBH at 16.56% of assets, with no independent assessment of the company."
+      },
+      {
+        "ticker": "GMAB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Genmab is noted only as the top holding of FBT at 4.76% of assets, with no company-specific commentary."
+      },
+      {
+        "ticker": "SNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Sanofi's $41 billion acquisition of Insmed is presented as a strategic move to offset Dupixent's eventual patent expiration, which signals proactive pipeline replenishment."
+      },
+      {
+        "ticker": "INSM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "As the target of a $41 billion acquisition by Sanofi, Insmed is positioned to benefit from the premium and the broader biotech M&A wave described in the article."
+      }
+    ]
+  },
+  {
+    "id": "f9587f923e744112e03f2594ae988c6e54d4d45ff701a51a91fe17839f7abe77",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Sanofi Resets R&D Focus to Immunology, Vaccines and Rare Diseases",
+    "author": "Na",
+    "published_utc": "2026-12-10T14:29:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3043979/sanofi-resets-r-d-focus-to-immunology-vaccines-and-rare-diseases?cid=CS-ZC-FT-analyst_blog|company_news_medical_sector-3043979",
+    "tickers": [
+      "SNY",
+      "REGN",
+      "INSM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/8d/2080.jpg",
+    "description": "Sanofi has announced a focused strategy to drive long-term growth by concentrating its resources on immunology, rare diseases and vaccines, which it expects to account for about 83% of sales by 2030, up from 75% in 2026. The company plans to direct around 80% of pipeline investment to these areas, cut its clinical pipeline from 77 to 61 projects, raise internal research budgets by 15%-20%, and scale AI across R&D. It is also exiting Alzheimer's and Parkinson's programs. To diversify beyond Dupixent, whose U.S. patent expires in March 2031, Sanofi is acquiring Insmed for about $41 billion, mostly debt-financed, with closing expected in the first half of 2027. Sanofi targets around \u20ac65 billion in sales by 2030 and free cash flow near \u20ac15 billion, though business EPS is expected to dip slightly in 2027.",
+    "keywords": [
+      "Sanofi",
+      "Dupixent",
+      "R&D restructuring",
+      "immunology",
+      "rare diseases",
+      "vaccines",
+      "Insmed acquisition",
+      "artificial intelligence",
+      "pipeline",
+      "loss of exclusivity",
+      "Regeneron collaboration",
+      "free cash flow",
+      "business EPS"
+    ],
+    "insights": [
+      {
+        "ticker": "SNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article presents a clear strategy with specific growth targets, including sales near \u20ac65 billion by 2030, a higher share of sales from core areas, and rising free cash flow. Dupixent dependence and a slight EPS decline in 2027 temper the outlook, but the overall tone is constructive."
+      },
+      {
+        "ticker": "REGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Regeneron is named as a partner in Dupixent, which is a key top-line driver with sales up 34.5% at constant exchange rates. The expanded collaboration added four early-stage immunology programs to Sanofi's pipeline, which benefits Regeneron's partnership economics."
+      },
+      {
+        "ticker": "INSM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Insmed is the target of a roughly $41 billion acquisition by Sanofi, which is a notable positive for its valuation and strategic position. However, the article gives no premium details, and the deal is subject to regulatory and shareholder approvals and closes in 2027, so the outlook is balanced."
+      }
+    ]
+  },
+  {
+    "id": "93c4fc184783c9e22492d641821b312e023574e5cd07066b15d38b8abbc1b393",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Nasdaq-100 Index\u00ae June 2026 Quarterly Changes",
-    "author": "Nasdaq",
-    "published_utc": "2026-06-12T00:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/12/3310860/6948/en/Nasdaq-100-Index-June-2026-Quarterly-Changes.html",
+    "title": "EQUITY ALERT - The M&A Class Action Firm Is Investigating the Merger \u2013 TPL, INSM, HHS and ASH - IS IT A FAIR DEAL FOR YOU?",
+    "author": "Juan Monteverde, Monteverde & Associates Pc",
+    "published_utc": "2026-12-09T10:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/09/3418023/0/en/equity-alert-the-m-a-class-action-firm-is-investigating-the-merger-tpl-insm-hhs-and-ash-is-it-a-fair-deal-for-you.html",
     "tickers": [
-      "ALAB",
-      "CRWV",
-      "NBIS",
-      "RKLB",
-      "TER",
-      "CHTR",
-      "CTSH",
+      "TPL",
       "INSM",
-      "VRSK",
-      "ZS"
+      "HHS",
+      "ASH",
+      "SNY",
+      "STRN",
+      "SWAG",
+      "CLZNY",
+      "EROK"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/a00d1214-f7e8-4665-89e0-dcfda84f5fc8",
-    "description": "Nasdaq announced the results of its June 2026 quarterly rebalance of the Nasdaq-100 Index, effective June 22, 2026. Five companies were added to the index: Astera Labs, CoreWeave, Nebius Group, Rocket Lab, and Teradyne. Five companies were removed: Charter Communications, Cognizant Technology Solutions, Insmed, Verisk Analytics, and Zscaler.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/24626dc5-f31d-44f3-bc2e-52e339e1a9d1",
+    "description": "A law firm announced it is investigating whether the proposed deals for four companies are fair to shareholders: Texas Pacific Land's merger with EagleRock Land, Insmed's sale to Sanofi at $175.00 per share in cash, Harte Hanks' sale to Stran & Company at $4.60 per share in cash, and Ashland's sale to Clariant AG at $74.00 per share in cash. The firm invites shareholders to contact it about possible claims. The announcement is promotional and does not present evidence of wrongdoing.",
     "keywords": [
-      "Nasdaq-100 Index rebalance",
-      "index composition change",
-      "June 2026",
-      "index additions",
-      "index removals"
+      "mergers and acquisitions",
+      "shareholder investigation",
+      "class action",
+      "deal fairness",
+      "cash acquisition",
+      "Texas Pacific Land",
+      "Insmed",
+      "Harte Hanks",
+      "Ashland",
+      "EagleRock Land",
+      "Sanofi",
+      "Stran & Company",
+      "Clariant AG"
     ],
     "insights": [
       {
-        "ticker": "ALAB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "CRWV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "NBIS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "RKLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "TER",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "CHTR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "CTSH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
+        "ticker": "TPL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article only states that a law firm is investigating whether the merger with EagleRock Land is fair. It gives no deal terms, valuation, or financial results, so there is no basis for a positive or negative view."
       },
       {
         "ticker": "INSM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The proposed sale to Sanofi at $175.00 per share in cash is a stated deal term, but the article gives no premium or valuation data. The law firm's fairness review is a routine solicitation and does not establish that the price is inadequate."
       },
       {
-        "ticker": "VRSK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
+        "ticker": "HHS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The sale to Stran & Company at $4.60 per share in cash is announced, but the article provides no financial context or premium. The fairness investigation is promotional and does not indicate a problem with the deal."
       },
+      {
+        "ticker": "ASH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The sale to Clariant AG at $74.00 per share in cash is a stated term, but the article offers no valuation or performance data. The law firm's inquiry alone does not support a negative rating."
+      },
+      {
+        "ticker": "SNY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Sanofi is named only as the acquirer of Insmed. The article gives no information on its financial position or strategy."
+      },
+      {
+        "ticker": "STRN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Stran & Company is named only as the acquirer of Harte Hanks. The article provides no information about its performance or prospects."
+      },
+      {
+        "ticker": "SWAG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Stran & Company is named only as the acquirer of Harte Hanks. The article provides no information about its performance or prospects."
+      },
+      {
+        "ticker": "CLZNY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Clariant AG is named only as the acquirer of Ashland. The article provides no information about its performance or prospects."
+      },
+      {
+        "ticker": "EROK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "EagleRock Land is named only as the party in the proposed merger with Texas Pacific Land. The article gives no details about the company."
+      }
+    ]
+  },
+  {
+    "id": "982471809f550cb1e2178dbe1ff35f6d3f432c9b4d8254ff549ed77bdce1be09",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Halper Sadeh LLC is Investigating Whether ZS, INSM, EROK are Obtaining Fair Deals for their Shareholders",
+    "author": "Na",
+    "published_utc": "2026-12-06T12:59:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/06/3415983/0/en/halper-sadeh-llc-is-investigating-whether-zs-insm-erok-are-obtaining-fair-deals-for-their-shareholders.html",
+    "tickers": [
+      "ZS",
+      "INSM",
+      "EROK",
+      "CRWD",
+      "SNY",
+      "TPL"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/54cbaf70-16fe-4ac1-8956-c2d21ff8ae45",
+    "description": "Halper Sadeh LLC, an investor rights law firm, is investigating whether the sales and mergers of Zscaler, Insmed, and EagleRock Land are fair to shareholders. Zscaler is being sold to CrowdStrike in a stock deal, Insmed to Sanofi for $175.00 per share in cash, and EagleRock Land is merging with Texas Pacific Land Corporation. The firm may seek added compensation, disclosures, or other relief, and says insiders may gain substantial benefits and deal terms may limit competing offers. The release also invites shareholders to contact the firm about a contingent-fee arrangement.",
+    "keywords": [
+      "Halper Sadeh LLC",
+      "shareholder investigation",
+      "fiduciary duty",
+      "securities law",
+      "Zscaler",
+      "Insmed",
+      "EagleRock Land",
+      "CrowdStrike",
+      "Sanofi",
+      "Texas Pacific Land Corporation",
+      "merger",
+      "acquisition",
+      "fair deal",
+      "shareholder rights"
+    ],
+    "insights": [
       {
         "ticker": "ZS",
         "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
-      }
-    ]
-  },
-  {
-    "id": "67b51a0cc5f2d2a9d2a9b3c39fd979d2ee9dba1c8e3079a63f725a3807d9b166",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Nasdaq 100 Climbs Records, Oil Extends Drop As Iran Weighs Hormuz Deal: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-07T16:44:28Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52378659/nasdaq-100-record-highs-oil-slips-stocks-drift-iran-hormuz-deal-datadog-hr-block-planet-fitness-?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "AAON",
-      "DDOG",
-      "HRB",
-      "FTNT",
-      "COLD",
-      "PLNT",
-      "INSM",
-      "ZTS",
-      "FSLY",
-      "SHAK",
-      "MSFT",
-      "TSLA",
-      "NVDA",
-      "DASH",
-      "COKE",
-      "ARM"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/07/The-Strait-Of-Hormuz-Pinned-On-A-Map--Ap.jpeg?width=1200&height=800&fit=crop",
-    "description": "U.S. tech stocks reached record highs on May 7, 2026, as crude oil tumbled nearly 3% on hopes Iran will accept a U.S. memorandum to reopen the Strait of Hormuz. The Nasdaq 100 gained 0.4% to 28,706 while the S&P 500 rose 0.2% to 7,376. Earnings drove significant stock-specific moves, with major winners including AAON (+36%), Datadog (+30%), and H&R Block (+26%), while notable losers included Planet Fitness (-33%), Insmed (-22%), and Zoetis (-22%).",
-    "keywords": [
-      "oil prices",
-      "Strait of Hormuz",
-      "tech stocks",
-      "earnings",
-      "record highs",
-      "geopolitical premium"
-    ],
-    "insights": [
-      {
-        "ticker": "AAON",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock surged 36% to record highs after Q1 results exceeded estimates and management flagged sharp acceleration in data-center cooling backlog."
-      },
-      {
-        "ticker": "DDOG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock jumped 30% after Q1 revenue of $1.006B topped consensus and raised full-year guidance citing AI-related compute demand."
-      },
-      {
-        "ticker": "HRB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock climbed 26% after fiscal Q3 EPS of $6.02 crushed consensus and company raised FY26 EPS guidance and declared dividend."
-      },
-      {
-        "ticker": "FTNT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock jumped 23% after Q1 EPS beat and company raised full-year revenue guidance."
-      },
-      {
-        "ticker": "COLD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock climbed 15% after Q1 results topped expectations and announced $1.3B North American joint venture expansion."
-      },
-      {
-        "ticker": "PLNT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock tumbled 33% after lowering full-year EPS guidance and trimming revenue guidance below consensus."
+        "sentiment_reasoning": "The article reports a law firm investigation into whether the sale to CrowdStrike for 1.135 CrowdStrike shares per Zscaler share is fair, citing possible securities violations and fiduciary breaches. Zscaler shareholders would own about 15.9% of the combined company, which adds uncertainty."
       },
       {
         "ticker": "INSM",
         "sentiment": "negative",
-        "sentiment_reasoning": "Stock plunged 22% after reaffirming rather than raising sales target, signaling slowdown after blockbuster launch quarter."
+        "sentiment_reasoning": "The article notes a fairness investigation into the $175.00 per share cash sale to Sanofi, and warns that deal terms may limit superior competing offers and that insiders may receive substantial benefits. These concerns about deal terms weigh negatively."
       },
       {
-        "ticker": "ZTS",
+        "ticker": "EROK",
         "sentiment": "negative",
-        "sentiment_reasoning": "Stock sank 22% after missing on both earnings and revenue lines, with management citing challenging market environment."
+        "sentiment_reasoning": "The article reports an investigation into the merger with Texas Pacific Land Corporation, where EagleRock Class A shares convert at 0.0831 shares of the combined company, with holders owning about 14%. Questions about deal fairness and possible fiduciary breaches make the outlook negative."
       },
       {
-        "ticker": "FSLY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock cratered 38% despite Q1 EPS beat due to weak Q2 revenue and EPS guidance well below current quarter."
-      },
-      {
-        "ticker": "SHAK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock dropped 29% on soft quarter and cautious commentary on store-level margins."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock rose 2.7% as part of broader tech strength driving Nasdaq to record highs."
-      },
-      {
-        "ticker": "TSLA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock climbed 2.9% as part of Magnificent Seven strength driving market to records."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock gained 2.5% to fresh record near $213 as part of tech sector rally."
-      },
-      {
-        "ticker": "DASH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock popped 12% on Q1 EPS beat and bullish Q2 marketplace GOV guidance."
-      },
-      {
-        "ticker": "COKE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock dropped 17% despite 17% sales growth due to 12.3% decline in adjusted net income from margin compression."
-      },
-      {
-        "ticker": "ARM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock fell 10% after beating estimates but flagging supply constraints limiting datacenter CPU sales to $1B of $2B projected demand."
-      }
-    ]
-  },
-  {
-    "id": "4841497748bf584256364bd3c49be1ec5e46588f9ab6652009c757e3c03d7fad",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Interstitial Lung Disease Market to Witness Accelerated Growth at a CAGR of 8.7% During the Forecast Period (2026\u20132036) Due to the Launch of Emerging Therapies | DelveInsight",
-    "author": "Delveinsight",
-    "published_utc": "2026-04-08T17:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/08/3270426/0/en/Interstitial-Lung-Disease-Market-to-Witness-Accelerated-Growth-at-a-CAGR-of-8-7-During-the-Forecast-Period-2026-2036-Due-to-the-Launch-of-Emerging-Therapies-DelveInsight.html",
-    "tickers": [
-      "GSK",
-      "INSM",
-      "GOSS",
-      "LQDA",
-      "BMY",
-      "CELGr",
-      "ATYR",
-      "PRTC",
-      "RHHBY",
-      "UTHR"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/dbcddd65-71dd-4559-8875-ae89ac4f96db",
-    "description": "The interstitial lung disease market is projected to grow at a CAGR of 8.7% from 2026-2036, driven by emerging therapies and pipeline candidates. The market was valued at USD 6 billion in 2025 across seven major markets, with the US accounting for 83% of the market. Key developments include FDA approval of nerandomilast (JASCAYD) for progressive pulmonary fibrosis and multiple late-stage candidates addressing immune dysregulation and fibrotic signaling.",
-    "keywords": [
-      "interstitial lung disease",
-      "ILD market growth",
-      "emerging therapies",
-      "antifibrotic drugs",
-      "pulmonary fibrosis",
-      "clinical trials",
-      "FDA approval",
-      "pipeline candidates"
-    ],
-    "insights": [
-      {
-        "ticker": "GSK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "GSK's Belimumab (BENLYSTA) is highlighted as a key emerging therapy representing a shift toward B-cell-targeted therapy in autoimmune-driven ILD, currently in advanced-stage clinical trials for SSc-ILD and CTD-ILD."
-      },
-      {
-        "ticker": "INSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Insmed's Treprostinil Palmitil Inhalation Powder (TPIP) is identified as a differentiated prostanoid therapy under investigation for PAH and PH-ILD, representing an emerging treatment option."
-      },
-      {
-        "ticker": "GOSS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gossamer Bio's Seralutinib is highlighted as an inhaled inhibitor in development for PAH and PH-ILD, representing advanced pipeline innovation in the expanding ILD treatment landscape."
-      },
-      {
-        "ticker": "LQDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Liquidia's L606 (Treprostinil Liposome Inhalation Suspension) is identified as an investigational therapy designed to enhance pulmonary delivery for PAH and PH-ILD patients."
-      },
-      {
-        "ticker": "BMY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bristol-Myers Squibb's Admilparant (BMS-986278) is highlighted as a mid- to late-stage candidate addressing fibrotic signaling in the expanding ILD pipeline."
-      },
-      {
-        "ticker": "CELGr",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bristol-Myers Squibb's Admilparant (BMS-986278) is highlighted as a mid- to late-stage candidate addressing fibrotic signaling in the expanding ILD pipeline."
-      },
-      {
-        "ticker": "ATYR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "aTyr Pharma's Efzofitimod is identified as an immune-targeting therapy in the diverse ILD pipeline addressing multiple disease pathways."
-      },
-      {
-        "ticker": "PRTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "PureTech Health's Deupirfenidone (LYT-100) successfully completed End-of-Phase II meeting with FDA in December 2025, advancing toward potential approval for IPF treatment."
-      },
-      {
-        "ticker": "RHHBY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Roche's ACTEMRA (tocilizumab) is listed as a marketed ILD therapy, maintaining presence in the growing market."
-      },
-      {
-        "ticker": "UTHR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "United Therapeutics' inhaled treprostinil achieved primary endpoint in Phase III TETON-1 trial in March 2026, demonstrating efficacy in IPF and expanding beyond PH-ILD indications."
-      }
-    ]
-  },
-  {
-    "id": "620e774fe4faecb77789e4f4efe9de4c09e4c837f3c0bafb85c9c8ab3fa9270a",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "This New $193 Million Bet Targets a Biotech With $689 Million in Revenue and a Potential Turnaround Story",
-    "author": "Jonathan Ponciano",
-    "published_utc": "2026-03-21T23:19:42Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/03/21/this-new-usd193-million-bet-targets-a-biotech-with-usd689-million-in-revenue-and-a-potential-turnaround-story/?source=iedfolrf0000001",
-    "tickers": [
-      "APLS",
-      "MDGL",
-      "INSM",
-      "ARGX"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa8dc9bdd81bcb1d3921f5c802e4640087b0081c9-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "RTW Investments established a new $193 million position in Apellis Pharmaceuticals by acquiring 7.67 million shares in Q4 2025. Despite a 29% stock decline over the past year, the investment signals confidence in the company's commercial-stage biotech portfolio, which generated $689 million in product revenue driven by its flagship therapy. The position represents a calculated pivot toward more durable revenue streams within a portfolio focused on high-growth biotech names.",
-    "keywords": [
-      "biotech investment",
-      "complement-driven diseases",
-      "rare disease therapies",
-      "commercial-stage biotech",
-      "turnaround story",
-      "institutional investment"
-    ],
-    "insights": [
-      {
-        "ticker": "APLS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Despite recent stock underperformance (-29% YoY), the company demonstrates strong commercial fundamentals with $689M in product revenue and expanding market share in rare disease markets. RTW Investments' new $193M position signals institutional confidence in a potential turnaround, positioning it as a disciplined bet on durable revenue streams rather than early-stage speculation."
-      },
-      {
-        "ticker": "MDGL",
+        "ticker": "CRWD",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding in RTW's portfolio ($1.16B, 11.6% of AUM), representing the fund's preference for high-growth biotech names. No specific news or developments mentioned regarding the company itself."
+        "sentiment_reasoning": "CrowdStrike is the acquirer in the Zscaler deal, and the article does not accuse it of wrongdoing. It only reports an investigation into the fairness of the terms for Zscaler shareholders, so the sentiment is neutral."
       },
       {
-        "ticker": "INSM",
+        "ticker": "SNY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as second-largest holding in RTW's portfolio ($842.85M, 8.4% of AUM). Mentioned only as context for the fund's investment strategy in high-growth biotech, with no specific company developments discussed."
+        "sentiment_reasoning": "Sanofi is the buyer in the Insmed deal, and the article only reports a fairness investigation into the transaction without alleging misconduct by Sanofi. The sentiment is neutral."
       },
       {
-        "ticker": "ARGX",
+        "ticker": "TPL",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top-5 holding in RTW's portfolio ($566.38M, 5.7% of AUM) and noted as a Motley Fool recommendation. Included for context only without specific news or developments."
-      }
-    ]
-  },
-  {
-    "id": "2a72fda8b8d9b49dd79e55a37e55e692d503b5c59d3f61643102e41ca5ad3ff0",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Stock Market Today, Jan. 6: Alumis Shares Surge on Positive Phase 3 Psoriasis Data for Envudeucitinib",
-    "author": "Howard Smith",
-    "published_utc": "2026-01-06T22:12:50Z",
-    "article_url": "https://www.fool.com/coverage/stock-market-today/2026/01/06/stock-market-today-jan-6-alumis-shares-surge-on-positive-phase-3-psoriasis-data-for-envudeucitinib/?source=iedfolrf0000001",
-    "tickers": [
-      "ALMS",
-      "SMMT",
-      "INSM"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe3bcbb36c955ac33b4d67641805fcca8e9fca941-1401x1251.png%3Fw%3D1401%26h%3D1251&w=1200&op=resize",
-    "description": "Alumis shares surged 94.53% following positive Phase 3 trial results for envudeucitinib, an oral TYK2 inhibitor for psoriasis that met primary and secondary endpoints. The company announced plans to raise $175 million in capital to support commercialization of the drug and its pipeline. The broader market rose modestly with the S&P 500 gaining 0.62% and Nasdaq up 0.65%.",
-    "keywords": [
-      "Phase 3 trial results",
-      "psoriasis treatment",
-      "envudeucitinib",
-      "TYK2 inhibitor",
-      "capital raise",
-      "biotech stock surge",
-      "clinical-stage biopharmaceutical"
-    ],
-    "insights": [
-      {
-        "ticker": "ALMS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock surged 94.53% on positive Phase 3 trial data achieving both primary and secondary endpoints with strong statistical significance. Company is raising $175 million to commercialize the drug, indicating investor confidence and a potential commercial inflection point."
-      },
-      {
-        "ticker": "SMMT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Biotechnology peer showed modest gains of 7.00%, but the article notes mixed moves across biotech peers, suggesting stock-specific trial results are driving sentiment rather than sector-wide momentum."
-      },
-      {
-        "ticker": "INSM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Biotechnology peer showed minimal movement (0.07%), indicating the positive trial news for Alumis did not significantly impact this competitor, reflecting stock-specific rather than sector-wide sentiment."
+        "sentiment_reasoning": "Texas Pacific Land Corporation is the acquirer in the EagleRock merger. The article does not allege wrongdoing by it, so the sentiment is neutral, though the deal itself is under investigation."
       }
     ]
   }

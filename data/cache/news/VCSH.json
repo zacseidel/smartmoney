@@ -1,203 +1,328 @@
 [
   {
-    "id": "43f0b4454488e0a0184776c49a12f3b2274a0b9223e148d9b9b278cc36459d80",
+    "id": "142ed534a4f50a300831152ff57dfdea9dfd893c14e38cee03e4fc638e6815b2",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Tax-Exempt Muni Income or Corporate Bond Yield? SMB vs. VCSH",
-    "author": "Eric Trie",
-    "published_utc": "2026-06-18T18:28:58Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/06/18/vanguard-short-term-corporate-bond-etf-vs-vaneck-short-muni-etf-yield/?source=iedfolrf0000001",
+    "title": "The 5 Best Vanguard Bond ETFs for 2027",
+    "author": "David Dierking",
+    "published_utc": "2026-12-18T16:00:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/18/5-best-vanguard-bond-etfs-for-2027/?source=iedfolrf0000001",
     "tickers": [
-      "SMB",
-      "VCSH"
+      "VGIT",
+      "VCSH",
+      "VTIP",
+      "VGLT",
+      "VCIT"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe2a7a839652ce1e4b5e887767e5794b4ba7e66f4-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The VanEck Short Muni ETF (SMB) and Vanguard Short-Term Corporate Bond ETF (VCSH) both offer stable short-term bond exposure but differ significantly in tax treatment and yields. VCSH has a lower expense ratio (0.03% vs 0.07%) and higher stated yield (4.50% vs 2.70%), while SMB provides tax-exempt municipal bond income that may be more attractive for high-income investors in taxable accounts. The choice depends on individual tax brackets, account type, and preference between taxable corporate bonds versus tax-exempt municipal bonds.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F704a433b15a6c8b0f36bf1b59e85fb698bbfb77a-3653x2033.jpg&w=1200&op=resize",
+    "description": "Bond investors face a challenging 2027 with elevated inflation, expected Fed rate hikes, and a still-healthy economy, but higher yields provide reasonable total return potential. David Dierking recommends prioritizing credit quality and interest rate risk management through five Vanguard bond ETFs: intermediate-term Treasuries (VGIT) for income and loss protection, short-term corporate bonds (VCSH) for high income with limited risk, short-term TIPS (VTIP) as a direct inflation hedge, long-term Treasuries (VGLT) as a high-risk bet on falling rates, and intermediate-term corporate bonds (VCIT) for strong performance if the economy stays at least slow-growing.",
     "keywords": [
-      "short-term bonds",
-      "municipal bonds",
+      "Vanguard",
+      "bond ETFs",
+      "2027 outlook",
+      "Treasuries",
       "corporate bonds",
-      "tax-exempt income",
-      "ETF comparison",
-      "fixed-income investing",
-      "expense ratio",
-      "dividend yield"
+      "TIPS",
+      "interest rate risk",
+      "inflation",
+      "duration",
+      "credit quality",
+      "fixed income",
+      "yield"
     ],
     "insights": [
       {
-        "ticker": "SMB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "SMB offers competitive tax-exempt income benefits for high-income investors in taxable accounts, but has a higher expense ratio (0.07%) and lower stated yield (2.70%) compared to VCSH. The fund is presented as a viable alternative depending on individual tax circumstances rather than as a superior choice."
+        "ticker": "VGIT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Described as offering the best combination of income, safety, and capital appreciation potential, with a roughly 4.9% dividend yield and under five years of duration that limits losses if rates rise."
       },
       {
         "ticker": "VCSH",
         "sentiment": "positive",
-        "sentiment_reasoning": "VCSH demonstrates superior metrics including a lower expense ratio (0.03%), higher trailing yield (4.50%), better 5-year total returns ($1,118 vs $1,062), and larger asset base ($50.52 billion). However, the positive sentiment is tempered by the fact that its income is taxable, making it more suitable for tax-advantaged accounts rather than universally superior."
+        "sentiment_reasoning": "High credit quality, short duration mitigating rate risk, and a 5.5% yield make it one of the better fixed-income opportunities if the economy keeps growing."
+      },
+      {
+        "ticker": "VTIP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Viewed as the most direct hedge against inflation, which is seen as unlikely to return soon to the Fed's 2% target, so TIPS could outperform the broader Treasury market."
+      },
+      {
+        "ticker": "VGLT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Presented as a potential big winner if rates fall, but described as a high-risk bet with significant losses possible if yields rise, and still 37% below its 2020 high."
+      },
+      {
+        "ticker": "VCIT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expected to perform best in 2027 if the economy maintains slow growth and inflation cools, with only modest added rate risk relative to short-term bonds."
       }
     ]
   },
   {
-    "id": "079c6be1b4eb4bf6ece4541c41a89f3a36773c335af1c926f4cead70acbf798a",
+    "id": "645cfb44e71603812520f1a80163f69853bd27be6beb5ee916d625699d7e3269",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Same Fee, Different Risk: How VCSH and BSV Approach Short-Term Bonds",
-    "author": "Sara Appino",
-    "published_utc": "2026-04-17T13:05:03Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/04/17/same-fee-different-risk-how-vcsh-and-bsv-approach-short-term-bonds/?source=iedfolrf0000001",
+    "title": "VGSH vs VCSH: Which Vanguard Bond ETF Is the Better Buy in 2026?",
+    "author": "John Ballard",
+    "published_utc": "2026-10-09T13:09:02Z",
+    "article_url": "https://www.fool.com/coverage/etfs/2026/10/09/vgsh-vs-vcsh-which-vanguard-bond-etf-is-the-better-buy-in-2026/?source=iedfolrf0000001",
     "tickers": [
-      "VCSH",
-      "BSV"
+      "VGSH",
+      "VCSH"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3f28864d917b18e124dc110dee6614eac0a6339c-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "VCSH and BSV are two Vanguard short-term bond ETFs with identical 0.03% expense ratios but different risk profiles. VCSH focuses on investment-grade corporate bonds and offers higher yield (4.4%) and stronger returns, while BSV holds a broader mix including government bonds and corporates, providing more stability with lower yield (3.9%). VCSH suits income-focused investors comfortable with corporate credit risk, while BSV appeals to those prioritizing capital preservation.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F084fc618f500149efe6394618e940cf330e95cb9-2309x1299.jpg%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
+    "description": "The article compares two Vanguard short-term bond ETFs: VGSH (Treasury ETF) and VCSH (Corporate Bond ETF). Both charge 0.03% expense ratios, but VCSH offers higher yield (4.56%) with more volatility, while VGSH provides lower risk with 3.78% yield. The author recommends VGSH for current economic conditions due to recession concerns and elevated interest rates, suggesting VCSH is better suited for purchasing during economic downturns.",
     "keywords": [
+      "bond ETF",
       "short-term bonds",
-      "ETF comparison",
+      "treasury bonds",
       "corporate bonds",
-      "government bonds",
-      "yield",
-      "credit risk",
-      "investment-grade",
+      "dividend yield",
+      "interest rates",
+      "recession",
       "portfolio diversification"
     ],
     "insights": [
       {
+        "ticker": "VGSH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the better buy for current market conditions. Offers lower volatility (beta 0.24), lower maximum drawdown (5.7%), and safer government-backed securities. Positioned favorably for potential recession scenarios."
+      },
+      {
+        "ticker": "VCSH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Presented as a viable alternative with higher yield (4.56%) but greater risk. Underperformed during 2022 bear market. Recommended for purchase during recessions when valuations are more attractive, not for current conditions."
+      }
+    ]
+  },
+  {
+    "id": "9b6edd2f92818f65f2aa64afeb6a3af4da17d9d43b07ffa0d70db29db085838a",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Better Short-Term Corporate Bond ETF: Vanguard's VCSH vs. the iShares IGSB",
+    "author": "Robert Izquierdo",
+    "published_utc": "2026-09-10T18:30:21Z",
+    "article_url": "https://www.fool.com/coverage/etfs/2026/09/10/better-short-term-corporate-bond-etf-vanguard-s-vcsh-vs-the-ishares-igsb/?source=iedfolrf0000001",
+    "tickers": [
+      "VCSH",
+      "IGSB"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7669db1dbfa6e097df450be5b22faf5d854bd54d-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
+    "description": "Vanguard's VCSH and iShares' IGSB are nearly identical short-term corporate bond ETFs targeting investment-grade debt maturing within five years. VCSH has a slightly lower expense ratio (0.03% vs 0.04%) and larger assets under management, while IGSB offers more holdings (4,706 vs 3,030) and a marginally higher dividend yield (4.6% vs 4.5%). Both are solid choices with comparable performance and risk profiles.",
+    "keywords": [
+      "short-term corporate bonds",
+      "investment-grade debt",
+      "bond ETFs",
+      "expense ratio",
+      "dividend yield",
+      "fixed income",
+      "interest rate risk"
+    ],
+    "insights": [
+      {
         "ticker": "VCSH",
         "sentiment": "positive",
-        "sentiment_reasoning": "VCSH demonstrates stronger performance with higher dividend yield (4.4% vs 3.9%), better 1-year return (5.9% vs 4.4%), and superior 5-year growth ($1,128 vs $1,089 on $1,000 invested). Recommended for income-focused investors seeking higher returns."
+        "sentiment_reasoning": "VCSH is presented as a strong option with the lowest expense ratio (0.03%), largest AUM ($52.0 billion), and better liquidity. Recommended for existing Vanguard customers and those prioritizing cost efficiency."
+      },
+      {
+        "ticker": "IGSB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "IGSB is highlighted as a solid alternative with more extensive holdings (4,706 securities), slightly higher dividend yield (4.6%), and better index replication. Recommended for non-Vanguard investors seeking broader diversification."
+      }
+    ]
+  },
+  {
+    "id": "9f592a013b322b591586674001bb94b00f2eca31daa7beda7b5ccf46ae0d1e23",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Which Is the Better Vanguard Short-Term Bond ETF, Corporate Bond-Focused VCSH or BSV's Treasury Emphasis?",
+    "author": "Robert Izquierdo",
+    "published_utc": "2026-07-26T17:08:01Z",
+    "article_url": "https://www.fool.com/coverage/etfs/2026/07/26/vanguard-short-term-bond-etfs-compared-vcsh-vs-bsv/?source=iedfolrf0000001",
+    "tickers": [
+      "VCSH",
+      "BSV"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7669db1dbfa6e097df450be5b22faf5d854bd54d-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
+    "description": "Vanguard offers two compelling short-term bond ETFs with identical 0.03% expense ratios. VCSH focuses on corporate bonds with a higher 4.50% yield but greater volatility, while BSV provides broader diversification with 70% Treasury exposure and a 4.00% yield. The choice depends on risk tolerance: VCSH suits yield-seeking investors, while BSV appeals to conservative investors prioritizing capital preservation.",
+    "keywords": [
+      "short-term bond ETFs",
+      "corporate bonds",
+      "Treasury bonds",
+      "dividend yield",
+      "risk tolerance",
+      "capital preservation",
+      "investment-grade debt",
+      "low-cost investing"
+    ],
+    "insights": [
+      {
+        "ticker": "VCSH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "VCSH offers higher dividend yield (4.50%) and strong 5-year performance ($1,119 growth on $1,000 invested), making it attractive for yield-focused investors. However, it carries elevated risk with greater volatility and 45% BBB-rated bonds."
       },
       {
         "ticker": "BSV",
         "sentiment": "positive",
-        "sentiment_reasoning": "BSV offers defensive positioning with lower volatility (beta 0.09 vs 0.14), smaller maximum drawdown (-8.53% vs -9.48%), and broader diversification across government and corporate bonds. Recommended for conservative investors prioritizing capital preservation and stability."
+        "sentiment_reasoning": "BSV provides broader diversification with 70% Treasury exposure, lower volatility, and capital preservation focus. Its massive $69.9 billion AUM demonstrates popularity and liquidity, making it suitable for conservative investors despite slightly lower 4.00% yield."
       }
     ]
   },
   {
-    "id": "849ac66db7836c2b2663a37e24315fedadb54fa0fe10ee2fd9b57d3bad62df65",
+    "id": "c153519c1b6766864474bcadd6ba591f9ed6fbc1276f1508dccd1957394095da",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Investment Manager Goes Shopping for Fixed-Income ETF, According to Recent Filing",
-    "author": "Jake Lerch",
-    "published_utc": "2025-10-30T14:23:00Z",
-    "article_url": "https://www.fool.com/coverage/filings/2025/10/30/investment-manager-goes-shopping-for-fixed-income-etf-according-to-recent-filing/?source=iedfolrf0000001",
+    "title": "VCSH vs ISTB: Which Short-Duration Bond ETF Is the Best Investment in 2026?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-07-13T18:15:36Z",
+    "article_url": "https://www.fool.com/coverage/etfs/2026/07/13/vcsh-vs-istb-which-short-duration-bond-etf-is-the-best-investment-in-2026/?source=iedfolrf0000001",
     "tickers": [
-      "VCSH"
-    ],
-    "image_url": "https://g.foolcdn.com/misc-assets/institutional.png",
-    "description": "My Personal CFO, LLC purchased 165,923 shares of Vanguard Short-Term Corporate Bond ETF (VCSH) for $13.26 million in Q3 2025, making it the fund's 4th-largest holding with a 5.1% allocation.",
-    "keywords": [
-      "ETF",
-      "fixed-income",
-      "investment",
-      "corporate bonds",
-      "portfolio management"
-    ],
-    "insights": [
-      {
-        "ticker": "VCSH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Attractive investment with 4.25% dividend yield, investment-grade bonds, and short-term maturity strategy"
-      }
-    ]
-  },
-  {
-    "id": "45cf9fce698ee518d690510cdd3eeb2dc36b6c0edc605a0683fe491575eb83f8",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Vanguard Announces Cash Distributions for the Vanguard ETFs",
-    "author": "Na",
-    "published_utc": "2025-05-26T17:45:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/05/26/3088253/0/en/Vanguard-Announces-Cash-Distributions-for-the-Vanguard-ETFs.html",
-    "tickers": [
-      "VCSH"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/c57f3101-1d15-41b3-ac5b-9b1aa9a324a3",
-    "description": "Vanguard Investments Canada Inc. announced the final cash distributions for certain Vanguard ETFs that trade on Cboe Canada and the Toronto Stock Exchange. The distributions will be paid to unitholders of record on June 02, 2025.",
-    "keywords": [
-      "Vanguard ETFs",
-      "cash distributions",
-      "Cboe Canada",
-      "Toronto Stock Exchange"
-    ],
-    "insights": [
-      {
-        "ticker": "VCSH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The article simply lists the distribution details for this ETF, without any additional commentary."
-      }
-    ]
-  },
-  {
-    "id": "cf2d73b07cbb0f83b48bec86599773d2390d1e78055f8fcbecb32c82b3751779",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "BlackRock's Larry Fink Says the Classic 60/40 Portfolio Is Dead. Here Are the ETFs to Buy Instead.",
-    "author": "The Motley Fool",
-    "published_utc": "2025-04-20T10:05:00Z",
-    "article_url": "https://www.fool.com/investing/2025/04/20/blackrocks-larry-fink-says-the-classic-6040-portfo/?source=iedfolrf0000001",
-    "tickers": [
-      "VOO",
       "VCSH",
-      "VNQ",
-      "GII",
-      "VPU"
+      "ISTB",
+      "BAC",
+      "BACpB",
+      "BACpE",
+      "BACpK",
+      "BACpL",
+      "BACpM",
+      "BACpN",
+      "BACpO",
+      "BACpP",
+      "BACpQ",
+      "BACpS",
+      "BMLpG",
+      "BMLpH",
+      "BMLpJ",
+      "BMLpL",
+      "MERpK",
+      "ABBV"
     ],
-    "image_url": "https://g.foolcdn.com/editorial/images/815034/35_03_02-a-hand-building-a-puzzle-vertically-_mf-dload-gettyimages-1054149870-1200x750-7d59391.jpg",
-    "description": "BlackRock CEO Larry Fink believes the traditional 60/40 portfolio is outdated and suggests a new 50/30/20 allocation, with the 20% portion invested in real estate, infrastructure, and private credit.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68e88b35844c8ea3f09f6b0350420ee30bed3518-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
+    "description": "Vanguard's VCSH short-term corporate bond ETF outperforms iShares' ISTB broad-market bond fund across multiple timeframes, offering lower costs (0.03% vs 0.06% expense ratio), higher dividend yield (4.50% vs 4.30%), and better 10-year returns. While ISTB provides greater diversification with 7,030 holdings versus VCSH's 3,030, VCSH emerges as the superior choice for investors seeking short-duration fixed income exposure.",
     "keywords": [
-      "portfolio",
-      "ETFs",
-      "BlackRock",
-      "Larry Fink",
-      "60/40",
-      "50/30/20"
+      "short-duration bond ETF",
+      "corporate bonds",
+      "fixed income",
+      "expense ratio",
+      "dividend yield",
+      "investment-grade debt",
+      "bond fund comparison"
     ],
     "insights": [
       {
-        "ticker": "VOO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article suggests that the Vanguard S&P 500 ETF can be used to provide long-term growth in a 60/40 portfolio."
-      },
-      {
         "ticker": "VCSH",
         "sentiment": "positive",
-        "sentiment_reasoning": "The article suggests that the Vanguard Short Term Corporate Bond ETF can be used to provide an offset to the volatility of stocks in a 60/40 portfolio."
+        "sentiment_reasoning": "VCSH is recommended as the clear winner due to superior performance across 3-, 5-, and 10-year periods, lower expense ratio (0.03%), higher dividend yield (4.50%), larger AUM ($50.5B), and better cost efficiency for investors."
       },
       {
-        "ticker": "VNQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article suggests that the Vanguard Real Estate Index ETF can be used to add real estate exposure to a portfolio, as recommended by Larry Fink's 50/30/20 allocation."
-      },
-      {
-        "ticker": "GII",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article suggests that the SPDR S&P Global Infrastructure ETF can be used to add infrastructure exposure to a portfolio, as recommended by Larry Fink's 50/30/20 allocation."
-      },
-      {
-        "ticker": "VPU",
+        "ticker": "ISTB",
         "sentiment": "neutral",
-        "sentiment_reasoning": "The article suggests that the Vanguard Utilities ETF could be used as an alternative to the SPDR S&P Global Infrastructure ETF, but notes that it would only provide exposure to a subset of the infrastructure space."
+        "sentiment_reasoning": "ISTB is presented as a viable alternative offering greater diversification (7,030 holdings) and slightly lower volatility, but is consistently underperforming VCSH with lower returns and higher expense ratio, making it a secondary choice."
+      },
+      {
+        "ticker": "BAC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BACpS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BMLpG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BMLpH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BMLpJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "BMLpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "MERpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.23% of assets); no performance or sentiment analysis provided."
+      },
+      {
+        "ticker": "ABBV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a bond issuer held within VCSH portfolio (0.21% of assets); no performance or sentiment analysis provided."
       }
     ]
   }

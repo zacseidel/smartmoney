@@ -1,200 +1,286 @@
 [
   {
-    "id": "6a2ae17f59c4557d8216512094b7800a1a5bdfff565ec9fd0883c4ba9d4a15d1",
+    "id": "a702d3665794e9540e1245f9ef68ba36cd91a2e3e3b475230c01dfbf4dc0d447",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Crypto ETFs Continue to Attract Investor Funds At a Rapid Rate. These Are the Only 3 Altcoins I'm Buying Now.",
-    "author": "Alex Carchidi",
-    "published_utc": "2026-09-08T10:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/09/08/crypto-etfs-continue-to-attract-investor-funds-at/?source=iedfolrf0000001",
+    "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong].",
+    "author": "Anders Bylund",
+    "published_utc": "2026-12-23T02:30:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/strategy-s-michael-saylor-opposes-a-mandatory-post-quantum-upgrade-for-bitcoin-here-s-why-he-s-right-wrong/?source=iedfolrf0000001",
     "tickers": [
-      "COIN",
-      "CRCL"
+      "MSTR",
+      "STRC",
+      "STRD",
+      "STRF",
+      "STRK",
+      "COIN"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F886082%2Ftraders-wall-street-stocks-investing-chart-graph2.jpg&w=1200&op=resize",
-    "description": "Crypto ETFs are experiencing significant inflows, with $2.1 billion in net inflows in the week ended Aug. 28. The author highlights three altcoins as investment opportunities: Solana (benefiting from supply reduction via SGP-0002 proposal), Zcash (which resolved critical security vulnerabilities and launched its first spot ETF), and Hyperliquid (a DEX that activated a new revenue-sharing deal with Coinbase and Circle to fund coin buybacks).",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa348554f5619b5fbd4d33b357e910ea5404fbf00-2309x1299.jpg&w=1200&op=resize",
+    "description": "Michael Saylor, executive chairman of Strategy, opposes BIP 361, a proposal that would force Bitcoin holders onto quantum-resistant addresses within five years. He argues there is no evidence elliptic curve cryptography is broken and favors voluntary quantum-resistant options instead. The article says post-quantum signatures are 5 to 100 times larger, so a mandatory switch would shrink block capacity, raise fees, and increase node hardware costs, while also forcing a hard choice over dormant coins such as Satoshi's. Meanwhile, Coinbase is moving stored Bitcoin into single-use hashed addresses, cutting exposure, and developers are preparing post-quantum signature drafts. The author concludes Saylor's measured approach is the smarter near-term play.",
     "keywords": [
-      "crypto ETFs",
-      "altcoins",
-      "Solana",
-      "Zcash",
-      "Hyperliquid",
-      "capital inflows",
-      "spot ETFs",
-      "supply reduction",
-      "security vulnerability",
-      "decentralized exchange"
+      "Bitcoin",
+      "post-quantum cryptography",
+      "quantum computing",
+      "Michael Saylor",
+      "BIP 361",
+      "elliptic curve cryptography",
+      "digital signatures",
+      "block space",
+      "transaction fees",
+      "hashed addresses",
+      "Glassnode",
+      "Satoshi Nakamoto",
+      "hard fork",
+      "Coinbase"
     ],
     "insights": [
       {
-        "ticker": "COIN",
+        "ticker": "MSTR",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as partner in Hyperliquid deal but no direct sentiment indicators provided regarding the company itself."
+        "sentiment_reasoning": "Strategy is mentioned only through executive chairman Michael Saylor, whose public stance against a mandatory upgrade the author largely supports. The article does not assess the company's business or financial prospects, so the rating is neutral."
       },
       {
-        "ticker": "CRCL",
+        "ticker": "STRC",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as partner in Hyperliquid deal but no direct sentiment indicators provided regarding the company itself."
+        "sentiment_reasoning": "Strategy is mentioned only through executive chairman Michael Saylor, whose public stance against a mandatory upgrade the author largely supports. The article does not assess the company's business or financial prospects, so the rating is neutral."
+      },
+      {
+        "ticker": "STRD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strategy is mentioned only through executive chairman Michael Saylor, whose public stance against a mandatory upgrade the author largely supports. The article does not assess the company's business or financial prospects, so the rating is neutral."
+      },
+      {
+        "ticker": "STRF",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strategy is mentioned only through executive chairman Michael Saylor, whose public stance against a mandatory upgrade the author largely supports. The article does not assess the company's business or financial prospects, so the rating is neutral."
+      },
+      {
+        "ticker": "STRK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strategy is mentioned only through executive chairman Michael Saylor, whose public stance against a mandatory upgrade the author largely supports. The article does not assess the company's business or financial prospects, so the rating is neutral."
+      },
+      {
+        "ticker": "COIN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article credits Coinbase with smart housekeeping: 92% of its stored Bitcoin already uses single-use hashed addresses, with the rest slated to finish by January 19, 2027. This is described as a major driver of the record drop in quantum exposure, which the author views favorably."
       }
     ]
   },
   {
-    "id": "c4280ea017cdea8bc6d5733d377cdaf23096e901ad453d757fdd3798b3548932",
+    "id": "aae193ca3ed3e680dcf1871e29b38b8409a0316b8878d5781707f792342c2242",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Coinbase Global vs. Morningstar: Which Company Is Seeing the Better Revenue Trend?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-22T17:00:02Z",
+    "article_url": "https://www.fool.com/coverage/charts/2026/12/22/coinbase-global-vs-morningstar-which-company-is-seeing-the-better-revenue-trend/?source=iedfolrf0000001",
+    "tickers": [
+      "COIN",
+      "MORN",
+      "PNC",
+      "AMZN"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fcharts%2Fproduction%2Fprocessed%2Fcoin-morn%2Fquarter%2Frevenue%2Fbar%2Fprimary%2Fstandard%2Flimit-8%2Flatest%2Fcoin-morn_quarter_revenue_bar_primary_standard_limit8.png&w=1200&op=resize",
+    "description": "Coinbase Global's revenue fell in six of the last seven quarters, reflecting its dependence on the volatile cryptocurrency market, with quarterly revenue dropping from $2.3 billion in Q4 2024 to $1.2 billion in Q3 2026. Morningstar's revenue rose in six of seven quarters, climbing steadily from $591.0 million to $672.1 million on a subscription-led trajectory. Both firms rolled out new integrations: Coinbase added stablecoin payments for PNC corporate clients and a Ripple-partnered stablecoin, while Morningstar connected its MCP server to Amazon's AWS Quick. Although Coinbase has far higher revenue, Morningstar shows the more consistent revenue trend.",
+    "keywords": [
+      "Coinbase Global",
+      "Morningstar",
+      "revenue trend",
+      "quarterly revenue",
+      "cryptocurrency",
+      "stablecoin",
+      "subscription revenue",
+      "seasonality",
+      "fintech",
+      "financial data"
+    ],
+    "insights": [
+      {
+        "ticker": "COIN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Revenue fell in six of seven quarters, declining from $2.3 billion to $1.2 billion, and the article ties its results to the volatile crypto market, which the author views as a potential red flag despite new stablecoin partnerships."
+      },
+      {
+        "ticker": "MORN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose in six of seven quarters, showing steady sequential growth from subscriptions, and the article describes its upward trajectory as consistent, supported by a new AWS integration."
+      },
+      {
+        "ticker": "PNC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a corporate banking client receiving Coinbase's stablecoin payments feature, with no direct assessment of its performance."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as the provider of AWS Quick, which connects to Morningstar's MCP server, with no assessment of its performance."
+      }
+    ]
+  },
+  {
+    "id": "7cbb238ddb3bd61ca6ca815cbf4bffd648f647e219273720983aee29f3148249",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Coinbase vs. Nasdaq: Which Trading Platform Stock Is the Better Buy?",
+    "title": "SoFi Partners With EDX Markets: Can It Fuel Digital Asset Growth?",
     "author": "Na",
-    "published_utc": "2026-09-04T18:14:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2985457/coinbase-vs-nasdaq-which-trading-platform-stock-is-the-better-buy?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-2985457",
+    "published_utc": "2026-12-22T15:09:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3049109/sofi-partners-with-edx-markets-can-it-fuel-digital-asset-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3049109",
     "tickers": [
-      "NDAQ",
-      "COIN"
-    ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/76/51023.jpg",
-    "description": "Nasdaq and Coinbase are compared as investment opportunities in the evolving exchange landscape. Nasdaq benefits from diversified, recurring technology and data revenues with stable growth, trading at a reasonable valuation. Coinbase pursues aggressive expansion into prediction markets, international markets, and tokenized assets but remains vulnerable to crypto volatility. Nasdaq receives a Zacks Rank #2 (Buy) while Coinbase receives a Zacks Rank #4 (Sell), with Nasdaq positioned ahead due to superior valuation and growth prospects.",
-    "keywords": [
-      "stock comparison",
-      "exchange platforms",
-      "cryptocurrency trading",
-      "recurring revenues",
-      "valuation analysis",
-      "growth strategy",
-      "digital assets",
-      "market volatility"
-    ],
-    "insights": [
-      {
-        "ticker": "NDAQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Nasdaq demonstrates durable growth through diversified recurring revenues from technology, data, and index services. The company trades below its five-year median valuation (21.86x vs. 22.05x forward P/E), shows consistent revenue growth projections (+12.6% for 2026), and has rallied 9.8% in six months. It carries a Zacks Rank #2 (Buy) rating."
-      },
-      {
-        "ticker": "COIN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Coinbase faces significant headwinds including a projected 29.3% revenue decline in 2026, elevated valuation at 80.13x forward P/E (well above its five-year median of 33.26), and a 10.1% decline over six months. The company remains vulnerable to crypto market volatility despite expansion efforts. It carries a Zacks Rank #4 (Sell) rating."
-      }
-    ]
-  },
-  {
-    "id": "6766d8f98f555c2cd9f2d366113da90320b65c149e4ab0026872e6c4e3df50f1",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "1 Popular Cryptocurrency ARK Invest Expects to Surge by 1,480%",
-    "author": "Leo Sun",
-    "published_utc": "2026-09-04T17:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/09/04/x-popular-cryptocurrency-ark-invest-expects-to-sur/?source=iedfolrf0000001",
-    "tickers": [
+      "SOFI",
       "COIN",
-      "HOOD"
+      "CRCL"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F886363%2Fbitcoin-chart.jpg&w=1200&op=resize",
-    "description": "Cathie Wood of ARK Invest predicts Bitcoin could surge nearly 1,480% to $1.25 million within five years, driven by institutional adoption, monetary policy concerns, and younger investor preference for crypto over gold. However, the article cautions that Bitcoin faces headwinds from gold's stronger performance, competition from stablecoins, and its lack of established safe-haven status, suggesting investors should carefully evaluate Bitcoin's strengths and weaknesses before investing.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/73/31351.jpg",
+    "description": "SoFi Technologies is expanding beyond retail crypto trading through a partnership with institutional platform EDX Markets. EDX will use SoFi's dollar-backed stablecoin SoFiUSD for collateral and settlements, and serve as an institutional launch partner for SoFi Earn, an interest-bearing tokenized deposit offering a 4.40% APY. The deal follows SoFi's partnership with Payward/Kraken and its migration of card settlements to blockchain rails via Mastercard. Financial Services revenue rose 25% year over year in the third quarter, though SOFI shares have fallen 21.2% over three months and trade at a higher price-to-sales multiple than the industry. Peers Coinbase and Circle are also expanding digital asset services, including tokenized BlackRock ETFs and growing USDC volumes.",
     "keywords": [
-      "Bitcoin",
-      "cryptocurrency",
-      "ARK Invest",
-      "price prediction",
-      "institutional adoption",
-      "digital commodity",
-      "safe-haven asset",
-      "stablecoins",
-      "monetary policy"
+      "SoFi",
+      "EDX Markets",
+      "stablecoin",
+      "SoFiUSD",
+      "tokenized deposits",
+      "SoFi Earn",
+      "digital assets",
+      "institutional crypto",
+      "Kraken",
+      "Mastercard",
+      "Coinbase",
+      "Circle",
+      "USDC",
+      "stablecoin settlement",
+      "fintech"
     ],
     "insights": [
       {
-        "ticker": "COIN",
+        "ticker": "SOFI",
         "sentiment": "positive",
-        "sentiment_reasoning": "Held in ARK's flagship ETFs and positioned to benefit from increased institutional adoption of cryptocurrencies and potential passage of the CLARITY Act for digital asset regulation."
-      },
-      {
-        "ticker": "HOOD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Held in ARK's flagship ETFs and would benefit from increased retail and institutional participation in cryptocurrency markets."
-      }
-    ]
-  },
-  {
-    "id": "27dc68a97ef17df377369ece36e288e341316f97ea0e6d9f0bbe140a86153f65",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Where Will Bitcoin Be in 2030?",
-    "author": "Dominic Basulto",
-    "published_utc": "2026-09-03T23:21:00Z",
-    "article_url": "https://www.fool.com/investing/2026/09/03/where-will-bitcoin-be-in-2030/?source=iedfolrf0000001",
-    "tickers": [
-      "XYZ",
-      "COIN"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F885495%2Fbitcoin-charts-and-graphs.jpg&w=1200&op=resize",
-    "description": "The article explores three scenarios for Bitcoin's price by 2030: a best-case scenario of $1 million or higher, a base-case scenario of around $300,000 based on historical 33% CAGR, and potential volatility risks. Key catalysts include the Digital Asset Market Clarity Act and increased institutional adoption through Bitcoin ETFs.",
-    "keywords": [
-      "Bitcoin price prediction 2030",
-      "cryptocurrency volatility",
-      "Digital Asset Market Clarity Act",
-      "Bitcoin ETFs",
-      "compound annual growth rate",
-      "institutional adoption"
-    ],
-    "insights": [
-      {
-        "ticker": "XYZ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jack Dorsey of Block is cited as a high-profile investor believing Bitcoin could reach $1 million, indicating company leadership's bullish stance on cryptocurrency adoption."
+        "sentiment_reasoning": "The article highlights new institutional partnerships, growing Financial Services revenue (up 25% YoY), rising deposits, and favorable upward EPS estimate revisions for 2026 and 2027, supporting a Zacks Rank #2 (Buy). Offsetting this, shares fell 21.2% over three months and trade at a premium valuation to the industry."
       },
       {
         "ticker": "COIN",
         "sentiment": "positive",
-        "sentiment_reasoning": "CEO Brian Armstrong is quoted as saying it is 'very likely' Bitcoin will reach $300,000 by 2030, directly supporting the base-case scenario. Company benefits from increased Bitcoin adoption through spot ETFs."
+        "sentiment_reasoning": "Coinbase is expanding into tokenized ETF exposure with tokens referencing 11 BlackRock iShares ETFs, and average USDC balances rose 49% year over year to $22 billion in Q3 2026."
+      },
+      {
+        "ticker": "CRCL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Circle is strengthening its institutional stablecoin presence through a collaboration with Nairobi Securities Exchange, and USDC blockchain transaction volume rose 49% to $13.9 trillion in Q3 2026."
       }
     ]
   },
   {
-    "id": "7668ce55489abd2f7cc2c2f29a370b79baa0dc129cb99f72a7b72525aeede25a",
+    "id": "4df06fd422a376e2fdaba56ae742e771d752f0288dd9cc232655db4e1cd4a4fc",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Sypher Capital Management, LLC Launches Borrow on Bitcoin, an Independent Comparison Site for Bitcoin-Backed Loans and Mortgages",
-    "author": "Sypher Capital Management, Llc",
-    "published_utc": "2026-09-03T18:50:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/09/03/3356212/0/en/sypher-capital-management-llc-launches-borrow-on-bitcoin-an-independent-comparison-site-for-bitcoin-backed-loans-and-mortgages.html",
+    "title": "Here is What to Know Beyond Why Coinbase Global, Inc. (COIN) is a Trending Stock",
+    "author": "Na",
+    "published_utc": "2026-12-22T13:00:07Z",
+    "article_url": "https://www.zacks.com/stock/news/3048793/here-is-what-to-know-beyond-why-coinbase-global-inc-coin-is-a-trending-stock?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks-3048793",
     "tickers": [
       "COIN"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/018be61a-f92d-458d-aa64-eeae88753a91",
-    "description": "Sypher Capital Management launched Borrow on Bitcoin, an independent comparison site for bitcoin-backed loans and mortgages. Early data shows $74.2 million in requested volume with mortgage shoppers seeking 3x larger loans but only 8.6% proceeding to lenders. The platform revealed a significant 600 basis point 'custody premium' where custodial lenders averaged 10.42% APR versus 4.39% for on-chain lending.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default5.jpg",
+    "description": "Coinbase Global (COIN) has drawn heavy interest from Zacks.com users. Over the past month, its shares fell 11%, versus a 0.1% decline in the Zacks S&P 500 composite and a 4.5% drop in its Zacks Financial - Miscellaneous Services industry. The article notes that current-quarter EPS estimates were cut 9% over 30 days and the next fiscal year's EPS estimate fell 17.1%, though the current fiscal year estimate rose 1.7%. Revenue estimates point to year-over-year declines for the current quarter and fiscal year, with growth expected next year. Coinbase beat EPS estimates only once and revenue estimates only once in the last four quarters. The stock is graded D on valuation, indicating a premium to peers, and holds a Zacks Rank #3 (Hold), suggesting in-line performance with the broader market in the near term.",
     "keywords": [
-      "bitcoin-backed loans",
-      "bitcoin-backed mortgages",
-      "comparison platform",
-      "custody premium",
-      "APR rates",
-      "loan-to-value ratio",
-      "digital assets lending"
+      "Coinbase Global",
+      "COIN",
+      "Zacks Rank",
+      "earnings estimate revisions",
+      "EPS estimates",
+      "revenue growth",
+      "valuation",
+      "Zacks Value Style Score",
+      "Hold rating",
+      "Financial - Miscellaneous Services"
     ],
     "insights": [
       {
         "ticker": "COIN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as having made bitcoin-backed mortgages generally available following a waitlist, indicating market participation but no specific performance data or sentiment drivers provided in the article."
+        "sentiment_reasoning": "The article presents mixed signals: near-term EPS estimates were cut and the stock fell 11% in a month, and it has a poor earnings surprise history and premium valuation (grade D). However, the current fiscal year EPS estimate rose slightly and next year's revenue growth is projected at 21.3%. The Zacks Rank #3 (Hold) suggests it may perform in line with the market, supporting a neutral rating."
+      }
+    ]
+  },
+  {
+    "id": "95732c3d498d6f9cbcf4a1c2990cb8dba2a29116b3573f36b134ea7ee78eb25e",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Company News for Dec 22, 2026",
+    "author": "Na",
+    "published_utc": "2026-12-22T11:05:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048663/company-news-for-dec-22-2026?cid=CS-ZC-FT-corporate_summary-3048663",
+    "tickers": [
+      "MLYS",
+      "COIN",
+      "CRWV",
+      "XE",
+      "VST",
+      "AMZN"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/f8/1176.jpg",
+    "description": "Mineralys Therapeutics shares rose 8.2% after FDA approval of its blood pressure medication. Coinbase shares gained 3.4% after CEO Brian Armstrong outlined a solid growth vision. CoreWeave shares fell 1.2% after being excluded from the Nasdaq 100 Index. X-Energy shares jumped 9.3% after agreeing with Vistra and Amazon to jointly develop a nuclear power project.",
+    "keywords": [
+      "Mineralys Therapeutics",
+      "Coinbase",
+      "CoreWeave",
+      "X-Energy",
+      "Vistra",
+      "Amazon",
+      "FDA approval",
+      "Nasdaq 100 Index",
+      "nuclear power",
+      "blood pressure medication",
+      "growth vision"
+    ],
+    "insights": [
+      {
+        "ticker": "MLYS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares climbed 8.2% after the U.S. FDA approved its blood pressure medication, a major regulatory milestone that supports future commercial prospects."
+      },
+      {
+        "ticker": "COIN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares advanced 3.4% after CEO Brian Armstrong provided a solid growth vision, signaling investor confidence in the company's direction."
+      },
+      {
+        "ticker": "CRWV",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares fell 1.2% following the stock's exclusion from the Nasdaq 100 Index, which can reduce index-fund demand and investor visibility."
+      },
+      {
+        "ticker": "XE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares jumped 9.3% following its agreement with Vistra and Amazon to jointly develop a nuclear power project, a significant partnership with a major customer."
+      },
+      {
+        "ticker": "VST",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a partner in the X-Energy nuclear project; the article reports no direct price move or company-specific performance change for Vistra."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a partner in the X-Energy nuclear project; the article reports no direct price move or company-specific performance change for Amazon."
       }
     ]
   }

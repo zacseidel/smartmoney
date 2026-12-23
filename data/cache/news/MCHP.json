@@ -1,259 +1,355 @@
 [
   {
-    "id": "88792b4deef3a443e27067eaf56e4e281c724f38b641316e44355fe2e2366121",
+    "id": "46ee3486d7200f492e1b6031c56d2be2423affcd2c04122866b9bc47f137f36c",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Nvidia And Other 6 Chip Stocks Set For A 'Secular Upside,' Analyst Says",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-08T16:25:11Z",
-    "article_url": "https://www.benzinga.com/news/26/06/53065410/bofa-nvidia-chip-stocks-secular-upside-ai-scarcity?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "onsemi Declines 46% in 6 Months: Buy, Sell or Hold the Stock?",
+    "author": "Na",
+    "published_utc": "2026-12-22T15:57:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3049191/onsemi-declines-46-in-6-months-buy-sell-or-hold-the-stock?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3049191",
     "tickers": [
-      "NVDA",
+      "ON",
       "MCHP",
       "MCHPP",
-      "TXN",
-      "CRDO",
       "ADI",
-      "KLAC",
-      "CDNS"
+      "TXN"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/08/The-modern-Nvidia-logo-and-company-name-.jpeg",
-    "description": "Bank of America analyst Vivek Arya identifies seven semiconductor stocks positioned for sustained outperformance in the AI era, driven by surging demand for AI chips and data center infrastructure. With AI data center equipment market projected to reach $1.7 trillion by 2030 (up from $264 billion in 2025), the key constraint is supply scarcity rather than demand. All seven stocks are rated Buy, with Nvidia offering the most upside at 71% to BofA's $350 price target.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/d3/848.jpg",
+    "description": "onsemi (ON) shares have fallen 45.9% over six months, underperforming the Zacks Computer and Technology sector and peers Microchip, Analog Devices and Texas Instruments. Growth is strong: AI data center revenue rose 175% year over year in Q3 and is expected to reach about $620 million in 2026, helped by the Ferric acquisition and a raised 2030 target above $3 billion. However, automotive revenue (about 45% of sales) fell 1% and is expected to decline again in Q4, while competition intensifies and the stock trades at a 24.34x trailing P/E, which the article deems overvalued. With a Zacks Rank #3 (Hold), the article suggests waiting for a better entry point.",
     "keywords": [
-      "artificial intelligence",
-      "semiconductor stocks",
-      "data center spending",
-      "chip demand",
-      "secular growth",
-      "AI chips",
-      "hyperscaler investment"
+      "onsemi",
+      "ON Semiconductor",
+      "AI data center",
+      "power semiconductors",
+      "automotive",
+      "silicon carbide",
+      "Ferric acquisition",
+      "800-volt architecture",
+      "Zacks Rank Hold",
+      "valuation",
+      "Microchip",
+      "Analog Devices",
+      "Texas Instruments"
     ],
     "insights": [
       {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "BofA rates Buy with $350 price target implying 71% upside; identified as top sector pick with strongest growth potential among the seven stocks"
+        "ticker": "ON",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong AI data center growth, new design wins, and the Ferric acquisition are offset by near-term automotive weakness, customer concentration, subdued capital returns, silicon carbide uncertainty, stiff competition, and a premium valuation (24.34x trailing P/E rated overvalued), resulting in a Zacks Hold rating."
       },
       {
         "ticker": "MCHP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rated Buy by BofA with approximately 38% upside potential; positioned to benefit from semiconductor scarcity and AI infrastructure buildout"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares fell 36.8% over six months, but data center revenue grew 55.7% year over year and PCIe Gen6 design wins doubled, presenting mixed prospects for the company as a competitor to onsemi."
       },
       {
         "ticker": "MCHPP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rated Buy by BofA with approximately 38% upside potential; positioned to benefit from semiconductor scarcity and AI infrastructure buildout"
-      },
-      {
-        "ticker": "TXN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rated Buy by BofA with approximately 30% upside potential; included in analyst's secular upside thesis for chip stocks"
-      },
-      {
-        "ticker": "CRDO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rated Buy by BofA with approximately 22% upside potential; positioned to capture AI data center demand growth"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares fell 36.8% over six months, but data center revenue grew 55.7% year over year and PCIe Gen6 design wins doubled, presenting mixed prospects for the company as a competitor to onsemi."
       },
       {
         "ticker": "ADI",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rated Buy by BofA with approximately 15% upside potential; included in semiconductor scarcity play thesis"
+        "sentiment_reasoning": "Data center revenues grew more than 100% year over year for a second consecutive quarter and over 90% for fiscal 2026, with growing AI infrastructure demand, though shares fell 17.3% over six months."
       },
       {
-        "ticker": "KLAC",
+        "ticker": "TXN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rated Buy by BofA with approximately 9% upside potential; benefits from increased semiconductor manufacturing capacity needs"
-      },
-      {
-        "ticker": "CDNS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rated Buy by BofA with approximately 6% upside potential; positioned to benefit from AI chip design and semiconductor growth"
+        "sentiment_reasoning": "Data center revenue rose about 95% year over year and 20% sequentially in Q3 2026, and the company is positioned for long-term opportunity, though shares fell 10% over six months."
       }
     ]
   },
   {
-    "id": "7d50038276ace91f25a64193f2f504fd25ed8f3ded4705ce2561c721045d6b74",
+    "id": "1ae48468b9dd88d4d6e8758ec7177464a0964af65108c0620fbc9d3d0dea437f",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Microchip Technology Stock Climbs On Data Center Revenue Growth",
-    "author": "Erica Kollmann",
-    "published_utc": "2026-06-01T21:04:49Z",
-    "article_url": "https://www.benzinga.com/trading-ideas/movers/26/06/52926117/microchip-technology-stock-climbs-on-data-center-revenue-growth?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Nasdaq-100 Rebalancing: What QQQ ETF Investors Should Know",
+    "author": "Na",
+    "published_utc": "2026-12-15T12:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3045373/nasdaq-100-rebalancing-what-qqq-etf-investors-should-know?cid=CS-ZC-FT-etf_news_and_commentary-3045373",
     "tickers": [
-      "MCHP",
-      "MCHPP"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/01/Bullish-stock-chart-with-green-arrow.jpeg",
-    "description": "Microchip Technology (MCHP) shares surged 10.36% in after-hours trading after disclosing its Data Center Solutions Business Unit generated $302.7 million in 2025 revenue and is projected to grow 65% in 2026 to approximately $500 million. The company's broader data center and compute segment represents 18% of total revenue. MCHP also announced selective price increases across its product portfolio to protect margins amid input cost pressures.",
-    "keywords": [
-      "data center revenue growth",
-      "semiconductor",
-      "AI infrastructure",
-      "price increases",
-      "margin protection",
-      "storage controllers",
-      "PCIe switches"
-    ],
-    "insights": [
-      {
-        "ticker": "MCHP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong 65% projected growth in data center revenue for 2026, significant expansion of a high-margin business unit, and strategic price increases to protect margins. Stock price jumped 10.36% in after-hours trading, reflecting investor confidence in the company's data center and AI infrastructure exposure."
-      },
-      {
-        "ticker": "MCHPP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong 65% projected growth in data center revenue for 2026, significant expansion of a high-margin business unit, and strategic price increases to protect margins. Stock price jumped 10.36% in after-hours trading, reflecting investor confidence in the company's data center and AI infrastructure exposure."
-      }
-    ]
-  },
-  {
-    "id": "10bb0a2cde0c45eaa4a5cb512aa92a9fdd83124b8cbac3f9b7a59b28a176805e",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Essential Performance and Real-time Control Without the Baggage",
-    "author": "Microchip Technology Inc.",
-    "published_utc": "2026-05-28T23:11:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/28/3303347/0/en/Essential-Performance-and-Real-time-Control-Without-the-Baggage.html",
-    "tickers": [
-      "MCHP",
-      "MCHPP"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/443d82a7-09a7-4ecd-a1b6-6884351a2b14",
-    "description": "Microchip Technology has introduced the dsPIC33CK Value Line family of Digital Signal Controllers targeting cost-sensitive real-time control applications. The devices offer up to 100 MHz processing, high-resolution PWM, and 12-bit ADC capabilities at competitive pricing starting at $0.51 per unit with consistent pricing regardless of order volume. The family supports motor control, touch sensing, and precision sensing applications while reducing system complexity and bill-of-materials costs.",
-    "keywords": [
-      "Digital Signal Controllers",
-      "dsPIC33CK Value Line",
-      "real-time control",
-      "motor control",
-      "cost-sensitive applications",
-      "PWM",
-      "ADC",
-      "automotive-grade reliability",
-      "embedded systems"
-    ],
-    "insights": [
-      {
-        "ticker": "MCHP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company is launching a new product line that addresses market demand for cost-effective real-time control solutions. The consistent pricing strategy, broad peripheral integration, automotive-grade reliability, and comprehensive development ecosystem support market expansion and customer adoption. The product positioning targets growing applications in industrial, automotive, consumer, and medical sectors."
-      },
-      {
-        "ticker": "MCHPP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company is launching a new product line that addresses market demand for cost-effective real-time control solutions. The consistent pricing strategy, broad peripheral integration, automotive-grade reliability, and comprehensive development ecosystem support market expansion and customer adoption. The product positioning targets growing applications in industrial, automotive, consumer, and medical sectors."
-      }
-    ]
-  },
-  {
-    "id": "d6b652362d2390a10b05e6092f017175a17097502c26d0c662ba6dbdd74efec8",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Microchip Launches 3.3 kV HV\u2011D3 mSiC\u00ae Power Modules to Enable Solid-State Transformers for AI Data Centers",
-    "author": "Microchip Technology",
-    "published_utc": "2026-05-26T12:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/26/3301001/0/en/Microchip-Launches-3-3-kV-HV-D3-mSiC-Power-Modules-to-Enable-Solid-State-Transformers-for-AI-Data-Centers.html",
-    "tickers": [
-      "MCHP",
-      "MCHPP"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/443d82a7-09a7-4ecd-a1b6-6884351a2b14",
-    "description": "Microchip Technology announced the availability of its new 3.3 kV HV-D3 mSiC Power Modules designed to accelerate adoption of solid-state transformers (SSTs) in AI hyperscale data centers. The modules integrate silicon carbide MOSFETs and Schottky diodes in a 62mm package, enabling efficient power delivery from medium-voltage grids directly to server racks. The technology addresses the growing power demands of AI data centers while reducing conversion stages and improving system efficiency.",
-    "keywords": [
-      "silicon carbide",
-      "power modules",
-      "solid-state transformers",
-      "AI data centers",
-      "power delivery",
-      "MOSFETs",
-      "medium-voltage grid",
-      "thermal performance",
-      "efficiency"
-    ],
-    "insights": [
-      {
-        "ticker": "MCHP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Microchip announced a significant new product launch addressing a critical market need in AI data centers. The 3.3 kV HV-D3 mSiC modules represent technological advancement with competitive advantages (reducing series-connected devices by ~50% versus alternatives), broad application potential across multiple high-growth markets (AI infrastructure, EV charging, rail/heavy transportation), and immediate production availability. The company leverages 20+ years of SiC expertise and provides comprehensive support infrastructure."
-      },
-      {
-        "ticker": "MCHPP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Microchip announced a significant new product launch addressing a critical market need in AI data centers. The 3.3 kV HV-D3 mSiC modules represent technological advancement with competitive advantages (reducing series-connected devices by ~50% versus alternatives), broad application potential across multiple high-growth markets (AI infrastructure, EV charging, rail/heavy transportation), and immediate production availability. The company leverages 20+ years of SiC expertise and provides comprehensive support infrastructure."
-      }
-    ]
-  },
-  {
-    "id": "2fc88ac99db80126294c4a7181cffaad244418ae5a3306204e726659bbcafbb7",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "Is Everspin Technologies the Next AI Edge Breakout?",
-    "author": "Thomas Hughes",
-    "published_utc": "2026-05-18T16:09:00Z",
-    "article_url": "https://www.investing.com/analysis/is-everspin-technologies-the-next-ai-edge-breakout-200680502",
-    "tickers": [
-      "MRAM",
+      "ANT",
+      "CRWV",
+      "GM",
+      "HLT",
+      "MDLN",
+      "KMB",
+      "ALNY",
+      "DXCM",
+      "ODFL",
       "MCHP",
       "MCHPP",
-      "HON",
-      "TSM"
+      "QQQ",
+      "QQQM",
+      "IQQ",
+      "QNDX"
     ],
-    "amp_url": "https://m.investing.com/analysis/is-everspin-technologies-the-next-ai-edge-breakout-200680502?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Everspin Technologies, a producer of magneto-resistive random access memory (MRAM), is positioned as a potential AI edge computing winner with strong Q1 results showing 13.5% YoY revenue growth and expanded margins. The company secured a $40 million defense contract and raised guidance for Q2. However, analysts are split on the stock, and early May price action suggests a near-term correction to the $28 level, with key risks including dependency on government contracts and competition in the non-volatile memory market.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/f2/1072.jpg",
+    "description": "The Nasdaq-100 annual reconstitution, effective before the market opens on Dec. 21, adds five companies (Anthropic, General Motors, Hilton, Medline, Kimberly-Clark) and removes five (Alnylam, DexCom, Old Dominion Freight Line, Microchip Technology, CoreWeave). Anthropic enters via Nasdaq's Fast Entry provisions, reflecting AI's growing importance, while CoreWeave's removal, after a 63% six-month decline, highlights funding and execution risks in AI infrastructure. GM, Hilton, and Kimberly-Clark joined after switching listings to Nasdaq, and Medline joined in its first eligible cycle after its IPO. The article notes that the net impact on QQQ depends on market-cap weightings and that the addition of Anthropic does not automatically boost QQQ's AI exposure. Other affected ETFs include QQQM, IQQ, and QNDX.",
     "keywords": [
-      "MRAM technology",
-      "AI edge computing",
-      "defense contracts",
-      "memory semiconductors",
-      "capacity expansion",
-      "government applications"
+      "Nasdaq-100",
+      "reconstitution",
+      "QQQ",
+      "Anthropic",
+      "CoreWeave",
+      "AI infrastructure",
+      "Fast Entry",
+      "index inclusion",
+      "ETF",
+      "passive investing"
     ],
     "insights": [
       {
-        "ticker": "MRAM",
+        "ticker": "ANT",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong Q1 earnings beat (revenue 200 bps above expectations), 13.5% YoY growth, margin expansion, improved profitability, $40 million defense contract award, and raised Q2 guidance support positive outlook. However, sentiment is tempered by analyst disagreement and near-term correction signals."
+        "sentiment_reasoning": "Shares are up about 27% since debut and about 7.8% over the past week, with positive analyst coverage after its public listing, and it is entering the index early via Fast Entry, reflecting its prominence in AI."
+      },
+      {
+        "ticker": "CRWV",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The stock is down 63% over six months and is being removed from the Nasdaq-100 after only six months, amid concerns about funding needs, capital intensity, and the sustainability of AI infrastructure spending."
+      },
+      {
+        "ticker": "GM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "GM is up about 2% this year but down about 1% over six months; its listing move is seen as a strategy to attract passive index capital, with no strong directional signal in the article."
+      },
+      {
+        "ticker": "HLT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Hilton is joining simply because it moved its listing from the NYSE to Nasdaq, removing the eligibility barrier, and the article gives no performance-based signal."
+      },
+      {
+        "ticker": "MDLN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Medline is up about 8.8% over six months and gains index membership in its first eligible cycle about a year after its IPO, which the article presents as a favorable development."
+      },
+      {
+        "ticker": "KMB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The stock is up only 1.3% over six months, and its entry follows a listing switch to Nasdaq after its valuation fell short of the threshold in 2025, giving a mixed picture."
+      },
+      {
+        "ticker": "ALNY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alnylam is removed in the reconstitution, but the article provides no company-specific performance or reasoning for its exit."
+      },
+      {
+        "ticker": "DXCM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "DexCom is removed in the reconstitution, but the article provides no company-specific performance or reasoning for its exit."
+      },
+      {
+        "ticker": "ODFL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Old Dominion is removed in the reconstitution, but the article provides no company-specific performance or reasoning for its exit."
       },
       {
         "ticker": "MCHP",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a manufacturing partner that enhances Everspin's capacity and strengthens domestic manufacturing footprint. Also identified as a potential acquisition candidate, but no direct impact on Microchip's business is detailed."
+        "sentiment_reasoning": "Microchip is removed in the reconstitution, but the article provides no company-specific performance or reasoning for its exit."
       },
       {
         "ticker": "MCHPP",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a manufacturing partner that enhances Everspin's capacity and strengthens domestic manufacturing footprint. Also identified as a potential acquisition candidate, but no direct impact on Microchip's business is detailed."
+        "sentiment_reasoning": "Microchip is removed in the reconstitution, but the article provides no company-specific performance or reasoning for its exit."
       },
       {
-        "ticker": "HON",
+        "ticker": "QQQ",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as a potential acquisition candidate for Everspin due to MRAM's critical role in defense applications, but no direct business impact is discussed."
+        "sentiment_reasoning": "The article says the net impact depends on market-cap weightings and that Anthropic's addition does not automatically raise QQQ's AI exposure, so the outlook is balanced."
       },
       {
-        "ticker": "TSM",
+        "ticker": "QQQM",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a potential acquisition candidate and leader in embedding MRAM on traditional silicon, but no direct business implications are detailed in the article."
+        "sentiment_reasoning": "The article notes it is affected by the reconstitution but gives no directional assessment of its prospects."
+      },
+      {
+        "ticker": "IQQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article notes it is affected by the reconstitution but gives no directional assessment of its prospects."
+      },
+      {
+        "ticker": "QNDX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article notes it is affected by the reconstitution but gives no directional assessment of its prospects."
+      }
+    ]
+  },
+  {
+    "id": "59d4978105e88ebaaff998972fd580093d5706ad28cd6339a6a596227ccb45b5",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Microchip and PMC Solutions* Accelerate Transition to Post-Quantum Cryptography",
+    "author": "Microchip Technology Inc. (Press Release)",
+    "published_utc": "2026-12-10T22:42:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/10/3419691/0/en/microchip-and-pmc-solutions-accelerate-transition-to-post-quantum-cryptography.html",
+    "tickers": [
+      "MCHP",
+      "MCHPP"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/443d82a7-09a7-4ecd-a1b6-6884351a2b14",
+    "description": "On December 2, 2026, the NSA urged an immediate acceleration of the transition to post-quantum cryptography (PQC), building on Executive Order 14412. Microchip Technology says it is helping customers with hardware and software PQC solutions across critical infrastructure, aerospace and defense, and cloud markets. Its current offerings include the TS1800 and TS50x root-of-trust and secure boot controllers, MEC175xB embedded controllers, dsPIC33 controllers, Switchtec Gen 6 and Flashtec NVMe controllers, and PIC64 microprocessors, many supporting NIST-standardized ML-KEM and ML-DSA algorithms. Microchip recommends a hybrid classical and post-quantum approach for a practical path forward.",
+    "keywords": [
+      "post-quantum cryptography",
+      "NSA advisory",
+      "Executive Order 14412",
+      "NIST PQC standards",
+      "CNSA 2.0",
+      "ML-KEM",
+      "ML-DSA",
+      "hardware root of trust",
+      "secure boot",
+      "critical infrastructure",
+      "hybrid cryptography",
+      "embedded security"
+    ],
+    "insights": [
+      {
+        "ticker": "MCHP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The company is positioned as a PQC leader with a broad, currently available portfolio spanning multiple product lines. Its offerings align with new government directives and the NSA's call for accelerated adoption, which creates demand tailwinds for long-lifecycle designs in federal, aerospace and defense, and critical infrastructure markets. The release is forward-looking and promotional in tone, and it states that future product offerings are still planned, so the rating is positive rather than strongly positive."
+      },
+      {
+        "ticker": "MCHPP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The company is positioned as a PQC leader with a broad, currently available portfolio spanning multiple product lines. Its offerings align with new government directives and the NSA's call for accelerated adoption, which creates demand tailwinds for long-lifecycle designs in federal, aerospace and defense, and critical infrastructure markets. The release is forward-looking and promotional in tone, and it states that future product offerings are still planned, so the rating is positive rather than strongly positive."
+      }
+    ]
+  },
+  {
+    "id": "60cbe98cb23d61e160fc4be10bb87dd22d040ea8c30ccd6593650655cd16f81d",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Forge\u2019s Sensors Converge 2027 Opens Registration Amid Strong Industry Momentum and Expanded Focus on Intelligent Systems",
+    "author": "Na",
+    "published_utc": "2026-12-09T19:33:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/09/3418681/0/en/forge-s-sensors-converge-2027-opens-registration-amid-strong-industry-momentum-and-expanded-focus-on-intelligent-systems.html",
+    "tickers": [
+      "TXN",
+      "APH",
+      "STM",
+      "MCHP",
+      "MCHPP",
+      "ADI",
+      "MRAAY",
+      "TTDKY"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/dae2cd9a-f0e2-410f-953f-e20a2bff2382",
+    "description": "Forge's Sensors Converge has opened registration for its 2027 event, set for June 8\u201310 at the Santa Clara Convention Center under the theme \"Design Smarter. Build Faster. Power What's Next.\" Texas Instruments' Gio Campanella will give a keynote on robotics manipulation and functional safety. The event will add a Dev Kit Zone, an Edge AI Foundation Pavilion, and expanded technical workshops. Exhibitor and sponsorship sales are running 50% ahead of last year, with 75% of the exhibit floor sold and nearly 120 exhibitors committed. Sponsors include Amphenol Sensors, STMicroelectronics, Microchip, WIN SOURCE Electronics, Mouser, Murata, TDK, Analog Devices, and COMSOL.",
+    "keywords": [
+      "Sensors Converge 2027",
+      "registration",
+      "Santa Clara",
+      "Edge AI",
+      "sensor fusion",
+      "physical AI",
+      "robotics",
+      "functional safety",
+      "embedded systems",
+      "connectivity",
+      "exhibitors",
+      "sponsorship",
+      "Dev Kit Zone",
+      "Startup Zone",
+      "technical workshops"
+    ],
+    "insights": [
+      {
+        "ticker": "TXN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its Worldwide Head of Industrial Automation and Robotics is the keynote speaker, which signals thought leadership in robotics and functional safety. The article contains no financial data, so the rating reflects this favorable positioning rather than company performance."
+      },
+      {
+        "ticker": "APH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "It is listed as a Platinum partner of the event. This is a promotional sponsorship mention with no financial or performance information, so the sentiment is neutral."
+      },
+      {
+        "ticker": "STM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "It is listed as a Platinum partner of the event. The mention is promotional and contains no financial or performance information, so the sentiment is neutral."
+      },
+      {
+        "ticker": "MCHP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "It is listed as a Gold partner of the event. The mention is promotional and contains no financial or performance information, so the sentiment is neutral."
+      },
+      {
+        "ticker": "MCHPP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "It is listed as a Gold partner of the event. The mention is promotional and contains no financial or performance information, so the sentiment is neutral."
+      },
+      {
+        "ticker": "ADI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "It is listed as a Thought Leadership sponsor of the event. The mention is promotional and contains no financial or performance information, so the sentiment is neutral."
+      },
+      {
+        "ticker": "MRAAY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "It is listed as a Bronze partner of the event. The mention is promotional and contains no financial or performance information, so the sentiment is neutral."
+      },
+      {
+        "ticker": "TTDKY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "It is listed as a Bronze partner of the event. The mention is promotional and contains no financial or performance information, so the sentiment is neutral."
+      }
+    ]
+  },
+  {
+    "id": "1d6dab6afd8d46449adaf102243d7a2258ce3a166083815923921268ba7abb11",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Microchip Announces Intention to Separate Its Data Center Solutions Business Unit (DCS) into a Standalone Business, and Raises Revenue Guidance for December 2026 Quarter",
+    "author": "Na",
+    "published_utc": "2026-11-29T21:15:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/11/29/3411593/0/en/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter.html",
+    "tickers": [
+      "MCHP",
+      "MCHPP"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/443d82a7-09a7-4ecd-a1b6-6884351a2b14",
+    "description": "Microchip Technology announced plans to separate its Data Center Solutions (DCS) business unit into a standalone company called PMC Solutions Inc. (PMCS), with operations expected to begin April 1, 2027. The company plans to pursue an IPO for PMCS within 12-18 months while retaining at least 80% ownership. Brian McCarson will serve as CEO of PMCS. Microchip also raised its net sales guidance for Q3 fiscal 2026, expecting sequential sales to be down 1% to up 1%.",
+    "keywords": [
+      "spinoff",
+      "data center solutions",
+      "IPO",
+      "semiconductor",
+      "business separation",
+      "PMC Solutions Inc.",
+      "revenue guidance"
+    ],
+    "insights": [
+      {
+        "ticker": "MCHP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The company is strategically separating a high-growth business unit to unlock shareholder value and provide it with greater autonomy to compete in the fast-growing data center market. Additionally, Microchip raised its Q3 revenue guidance, indicating improved business performance. The separation allows Microchip to focus on its core business pillars while enabling PMCS to pursue growth opportunities independently."
+      },
+      {
+        "ticker": "MCHPP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The company is strategically separating a high-growth business unit to unlock shareholder value and provide it with greater autonomy to compete in the fast-growing data center market. Additionally, Microchip raised its Q3 revenue guidance, indicating improved business performance. The separation allows Microchip to focus on its core business pillars while enabling PMCS to pursue growth opportunities independently."
       }
     ]
   }

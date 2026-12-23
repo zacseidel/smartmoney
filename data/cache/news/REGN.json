@@ -1,190 +1,270 @@
 [
   {
-    "id": "38e5d8939f3e2e2c7d42f0b45fddd1ab02e0a826286c808547a032cf84ea97b6",
+    "id": "9eba8affa4f83d82084d90f6fc8b00aad4034bade81de6175e777829d903b3c5",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "IBBQ vs. PBE: Which Biotech ETF Is the Better Buy?",
-    "author": "Andy Gould",
-    "published_utc": "2026-08-21T11:02:49Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/08/21/ibbq-vs-pbe-which-biotech-etf-is-the-better-buy/?source=iedfolrf0000001",
+    "title": "REGN or CSLLY: Which Is the Better Value Stock Right Now?",
+    "author": "Na",
+    "published_utc": "2026-12-22T15:40:06Z",
+    "article_url": "https://www.zacks.com/stock/news/3049158/regn-or-cslly-which-is-the-better-value-stock-right-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3049158",
     "tickers": [
-      "AMGN",
-      "VRTX",
+      "REGN",
+      "CSLLY"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default2.jpg",
+    "description": "Regeneron (REGN) and CSL Limited Sponsored ADR (CSLLY) both hold a Zacks Rank #2 (Buy), indicating positive earnings estimate revisions. However, REGN screens as the stronger value pick, with a forward P/E of 14.99 versus CSLLY's 20.18, a PEG ratio of 1.12 versus 2.44, and a P/B of 3.18 versus 3.7. REGN earns a Value grade of B compared with CSLLY's C, leading the article to favor REGN as the superior value option.",
+    "keywords": [
+      "Regeneron",
+      "CSL Limited",
+      "value investing",
+      "Zacks Rank",
+      "Style Scores",
+      "forward P/E",
+      "PEG ratio",
+      "P/B ratio",
+      "biomedical",
+      "genetics"
+    ],
+    "insights": [
+      {
+        "ticker": "REGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "REGN has a Zacks Rank #2 (Buy) reflecting positive earnings estimate revisions, a lower forward P/E (14.99), a more attractive PEG ratio (1.12), a lower P/B (3.18) than CSLLY, and a Value grade of B. The article concludes it is the superior value option."
+      },
+      {
+        "ticker": "CSLLY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "CSLLY also has a Zacks Rank #2 (Buy) and an improving earnings outlook, but its higher forward P/E (20.18), PEG ratio (2.44), P/B (3.7), and Value grade of C make it a less attractive value option than REGN."
+      }
+    ]
+  },
+  {
+    "id": "45f089709b924b4b24b924643cb7404c8c1f2b7e8d47d46265f9b3528a8bc722",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Moderna vs. Sanofi: Which Stock Offers More Upside Potential?",
+    "author": "Na",
+    "published_utc": "2026-12-21T15:44:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048445/moderna-vs-sanofi-which-stock-offers-more-upside-potential?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3048445",
+    "tickers": [
+      "MRNA",
+      "SNY",
+      "MRK",
+      "REGN",
+      "NVAX",
+      "INSM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/21/594.jpg",
+    "description": "Moderna (MRNA) and Sanofi (SNY) both compete in respiratory vaccines, but they differ sharply in risk and valuation. Moderna is diversifying beyond COVID-19 with RSV and flu vaccines, a flu/COVID combination vaccine, and oncology candidates such as intismeran, developed with Merck, which showed positive phase III results in melanoma. However, COVID-19 vaccines still generate nearly all its product sales, it is not consistently profitable, and it trades at about 35x forward sales. Sanofi is driven by Dupixent, whose sales rose 34.5% in the first nine months of 2026, and by newer medicines and the planned $41 billion Insmed acquisition, which will weigh on near-term earnings. Sanofi trades at about 2.2x forward sales and pays a steady dividend. The article concludes Sanofi is the better pick, though Moderna holds a stronger Zacks Rank.",
+    "keywords": [
+      "Moderna",
+      "Sanofi",
+      "MRNA",
+      "SNY",
+      "respiratory vaccines",
+      "COVID-19 vaccine",
+      "influenza vaccine",
+      "combination vaccine",
+      "intismeran autogene",
+      "Merck",
+      "Keytruda",
+      "oncology",
+      "Dupixent",
+      "Regeneron",
+      "Insmed acquisition",
+      "Novavax",
+      "price-to-sales valuation",
+      "Zacks Rank",
+      "dividend",
+      "immunology",
+      "rare diseases",
+      "mFlusiva",
+      "mResvia"
+    ],
+    "insights": [
+      {
+        "ticker": "MRNA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Oncology pipeline and vaccine diversification offer significant upside, and estimates have improved, but heavy dependence on COVID-19 sales, continued losses, competition, and a steep valuation (about 35x forward sales) make it riskier. The article ranks Sanofi as the better pick."
+      },
+      {
+        "ticker": "SNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong Dupixent growth, rising sales of newer medicines, a diversified revenue base, a reasonable valuation (about 2.2x forward sales), rising 2026 and 2027 EPS estimates, and a consistent dividend support the case. Risks include Dupixent's 2031 U.S. patent expiry, vaccine pricing pressure, and near-term earnings dilution from the Insmed deal."
+      },
+      {
+        "ticker": "MRK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Merck co-develops intismeran with Moderna, and the combination with Keytruda showed positive phase III results in melanoma and a phase II interim signal in urothelial cancer, supporting its oncology franchise. The article also notes Merck's Enflonsia as a competitor to Sanofi's vaccine business."
+      },
+      {
+        "ticker": "REGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Regeneron co-develops Dupixent with Sanofi, the key driver of Sanofi's growth, and recently expanded its collaboration with Sanofi by adding four early-stage immunology programs."
+      },
+      {
+        "ticker": "NVAX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Novavax's partnership with Sanofi expands its COVID-19 presence through Nuvaxovid, and a Sanofi combination vaccine trial is ongoing. The article gives no clear view on its financial outlook, so the sentiment is neutral."
+      },
+      {
+        "ticker": "INSM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Sanofi plans to acquire Insmed for about $41 billion, adding marketed respiratory drugs and a phase III candidate that could strengthen Sanofi's growth. The deal is debt-financed and expected to weigh on near-term profitability, so the sentiment is neutral."
+      }
+    ]
+  },
+  {
+    "id": "8ffc2523844fd3e8de4a0c4e386718f9a36738362416aebc3ffda78990d1d08e",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Press Release: Sanofi and Regeneron\u2019s Dupixent approved as the first biologic medicine in Japan to treat young children with chronic spontaneous urticaria",
+    "author": "Na",
+    "published_utc": "2026-12-18T06:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/18/3424171/0/en/press-release-sanofi-and-regeneron-s-dupixent-approved-as-the-first-biologic-medicine-in-japan-to-treat-young-children-with-chronic-spontaneous-urticaria.html",
+    "tickers": [
       "REGN"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe2a7a839652ce1e4b5e887767e5794b4ba7e66f4-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The article compares two biotech ETFs from Invesco: IBBQ, which offers broad diversification across 251 companies with a low 0.19% expense ratio, and PBE, which takes a concentrated approach with 31 holdings and a higher 1.73% dividend yield. IBBQ is recommended for long-term investors seeking low-cost exposure, while PBE appeals to income-focused investors willing to pay higher fees for selective, momentum-driven picks.",
+    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/06da731a-67a1-4258-939f-6ef0531ee3bf",
+    "description": "Japan's Ministry of Health, Labour and Welfare has approved Dupixent (dupilumab), co-developed by Sanofi and Regeneron, for children aged two to 11 with chronic spontaneous urticaria (CSU) whose disease is not adequately controlled. The approval extends the existing Japanese CSU indication, which covered patients 12 and older. It is based on the LIBERTY-CUPID program, including the single-arm CUPIDKids study, where Dupixent cut itch severity by 54% from baseline at week 24. Treatment-related adverse events occurred in 20% of the children, mostly mild. This is the third type 2 inflammation disease for which Dupixent is approved in Japan for children under 12.",
     "keywords": [
-      "biotech ETF",
-      "IBBQ",
+      "Dupixent",
+      "dupilumab",
+      "chronic spontaneous urticaria",
+      "Japan approval",
+      "pediatric",
+      "type 2 inflammation",
+      "LIBERTY-CUPID",
+      "CUPIDKids",
+      "biologic medicine",
+      "Regeneron"
+    ],
+    "insights": [
+      {
+        "ticker": "REGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Regeneron co-develops and co-commercializes Dupixent with Sanofi. The Japanese approval expands the drug's approved population to young children with CSU, a previously unmet need, which supports the product's revenue potential and reinforces its clinical benefit profile. The positive data and regulatory milestone outweigh the modest trial size (n=15) and the fact that the findings rely partly on extrapolation."
+      }
+    ]
+  },
+  {
+    "id": "166d2be302dbfa2aae362f2be0d489810597e920e49c61aa7df8d0a677531805",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Communiqu\u00e9 de presse : Dupixent de Sanofi et Regeneron approuv\u00e9 comme premier m\u00e9dicament biologique au Japon pour traiter les jeunes enfants atteints d\u2019urticaire chronique spontan\u00e9e",
+    "author": "Na",
+    "published_utc": "2026-12-18T06:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/18/3424171/0/fr/communiqu%C3%A9-de-presse-dupixent-de-sanofi-et-regeneron-approuv%C3%A9-comme-premier-m%C3%A9dicament-biologique-au-japon-pour-traiter-les-jeunes-enfants-atteints-d-urticaire-chronique-spontan%C3%A9e.html",
+    "tickers": [
+      "REGN"
+    ],
+    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/06da731a-67a1-4258-939f-6ef0531ee3bf",
+    "description": "Japan's Ministry of Health, Labour and Welfare has approved Dupixent (dupilumab), co-developed by Sanofi and Regeneron, for children aged 2 to 11 with chronic spontaneous urticaria (CSU) that is not adequately controlled by existing treatments. It is the first biologic approved in Japan for this age group with CSU and extends an earlier approval for patients 12 and older. The approval rests on the LIBERTY-CUPID program, including the single-arm CUPIDKids study (n=15), where Dupixent reduced itch severity by 54% (4.4 points) from baseline at week 24. Treatment-related adverse events occurred in 20% (n=3) of the children, mainly insomnia, abdominal discomfort, diarrhea and injection-site reactions. Dupixent is now approved in Japan for several type 2 inflammatory conditions in children under 12, and it has been authorized in over 60 countries.",
+    "keywords": [
+      "Dupixent",
+      "dupilumab",
+      "chronic spontaneous urticaria",
+      "pediatric approval",
+      "Japan",
+      "MHLW",
+      "type 2 inflammation",
+      "LIBERTY-CUPID",
+      "CUPIDKids",
+      "Regeneron",
+      "Sanofi",
+      "biologic",
+      "itch severity",
+      "IL-4",
+      "IL-13"
+    ],
+    "insights": [
+      {
+        "ticker": "REGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Regeneron co-develops Dupixent with Sanofi, and the Japanese approval expands the drug's label to children aged 2 to 11 with CSU. This adds a new market and patient population for a major product, and the drug is already used by more than 1.5 million patients worldwide. The evidence is limited, however: the pediatric data come from a small single-arm study of 15 children, and the approval partly relies on extrapolation from adult and adolescent trials, so the reasoning is positive but not strongly so."
+      }
+    ]
+  },
+  {
+    "id": "57e42167becee6e4cc8923fb3d3c8c62a5970649cbc6d1c38694a7c8af1da497",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Should You Invest in the Invesco Biotechnology & Genome ETF (PBE)?",
+    "author": "Na",
+    "published_utc": "2026-12-17T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3046789/should-you-invest-in-the-invesco-biotechnology-genome-etf-pbe?cid=CS-ZC-FT-sector_etf-3046789",
+    "tickers": [
       "PBE",
-      "diversification",
-      "dividend yield",
+      "REGN",
+      "GILD",
+      "BIIB",
+      "XBI",
+      "IBB"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default25.jpg",
+    "description": "The article profiles the Invesco Biotechnology & Genome ETF (PBE), a passively managed fund launched in 2005 that tracks the Dynamic Biotech & Genome Intellidex Index and holds about 32 healthcare stocks. It has roughly $432 million in assets, a 0.59% expense ratio, and a 1.35% trailing dividend yield. Its top holdings are Regeneron, Gilead, and Biogen, and the top 10 make up about 50% of assets. The fund is up about 24.76% over the past year, with a beta of 0.71 and a three-year standard deviation of 20.29%, which the article calls high risk. Zacks gives PBE a Hold rating (ETF Rank 3), and the article compares it with the larger XBI (0.35% fee) and IBB (0.44% fee).",
+    "keywords": [
+      "PBE",
+      "Invesco Biotechnology & Genome ETF",
+      "sector ETF",
+      "healthcare",
+      "biotech",
+      "passive investing",
       "expense ratio",
-      "biotechnology",
-      "portfolio concentration"
+      "Zacks ETF Rank",
+      "XBI",
+      "IBB"
     ],
     "insights": [
       {
-        "ticker": "AMGN",
+        "ticker": "PBE",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a major holding in both ETFs (8.6% in IBBQ, 5.2% in PBE) and as a large-cap biotech company, but no specific performance commentary provided."
-      },
-      {
-        "ticker": "VRTX",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a significant holding in IBBQ at 8%, representing a key megacap biotech position, but no specific analysis or recommendation provided."
+        "sentiment_reasoning": "The article cites strong one-year returns (about 24.76%) and a top-25% sector rank, but it gives the fund a Hold (Rank 3) rating, a high-risk label based on its volatility, and only average size, so the overall view is balanced."
       },
       {
         "ticker": "REGN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Noted as the largest holding in PBE at 5.4%, but presented without specific performance commentary or recommendation."
-      }
-    ]
-  },
-  {
-    "id": "b711c0dd14309753f438181b1d7cfb5846241a7f1325623c1af92598d783937a",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Regeneron Pharmaceuticals, Inc. Investors with Substantial Losses Have Opportunity to Lead Regeneron Class Action Lawsuit \u2013 Hagens Berman",
-    "author": "Hagens Berman Sobol Shapiro Llp",
-    "published_utc": "2026-08-06T00:34:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/08/06/3339880/32716/en/Regeneron-Pharmaceuticals-Inc-Investors-with-Substantial-Losses-Have-Opportunity-to-Lead-Regeneron-Class-Action-Lawsuit-Hagens-Berman.html",
-    "tickers": [
-      "REGN"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/2c81cd72-0ffb-43c9-9d0f-b622c3e44e43",
-    "description": "A securities class action lawsuit has been filed against Regeneron Pharmaceuticals after its Phase 3 clinical trial for a melanoma therapy failed to reach statistical significance. The lawsuit alleges the company made false and misleading statements about the trial's progress while concealing that preliminary statistical assumptions were flawed and the treatment arm was not achieving meaningful differentiation. The stock plunged following the May 15, 2026 announcement, resulting in an $11 billion market cap loss. The class period covers August 1, 2025 to May 15, 2026.",
-    "keywords": [
-      "securities fraud",
-      "class action lawsuit",
-      "clinical trial failure",
-      "misleading statements",
-      "melanoma therapy",
-      "Fianlimab",
-      "Libtayo",
-      "progression-free survival",
-      "protocol alteration",
-      "investor losses"
-    ],
-    "insights": [
+        "sentiment_reasoning": "Regeneron is mentioned only as the largest holding, at about 5.86% of fund assets, with no company-specific performance or outlook discussed."
+      },
       {
-        "ticker": "REGN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company faces a securities class action lawsuit alleging fraudulent misrepresentation regarding a failed Phase 3 clinical trial. Management allegedly concealed flawed statistical assumptions and slow event rates while expressing confidence in the trial's success. The trial ultimately failed to meet its primary endpoint, resulting in significant shareholder losses and an $11 billion market capitalization decline."
-      }
-    ]
-  },
-  {
-    "id": "adc9bce7e08c380baa5905257655c9fafd04d08eeefc6bf65f41acfe62601fe0",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "REGN Investors Have Opportunity to Lead Regeneron Pharmaceuticals, Inc. Securities Fraud Lawsuit with the Schall Law Firm",
-    "author": "The Schall Law Firm",
-    "published_utc": "2026-08-04T14:55:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/08/04/3338555/0/en/REGN-Investors-Have-Opportunity-to-Lead-Regeneron-Pharmaceuticals-Inc-Securities-Fraud-Lawsuit-with-the-Schall-Law-Firm.html",
-    "tickers": [
-      "REGN"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/0b1ae5f6-3843-4b48-9c73-0b3760ba856a",
-    "description": "The Schall Law Firm is seeking investors to join a class action lawsuit against Regeneron Pharmaceuticals for securities fraud. The company allegedly made false and misleading statements about its Phase III Fianlimab-Libtayo study, claiming it was likely to succeed when it actually failed to demonstrate clinical differentiation from competing therapies. Investors who purchased securities between August 1, 2025 and May 15, 2026 are encouraged to participate before the September 14, 2026 deadline.",
-    "keywords": [
-      "securities fraud",
-      "class action lawsuit",
-      "Regeneron Pharmaceuticals",
-      "Phase III clinical trial",
-      "Fianlimab-Libtayo",
-      "misleading statements",
-      "investor losses"
-    ],
-    "insights": [
+        "ticker": "GILD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Gilead is named only as a second-tier holding in the fund, with no company-specific commentary."
+      },
       {
-        "ticker": "REGN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company is accused of making false and misleading statements about a clinical trial's likelihood of success, utilizing flawed statistical assumptions, and failing to demonstrate clinical differentiation. These allegations of securities fraud and investor losses directly harm the company's reputation and shareholder value."
-      }
-    ]
-  },
-  {
-    "id": "fcf416e24461098671bc9c59f87503a4df102374c428160ac10f5f4c28318a0d",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "REGN ALERT: Hagens Berman Alerts Regeneron Pharmaceuticals, Inc. (REGN) Investors to Pending Securities Class Action Amid Disclosures About Key Trial\u2019s Protocol and Ultimate Failure",
-    "author": "Hagens Berman",
-    "published_utc": "2026-08-04T00:50:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/08/04/3337986/32716/en/REGN-ALERT-Hagens-Berman-Alerts-Regeneron-Pharmaceuticals-Inc-REGN-Investors-to-Pending-Securities-Class-Action-Amid-Disclosures-About-Key-Trial-s-Protocol-and-Ultimate-Failure.html",
-    "tickers": [
-      "REGN"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/2c81cd72-0ffb-43c9-9d0f-b622c3e44e43",
-    "description": "Regeneron Pharmaceuticals faces a securities class action lawsuit after failing to disclose critical information about its Phase 3 clinical trial for a melanoma treatment combination therapy. The company allegedly made false statements about trial progress while concealing that preliminary statistical assumptions were flawed and the treatment showed no meaningful differentiation over standard therapies. The trial ultimately failed to reach statistical significance, resulting in an $11 billion market cap loss. The class period covers August 1, 2025 to May 15, 2026.",
-    "keywords": [
-      "securities class action",
-      "clinical trial failure",
-      "misleading statements",
-      "Phase 3 trial",
-      "melanoma treatment",
-      "Fianlimab",
-      "Libtayo",
-      "progression-free survival",
-      "protocol alteration",
-      "investor fraud"
-    ],
-    "insights": [
+        "ticker": "BIIB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Biogen is mentioned only as one of the fund's key holdings, with no company-specific performance or outlook discussed."
+      },
       {
-        "ticker": "REGN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company faces securities litigation for allegedly making false and misleading statements about a failed Phase 3 clinical trial, concealing critical information about flawed statistical assumptions and lack of treatment differentiation. The trial failure resulted in an $11 billion market capitalization loss and triggered shareholder lawsuits."
-      }
-    ]
-  },
-  {
-    "id": "de2c6712e6fee5979150f463164058bce430a0889fb054825200f4c3260207ab",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "$REGN Securities: Suffer Losses on Your Regeneron Investment? BFA Law Reminds Investors of the Securities Fraud Lawsuit to Recover Losses",
-    "author": "Bleichmar Fonti & Auld Llp",
-    "published_utc": "2026-07-31T10:46:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/07/31/3336685/0/en/REGN-Securities-Suffer-Losses-on-Your-Regeneron-Investment-BFA-Law-Reminds-Investors-of-the-Securities-Fraud-Lawsuit-to-Recover-Losses.html",
-    "tickers": [
-      "REGN"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/44a256cf-d470-4d8a-af6b-dbb1b5bbb11e",
-    "description": "A securities fraud class action lawsuit has been filed against Regeneron Pharmaceuticals for allegedly misleading investors about the success of its Phase III Fianlimab-Libtayo clinical trial. The stock dropped 6.2% on April 29, 2026, and 9.8% on May 15, 2026, after the company announced the study failed to achieve statistical significance. Investors have until September 14, 2026, to request lead plaintiff status.",
-    "keywords": [
-      "securities fraud",
-      "class action lawsuit",
-      "clinical trial failure",
-      "misleading investors",
-      "stock decline",
-      "pharmaceutical",
-      "Phase III trial"
-    ],
-    "insights": [
+        "ticker": "XBI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "XBI is presented as an alternative with $10.14 billion in assets and a 0.35% expense ratio, with no performance judgment offered."
+      },
       {
-        "ticker": "REGN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company is accused of securities fraud for misleading investors about clinical trial results. The Phase III Fianlimab-Libtayo trial failed to achieve statistical significance, leading to significant stock price declines of 6.2% and 9.8% on separate dates. A class action lawsuit has been filed against the company and its senior executives."
+        "ticker": "IBB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "IBB is presented as an alternative with $11.66 billion in assets and a 0.44% expense ratio, with no performance judgment offered."
       }
     ]
   }

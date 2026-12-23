@@ -1,279 +1,194 @@
 [
   {
-    "id": "34c1d412befbb76fcf2e35e57b04fbff42f3da24c96872c3b5ab45f597bfb7d6",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "President Trump Wants a 355-Ship Navy -- and $306 Billion to Build It",
-    "author": "Rich Smith",
-    "published_utc": "2026-06-07T11:07:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/07/president-trump-wants-a-300-ship-navy-and-306-bill/?source=iedfolrf0000001",
-    "tickers": [
-      "GD",
-      "HII"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F870919%2Fcarrier-strike-group-spearheaded-by-uss-ronald-reagan-at-sea.jpg&w=1200&op=resize",
-    "description": "The U.S. Navy has released a 30-year shipbuilding plan to expand the fleet from 291 ships to 355 by 2040 and nearly 400 by 2056, with $306 billion in spending planned over the next five years. The plan aims to distribute shipbuilding across multiple facilities nationwide and leverage AI tools to improve efficiency. General Dynamics and Huntington Ingalls are positioned as the primary beneficiaries of this massive defense spending initiative.",
-    "keywords": [
-      "U.S. Navy expansion",
-      "355-ship fleet",
-      "shipbuilding plan",
-      "defense spending",
-      "military contractors",
-      "naval vessels",
-      "unmanned vessels"
-    ],
-    "insights": [
-      {
-        "ticker": "GD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a primary builder of Battle Force ships with $268.1 billion in planned spending over five years, positioning the company to capture significant revenue from the Navy's expansion initiative."
-      },
-      {
-        "ticker": "HII",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Named as the other primary builder of Battle Force ships alongside General Dynamics, making it a key beneficiary of the $306 billion shipbuilding budget over the next five years."
-      }
-    ]
-  },
-  {
-    "id": "b842967d1b9c98b87a5935d1691f4166f08f98de5b80d123c25c396bcd4bdcfb",
+    "id": "13b33bbef68b75a32519757b9024c1d3a91409df566702b51767142511a97dee",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "HII\u2019s Ingalls Shipbuilding Celebrates 2026 Class of Master Shipbuilders",
+    "title": "HII\u2019s Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Navy",
     "author": "Na",
-    "published_utc": "2026-06-01T21:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/01/3304750/14858/en/HII-s-Ingalls-Shipbuilding-Celebrates-2026-Class-of-Master-Shipbuilders.html",
+    "published_utc": "2026-12-18T18:30:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/18/3424620/14858/en/hii-s-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-u-s-navy.html",
     "tickers": [
       "HII"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/97fe250d-c16b-449b-bb47-2cd9de386e5f",
-    "description": "HII's Ingalls Shipbuilding division honored 40 employees who have completed 40 years of continuous service building advanced Navy ships. The ceremony celebrated their expertise and contributions to critical national defense platforms including Aegis destroyers and amphibious warships. Honorees reflected on technological evolution and the importance of their work to national security.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/50e1f6f6-0b84-4b47-bae8-15bb93c2843a",
+    "description": "HII's Newport News Shipbuilding division delivered the Virginia-class submarine Arkansas (SSN 800) to the U.S. Navy on December 18, 2026, following successful sea trials earlier that month. The delivery met the company's commitment to deliver before year-end. It is the 13th Virginia-class submarine delivered by the shipyard and the second in 13 months, after USS Massachusetts in November 2025. Shipbuilders are now engaged in Blocks V and VI, and final modules for Arizona (SSGN 803) shipped in 2026.",
     "keywords": [
+      "HII",
+      "Newport News Shipbuilding",
+      "Virginia-class submarine",
+      "Arkansas SSN 800",
+      "U.S. Navy",
+      "submarine delivery",
+      "Block IV",
+      "Block V",
+      "Block VI",
+      "USS Massachusetts",
+      "Arizona SSGN 803",
+      "defense shipbuilding"
+    ],
+    "insights": [
+      {
+        "ticker": "HII",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article reports the on-time delivery of a Virginia-class submarine, meeting a commitment made to the Navy, and a second delivery in 13 months. It also notes the company is fully engaged in future submarine blocks, signaling steady program execution and continued demand for its shipbuilding work."
+      }
+    ]
+  },
+  {
+    "id": "3f3d5a614776c57726bffc98f6e1877f01abdbadd21a1a5ba157ada866a766d1",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "HII Advances U.S. Navy\u2019s and Allies\u2019 Hybrid Fleet Vision with Milestone Year in Unmanned Systems",
+    "author": "Na",
+    "published_utc": "2026-12-17T16:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/17/3423806/14858/en/hii-advances-u-s-navy-s-and-allies-hybrid-fleet-vision-with-milestone-year-in-unmanned-systems.html",
+    "tickers": [
+      "HII"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/50e1f6f6-0b84-4b47-bae8-15bb93c2843a",
+    "description": "HII's Unmanned Systems business reported a milestone 2026 in autonomous maritime technology. Highlights include a U.S. Navy contract for 10 ROMULUS unmanned surface vessels, an updated order for 82 Lionfish small unmanned undersea vehicles (bringing the program total to 175), and a $186 million UK Ministry of Defence contract for REMUS 620 vehicles, its largest international order to date. The company also reported 750+ REMUS deliveries to over 30 countries, expanded manufacturing in Pocasset, Massachusetts, and doubled its Portchester, UK facility. HII is also working with Babcock International on submarine-integrated autonomous vehicles and a DIU-funded submarine torpedo tube launch and recovery system.",
+    "keywords": [
+      "HII",
+      "unmanned systems",
+      "autonomous maritime systems",
+      "REMUS",
+      "ROMULUS",
+      "Lionfish",
+      "Sea Launcher",
+      "manned-unmanned teaming",
+      "hybrid fleet",
+      "U.S. Navy",
+      "UK Ministry of Defence",
+      "international orders",
+      "manufacturing expansion",
+      "Medium Unmanned Surface Vessel"
+    ],
+    "insights": [
+      {
+        "ticker": "HII",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article reports multiple wins: a new U.S. Navy USV contract, an expanded Lionfish order, a record $186 million UK order, and a DIU contract. It also cites capacity expansion, 80+ planned REMUS deliveries, and high in-service retention (over 90%). These signal strong demand and growth in the unmanned systems business."
+      }
+    ]
+  },
+  {
+    "id": "9e4f15b0c2c0aa72d396b8f00bb6f54dc97649e69f6b53e3e28b1269ece5d5a0",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Here's Why Huntington Ingalls (HII) is a Strong Momentum Stock",
+    "author": "Not Specified",
+    "published_utc": "2026-12-17T13:50:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3047058/here-s-why-huntington-ingalls-hii-is-a-strong-momentum-stock?cid=CS-ZC-FT-fundamental_analysis|zacks_education_momentum_score-3047058",
+    "tickers": [
+      "HII"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default18.jpg",
+    "description": "The article explains Zacks Style Scores, which grade stocks A to F on value, growth, momentum, and a combined VGM score to help investors identify stocks likely to beat the market over the next 30 days. It advises pairing these scores with the Zacks Rank, favoring stocks rated #1 or #2 with A or B Style Scores, and noting that earnings estimate revisions are a key factor. As an example, it highlights Huntington Ingalls (HII), a U.S. Navy shipbuilder with a #3 (Hold) Zacks Rank, a VGM Score of A, a Momentum Score of B, rising earnings estimates, and an average earnings surprise of +18.5%.",
+    "keywords": [
+      "Zacks Style Scores",
+      "Zacks Rank",
+      "VGM Score",
+      "Momentum Score",
+      "Value Score",
+      "Growth Score",
+      "earnings estimate revisions",
+      "Huntington Ingalls",
+      "HII",
+      "stock screening",
+      "shipbuilding",
+      "defense stocks"
+    ],
+    "insights": [
+      {
+        "ticker": "HII",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article presents HII as a stock to watch, citing a VGM Score of A, a Momentum Score of B, shares up 1.8% over four weeks, 11 analysts raising fiscal 2026 earnings estimates in the last 60 days, a consensus estimate increase of $1.32 to $19.67 per share, and an average earnings surprise of +18.5%. Its #3 (Hold) Zacks Rank tempers the enthusiasm somewhat, but the author concludes it should be on investors' short list."
+      }
+    ]
+  },
+  {
+    "id": "f760169f4b3204a5acfb3bf98d79e3f4fa0123c3ab02cd730cba2d697a9091fa",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "HII\u2019s Ingalls Shipbuilding Authenticates Keel of Destroyer John F. Lehman (DDG 137)",
+    "author": "Globe Newswire",
+    "published_utc": "2026-12-15T23:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/15/3422230/14858/en/hii-s-ingalls-shipbuilding-authenticates-keel-of-destroyer-john-f-lehman-ddg-137.html",
+    "tickers": [
+      "HII"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/50e1f6f6-0b84-4b47-bae8-15bb93c2843a",
+    "description": "HII's Ingalls Shipbuilding division authenticated the keel of the future USS John F. Lehman (DDG 137), a Flight III Arleigh Burke-class destroyer named for former Navy Secretary John F. Lehman Jr., who championed fleet modernization and a strong maritime industrial base. Lehman, his daughter Sasha (the ship's sponsor), and Navy leaders attended, and Lehman and Ingalls welder Adam Lee welded their initials onto a steel plate that will stay on the ship. The destroyer will carry AN/SPY-6(V)1 radar for advanced air and missile defense.",
+    "keywords": [
+      "HII",
       "Ingalls Shipbuilding",
-      "Master Shipbuilders",
-      "40 years service",
-      "Navy ships",
-      "national security",
-      "Aegis destroyers",
-      "workforce recognition"
-    ],
-    "insights": [
-      {
-        "ticker": "HII",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights HII's Ingalls Shipbuilding division's achievement in retaining and honoring 40 employees with 40 years of service, demonstrating strong workforce stability, expertise, and commitment to delivering advanced naval vessels. The recognition of long-term employees and their contributions to critical national defense programs reflects organizational strength and operational excellence."
-      }
-    ]
-  },
-  {
-    "id": "0b7452d0bccf2fd627e652a7ff764eceb16f782f6c9f31102efae05c253f609c",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Dow Jones Tops 51,000, Dell Jumps 28% On Blowout AI Sales: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-29T16:39:26Z",
-    "article_url": "https://www.benzinga.com/markets/market-summary/26/05/52879837/dow-jones-sp-500-records-highs-nine-week-of-gains-dell-earnings-ai-boom-friday-markets-wal?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "DELL",
-      "HPE",
-      "HPEpC",
-      "SMCI",
-      "NTAP",
-      "WDAY",
-      "AVGO",
-      "MU",
-      "QCOM",
-      "ORCL",
-      "ORCLpD",
-      "MSFT",
-      "ADSK",
-      "COST",
-      "TTD",
-      "COHR",
-      "HII"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/29/New-York-Ny-Usa-march-21--2024-The-New-Y.jpeg",
-    "description": "U.S. stocks reached record highs on Friday as the Dow Jones surged to 51,047, driven by Dell Technologies' blowout earnings report showing 88% revenue growth and $24.4 billion in AI-related orders. The company raised its fiscal 2027 revenue outlook to $165-169 billion and AI server revenue target to $60 billion, sparking broad gains across AI infrastructure and semiconductor stocks. Easing Middle East tensions pressured energy markets, while the S&P 500 advanced 0.2% and is on pace for its ninth consecutive weekly gain.",
-    "keywords": [
-      "AI boom",
-      "Dell Technologies",
-      "earnings",
-      "AI infrastructure",
-      "semiconductors",
-      "record highs",
-      "stock market"
-    ],
-    "insights": [
-      {
-        "ticker": "DELL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 28% on blowout Q1 earnings with 88% revenue growth, $24.4B in AI orders, and significantly raised fiscal 2027 guidance to $165-169B revenue and $60B AI server revenue target"
-      },
-      {
-        "ticker": "HPE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 15% riding Dell's halo effect as AI infrastructure beneficiary, though no fresh company news reported"
-      },
-      {
-        "ticker": "HPEpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 15% riding Dell's halo effect as AI infrastructure beneficiary, though no fresh company news reported"
-      },
-      {
-        "ticker": "SMCI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose nearly 12% benefiting from Dell's strong AI infrastructure results and positive sentiment in the AI server trade"
-      },
-      {
-        "ticker": "NTAP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied nearly 25% on fiscal Q4 revenue beat of $1.95B and multiyear cloud agreement with Google, with strong fiscal 2027 EPS guidance of $8.70-$9.00"
-      },
-      {
-        "ticker": "WDAY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed over 10% after delivering strongest first-quarter new-bookings growth in five years, beating on revenue and EPS, and raising full-year margin forecast"
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 2.3% as semiconductor beneficiary of broad AI infrastructure rally and positive sentiment in chip sector"
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 5% as semiconductor beneficiary of AI infrastructure buildout and positive chip sector momentum"
-      },
-      {
-        "ticker": "QCOM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 4.4% as semiconductor beneficiary of AI infrastructure rally and positive sentiment in chip sector"
-      },
-      {
-        "ticker": "ORCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up about 8% as software beneficiary of AI enthusiasm and cloud-computing positive sentiment"
-      },
-      {
-        "ticker": "ORCLpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up about 8% as software beneficiary of AI enthusiasm and cloud-computing positive sentiment"
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 4% on fresh funding for Anthropic reinforcing enthusiasm for AI software and cloud-computing beneficiaries"
-      },
-      {
-        "ticker": "ADSK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell nearly 9% despite beating on EPS and raising guidance, as investors balked at its $3.6 billion all-cash acquisition of MaintainX"
-      },
-      {
-        "ticker": "COST",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 4.7% after Q3 EPS of $4.93 narrowly missed consensus of $4.98 on margin pressure and lofty valuation, despite revenue beat"
-      },
-      {
-        "ticker": "TTD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 5.11% on the trading day, though specific reasons not detailed in article"
-      },
-      {
-        "ticker": "COHR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 4.88% on the trading day, though specific reasons not detailed in article"
-      },
-      {
-        "ticker": "HII",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 4.23% on the trading day, though specific reasons not detailed in article"
-      }
-    ]
-  },
-  {
-    "id": "adea14c3a76342c26367e25f7fcf5e31b2279045b0794b2ebaa71c31cd2067af",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "President Trump Wants $255 Billion to Build 15 Nuclear Battleships",
-    "author": "Rich Smith",
-    "published_utc": "2026-05-18T14:10:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/18/trump-wants-255-billion-for-15-nuclear-battleships/?source=iedfolrf0000001",
-    "tickers": [
-      "GD",
-      "HII"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F870606%2Fartists-conception-of-the-uss-defiant-battleship-is-us-navy.jpg&w=1200&op=resize",
-    "description": "President Trump's proposal to build 15 nuclear-powered Defiant-class battleships is estimated to cost around $200-255 billion total, with the first ship costing approximately $14.5 billion\u2014comparable to a Ford-class aircraft carrier. Defense contractors General Dynamics and Huntington Ingalls stand to benefit significantly from this program, which could generate substantial long-term revenue through both construction and maintenance contracts.",
-    "keywords": [
-      "nuclear battleships",
-      "defense spending",
-      "Defiant-class",
-      "military procurement",
-      "defense contractors",
-      "naval vessels"
-    ],
-    "insights": [
-      {
-        "ticker": "GD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "As one of the two primary defense contractors likely to win battleship contracts, General Dynamics stands to gain significant revenue from a $200+ billion program. The article notes this represents a major revenue opportunity, and the company is trading at a reasonable 21x earnings multiple."
-      },
-      {
-        "ticker": "HII",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Similarly positioned as a major defense contractor for this battleship program, Huntington Ingalls has substantial upside potential from the multi-billion dollar contract opportunity. The article highlights long-term maintenance and upgrade revenue in addition to construction costs."
-      }
-    ]
-  },
-  {
-    "id": "ced026da9ed9b0adf322f859aa19c1b9458a9043d16b31f5ecd98ee4b000e241",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Flight III Destroyer Ted Stevens (DDG 128) Sails Away from HII\u2019s Ingalls Shipbuilding",
-    "author": "Na",
-    "published_utc": "2026-05-08T19:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/08/3291305/14858/en/Flight-III-Destroyer-Ted-Stevens-DDG-128-Sails-Away-from-HII-s-Ingalls-Shipbuilding.html",
-    "tickers": [
-      "HII"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/dc385406-e21c-4df4-93f7-555fcf5c4ebe",
-    "description": "HII's Ingalls Shipbuilding division delivered the Flight III Arleigh Burke-class guided missile destroyer Ted Stevens (DDG 128) on May 8, 2026. The ship features advanced radar and combat systems and represents the second Flight III destroyer delivered by Ingalls. The company has five additional Flight III destroyers under construction and twelve more in pre-planning phases, with plans to outsource 2.5 million hours of shipbuilding work in 2026 through a distributed shipbuilding initiative.",
-    "keywords": [
+      "USS John F. Lehman",
+      "DDG 137",
       "Flight III destroyer",
+      "keel authentication",
       "Arleigh Burke-class",
-      "Ted Stevens DDG 128",
-      "Ingalls Shipbuilding",
-      "Navy contracts",
-      "distributed shipbuilding",
-      "AN/SPY-6(V)1 radar",
-      "Aegis Baseline 10"
+      "AN/SPY-6 radar",
+      "US Navy",
+      "shipbuilding"
     ],
     "insights": [
       {
         "ticker": "HII",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong operational momentum with successful delivery of advanced destroyer, robust pipeline of 12 additional Flight III destroyers in construction/planning phases, strategic expansion of distributed shipbuilding network to increase throughput, and significant outsourcing plans (2.5M hours in 2026) demonstrating growth and operational scaling."
+        "sentiment_reasoning": "The article reports a routine but positive milestone: keel authentication for a Flight III destroyer, backed by Navy praise and described as the nation's largest shipbuilder. It signals continued naval contract work, though the release is largely ceremonial and offers no financial data."
+      }
+    ]
+  },
+  {
+    "id": "0f775715ae53e2e7fb9126e85a92317963414f7fa50225a3d4b6250dc4d86692",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Earnings Growth & Price Strength Make Huntington Ingalls (HII) a Stock to Watch",
+    "author": "Na",
+    "published_utc": "2026-12-15T14:46:09Z",
+    "article_url": "https://www.zacks.com/stock/news/3045687/earnings-growth-price-strength-make-huntington-ingalls-hii-a-stock-to-watch?cid=CS-ZC-FT-fundamental_analysis|zacks_education_focus_list-3045687",
+    "tickers": [
+      "HII"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default27.jpg",
+    "description": "The article explains the Zacks Focus List, a 50-stock long-term portfolio built from #1 (Strong Buy) or #2 (Buy) Zacks Rank stocks chosen for bullish earnings estimate revisions. It cites the list's strong historical returns versus the S&P 500 and spotlights Huntington Ingalls (HII), a U.S. Navy shipbuilder that has gained about 97% since being added to the list in 2016. HII is currently rated #3 (Hold), though 11 analysts recently raised fiscal 2026 estimates, the consensus rose $1.32 to $19.67, and earnings are expected to grow 27.8%. The remainder is promotional content for Zacks Premium and a Top 10 Stocks service.",
+    "keywords": [
+      "Zacks Focus List",
+      "Zacks Rank",
+      "earnings estimate revisions",
+      "Huntington Ingalls",
+      "HII",
+      "shipbuilding",
+      "U.S. Navy",
+      "long-term portfolio",
+      "earnings surprise",
+      "Zacks Premium"
+    ],
+    "insights": [
+      {
+        "ticker": "HII",
+        "sentiment": "positive",
+        "sentiment_reasoning": "HII's shares are up about 97% since its 2016 addition to the Focus List, it holds a strong position in the U.S. naval industrial base, 11 analysts recently raised fiscal 2026 earnings estimates, the consensus rose $1.32, the company has an 18.5% average earnings surprise, and earnings are expected to grow 27.8%. The #3 (Hold) Zacks Rank tempers the outlook somewhat."
       }
     ]
   }

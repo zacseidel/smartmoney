@@ -1,385 +1,322 @@
 [
   {
-    "id": "8608f7a925915641c79d62ab2c3fca8095f8b430ecf7e0905080a4c0deda2bbd",
+    "id": "e400e0847664f73448f1c8e58b05aed864f6d32cd81c7b3b1d4551cfb4b4d79c",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Infineon wins patent infringement case against Innoscience",
-    "author": "Prnewswire",
-    "published_utc": "2026-06-18T17:49:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/06/n53286568/infineon-wins-patent-infringement-case-against-innoscience?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Vector at CES 2027: Open Ecosystem Approach in Action",
+    "author": "Na",
+    "published_utc": "2026-12-16T18:55:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/16/3423051/0/en/vector-at-ces-2027-open-ecosystem-approach-in-action.html",
     "tickers": [
-      "IFNNY"
+      "TXN",
+      "NXPI",
+      "IFNNY",
+      "SNPS",
+      "NVDA"
     ],
-    "image_url": "https://cdn.benzinga.com/files/imagecache/bz2_opengraph_meta_image_400x300/sites/all/themes/bz2/images/bz-icon.png",
-    "description": "Infineon Technologies won two patent infringement cases against Chinese company Innoscience at the District Court Munich regarding unauthorized use of GaN (gallium nitride) technology. The court prohibited Innoscience from manufacturing and selling infringing products in Germany and ordered damages payment. This marks Innoscience's third and fourth legal defeat, with additional proceedings pending in the U.S. and Germany.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/966c70d7-f36b-4505-bc9e-8ba54127b0c9",
+    "description": "Vector will showcase its open ecosystem approach at CES 2027 (January 6\u20139, Las Vegas), with joint tech demos at the booths of Infineon, Kudelski, MathWorks, NXP, Real-Time Innovations, Synopsys, and Texas Instruments. Demonstrations cover embedded software integration with TI's TDA5 SoC, a high-performance vehicle architecture blueprint with NXP, cybersecurity with Kudelski, MCP-based testing workflows with RTI, hardware-independent development with Infineon and Synopsys, and AI-supported development with MathWorks. The QNX collaboration reports first design wins for Alloy Kore, part of Vector's AXUMO software platform. Vector also hosts a CES Research Summit panel on Physical AI.",
     "keywords": [
-      "patent infringement",
-      "GaN technology",
-      "gallium nitride",
-      "intellectual property",
-      "semiconductor",
-      "District Court Munich",
-      "power systems",
-      "renewable energy"
+      "Vector",
+      "CES 2027",
+      "software-defined systems",
+      "open ecosystem",
+      "AXUMO",
+      "MICROSAR",
+      "CoreRide",
+      "Alloy Kore",
+      "QNX",
+      "Physical AI",
+      "automotive software",
+      "cybersecurity",
+      "Model Context Protocol"
     ],
     "insights": [
+      {
+        "ticker": "TXN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Vector is integrating its MICROSAR software into the software ecosystem for TI's TDA5 SoC family, a joint demo highlighted at CES, indicating a productive partnership."
+      },
+      {
+        "ticker": "NXPI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "NXP is presenting a joint blueprint with Vector for high-performance vehicle architectures based on the pre-validated CoreRide architecture, signaling collaboration on next-generation automotive systems."
+      },
       {
         "ticker": "IFNNY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Infineon won multiple patent infringement cases against a competitor, demonstrating the strength of its intellectual property portfolio and ability to defend its GaN technology. The court rulings validate Infineon's technology leadership and provide legal protection for its market position in the growing GaN semiconductor market."
-      }
-    ]
-  },
-  {
-    "id": "c07b5a676a9f83434f1a0f81d54986aa487ad76a6503cd73c48b61818a90ea5f",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "S&P 500 Selloff Looks More Like Rotation Than Market Breakdown",
-    "author": "Itai Smidt",
-    "published_utc": "2026-06-05T17:36:00Z",
-    "article_url": "https://www.investing.com/analysis/sp-500-selloff-looks-more-like-rotation-than-market-breakdown-200681625",
-    "tickers": [
-      "AVGO",
-      "NVDA",
-      "MRVL",
-      "MU",
-      "AMD",
-      "INTC",
-      "ARM",
-      "LULU",
-      "COST",
-      "UNH",
-      "GS",
-      "GSpA",
-      "GSpC",
-      "GSpD",
-      "AMJB",
-      "JPM",
-      "JPMpC",
-      "JPMpD",
-      "JPMpJ",
-      "JPMpK",
-      "JPMpL",
-      "JPMpM",
-      "VYLD",
-      "IWM",
-      "SPY",
-      "ONEQ",
-      "DIA",
-      "ASML",
-      "IFNNY"
-    ],
-    "amp_url": "https://m.investing.com/analysis/sp-500-selloff-looks-more-like-rotation-than-market-breakdown-200681625?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "A stronger-than-expected May jobs report (172,000 payrolls vs. 80,000-105,000 forecast) triggered a market rotation rather than a broad selloff. The strong labor data pushed Treasury yields to 4.54%, reducing rate-cut expectations and hitting rate-sensitive tech stocks. While the Nasdaq fell 1.13% and semiconductor stocks cratered, the Russell 2000 surged 1.45% as money rotated into cyclicals and small caps. The Dow held near record highs, indicating broadening market participation rather than a systemic breakdown.",
-    "keywords": [
-      "market rotation",
-      "jobs report",
-      "semiconductor selloff",
-      "Treasury yields",
-      "rate expectations",
-      "small-cap rally",
-      "tech weakness",
-      "Broadcom guidance miss"
-    ],
-    "insights": [
+        "sentiment_reasoning": "Joint demonstrations with Vector explore hardware-independent software development, a featured partner showcase at CES."
+      },
       {
-        "ticker": "AVGO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock tumbled 12% Thursday after leaving full-year AI chip targets unchanged, which markets interpreted as a miss. Continued selling Friday with additional 3% decline as the unwind fed on itself, triggering broader semiconductor selloff."
+        "ticker": "SNPS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Joint demonstrations with Vector address simulation of complex vehicle architectures, presenting a collaborative showcase at CES."
       },
       {
         "ticker": "NVDA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down approximately 1% on the day, showing relative strength compared to peers but still declining. Despite weakness, held up better than other chip stocks, suggesting leadership hasn't broken but is exhaling."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "NVIDIA's Ali Kani is only participating as a panelist in a CES Research Summit discussion on Physical AI, with no substantive business announcement involving the company."
+      }
+    ]
+  },
+  {
+    "id": "a65bcd44c6bd718f2abe193a0967586568b036f590a0f68fb380d2504f2fb366",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Global 800V DC Circuit Breaker Market for Data Centers Size, Share, and Trends - Forecast 2026-2036 | AI Infrastructure Demand Drives 41.0% CAGR and USD 2.11 Billion Opportunity",
+    "author": "Researchandmarkets.Com",
+    "published_utc": "2026-11-19T15:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/11/19/3406789/28124/en/global-800v-dc-circuit-breaker-market-for-data-centers-size-share-and-trends-forecast-2026-2036-ai-infrastructure-demand-drives-41-0-cagr-and-usd-2-11-billion-opportunity.html",
+    "tickers": [
+      "ETN",
+      "SIEGY",
+      "VRT",
+      "LFUS",
+      "IFNNY",
+      "ON",
+      "MIELY",
+      "NVTS",
+      "ABBNY",
+      "SBGSY",
+      "FJEIF",
+      "CBLNY"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "The global 800V DC circuit breaker market for data centers is projected to grow from USD 44.0 million in 2025 to USD 2.11 billion by 2036, registering a 41.0% CAGR. Growth is driven by rising rack power requirements, accelerated AI data center construction, and the transition to 800V DC architectures. Mechanical breakers are expected to lead in 2026, while solid-state and hybrid breakers are forecast for highest growth. North America leads regionally, with Asia-Pacific showing the fastest expansion.",
+    "keywords": [
+      "800V DC circuit breaker",
+      "data centers",
+      "AI infrastructure",
+      "solid-state breakers",
+      "hybrid breakers",
+      "silicon carbide",
+      "power distribution",
+      "rack protection"
+    ],
+    "insights": [
+      {
+        "ticker": "ETN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Identified as an active player in North America's 800V DC circuit breaker market with strong positioning in the growing data center protection segment."
       },
       {
-        "ticker": "MRVL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped more than 6% Friday, giving back a significant portion of its 25% surge earlier in the week after being floated as a potential trillion-dollar company."
+        "ticker": "SIEGY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Positioned as a major competitor with regional operations and involvement in the high-growth 800V DC circuit breaker market for data centers."
       },
       {
-        "ticker": "MU",
+        "ticker": "VRT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Active participant in North America's data center protection market, benefiting from accelerated AI infrastructure deployment and hyperscale data center expansion."
+      },
+      {
+        "ticker": "LFUS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Identified as an active player in the North American market with involvement in DC fuses and protection devices for data center applications."
+      },
+      {
+        "ticker": "IFNNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Positioned as a semiconductor supplier benefiting from growing demand for silicon carbide and advanced semiconductor technologies in solid-state and hybrid circuit breakers."
+      },
+      {
+        "ticker": "ON",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Active in the North American market as a semiconductor supplier supporting the development of high-performance DC protection devices."
+      },
+      {
+        "ticker": "MIELY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Included as a leading supplier with capabilities in the growing 800V DC circuit breaker market for data centers."
+      },
+      {
+        "ticker": "NVTS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Active in North America as a semiconductor supplier supporting the development of advanced DC protection technologies."
+      },
+      {
+        "ticker": "ABBNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "ABB's SACE Infinitus solid-state breaker is highlighted as commercially ready with IEC 60947-2 certification and sub-25 microsecond breaking time, demonstrating technological leadership in high-speed DC protection."
+      },
+      {
+        "ticker": "SBGSY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Listed as a leading supplier with active presence across North America, Europe, and Asia-Pacific regions in the expanding 800V DC protection market."
+      },
+      {
+        "ticker": "FJEIF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Positioned as a major player with involvement in the expanding data center protection market."
+      },
+      {
+        "ticker": "CBLNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Positioned as a European supplier with involvement in DC fuses and protection devices for data center applications."
+      }
+    ]
+  },
+  {
+    "id": "0db60aebd74850a3c62f25fc4aeada2a908167914c8e4ff637247dfc43196f0f",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "NVIDIA Leadership Crisis Opens Door for Chip Rivals? ETFs in Focus",
+    "author": "Na",
+    "published_utc": "2026-11-13T13:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3029327/nvidia-leadership-crisis-opens-door-for-chip-rivals-etfs-in-focus?cid=CS-ZC-FT-etf_news_and_commentary-3029327",
+    "tickers": [
+      "NVDA",
+      "AMD",
+      "AVGO",
+      "TSM",
+      "TXN",
+      "ADI",
+      "IFNNY"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/75/1256.jpg",
+    "description": "Following Jensen Huang's resignation as NVIDIA CEO due to personal scandals, investors are rotating toward competing semiconductor companies including AMD, Broadcom, and TSMC. While NVIDIA shares fell 4.3%, AMD and Broadcom gained 5.9% and 5.5% respectively. Despite the management uncertainty, the broader AI investment cycle remains strong, though growing competition could eventually commoditize AI capabilities and pressure chip prices.",
+    "keywords": [
+      "NVIDIA leadership crisis",
+      "semiconductor competition",
+      "AI chip market",
+      "Jensen Huang resignation",
+      "investor rotation",
+      "semiconductor ETFs"
+    ],
+    "insights": [
+      {
+        "ticker": "NVDA",
         "sentiment": "negative",
-        "sentiment_reasoning": "Fell around 5% as the semiconductor complex unwound following Broadcom's guidance miss."
+        "sentiment_reasoning": "CEO resignation due to personal scandals, 4.3% share decline, uncertainty over product strategy and leadership coordination with ecosystem partners, competitive pressure from Google and Amazon's proprietary AI chips"
       },
       {
         "ticker": "AMD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Shed nearly 3% as selling spread across all names with AI revenue exposure."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Lost more than 2.5% as part of the broader semiconductor sector decline."
-      },
-      {
-        "ticker": "ARM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 5% as the chip complex unwind spread through the supply chain."
-      },
-      {
-        "ticker": "LULU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Cratered more than 11% after slashing fiscal 2026 EPS guidance and reporting 2% drop in comparable sales. Multiple analyst downgrades followed, signaling deteriorating North American performance."
-      },
-      {
-        "ticker": "COST",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Posted blowout quarter but stock was still hit, indicating positioning-driven selling rather than fundamental weakness. Reflects bifurcated consumer spending patterns."
-      },
-      {
-        "ticker": "UNH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Led the Dow with 5%-plus surge as healthcare benefited from rotation out of tech into non-tech sectors."
+        "sentiment_reasoning": "5.9% share gain as investors rotate toward AMD as a competitor, positioned to narrow technological gap with NVIDIA and capture larger AI market share"
       },
       {
-        "ticker": "GS",
+        "ticker": "AVGO",
         "sentiment": "positive",
-        "sentiment_reasoning": "Jumped nearly 5% as financials caught money rotating away from rate-sensitive tech stocks."
+        "sentiment_reasoning": "5.5% share gain, seen as beneficiary of NVIDIA's management uncertainty with less direct exposure to the crisis, stepping up efforts to capture AI market share"
       },
       {
-        "ticker": "GSpA",
+        "ticker": "TSM",
         "sentiment": "positive",
-        "sentiment_reasoning": "Jumped nearly 5% as financials caught money rotating away from rate-sensitive tech stocks."
+        "sentiment_reasoning": "Positioned to benefit regardless of market share outcomes as manufacturer of NVIDIA's advanced processors, less exposed to NVIDIA's management crisis"
       },
       {
-        "ticker": "GSpC",
+        "ticker": "TXN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Jumped nearly 5% as financials caught money rotating away from rate-sensitive tech stocks."
+        "sentiment_reasoning": "13% gain this week as investors diversify into defensive analog chipmakers amid semiconductor industry reshuffling"
       },
       {
-        "ticker": "GSpD",
+        "ticker": "ADI",
         "sentiment": "positive",
-        "sentiment_reasoning": "Jumped nearly 5% as financials caught money rotating away from rate-sensitive tech stocks."
-      },
-      {
-        "ticker": "AMJB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose more than 3% as financial sector benefited from rotation into cyclicals and value stocks."
-      },
-      {
-        "ticker": "JPM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose more than 3% as financial sector benefited from rotation into cyclicals and value stocks."
-      },
-      {
-        "ticker": "JPMpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose more than 3% as financial sector benefited from rotation into cyclicals and value stocks."
-      },
-      {
-        "ticker": "JPMpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose more than 3% as financial sector benefited from rotation into cyclicals and value stocks."
-      },
-      {
-        "ticker": "JPMpJ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose more than 3% as financial sector benefited from rotation into cyclicals and value stocks."
-      },
-      {
-        "ticker": "JPMpK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose more than 3% as financial sector benefited from rotation into cyclicals and value stocks."
-      },
-      {
-        "ticker": "JPMpL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose more than 3% as financial sector benefited from rotation into cyclicals and value stocks."
-      },
-      {
-        "ticker": "JPMpM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose more than 3% as financial sector benefited from rotation into cyclicals and value stocks."
-      },
-      {
-        "ticker": "VYLD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose more than 3% as financial sector benefited from rotation into cyclicals and value stocks."
-      },
-      {
-        "ticker": "IWM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Ripped 1.45% as small-cap cyclicals and value stocks caught the bid from tech selloff proceeds, indicating constructive rotation into domestic economy plays."
-      },
-      {
-        "ticker": "SPY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 0.63% as rate-sensitive winners sold off following strong jobs data, though still up ~10% on the year and in record territory."
-      },
-      {
-        "ticker": "ONEQ",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 1.13% as long-duration growth and megacap AI stocks were hit hardest by rising Treasury yields and reduced rate-cut expectations."
-      },
-      {
-        "ticker": "DIA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Held near record 51,561.93 close, up 0.07%, as its blend of healthcare, financials, and industrials benefited from rotation out of tech."
-      },
-      {
-        "ticker": "ASML",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dutch lithography giant fell 3.8% as the semiconductor-specific unwind bled through the global supply chain."
+        "sentiment_reasoning": "12% gain this week as investors seek defensive exposure in analog chipmakers during semiconductor sector rotation"
       },
       {
         "ticker": "IFNNY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "German chipmaker slumped more than 6% in morning trade as the global chip sector repricing rolled through Europe."
+        "sentiment": "positive",
+        "sentiment_reasoning": "14% gain this week as investors diversify into defensive analog chipmakers amid semiconductor industry uncertainty"
       }
     ]
   },
   {
-    "id": "d300871d1a2901b8973b4192bb36cd6af6bbb129c880d7fc920efe846aa49757",
+    "id": "ac806929b4c9ba8f06f63402d32402703057f5617099409bce4b616cb9238184",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "U.S. International Trade Commission (ITC) rules in favor of Infineon and orders import and sales bans against Innoscience",
-    "author": "Prnewswire",
-    "published_utc": "2026-05-08T07:27:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/05/n52400647/u-s-international-trade-commission-itc-rules-in-favor-of-infineon-and-orders-import-and-sales-bans?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Global Emerging Memory and Storage Technology Market Analysis, 2026-2035 | AI and HBM Demand Fuels 19.73% CAGR, Creating a $44.61 Billion Market by 2035",
+    "author": "Researchandmarkets.Com",
+    "published_utc": "2026-10-16T09:56:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/10/16/3382408/28124/en/global-emerging-memory-and-storage-technology-market-analysis-2026-2035-ai-and-hbm-demand-fuels-19-73-cagr-creating-a-44-61-billion-market-by-2035.html",
     "tickers": [
+      "MU",
+      "MRAM",
       "IFNNY"
     ],
-    "image_url": "https://cdn.benzinga.com/files/imagecache/bz2_opengraph_meta_image_400x300/sites/all/themes/bz2/images/bz-icon.png",
-    "description": "The U.S. International Trade Commission (ITC) ruled in favor of Infineon Technologies in a patent infringement case against Innoscience, ordering import and sales bans for gallium nitride (GaN) products in the US. The decision affirms an initial determination from December 2025 and is subject to a 60-day presidential review period. Infineon, a leader in GaN technology with approximately 450 GaN patent families, is also pursuing parallel infringement cases against Innoscience in German courts.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "The global emerging memory and storage technology market is projected to grow from $5.85 billion in 2025 to $44.61 billion by 2035, with a CAGR of 19.73%, driven primarily by AI infrastructure demand. High Bandwidth Memory (HBM) is becoming critical for AI accelerators and data centers, while non-volatile memory technologies like RRAM and MRAM are gaining traction in reliability-critical applications. Enterprise storage is expected to be the leading application segment, growing at 23.20% CAGR.",
     "keywords": [
-      "patent infringement",
-      "gallium nitride (GaN)",
-      "import ban",
-      "sales ban",
-      "semiconductor",
-      "intellectual property",
-      "ITC ruling",
-      "power systems",
-      "renewable energy",
-      "electric vehicles"
+      "High Bandwidth Memory (HBM)",
+      "AI infrastructure",
+      "emerging memory technology",
+      "enterprise storage",
+      "non-volatile memory",
+      "semiconductor manufacturing",
+      "data centers",
+      "300mm wafer manufacturing"
+    ],
+    "insights": [
+      {
+        "ticker": "MU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Micron is featured as a prominent player in the emerging memory and storage technology market. The company's involvement in memory manufacturing positions it to benefit from the substantial market expansion, particularly in enterprise storage and AI infrastructure segments."
+      },
+      {
+        "ticker": "MRAM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Everspin specializes in MRAM technology, which is highlighted as gaining particular interest due to its endurance, low-power operation, and suitability for embedded systems in automotive, industrial, and aerospace applications\u2014all high-growth segments in the forecast."
+      },
+      {
+        "ticker": "IFNNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Infineon is included among key competitors in the emerging memory market. The company's involvement in memory and semiconductor solutions positions it to capture growth opportunities in industrial, automotive, and reliability-critical applications."
+      }
+    ]
+  },
+  {
+    "id": "9ad16a398fdccd6223ae37918c76a960dae14eeba4f5ba7fa390839403677e16",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Are Computer and Technology Stocks Lagging  Infineon Technologies (IFNNY) This Year?",
+    "author": "Zacks.Com",
+    "published_utc": "2026-10-07T12:40:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3001670/are-computer-and-technology-stocks-lagging-infineon-technologies-ifnny-this-year?cid=CS-ZC-FT-fundamental_analysis|yseop_template_1-3001670",
+    "tickers": [
+      "IFNNY",
+      "ADI"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default328.jpg",
+    "description": "Infineon Technologies (IFNNY) has significantly outperformed the Computer and Technology sector in 2026, gaining 65.2% year-to-date compared to the sector average of 25.9%. The company holds a Zacks Rank #2 (Buy) with improved analyst sentiment, as consensus earnings estimates increased 6.2% in the past quarter. Analog Devices (ADI) is another strong performer in the sector with 55.1% gains and a Zacks Rank #1 (Strong Buy).",
+    "keywords": [
+      "Infineon Technologies",
+      "Analog Devices",
+      "Computer and Technology stocks",
+      "semiconductor industry",
+      "year-to-date performance",
+      "earnings estimates",
+      "Zacks Rank"
     ],
     "insights": [
       {
         "ticker": "IFNNY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Infineon won a significant patent infringement case with import and sales bans ordered against a competitor. This protects their market position, validates their extensive GaN patent portfolio, and reinforces their competitive advantage in the high-growth GaN semiconductor market used in renewable energy, AI data centers, and electric vehicles."
-      }
-    ]
-  },
-  {
-    "id": "13a72b72fd22e990ee3970d3e539b2d6bc68a5fec2311dcdd133b7df4448f885",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Germany's Merz Backs US Alliance, Calls Iran Nuclear Threat 'Common Goal' As Trump Pulls Troops Over War Rift",
-    "author": "Namrata Sen",
-    "published_utc": "2026-05-04T08:54:50Z",
-    "article_url": "https://www.benzinga.com/news/politics/26/05/52240982/germanys-merz-backs-us-alliance-calls-iran-nuclear-threat-common-goal-as-trump-pulls-troops-over-wa?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "BMWKY",
-      "SAP",
-      "IFNNY",
-      "MBGYY"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/04/Berlin--Berlin-Germany---09-22--2025pres.jpeg?width=1200&height=800&fit=crop",
-    "description": "German Chancellor Friedrich Merz affirmed Germany's commitment to the US-NATO alliance while acknowledging differences with Trump over Iran strategy. Trump announced withdrawal of 5,000+ troops from Germany and imposed 25% tariffs on EU vehicles, impacting German automakers and tech firms.",
-    "keywords": [
-      "Germany",
-      "NATO",
-      "Iran nuclear threat",
-      "Trump troop withdrawal",
-      "EU tariffs",
-      "US-Germany relations"
-    ],
-    "insights": [
-      {
-        "ticker": "BMWKY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "German automaker faces 25% tariffs on EU cars and trucks announced by Trump, directly impacting export competitiveness and profitability."
+        "sentiment_reasoning": "Stock has gained 65.2% year-to-date, significantly outperforming the sector average of 25.9%. Holds Zacks Rank #2 (Buy) with improved analyst sentiment as consensus earnings estimates increased 6.2% over the past quarter."
       },
       {
-        "ticker": "SAP",
-        "sentiment": "negative",
-        "sentiment_reasoning": "German tech firm likely to face pressure from broader trade tensions and tariffs resulting from US-EU trade disputes."
-      },
-      {
-        "ticker": "IFNNY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "German semiconductor company exposed to trade tensions and potential tariffs affecting EU tech exports to the US market."
-      },
-      {
-        "ticker": "MBGYY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "German automaker subject to 25% tariffs on EU vehicles, creating significant headwinds for sales and margins in the US market."
-      }
-    ]
-  },
-  {
-    "id": "a4231ba854850a346a43a7a9c47445d795af7b8cadf3a03c3e19543869b1d97b",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Trump Says EU 'Not Complying' With Trade Deal, Announces 25% Tariffs On Cars, Trucks",
-    "author": "Snigdha Gairola",
-    "published_utc": "2026-05-03T05:47:15Z",
-    "article_url": "https://www.benzinga.com/news/politics/26/05/52238026/trump-says-eu-not-complying-with-trade-deal-announces-25-tariffs-on-cars-trucks?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "SAP",
-      "IFNNY",
-      "ASML",
-      "MBGYY",
-      "LVMUY"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/03/President-Donald-J--Trump-Delivers-Remar.jpeg?width=1200&height=800&fit=crop",
-    "description": "President Trump announced a 25% tariff on EU cars and trucks, claiming the European Union is not complying with a previously agreed trade deal. The tariffs will take effect next week, though vehicles produced in U.S. plants will be exempt. Trump cited over $100 billion in domestic auto plant investments. The EU is considering retaliatory measures, and analysts warn that exporters relying on the U.S. market could face higher costs and reduced competitiveness.",
-    "keywords": [
-      "tariffs",
-      "EU trade deal",
-      "automobiles",
-      "Trump administration",
-      "trade tensions",
-      "retaliatory measures"
-    ],
-    "insights": [
-      {
-        "ticker": "SAP",
-        "sentiment": "negative",
-        "sentiment_reasoning": "European tech company with U.S. exposure that could face pressure from escalating trade tensions and potential retaliatory measures in the ongoing trade dispute."
-      },
-      {
-        "ticker": "IFNNY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "European semiconductor company with U.S. market exposure that faces potential pressure from trade tensions and possible EU retaliatory measures."
-      },
-      {
-        "ticker": "ASML",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dutch tech company with significant U.S. sales exposure that could be negatively impacted by escalating trade tensions and potential retaliatory measures."
-      },
-      {
-        "ticker": "MBGYY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "As a major European automaker with significant U.S. sales exposure, Mercedes-Benz faces direct impact from the 25% tariff on imported vehicles, which will increase costs and reduce competitiveness in the U.S. market."
-      },
-      {
-        "ticker": "LVMUY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "As a European luxury goods company with significant U.S. market exposure, LVMH faces potential pressure from broader trade tensions and possible retaliatory measures by the EU."
+        "ticker": "ADI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Stock has returned 55.1% year-to-date, outperforming the sector. Holds Zacks Rank #1 (Strong Buy) with consensus EPS estimates increasing 5.2% over the past three months."
       }
     ]
   }

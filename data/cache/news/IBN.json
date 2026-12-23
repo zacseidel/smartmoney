@@ -1,518 +1,244 @@
 [
   {
-    "id": "f04d2a4e8015f812f6208cb5115041cee88ba831f83d21e30356135bd2c2e459",
+    "id": "3b056e2c27ef5067f7cbab835c4ab178a7686ac70fbe167d78b40ba6822ea47b",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Earnings Volatility Watch: This Stock Could Move 30% In A Single Day This Week",
-    "author": "Piero Cingari",
-    "published_utc": "2026-04-13T12:33:48Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/04/51777218/earnings-volatility-watch-options-implied-moves-april-2026?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Is WisdomTree India Earnings ETF (EPI) a Strong ETF Right Now?",
+    "author": "Na",
+    "published_utc": "2026-12-15T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3045352/is-wisdomtree-india-earnings-etf-epi-a-strong-etf-right-now?cid=CS-ZC-FT-smart_beta_etf-3045352",
     "tickers": [
-      "AA",
-      "ALLY",
-      "AMJB",
-      "JPM",
-      "JPMpC",
-      "JPMpD",
-      "JPMpJ",
-      "JPMpK",
-      "JPMpL",
-      "JPMpM",
-      "VYLD",
-      "C",
-      "CpN",
-      "CpR",
-      "BLK",
-      "DIVB",
-      "BAC",
-      "BACpB",
-      "BACpE",
-      "BACpK",
-      "BACpL",
-      "BACpM",
-      "BACpN",
-      "BACpO",
-      "BACpP",
-      "BACpQ",
-      "BACpS",
-      "BMLpG",
-      "BMLpH",
-      "BMLpJ",
-      "BMLpL",
-      "MERpK",
-      "MS",
-      "MSpA",
-      "MSpE",
-      "MSpF",
-      "MSpI",
-      "MSpK",
-      "MSpL",
-      "MSpO",
-      "MSpP",
-      "MSpQ",
-      "ASML",
-      "TSM",
-      "NFLX",
-      "JBHT",
-      "WIT",
-      "SCHW",
-      "SCHWpD",
-      "SCHWpJ",
-      "IBN"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/04/13/ia-us-feature-image.jpeg?width=1200&height=800&fit=crop",
-    "description": "First-quarter 2026 earnings season opens with unusually high stakes following the U.S.-Iran war's impact on oil markets and supply chains. Major banks dominate the calendar, with focus on loan demand and credit stress. Options markets are pricing single-digit to nearly 30% post-earnings swings across 10 large-cap companies, with Wipro showing the most extreme volatility expectations at 30.09% implied move.",
-    "keywords": [
-      "earnings season",
-      "implied volatility",
-      "options pricing",
-      "banking sector",
-      "semiconductors",
-      "energy prices",
-      "inflation",
-      "credit spreads"
-    ],
-    "insights": [
-      {
-        "ticker": "AA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "EPS expected to fall 29.91% year-over-year as higher energy input costs bite into margins; revenues also declining 2.99%. Results will reveal impact of trade tariffs and energy cost pressures on commodity-linked manufacturers."
-      },
-      {
-        "ticker": "ALLY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Strong EPS growth of 62.28% expected, but company faces elevated credit loss pressure from used car value repricing. Mixed signals with positive earnings growth offset by ongoing credit challenges."
-      },
-      {
-        "ticker": "AMJB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank reporting this week; results will reveal impact of inflation, energy prices, and credit spreads on loan demand and lending books. Outcome depends on macro conditions and credit stress indicators."
-      },
-      {
-        "ticker": "JPM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank reporting this week; results will reveal impact of inflation, energy prices, and credit spreads on loan demand and lending books. Outcome depends on macro conditions and credit stress indicators."
-      },
-      {
-        "ticker": "JPMpC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank reporting this week; results will reveal impact of inflation, energy prices, and credit spreads on loan demand and lending books. Outcome depends on macro conditions and credit stress indicators."
-      },
-      {
-        "ticker": "JPMpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank reporting this week; results will reveal impact of inflation, energy prices, and credit spreads on loan demand and lending books. Outcome depends on macro conditions and credit stress indicators."
-      },
-      {
-        "ticker": "JPMpJ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank reporting this week; results will reveal impact of inflation, energy prices, and credit spreads on loan demand and lending books. Outcome depends on macro conditions and credit stress indicators."
-      },
-      {
-        "ticker": "JPMpK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank reporting this week; results will reveal impact of inflation, energy prices, and credit spreads on loan demand and lending books. Outcome depends on macro conditions and credit stress indicators."
-      },
-      {
-        "ticker": "JPMpL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank reporting this week; results will reveal impact of inflation, energy prices, and credit spreads on loan demand and lending books. Outcome depends on macro conditions and credit stress indicators."
-      },
-      {
-        "ticker": "JPMpM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank reporting this week; results will reveal impact of inflation, energy prices, and credit spreads on loan demand and lending books. Outcome depends on macro conditions and credit stress indicators."
-      },
-      {
-        "ticker": "VYLD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank reporting this week; results will reveal impact of inflation, energy prices, and credit spreads on loan demand and lending books. Outcome depends on macro conditions and credit stress indicators."
-      },
-      {
-        "ticker": "C",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with focus on loan demand and credit stress from wider spreads. Macro-dependent results with uncertain impact from geopolitical factors."
-      },
-      {
-        "ticker": "CpN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with focus on loan demand and credit stress from wider spreads. Macro-dependent results with uncertain impact from geopolitical factors."
-      },
-      {
-        "ticker": "CpR",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with focus on loan demand and credit stress from wider spreads. Macro-dependent results with uncertain impact from geopolitical factors."
-      },
-      {
-        "ticker": "BLK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Asset management firm reporting during volatile earnings season; results will reflect market conditions and client activity amid geopolitical uncertainty."
-      },
-      {
-        "ticker": "DIVB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Asset management firm reporting during volatile earnings season; results will reflect market conditions and client activity amid geopolitical uncertainty."
-      },
-      {
-        "ticker": "BAC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpP",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpQ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BACpS",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BMLpG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BMLpH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BMLpJ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "BMLpL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "MERpK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Major bank with exposure to credit spreads and loan demand dynamics; results will indicate stress in private credit and leveraged lending books."
-      },
-      {
-        "ticker": "MS",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "MSpA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "MSpE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "MSpF",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "MSpI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "MSpK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "MSpL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "MSpO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "MSpP",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "MSpQ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector reporting with exposure to credit market stress and inflation impacts on client activity."
-      },
-      {
-        "ticker": "ASML",
-        "sentiment": "positive",
-        "sentiment_reasoning": "EPS expected to surge 19.94% year-over-year with revenues up 21.19%. As sole manufacturer of critical EUV lithography machines, strong results confirm AI hardware demand resilience."
-      },
-      {
-        "ticker": "TSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "EPS growth of 57.44% and revenue growth of 40% expected, indicating strong AI hardware demand. Results will confirm thesis that semiconductor demand is insulated from macro deterioration."
-      },
-      {
-        "ticker": "NFLX",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "EPS growth of 16.04% and revenue growth of 15.46% expected. Implied move of 5.86% is below historical average of 10%, suggesting limited surprise potential relative to prior quarters."
-      },
-      {
-        "ticker": "JBHT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "While EPS expected to improve 23.61%, results will serve as first major data point on how soaring diesel and pump prices from Iran war are compressing transportation sector margins."
-      },
-      {
-        "ticker": "WIT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "EPS contracting 10.67% with flat revenues. Staggering 30.09% implied move reflects renewed uncertainty around IT services spending by large enterprise clients and structural weakness in the sector."
-      },
-      {
-        "ticker": "SCHW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "EPS expected to jump 33.49% year-over-year with revenue growth of 15.86%, showing strong earnings rebound and business momentum."
-      },
-      {
-        "ticker": "SCHWpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "EPS expected to jump 33.49% year-over-year with revenue growth of 15.86%, showing strong earnings rebound and business momentum."
-      },
-      {
-        "ticker": "SCHWpJ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "EPS expected to jump 33.49% year-over-year with revenue growth of 15.86%, showing strong earnings rebound and business momentum."
-      },
-      {
-        "ticker": "IBN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Banking sector exposure with uncertain macro impacts from inflation and credit conditions; limited specific guidance provided in article."
-      }
-    ]
-  },
-  {
-    "id": "4889c43dc2eaa0b750c0c135999e4713073fc2eb599bc4bd54c2c745144c5ea6",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "One Fund Sold $21 Million in Vipshop Stock as E-Commerce Giant Posts $3 Billion in Revenue",
-    "author": "Jonathan Ponciano",
-    "published_utc": "2026-02-12T21:26:04Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/02/12/one-fund-sold-usd21-million-in-vipshop-stock-as-e-commerce-giant-posts-usd3-billion-in-revenue/?source=iedfolrf0000001",
-    "tickers": [
-      "VIPS",
+      "EPI",
+      "FLIN",
+      "INDA",
       "IBN",
-      "TSM",
-      "JD"
+      "HDB"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6f699693a3501babe6eb40aac5d3061bf74bda96-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "North of South Capital reduced its Vipshop stake by 1.09 million shares ($21.04 million) in Q4, cutting the position from 6.3% to 3.6% of assets. Despite the sale, the fund retained a $40 million stake. Vipshop reported Q3 revenue of $3 billion (up 3.4% YoY) and net income growth of 16.8%, with guidance for up to 5% revenue growth next quarter, suggesting the trim was tactical rather than a loss of confidence.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default14.jpg",
+    "description": "This Zacks report profiles the WisdomTree India Earnings ETF (EPI), a fundamentally weighted smart beta fund launched in 2008 with about $1.88 billion in assets. It tracks the WisdomTree India Earnings Index of profitable, foreign-investable Indian companies weighted by prior-year earnings. The fund charges a relatively high 0.84% expense ratio and yields 2.73%. Top holdings include Reliance Industries, ICICI Bank and HDFC Bank, with the top 10 making up about 34.33% of assets. EPI is down about 1.33% year-to-date and up about 1.45% over 12 months, with a beta of 0.44 and standard deviation of 15.75%, which the article rates as medium risk. The article suggests cheaper alternatives such as Franklin FTSE India ETF (FLIN, 0.19% expense ratio) and iShares MSCI India ETF (INDA, 0.61%).",
     "keywords": [
-      "e-commerce",
-      "China retail",
-      "portfolio rebalancing",
-      "emerging markets",
-      "discount retail"
+      "smart beta",
+      "ETF",
+      "WisdomTree India Earnings ETF",
+      "EPI",
+      "India",
+      "fundamental weighting",
+      "expense ratio",
+      "Asia-Pacific emerging markets",
+      "Reliance Industries",
+      "ICICI Bank",
+      "HDFC Bank",
+      "Franklin FTSE India ETF",
+      "iShares MSCI India ETF"
     ],
     "insights": [
       {
-        "ticker": "VIPS",
+        "ticker": "EPI",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mixed signals: fund reduced position significantly (tactical trim), but retained substantial $40M stake and company shows solid fundamentals with 3.4% revenue growth, 16.8% net income growth, and positive forward guidance. Stock up 20.9% YoY. The reduction appears strategic rebalancing rather than loss of confidence."
+        "sentiment_reasoning": "The article presents a mixed picture: a medium risk profile, sizable assets and diversification across 569 holdings, offset by a high 0.84% expense ratio, modest recent returns and a year-to-date loss."
+      },
+      {
+        "ticker": "FLIN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Presented as a cheaper alternative with a 0.19% expense ratio and $2.95 billion in assets, which the article implies is favorable for cost-conscious investors."
+      },
+      {
+        "ticker": "INDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Presented as a larger alternative with $7.61 billion in assets and a 0.61% expense ratio, neither clearly favorable nor unfavorable."
       },
       {
         "ticker": "IBN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest holding in North of South Capital's portfolio at $220.18M (19.8% of AUM), indicating strong conviction in this emerging market financial services play."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding with no performance commentary."
       },
       {
-        "ticker": "TSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Second-largest holding at $137.90M (12.4% of AUM) in a fund focused on emerging market and Asia tech names, reflecting confidence in semiconductor sector exposure."
-      },
-      {
-        "ticker": "JD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Third-largest holding at $122.06M (11.0% of AUM), demonstrating continued conviction in Chinese e-commerce and tech sector despite broader portfolio rebalancing."
+        "ticker": "HDB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding with no performance commentary."
       }
     ]
   },
   {
-    "id": "5b731f7731bf8e445f21c5bc81b4a46f6619b8d5531b12484be50ff926bcf3a7",
+    "id": "b517dda76fb236fab9812b93b86bf3b8bc01adf4e7c399cac5b69c54da5707d5",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "YMM Stock Fell Nearly 20% Last Quarter, but One Fund Is Betting $116 Million on a Turnaround",
-    "author": "Jonathan Ponciano",
-    "published_utc": "2026-02-12T21:16:36Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/02/12/ymm-stock-fell-nearly-20-last-quarter-but-one-fund-is-betting-usd116-million-on-a-turnaround/?source=iedfolrf0000001",
+    "title": "Why Is UBS (UBS) Down 5.7% Since Last Earnings Report?",
+    "author": "Na",
+    "published_utc": "2026-11-27T15:30:20Z",
+    "article_url": "https://www.zacks.com/stock/news/3036702/why-is-ubs-ubs-down-5-7-since-last-earnings-report?cid=CS-ZC-FT-realtime_blog-3036702",
     "tickers": [
-      "YMM",
+      "UBS",
+      "IBN"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default349.jpg",
+    "description": "UBS reported Q3 2026 net profit of $2.69 billion, up from $2.48 billion year-over-year, driven by strong performance in Global Wealth Management, Personal & Corporate Banking, and Asset Management divisions. However, the Investment Bank unit saw a 6.9% decline in operating profit. The stock has declined 5.7% since the earnings report. Analysts have revised estimates downward, and UBS maintains a Zacks Rank #3 (Hold) rating with an expected in-line return.",
+    "keywords": [
+      "Q3 2026 earnings",
+      "net profit increase",
+      "Global Wealth Management",
+      "Investment Banking decline",
+      "Credit Suisse integration",
+      "estimate revisions",
+      "Zacks Rank Hold"
+    ],
+    "insights": [
+      {
+        "ticker": "UBS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mixed earnings results with revenue growth of 4.6% and net profit increase, but offset by Investment Bank decline, higher credit loss expenses, and downward estimate revisions. Stock down 5.7% post-earnings with Hold rating suggests limited near-term upside."
+      },
+      {
+        "ticker": "IBN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong performance with 20.6% revenue growth, EPS increase from $0.39 to $0.49, and stock gained 25.3% over the past month. Zacks Rank #1 (Strong Buy) rating indicates positive analyst sentiment despite F VGM Score."
+      }
+    ]
+  },
+  {
+    "id": "da793c116d47a285b574589b1ad2d6791f3a3f123de173dc97da271deb0109f6",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "ICICI Bank Hits a 52-Week High: Can Growth Drivers Sustain the Rally?",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-18T16:45:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3032047/icici-bank-hits-a-52-week-high-can-growth-drivers-sustain-the-rally?cid=CS-ZC-FT-analyst_blog|rank_focused-3032047",
+    "tickers": [
       "IBN",
-      "TSM",
-      "JD"
+      "MUFG",
+      "ITUB"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc1631655103f7157a9e8d36ebaec7d6a2cfb7675-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "Despite Full Truck Alliance (YMM) stock falling nearly 20% in Q4 2025, London-based North of South Capital LLP increased its position by 240,446 shares, bringing its total stake to $116.40 million (10.46% of AUM). The fund's confidence appears grounded in the company's operational strength, with Q3 2025 showing 10.8% revenue growth and 22.3% order growth, despite near-term market skepticism around China tech stocks.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/6d/13322.jpg",
+    "description": "ICICI Bank reached a 52-week high of $35.06, driven by strong domestic lending, digital expansion, and 14.2% non-interest income growth. However, concerns about asset quality risks, elevated operating expenses, and premium valuation relative to peers temper the outlook. The bank maintains a Zacks Rank #1 (Strong Buy) rating despite these headwinds.",
     "keywords": [
-      "Full Truck Alliance",
-      "YMM stock decline",
-      "North of South Capital",
-      "China tech",
-      "digital freight platform",
-      "institutional investment",
-      "market volatility"
-    ],
-    "insights": [
-      {
-        "ticker": "YMM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mixed signals: stock declined 18.8% over the past year and fell nearly 20% last quarter, reflecting market skepticism around China tech. However, operational metrics remain strong with 10.8% revenue growth, 22.3% order growth, and 39% transaction service revenue surge in Q3 2025. The company maintains solid fundamentals with $4.4 billion in cash and positive net income, suggesting the decline is driven by sentiment rather than operational distress."
-      },
-      {
-        "ticker": "IBN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding of North of South Capital ($220.18 million, 19.8% of AUM), indicating institutional confidence, but no specific performance data or news provided in the article."
-      },
-      {
-        "ticker": "TSM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a significant holding of North of South Capital ($137.90 million, 12.4% of AUM), but no specific performance data or news provided in the article."
-      },
-      {
-        "ticker": "JD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding of North of South Capital ($122.06 million, 11.0% of AUM), but no specific performance data or news provided in the article."
-      }
-    ]
-  },
-  {
-    "id": "8add052dd4c2af0e792f007ebb559177675f124442af8bc50e9adeca2c7fde8d",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "JD.com Stock Tanked Nearly 20% Last Quarter, but One Fund Still Bought Up $6 Million in Shares",
-    "author": "Jonathan Ponciano",
-    "published_utc": "2026-02-12T21:03:32Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/02/12/jd-com-stock-tanked-nearly-20-last-quarter-but-one-fund-still-bought-up-usd6-million-in-shares/?source=iedfolrf0000001",
-    "tickers": [
-      "JDCMF",
-      "TSM",
-      "IBN"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F37a7f80f063688ddbd3b84d74a534e9e7a0367b6-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "North of South Capital LLP purchased 180,081 shares of JD.com worth approximately $5.63 million during Q4 2025, despite the stock declining nearly 20% that quarter. The fund's total JD.com position stands at $122.06 million (11% of assets), representing conviction in the company despite recent underperformance. While JD.com's stock is down 28.7% over the past year, the company showed operational strength with 14.9% revenue growth and 700+ million active customers, though margin pressures from increased marketing and fulfillment costs remain a concern.",
-    "keywords": [
-      "JD.com",
-      "stock decline",
-      "fund buying",
-      "emerging markets",
-      "China retail",
-      "valuation opportunity",
-      "margin pressure"
-    ],
-    "insights": [
-      {
-        "ticker": "JDCMF",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mixed signals: negative near-term performance (down 28.7% YoY, 20% decline last quarter) and margin pressures from heavy investment spending, but offset by positive operational metrics (14.9% revenue growth, 30.8% service revenue growth, 700M+ active customers) and institutional buying conviction during the drawdown. The depressed valuation could present opportunity if margins stabilize."
-      },
-      {
-        "ticker": "TSM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding of North of South Capital (12.4% of AUM, $137.90 million position) with no specific news or performance commentary in the article. Neutral mention as context for fund portfolio composition."
-      },
-      {
-        "ticker": "IBN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as North of South Capital's largest holding (19.8% of AUM, $220.18 million) with no specific news or performance analysis. Neutral mention as context for fund portfolio composition."
-      }
-    ]
-  },
-  {
-    "id": "f9d9d210588766681c82d0c752994b0efd3a056b0cd3c155cfdfe6fbd43133eb",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Amazon Pay Competitor Profile 2025: A Journey from 'Pay with Amazon' to a Leading Payment Platform",
-    "author": "Researchandmarkets.Com",
-    "published_utc": "2025-05-23T14:50:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/05/23/3087576/28124/en/Amazon-Pay-Competitor-Profile-2025-A-Journey-from-Pay-with-Amazon-to-a-Leading-Payment-Platform.html",
-    "tickers": [
-      "IBN"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
-    "description": "Amazon Pay, originally launched in 2007 as Pay with Amazon, has expanded its payment solutions beyond online transactions to include in-store, peer-to-peer, credit, and loan services. The report provides insights into Amazon Pay's business model, product offerings, and strategic milestones, including partnerships and collaborations.",
-    "keywords": [
-      "Amazon Pay",
-      "payment solutions",
-      "online transactions",
-      "in-store payments",
-      "peer-to-peer payments",
-      "credit services",
-      "loan services"
+      "ICICI Bank",
+      "52-week high",
+      "digital banking",
+      "domestic lending",
+      "non-interest income",
+      "asset quality",
+      "valuation",
+      "India banking sector"
     ],
     "insights": [
       {
         "ticker": "IBN",
         "sentiment": "positive",
-        "sentiment_reasoning": "The partnership between Amazon Pay and ICICI Bank to launch a Visa-branded credit card is seen as a positive development for the company."
+        "sentiment_reasoning": "Strong domestic loan growth (14.8% YoY in retail/rural), digital expansion driving fee income growth (14.2% YoY), upward earnings estimate revisions (11.5% for FY2027, 16.3% for FY2028), and stable funding base support positive outlook. However, premium valuation (18.07X P/E vs 10.37X industry average), asset quality concerns, and rising operating expenses (9.4% YoY) present meaningful risks that prevent a stronger sentiment rating."
+      },
+      {
+        "ticker": "MUFG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a peer comparison with a 5.5% decline over the past month and a lower P/E ratio of 11.97X compared to ICICI Bank. No specific operational details provided; included only for relative valuation context."
+      },
+      {
+        "ticker": "ITUB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Experienced a significant 25.5% decline over the past month and trades at the lowest P/E ratio (7.42X) among the three banks mentioned, suggesting weaker investor sentiment and potential underperformance in the banking sector."
+      }
+    ]
+  },
+  {
+    "id": "9d267ba351a719fe2d53c612d387d954c0c78d813829552eb99e17c92120722f",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Zacks Industry Outlook Highlights ICICI, Canadian Imperial Bank and KB Financial",
+    "author": "Zacks Equity Research",
+    "published_utc": "2026-11-05T07:14:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3023792/zacks-industry-outlook-highlights-icici-canadian-imperial-bank-and-kb-financial?cid=CS-ZC-FT-press_releases-3023792",
+    "tickers": [
+      "IBN",
+      "CM",
+      "KB"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/82/178354.webp",
+    "description": "The Zacks Foreign Banks Industry faces headwinds from divergent interest rates, uneven global economic growth, and funding pressures that constrain margins and profitability. However, restructuring initiatives and digital transformation efforts are supporting operational efficiency. Three foreign banks\u2014ICICI Bank, Canadian Imperial Bank of Commerce, and KB Financial Group\u2014are highlighted as well-positioned to navigate these industry challenges through strong domestic franchises, diversified operations, and technology investments.",
+    "keywords": [
+      "foreign banks",
+      "interest rates",
+      "net interest margin",
+      "digital transformation",
+      "economic growth",
+      "profitability",
+      "restructuring"
+    ],
+    "insights": [
+      {
+        "ticker": "IBN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Zacks Rank #1 (Strong Buy) with strong domestic franchise, 14.8% year-over-year retail and rural lending growth, 14.2% non-interest income growth, expanding digital capabilities, and 6.1% upward earnings estimate revision in past 30 days. Stock gained 15.8% over past six months."
+      },
+      {
+        "ticker": "CM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Zacks Rank #2 (Buy) with diversified operations, 14.9% year-over-year revenue growth, 15% net income growth in Q3, improved net interest margin (1.63% from 1.58%), solid capitalization, and expanding balance sheet. Stock gained 5.8% over past six months."
+      },
+      {
+        "ticker": "KB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Zacks Rank #1 with diversified business model, 13.1% year-over-year net profit growth in first nine months of 2026, 27.3% non-interest income growth, 38.5% net fee and commission income jump, and 8.2% upward earnings estimate revision in past 30 days. Non-banking businesses contribute 40% to profits."
+      }
+    ]
+  },
+  {
+    "id": "0c0727899dd04b6e489321695a49484a41c47232832a3b90250cdfdb88457fac",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "3 Foreign Bank Stocks to Invest in Despite Challenging Industry Trends",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-04T15:37:00Z",
+    "article_url": "https://www.zacks.com/commentary/3023202/3-foreign-bank-stocks-to-invest-in-despite-challenging-industry-trends?cid=CS-ZC-FT-industry_outlook-3023202",
+    "tickers": [
+      "IBN",
+      "CM",
+      "KB"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/34/40658.jpg",
+    "description": "The Zacks Foreign Banks Industry faces headwinds from divergent interest rates, uneven economic growth, and funding pressures that threaten net interest margins and profitability. However, ICICI Bank, Canadian Imperial Bank of Commerce, and KB Financial Group are well-positioned through digital transformation, restructuring initiatives, and diversified revenue streams to navigate these challenges and deliver long-term gains.",
+    "keywords": [
+      "foreign banks",
+      "interest rates",
+      "net interest margin",
+      "digital transformation",
+      "economic growth",
+      "profitability",
+      "restructuring"
+    ],
+    "insights": [
+      {
+        "ticker": "IBN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Zacks Rank #1 (Strong Buy) with strong domestic franchise, 14.8% year-over-year retail and rural lending growth, robust digital banking capabilities, 14.2% non-interest income growth, and 6.1% upward earnings estimate revision in past 30 days. Shares gained 15.8% in past six months."
+      },
+      {
+        "ticker": "CM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Zacks Rank #2 (Buy) with diversified operations showing strong revenue growth (14.9% YoY), improved net interest margin (1.63% from 1.58%), solid capitalization (13.4% CET1 ratio), and balanced business portfolio. However, sentiment is moderately positive due to unchanged earnings estimates and concerns about elevated credit costs."
+      },
+      {
+        "ticker": "KB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Zacks Rank #1 with diversified business model, strong non-interest income growth (27.3% YoY), robust net fee and commission income (38.5% increase), non-banking businesses contributing 40% to profits, and 8.2% upward earnings estimate revision. Provides earnings stability beyond traditional lending."
       }
     ]
   }

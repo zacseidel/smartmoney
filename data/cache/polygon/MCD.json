@@ -10,7 +10,7 @@
   "cik": "0000063908",
   "composite_figi": "BBG000BNSZP1",
   "share_class_figi": "BBG001S5T110",
-  "market_cap": 201655772901.38,
+  "market_cap": 200379346669.04,
   "phone_number": "630 623 3000",
   "address": {
     "address1": "110 NORTH CARPENTER STREET",
@@ -18,14 +18,18 @@
     "state": "IL",
     "postal_code": "60607"
   },
-  "description": "McDonald's is the world's largest restaurant brand, with nearly $139 billion in systemwide sales across more than 45,000 restaurants and over 100 markets. The quick-service chain built its early reputation on speed, consistency, and affordable hamburgers, and today its global menu spans burgers, chicken, breakfast, and beverages that have helped popularize American fast-food cuisine worldwide. The firm derives the bulk of its revenue from franchise royalties and rent (about 62%), with the remainder stemming from company-operated restaurants across three segments: the United States (39% of systemwide sales), international operated markets (35%), and international developmental/licensed markets (26%).",
+  "description": "McDonald's is the world's largest restaurant brand, with nearly $139 billion in systemwide sales across more than 45,000 restaurants and over 100 markets. The quick-service chain built its early reputation on speed, consistency, and affordable hamburgers, and today its global menu spans burgers, chicken, breakfast, and beverages that have helped popularize American fast-food cuisine globally. The firm derives the bulk of its revenue from franchise royalties and rent (about 62%), with the remainder stemming from company-operated restaurants across three segments: the United States (39% of systemwide sales), internationally operated markets (35%), and internationally developmental/licensed segments (26%).",
   "sic_code": "5812",
   "sic_description": "RETAIL-EATING PLACES",
   "ticker_root": "MCD",
   "homepage_url": "https://www.mcdonalds.com",
   "total_employees": 150000,
   "list_date": "1966-07-05",
-  "share_class_shares_outstanding": 710505859,
-  "weighted_shares_outstanding": 710505859,
-  "round_lot": 40
+  "branding": {
+    "logo_url": "https://api.polygon.io/v1/reference/company-branding/bWNkb25hbGRzLmNvbQ/images/2026-12-01_logo.png",
+    "icon_url": "https://api.polygon.io/v1/reference/company-branding/bWNkb25hbGRzLmNvbQ/images/2026-12-01_icon.jpeg"
+  },
+  "share_class_shares_outstanding": 705784744,
+  "weighted_shares_outstanding": 705784744,
+  "round_lot": 100
 }

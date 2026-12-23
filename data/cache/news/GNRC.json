@@ -1,520 +1,338 @@
 [
   {
-    "id": "a32f9c9def22d9225da29f0c6dbf842d0a40dfbdd8354cb00b0391b5d7db81cf",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "ERock IPO: A $1.3B Power Play Solution",
-    "author": "Jeffrey Neal Johnson",
-    "published_utc": "2026-06-12T15:36:00Z",
-    "article_url": "https://www.investing.com/analysis/erock-ipo-a-13b-power-play-solution-200682075",
-    "tickers": [
-      "EROC",
-      "BE",
-      "GNRC"
-    ],
-    "amp_url": "https://m.investing.com/analysis/erock-ipo-a-13b-power-play-solution-200682075?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "ERock Inc., a Houston-based modular natural gas generator manufacturer, completed a $600 million IPO at $21.50 per share to address the critical power infrastructure gap for AI data centers. The company reported a $1.3 billion order backlog (778.6% YOY growth) and plans to expand manufacturing capacity to 1.2 GW by end of 2026, though it currently operates at a loss while scaling production.",
-    "keywords": [
-      "AI infrastructure",
-      "data center power",
-      "modular generators",
-      "natural gas",
-      "IPO",
-      "grid constraints",
-      "manufacturing capacity",
-      "order backlog"
-    ],
-    "insights": [
-      {
-        "ticker": "EROC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong fundamental tailwinds from massive $1.3B backlog growth (778.6% YOY), well-timed entry into booming AI infrastructure market, adequate IPO capital ($600M) for facility expansion, and positioned as critical solution to grid capacity constraints. Despite current losses and execution risks, the contracted revenue visibility and structural demand support a positive outlook."
-      },
-      {
-        "ticker": "BE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a comparable alternative power provider in the same market segment. No specific performance data or analysis provided; used only as a valuation comparison point."
-      },
-      {
-        "ticker": "GNRC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a legacy enterprise backup generation leader for valuation comparison purposes. No specific analysis or sentiment indicators provided in the article."
-      }
-    ]
-  },
-  {
-    "id": "1a40618bad4414a154d62282a9f92b6f14dd696f814ad4f09a97061a72ebb82e",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "Generac\u2019s AI Power Pivot Raises a Bigger Question About Data Center Demand",
-    "author": "Jeffrey Neal Johnson",
-    "published_utc": "2026-06-05T15:14:00Z",
-    "article_url": "https://www.investing.com/analysis/generacs-ai-power-pivot-raises-a-bigger-question-about-data-center-demand-200681617",
-    "tickers": [
-      "GNRC",
-      "CAT",
-      "CMI"
-    ],
-    "amp_url": "https://m.investing.com/analysis/generacs-ai-power-pivot-raises-a-bigger-question-about-data-center-demand-200681617?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Generac Holdings has strategically pivoted from residential backup generators to become a critical infrastructure supplier for AI data centers. The company secured a landmark global supply agreement with an undisclosed hyperscaler (likely connected to the Stargate AI project) and reported strong Q1 2026 results with 12% YoY revenue growth and 35% EPS beat. However, the stock trades at a premium 87x P/E ratio with no insider buying activity and recent CEO stock sales, presenting valuation risks despite compelling growth prospects.",
-    "keywords": [
-      "AI data centers",
-      "backup power generators",
-      "Stargate project",
-      "hyperscaler contracts",
-      "margin expansion",
-      "infrastructure supply",
-      "valuation risk"
-    ],
-    "insights": [
-      {
-        "ticker": "GNRC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong Q1 2026 results (12% YoY revenue growth, 35% EPS beat), landmark hyperscaler supply agreement, $700M+ data center backlog, margin expansion to 18.3% EBITDA, and clear strategic pivot positioning the company as critical AI infrastructure supplier with significant growth visibility into 2027."
-      },
-      {
-        "ticker": "CAT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as an established competitor in the data center power space with deep roots and extensive global service networks, but no specific performance data or direct competitive threat assessment provided in the article."
-      },
-      {
-        "ticker": "CMI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as a stiff competitor with established industrial presence in data center power solutions, but no specific competitive metrics or performance information discussed."
-      }
-    ]
-  },
-  {
-    "id": "f26f1d22373834198144cacdaee3511c59807a11667d2efff8b6ed7c37d4569b",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "S&P 500 Rally Defies Weak Sentiment and Hawkish Fed Signals",
-    "author": "Itai Smidt",
-    "published_utc": "2026-05-22T16:04:00Z",
-    "article_url": "https://www.investing.com/analysis/sp-500-rally-defies-weak-sentiment-and-hawkish-fed-signals-200680810",
-    "tickers": [
-      "RGTI",
-      "RGTIW",
-      "QBTS",
-      "QUBT",
-      "IONQ",
-      "IONQ.WS",
-      "INFQ",
-      "INFQ.WS",
-      "IBM",
-      "DELL",
-      "HPQ",
-      "QCOM",
-      "NTAP",
-      "HPE",
-      "HPEpC",
-      "WOLF",
-      "TXN",
-      "NVDA",
-      "ASTS",
-      "RKLB",
-      "FLY",
-      "RDW",
-      "SPCE",
-      "WDAY",
-      "ZM",
-      "ROST",
-      "MRK",
-      "TTWO",
-      "BJ",
-      "EL",
-      "IMAX",
-      "GNRC",
-      "FUTU",
-      "LNVGY",
-      "SFTBY",
-      "ARM"
-    ],
-    "amp_url": "https://m.investing.com/analysis/sp-500-rally-defies-weak-sentiment-and-hawkish-fed-signals-200680810?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "The S&P 500 rallied to new highs despite record-low consumer sentiment, hawkish Fed signals, and geopolitical tensions. The market is experiencing a broad rotation from mega-cap AI stocks to semiconductor suppliers, quantum computing names, and space-launch companies. Quantum computing stocks surged following a $2 billion Commerce Department investment, while chip suppliers and AI infrastructure plays outperformed. Yields retreated from recent highs, providing relief to equity multiples and enabling the rally to extend.",
-    "keywords": [
-      "S&P 500",
-      "quantum computing",
-      "semiconductor stocks",
-      "AI infrastructure",
-      "Fed hawkish signals",
-      "consumer sentiment",
-      "yield retreat",
-      "space-launch stocks",
-      "earnings season",
-      "market rotation"
-    ],
-    "insights": [
-      {
-        "ticker": "RGTI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 19.46% on Commerce Department's $2 billion quantum computing investment announcement with direct equity stakes in nine companies under CHIPS Act framework"
-      },
-      {
-        "ticker": "RGTIW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 19.46% on Commerce Department's $2 billion quantum computing investment announcement with direct equity stakes in nine companies under CHIPS Act framework"
-      },
-      {
-        "ticker": "QBTS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbing 15.79% as beneficiary of federal quantum computing investment and broader sector enthusiasm"
-      },
-      {
-        "ticker": "QUBT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 14.98% on quantum computing sector momentum from government investment announcement"
-      },
-      {
-        "ticker": "IONQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Adding 8.74% as part of quantum computing sector rally driven by federal investment"
-      },
-      {
-        "ticker": "IONQ.WS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Adding 8.74% as part of quantum computing sector rally driven by federal investment"
-      },
-      {
-        "ticker": "INFQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 21.43% as top performer in quantum computing basket following Commerce Department investment"
-      },
-      {
-        "ticker": "INFQ.WS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 21.43% as top performer in quantum computing basket following Commerce Department investment"
-      },
-      {
-        "ticker": "IBM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up roughly 17.5% on the week, largest weekly gain since April 2001, benefiting from quantum computing sector momentum and AI infrastructure buildout"
-      },
-      {
-        "ticker": "DELL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Exploding 14.54% higher on AI-server momentum heading into earnings, breaking through prior all-time high with 125.49% twelve-month return"
-      },
-      {
-        "ticker": "HPQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 14.86% as market finally rewards PC refresh cycle that had been previously ignored"
-      },
-      {
-        "ticker": "QCOM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 12.81% after Melius Research raised target, citing ownership of edge silicon and power-management franchises needed for next AI infrastructure leg"
-      },
-      {
-        "ticker": "NTAP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 11.74% as storage infrastructure play benefiting from AI data center buildout"
-      },
-      {
-        "ticker": "HPE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbing 9.41% as compute hardware beneficiary of AI infrastructure expansion"
-      },
-      {
-        "ticker": "HPEpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbing 9.41% as compute hardware beneficiary of AI infrastructure expansion"
-      },
-      {
-        "ticker": "WOLF",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 11.11% as semiconductor supplier benefiting from AI infrastructure and power delivery requirements"
-      },
-      {
-        "ticker": "TXN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gaining 4.61% on analog upgrade tying company to power-delivery requirements of AI data centers"
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 0.92% despite clean earnings print and rosy guidance, as market rotates to second-derivative AI plays and away from flagship mega-cap name"
-      },
-      {
-        "ticker": "ASTS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 11.36% on SpaceX IPO halo effect, with 52-week gain of roughly 299% as satellite services complex benefits from space-launch narrative"
-      },
-      {
-        "ticker": "RKLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Adding 9.18% as space-launch complex rallies on SpaceX S-1 filing and $75 billion IPO plans"
-      },
-      {
-        "ticker": "FLY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 13.26% as space-launch and satellite services complex benefits from SpaceX IPO momentum"
-      },
-      {
-        "ticker": "RDW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 14.27% as satellite services beneficiary of space-launch sector halo trade"
-      },
-      {
-        "ticker": "SPCE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up more than 9% as space-launch complex rallies on SpaceX IPO narrative"
-      },
-      {
-        "ticker": "WDAY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 4-5% after surging 11% in after-hours on Q1 revenue and EPS beats with raised full-year margin guidance, reversing AI-disruption discount"
-      },
-      {
-        "ticker": "ZM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallying 11.61% after lifting FY27 outlook on 184% jump in paid AI user growth, flipping AI-casualty narrative"
-      },
-      {
-        "ticker": "ROST",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbing 6.46% after Q1 sales jumped 21% and management raised both comp and full-year EPS guidance"
-      },
-      {
-        "ticker": "MRK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up roughly 4.8% after lung cancer combination therapy cut tumor progression risk by 65% in Phase 3 study with survival benefit"
-      },
-      {
-        "ticker": "TTWO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 5.29% despite record net bookings and GTA VI launch confirmation, classic sell-the-news reaction as only catalyst already priced in"
-      },
-      {
-        "ticker": "BJ",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 8% despite beating EPS and comp sales expectations, penalized for merely reaffirming full-year guidance rather than raising in a tape where peers are lifting outlooks"
-      },
-      {
-        "ticker": "EL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 9.49% after confirming termination of Puig merger talks, rewarding management for walking away from luxury-slump acquisition and re-rating beaten-down name"
-      },
-      {
-        "ticker": "IMAX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 13.16% on reports exploring sale through intermediaries with Netflix, Apple, Sony, and PE firms as plausible bidders"
-      },
-      {
-        "ticker": "GNRC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up more than 3% after Jefferies upgrade to buy on data-center buildout thesis not fully priced"
-      },
-      {
-        "ticker": "FUTU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 36% after Beijing announced crackdown on illegal cross-border securities flows with penalties for brokerages accused of illegally moving money to foreign markets"
-      },
-      {
-        "ticker": "LNVGY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 15% in Hong Kong on March-quarter revenue up 27% year-over-year with explicit $100 billion revenue target within two years driven by AI"
-      },
-      {
-        "ticker": "SFTBY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 11.89% on OpenAI IPO chatter and gains in Arm Holdings stake, adding to prior 20% rally"
-      },
-      {
-        "ticker": "ARM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 4.06% in U.S. trading after gaining more than 16% overnight and 15% in prior session on SoftBank momentum"
-      }
-    ]
-  },
-  {
-    "id": "b2108ddb710c6a416d1878bd94c1472cf36f2bf48eb77342a31e14db0f198875",
+    "id": "2b24231986c82e0ae8b97f66ac111b622b2e64b58ab0bfc4bff763c9372459c8",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Why Generac Stock Powered Higher This Week",
-    "author": "Howard Smith",
-    "published_utc": "2026-05-01T16:25:27Z",
-    "article_url": "https://www.fool.com/investing/2026/05/01/why-generac-stock-powered-higher-this-week/?source=iedfolrf0000001",
+    "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid",
+    "author": "Courtney Carlsen",
+    "published_utc": "2026-12-20T16:43:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/20/stocks-buy-before-2027-power-ai-data-centers-without-waiting-on-grid/?source=iedfolrf0000001",
     "tickers": [
+      "BE",
+      "GEV",
       "GNRC"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F867914%2Fgnrc-logo-the-motley-fool.png&w=1200&op=resize",
-    "description": "Generac Holdings stock surged approximately 17% this week following strong Q1 earnings and raised full-year sales guidance. The company's commercial and industrial segment grew 28%, driven by robust demand from data center operators seeking power generation and backup solutions. With management projecting mid-to-high teens percent sales growth for the year and potential upside from residential segment recovery, the stock is up 90% year-to-date.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F131e173bcc51b1aa5e3235c9c5533de56e3ffd51-1672x941.jpg&w=1200&op=resize",
+    "description": "Grid interconnection delays are pushing AI data center operators toward on-site power, benefiting three industrial companies. Bloom Energy may gain its largest deployment yet from a proposed 4.3 GW SpaceX project, though no binding contract is confirmed. GE Vernova holds a $197 billion backlog with slot reservations stretching to 2032, and its stock has fallen 37% from its 52-week high. Generac's data center backlog reached $4.5 billion, driven by a major Amazon supply deal. The author views all three as buys before 2027.",
     "keywords": [
-      "data center infrastructure",
-      "power generation",
-      "energy storage",
-      "earnings beat",
-      "guidance raise",
-      "commercial and industrial growth"
+      "AI data centers",
+      "on-site power",
+      "grid constraints",
+      "interconnection delays",
+      "Bloom Energy",
+      "GE Vernova",
+      "Generac",
+      "fuel cells",
+      "gas turbines",
+      "backlog",
+      "SpaceX",
+      "Amazon",
+      "hyperscalers"
     ],
     "insights": [
       {
+        "ticker": "BE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article highlights a potential 4.3 GW SpaceX deal, its largest yet, with analysts estimating up to $8 billion in revenue for the full site, plus expanded manufacturing space and raised revenue guidance of 122% year-over-year growth. The lack of a confirmed binding contract tempers the outlook somewhat."
+      },
+      {
+        "ticker": "GEV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The company reports a $197 billion backlog up 45% year over year, slot reservations extending to 2032, and a broad installed base generating about a quarter of the world's electricity. The author sees the 37% stock decline from its high as a buying opportunity, though debate over the duration of the AI power boom is acknowledged."
+      },
+      {
         "ticker": "GNRC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong Q1 earnings with 12% net sales growth, 28% C&I segment growth, raised full-year guidance to mid-to-high teens growth, benefiting from expanding data center market demand for power solutions, and potential upside from housing market recovery in residential segment."
+        "sentiment_reasoning": "A long-term Amazon supply deal lifted its data center backlog to $4.5 billion, with $2.4 billion in deliveries expected over two years. The company is tripling large-megawatt capacity and projects data center sales to rise from about $500 million in 2026 to over $2 billion in 2027."
       }
     ]
   },
   {
-    "id": "ae853affcaae7bcbccc41e307c6501ef2c0549d506097f2ff888147f07dbcb31",
+    "id": "731db2d41b3cb5a6087bbf5cda1f107eca1e38156fe8f74fdfc3f67349753002",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Oil Surges 6%, S&P 500 Wobbles Before Fed And Tech Earnings: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-04-29T16:34:44Z",
-    "article_url": "https://www.benzinga.com/markets/market-summary/26/04/52139476/oil-surge-fed-meeting-hyperscaler-earnings-markets-wednesday-wall-street-news?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Trump Just Threatened a \"Tremendous Tax\" on Data Centers Built Overseas. 2 Industrial Stocks That Win if They All Come Home.",
+    "author": "James Halley",
+    "published_utc": "2026-12-04T08:05:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/04/trump-just-threatened-a-tremendous-tax-on-data-centers-built-overseas-2-industrial-stocks-that-win-if-they-all-come-home/?source=iedfolrf0000001",
     "tickers": [
-      "AMZN",
-      "MSFT",
-      "META",
-      "GOOG",
-      "GOOGL",
-      "BKNG",
-      "PCLN",
-      "INTC",
-      "STX",
-      "WDC",
-      "GD",
       "GNRC",
-      "SBUX",
-      "V",
-      "TER",
-      "HOOD",
-      "COIN",
-      "GEHC",
-      "REGN"
+      "ETN"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/04/29/Oil-stocks.jpeg?width=1200&height=800&fit=crop",
-    "description": "U.S. stocks traded mixed on Wednesday as crude oil rallied 5-6% amid Iran tensions, pushing Treasury yields above 4.4%. The Federal Reserve is expected to hold rates steady at 3.75%, while investors await earnings from major tech companies. Big Tech stocks fell 1-2% on reports that OpenAI missed revenue targets, raising questions about AI spending sustainability.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb4afaff194d54a7dd42f7025bf85926d1646616e-2309x1299.jpg&w=1200&op=resize",
+    "description": "President Trump threatened a \"tremendous tax\" on U.S. companies that build data centers overseas, with few details on implementation. The article argues that if hyperscalers accelerate domestic data center construction, Generac and Eaton could capture outsized revenue, since they address key bottlenecks in backup power and electrical/thermal management. Generac's data center backlog nearly tripled to about $4.5 billion, though data centers were only about 8% of its Q3 sales. Eaton's data center revenue rose roughly 65% year over year, and it raised its 2026 guidance, though data centers are about 21% of its revenue.",
     "keywords": [
-      "oil surge",
-      "Federal Reserve",
-      "tech earnings",
-      "AI spending",
-      "Treasury yields",
+      "data centers",
+      "Trump tariffs",
+      "tremendous tax",
+      "backup power",
+      "Generac",
+      "Eaton",
+      "AI infrastructure",
       "hyperscalers",
-      "Iran tensions",
-      "Hormuz disruption"
+      "reshoring",
+      "industrial stocks"
     ],
     "insights": [
       {
-        "ticker": "AMZN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 1-2% with other hyperscalers ahead of earnings due to OpenAI missing revenue and adoption targets, raising concerns about AI spending"
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 1.52% as a hyperscaler facing headwinds from AI spending concerns before earnings release"
-      },
-      {
-        "ticker": "META",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 0.26% as part of hyperscaler weakness driven by OpenAI revenue miss concerns"
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Flat at 0.03% but part of hyperscaler group facing AI spending uncertainty before earnings"
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Flat at 0.03% but part of hyperscaler group facing AI spending uncertainty before earnings"
-      },
-      {
-        "ticker": "BKNG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slipped 4% after issuing weaker-than-expected guidance"
-      },
-      {
-        "ticker": "PCLN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slipped 4% after issuing weaker-than-expected guidance"
-      },
-      {
-        "ticker": "INTC",
+        "ticker": "GNRC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Surged 10.3% on blockbuster earnings results, supporting semiconductor strength"
+        "sentiment_reasoning": "Data center backlog nearly tripled in 90 days to about $4.5 billion, with 2026 data center revenue guidance raised to nearly $500 million and over $2 billion projected for 2027. Q3 sales rose 16.2% and net income jumped 65%, plus a multi-year Amazon supply agreement. Diversified residential and C&I revenue reduces dependence on data centers."
       },
       {
-        "ticker": "STX",
+        "ticker": "ETN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 14.5% after delivering blockbuster results"
+        "sentiment_reasoning": "Record Q3 performance with sales up 28%, record adjusted EPS of $3.68, and data center revenue up roughly 65%. Data center orders more than doubled and full-year guidance was raised for the third time this year. Diversification across utilities, industrial, aerospace, and construction markets adds stability."
+      }
+    ]
+  },
+  {
+    "id": "791023474f55430cf0ca4bbbdd79d2e596a8ec5857b026835f0844e036dc3e63",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Top Research Reports for Chevron, Lam Research & BlackRock",
+    "author": "Mark Vickery",
+    "published_utc": "2026-12-01T20:18:00Z",
+    "article_url": "https://www.zacks.com/commentary/3037734/top-research-reports-for-chevron-lam-research-blackrock?cid=CS-ZC-FT-research_daily-3037734",
+    "tickers": [
+      "CVX",
+      "LRCX",
+      "BLK",
+      "DIVB",
+      "UTMD",
+      "ADI",
+      "TDG",
+      "HST",
+      "GNRC",
+      "FLS",
+      "ABM",
+      "RXRX",
+      "TECH",
+      "WWW",
+      "CBRL",
+      "PBR",
+      "PBR.A",
+      "PBF",
+      "IART"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/73/488.jpg",
+    "description": "Zacks' daily research roundup highlights new reports on 16 stocks. Chevron, Lam Research, and BlackRock are rated neutral or favorable on growth and acquisitions but face cyclical, geopolitical, or cost risks. Utah Medical Products faces declining sales and litigation costs. Analog Devices benefits from AI data center demand, while Integra and Remegen-style clinical-stage risks weigh on others. The article also summarizes shorter analyst notes on companies including TransDigm, Host Hotels, Generac, Flowserve, ABM, Bio-Techne, Wolverine, Cracker Barrel, Petrobras, and PBF Energy.",
+    "keywords": [
+      "Zacks Research Daily",
+      "equity research",
+      "Chevron",
+      "Lam Research",
+      "BlackRock",
+      "Utah Medical Products",
+      "Analog Devices",
+      "TransDigm",
+      "Host Hotels",
+      "Generac",
+      "Flowserve",
+      "ABM",
+      "Recursion",
+      "Bio-Techne",
+      "Wolverine",
+      "Cracker Barrel",
+      "Petrobras",
+      "PBF Energy",
+      "Integra",
+      "stock ratings",
+      "AI demand",
+      "microcap"
+    ],
+    "insights": [
+      {
+        "ticker": "CVX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Upstream expansion, Hess synergies, and strong cash generation are offset by commodity sensitivity, uneven refined-product sales, geopolitical risk, and below-median free cash flow conversion, leading to a Neutral recommendation."
       },
       {
-        "ticker": "WDC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 11% as Seagate's strong results lifted semiconductor and storage peers"
+        "ticker": "LRCX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "AI-driven memory and packaging demand, record revenue, and strong cash generation are positives, but cyclical spending, China and export risks, supply bottlenecks, and competitive pressures temper the outlook, supporting a Neutral view."
       },
       {
-        "ticker": "GD",
+        "ticker": "BLK",
         "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 10% after beating earnings estimates and reporting strong bookings"
+        "sentiment_reasoning": "Earnings beat estimates in each of the last four quarters, and acquisitions plus growth in ETFs and alternatives should drive AUM and revenue, with a strong balance sheet supporting capital returns. Elevated expenses and international risks are noted concerns."
+      },
+      {
+        "ticker": "DIVB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Earnings beat estimates in each of the last four quarters, and acquisitions plus growth in ETFs and alternatives should drive AUM and revenue, with a strong balance sheet supporting capital returns. Elevated expenses and international risks are noted concerns."
+      },
+      {
+        "ticker": "UTMD",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Sales are declining, with the loss of two major customers, a 32.7% drop in Filshie sales, and lower neonatal sales, plus a projected 2026 sales decline of 7-8%. Litigation costs and lower factory utilization further constrain earnings, though a strong cash position and no debt partly offset these concerns."
+      },
+      {
+        "ticker": "ADI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong AI-related data center demand, higher utilization, and favorable product mix are described as driving growth momentum."
+      },
+      {
+        "ticker": "TDG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Improving air traffic is a tailwind, but labor shortages causing delays are likely to weigh on operating results, producing a balanced view."
+      },
+      {
+        "ticker": "HST",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Group travel demand, renovations, and acquisitions support growth, but wage inflation, weather disruptions, and lodging cyclicality may constrain earnings."
       },
       {
         "ticker": "GNRC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strengthening C&I segment sales are a key growth driver, but reliance on weather-driven residential demand is a concern, leaving the outlook mixed."
+      },
+      {
+        "ticker": "FLS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strength in the Flowserve Pump Division and aftermarket momentum are positives, but the company's high debt level is a notable concern."
+      },
+      {
+        "ticker": "ABM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Growing exposure to semiconductor, microgrid, and data center markets is favorable, but elevated expenses and debt offset the upside."
+      },
+      {
+        "ticker": "RXRX",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Although pipeline programs show promise, the company has no approved products and is years from commercialization, exposing the stock to significant clinical risk."
+      },
+      {
+        "ticker": "TECH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Surged 16% on guidance raise tied to strong data center demand"
+        "sentiment_reasoning": "Global operations position it to serve research and biopharma customers, and high cash reserves relative to debt add to its appeal."
       },
       {
-        "ticker": "SBUX",
+        "ticker": "WWW",
         "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 9% on strong U.S. comparable sales performance"
+        "sentiment_reasoning": "Strong momentum at Saucony and Merrell, product innovation, international expansion, and operational efficiencies support profitable growth."
       },
       {
-        "ticker": "V",
+        "ticker": "CBRL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rose 8.9% after delivering fastest revenue growth in over a decade"
+        "sentiment_reasoning": "Menu innovation, value offerings, improving guest traffic, and a focus on loyalty and digital upgrades are expected to benefit the company."
       },
       {
-        "ticker": "TER",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Plunged 16% on soft guidance tied to AI program timing delays"
+        "ticker": "PBR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong third-quarter production growth of about 11.7% year over year strengthens its market position, though commodity sensitivity remains a concern."
       },
       {
-        "ticker": "HOOD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 14% after revenue miss driven by 47% drop in crypto-related income"
+        "ticker": "PBR.A",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong third-quarter production growth of about 11.7% year over year strengthens its market position, though commodity sensitivity remains a concern."
       },
       {
-        "ticker": "COIN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 6.9% in sympathy with Robinhood's crypto revenue weakness"
+        "ticker": "PBF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Restoring its full product slate at Martinez and the planned purchase of two hydrogen plants serving Torrance should help coordinate maintenance and turnarounds."
       },
       {
-        "ticker": "GEHC",
+        "ticker": "IART",
         "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 13% on margin pressure from tariffs"
+        "sentiment_reasoning": "Persistent competition in the Tissue Reconstruction business, tariff uncertainty, and rising operating costs threaten earnings growth."
+      }
+    ]
+  },
+  {
+    "id": "643396fa6da88d0fad747d615d64800bda3028e89ccb2cfe7bdcf1f5562bfa0d",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Generac Holdings (GNRC) Up 0.3% Since Last Earnings Report: Can It Continue?",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-27T15:30:26Z",
+    "article_url": "https://www.zacks.com/stock/news/3036669/generac-holdings-gnrc-up-0-3-since-last-earnings-report-can-it-continue?cid=CS-ZC-FT-realtime_blog-3036669",
+    "tickers": [
+      "GNRC",
+      "GGG"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default213.jpg",
+    "description": "Generac Holdings beat Q3 2026 earnings estimates with adjusted EPS of $2.54 vs. consensus of $2.38, driven by strong Commercial & Industrial segment growth fueled by data center demand. The company secured a major $2.4 billion supply agreement with Amazon for 2027-2028 deliveries and raised its EBITDA margin guidance. Despite missing revenue estimates, the company maintained its full-year sales growth outlook in the mid-to-high teens range. The stock has gained 0.3% since earnings and carries a Zacks Rank #3 (Hold) rating.",
+    "keywords": [
+      "earnings report",
+      "data center demand",
+      "Commercial & Industrial segment",
+      "Amazon supply agreement",
+      "EBITDA margin expansion",
+      "guidance raised",
+      "cash flow improvement"
+    ],
+    "insights": [
+      {
+        "ticker": "GNRC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company beat EPS estimates by 6.7%, achieved 38.8% earnings growth year-over-year, secured a major $2.4 billion Amazon supply agreement providing significant growth visibility, expanded EBITDA margins, improved cash flow, and raised EBITDA margin guidance. Strong momentum in data center business and residential segment growth support positive outlook."
       },
       {
-        "ticker": "REGN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Lost 5.4% amid pre-earnings positioning and sector weakness"
+        "ticker": "GGG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Graco showed modest revenue growth of 7.9% year-over-year and EPS growth of 10.9%, but carries a Zacks Rank #3 (Hold) rating with a poor VGM Score of D. The stock gained 4.9% over the past month but lacks the strong momentum and positive estimate revisions seen in Generac."
+      }
+    ]
+  },
+  {
+    "id": "5801e276a94a1e3f3a6334b8f3b8fa21beed6cd1342332752b1a773b1f94206c",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Can Generac's Data Center Push Unlock a Multi-Year Growth Cycle?",
+    "author": "Na",
+    "published_utc": "2026-11-27T13:42:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3036497/can-generac-s-data-center-push-unlock-a-multi-year-growth-cycle?cid=CS-ZC-FT-analyst_blog|quick_take-3036497",
+    "tickers": [
+      "GNRC",
+      "CAT",
+      "CMI"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default178.jpg",
+    "description": "Generac Holdings (GNRC) is capitalizing on accelerating AI and cloud infrastructure investments, with its data center backlog nearly tripling to $4.5 billion. The company expects data center sales to exceed $2 billion in 2027 backed by a major Amazon supply agreement worth $2.4 billion. Generac is expanding megawatt-generator production capacity while facing competitive pressure from Caterpillar and Cummins, who are also aggressively expanding in the data center power market.",
+    "keywords": [
+      "AI infrastructure",
+      "data center power",
+      "backup generators",
+      "megawatt capacity expansion",
+      "Amazon supply agreement",
+      "competitive landscape"
+    ],
+    "insights": [
+      {
+        "ticker": "GNRC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong growth drivers including tripled data center backlog ($4.5B), major Amazon partnership ($2.4B in deliveries), expected 2027 data center sales exceeding $2B, capacity expansion plans, and C&I segment growth of 28% YoY. Trading at lower valuation (15.33X P/E) than sector average (21.12X)."
+      },
+      {
+        "ticker": "CAT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Aggressive expansion in data center power with Power & Energy segment sales up 18% YoY and power generation sales surging 75%. Large reciprocating engine orders extending into 2029 and turbine orders into 2030, with plans to nearly triple large reciprocating engine capacity by 2030."
+      },
+      {
+        "ticker": "CMI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strengthening data center market presence with Power Systems segment revenues up 15% YoY and EBITDA margin expanding 250 basis points. Large engine genset orders extending into 2028, strategic partnership with Circe Energy, and projected power generation revenue growth of 15-25% in 2026."
       }
     ]
   }

@@ -1,379 +1,1025 @@
 [
   {
-    "id": "fca6350c07a089b77f3b4602504b9260531e15067335ce87deaf5c20c08e8106",
+    "id": "b2060da76347551df6f6409fdb64d31740672f808aa6b2d75dac1aa0e790b1f7",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova",
+    "author": "Mark Vickery",
+    "published_utc": "2026-12-17T20:37:00Z",
+    "article_url": "https://www.zacks.com/commentary/3046959/top-analyst-reports-for-thermo-fisher-linde-ge-vernova?cid=CS-ZC-FT-research_daily-3046959",
+    "tickers": [
+      "TMO",
+      "LIN",
+      "GEV",
+      "FSP",
+      "CVV",
+      "GSK",
+      "CL",
+      "AMT",
+      "KDP",
+      "PSA",
+      "PSApF",
+      "PSApG",
+      "PSApH",
+      "PSApI",
+      "PSApJ",
+      "PSApK",
+      "PSApL",
+      "PSApM",
+      "PSApN",
+      "PSApO",
+      "PSApP",
+      "PSApQ",
+      "PSApR",
+      "PSApS",
+      "PSApT",
+      "PSApU",
+      "BKLN",
+      "CGW",
+      "CQQQ",
+      "CUT",
+      "DIVG",
+      "DWAS",
+      "EELV",
+      "EEMO",
+      "GRPZ",
+      "IBBQ",
+      "IDHQ",
+      "IDMO",
+      "IPKW",
+      "IVZ",
+      "KBWB",
+      "KBWD",
+      "KBWP",
+      "KLMT",
+      "PBD",
+      "PBTP",
+      "PBUS",
+      "PCEF",
+      "PCY",
+      "PGX",
+      "PIE",
+      "PIO",
+      "PIZ",
+      "PSCC",
+      "PSCD",
+      "PSCE",
+      "PSCF",
+      "PSCH",
+      "PSCI",
+      "PSCM",
+      "PSCT",
+      "PSCU",
+      "PVI",
+      "PWZ",
+      "PZT",
+      "QOWZ",
+      "QQMG",
+      "QQQJ",
+      "QQQM",
+      "QQQS",
+      "QVML",
+      "QVMM",
+      "QVMS",
+      "RDIV",
+      "RWJ",
+      "RWK",
+      "RWL",
+      "SATO",
+      "SOXQ",
+      "SPHB",
+      "SPHD",
+      "SPMO",
+      "TAN",
+      "VRP",
+      "XMLV",
+      "XSHD",
+      "DDOG",
+      "VAC",
+      "CIEN",
+      "AIZ",
+      "AIZN",
+      "PZZA",
+      "USAR",
+      "OMC"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/14/2537.jpg",
+    "description": "Zacks Research Daily features new analyst reports on 16 stocks, focusing on Thermo Fisher (benefiting from pharma/biotech recovery and acquisitions but facing academic spending weakness and debt concerns), Linde (strong contracts and $10.8B project backlog offset by weak European and Chinese demand and margin pressures), GE Vernova (rising electricity demand and grid investment support growth, but offshore costs and policy uncertainty weigh), Franklin Street Properties (property sales and refinancing progress, but declining occupancy and suspended dividends), and CVD Equipment (exposure to advanced markets, but volatile bookings and weak SiC demand). Other covered names include GSK, American Tower, Colgate-Palmolive, and several others.",
+    "keywords": [
+      "Zacks Research Daily",
+      "Thermo Fisher",
+      "Linde",
+      "GE Vernova",
+      "Franklin Street Properties",
+      "CVD Equipment",
+      "analyst reports",
+      "stock research",
+      "industrial gases",
+      "REIT",
+      "semiconductor",
+      "pharma",
+      "GSK",
+      "American Tower",
+      "Colgate-Palmolive"
+    ],
+    "insights": [
+      {
+        "ticker": "TMO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares rose 24.6% over the past year, outperforming the industry, supported by recovering pharma and biotech demand, acquisitions, and AI-enabled workflows, though subdued academic spending, tariffs, and debt weigh on outlook."
+      },
+      {
+        "ticker": "LIN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares gained 17.9% versus 9.1% for the industry, backed by long-term contracts, a $10.8B project backlog, and semiconductor investment, though weak European and Chinese demand and energy costs pose pressures."
+      },
+      {
+        "ticker": "GEV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares fell 30.8% over six months, underperforming the industry, with offshore cost and policy risks offset by rising electricity demand, grid investment, and service and nuclear opportunities."
+      },
+      {
+        "ticker": "FSP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares rose 20.3% over the past year, outperforming the industry, with property sales, refinancing, and higher new-lease rents offset by declining occupancy, weak rental revenue, and suspended dividends."
+      },
+      {
+        "ticker": "CVV",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares dropped 39.3% over six months, underperforming the industry, due to volatile bookings, customer concentration, weak SiC demand, and high R&D spending, partly offset by market exposure and restructuring benefits."
+      },
+      {
+        "ticker": "GSK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Specialty Medicines growth from HIV, respiratory, and oncology sales offsets weakness in GenMed due to pricing and generic pressures."
+      },
+      {
+        "ticker": "CL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Premium oral care launches, international volume growth, and Hill's pet food expansion could support sales growth and margins."
+      },
+      {
+        "ticker": "AMT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Benefits from rising mobile data usage and colocation demand, but carrier churn, Brazil weakness, and high leverage limit growth."
+      },
+      {
+        "ticker": "KDP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Refreshment beverage business benefits from firm brand demand, innovation, and distribution gains supporting sales and profitability."
+      },
+      {
+        "ticker": "PSA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApF",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "PSApU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong brand and value-accretive buyouts are offset by higher debt, refinancing costs, and Sun Belt supply pressure on FFO growth."
+      },
+      {
+        "ticker": "BKLN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "CGW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "CQQQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "CUT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "DIVG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "DWAS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "EELV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "EEMO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "GRPZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "IBBQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "IDHQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "IDMO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "IPKW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "IVZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "KBWB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "KBWD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "KBWP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "KLMT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PBD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PBTP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PBUS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PCEF",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PCY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PGX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PIE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PIO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PIZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PSCC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PSCD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PSCE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PSCF",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PSCH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PSCI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PSCM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PSCT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PSCU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PVI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PWZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "PZT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "QOWZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "QQMG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "QQQJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "QQQM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "QQQS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "QVML",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "QVMM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "QVMS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "RDIV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "RWJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "RWK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "RWL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "SATO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "SOXQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "SPHB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "SPHD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "SPMO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "TAN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "VRP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "XMLV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "XSHD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ETF inflows and international growth support AUM, but rising costs, lower-fee products, and China JV volatility may pressure profits."
+      },
+      {
+        "ticker": "DDOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Rising observability and security demand support growth, but pricing pressure, competition, and high R&D spending are risks."
+      },
+      {
+        "ticker": "VAC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Loyalty enhancements, marketing partnerships, owner engagement, and hotel-based package sales are expected to benefit prospects."
+      },
+      {
+        "ticker": "CIEN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Cloud and AI growth is increasing bandwidth requirements, boosting demand for Ciena's solutions."
+      },
+      {
+        "ticker": "AIZ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Solid Global Lifestyle segment is expected to drive earned premium and fee growth, supported by a strong capital position."
+      },
+      {
+        "ticker": "AIZN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Solid Global Lifestyle segment is expected to drive earned premium and fee growth, supported by a strong capital position."
+      },
+      {
+        "ticker": "PZZA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Declining customer traffic, intense value competition, promotional activity, restructuring costs, and closures challenge recovery."
+      },
+      {
+        "ticker": "USAR",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Supply bottlenecks, restricted cash access, costly projects, and lengthy magnet qualification weigh on returns."
+      },
+      {
+        "ticker": "OMC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Interpublic integration costs, pending disposals, and rising interest expenses may delay merger benefits and pressure pre-tax earnings."
+      }
+    ]
+  },
+  {
+    "id": "0e6eb7da603f3539e2812b8b285aced54e01737331bf5cd1436e6f1bc6cc001d",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Oil Pulls the Market Lower Again",
-    "author": "Motley Fool Staff",
-    "published_utc": "2026-07-19T23:15:01Z",
-    "article_url": "https://www.fool.com/investing/2026/07/19/oil-pulls-the-market-lower-again/?source=iedfolrf0000001",
+    "title": "AST SpaceMobile vs. Firefly Aerospace: Which Space Infrastructure Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-08T20:26:01Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/08/ast-spacemobile-vs-firefly-aerospace-which-space-infrastructure-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
     "tickers": [
-      "MU",
-      "SNDK",
-      "F",
-      "FpB",
-      "FpC",
-      "FpD",
-      "STLA",
-      "AMT",
-      "VZ",
+      "ASTS",
+      "FLY",
       "T",
       "TBB",
       "TpA",
       "TpC",
+      "VZ",
+      "LMT",
+      "NOC",
+      "IRDM",
+      "GSAT",
+      "SPCX",
+      "VOD",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "AMT",
+      "TU",
+      "RKUNY"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F054d8df5314470c51c7d34934b40cf3dd2742cca-2048x1536.jpg&w=1200&op=resize",
+    "description": "The article compares AST SpaceMobile (ASTS), which is building a satellite network that connects standard smartphones through partnerships with mobile carriers, and Firefly Aerospace (FLY), which offers launch vehicles and lunar landers with a large government and commercial backlog. Both are unprofitable and burning cash. ASTS has far higher revenue growth, a much higher price-to-sales ratio, and a lower forward P/E. FLY has a lower debt load and a more diversified business. The author favors ASTS for 2027 because its network should begin scaling that year, while FLY faces government budget dependence and launch-execution risk.",
+    "keywords": [
+      "AST SpaceMobile",
+      "Firefly Aerospace",
+      "space infrastructure",
+      "direct-to-device satellite",
+      "satellite connectivity",
+      "launch vehicles",
+      "lunar lander",
+      "Blue Ghost",
+      "NASA",
+      "backlog",
+      "forward P/E",
+      "free cash flow",
+      "2027 stock picks"
+    ],
+    "insights": [
+      {
+        "ticker": "ASTS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The author recommends ASTS for 2027, citing revenue growth of about 671%, carrier partnerships with AT&T and Verizon, a lower forward P/E (15.1x), and expected scaling of its network after 45 satellites are in orbit. Risks include large losses, negative free cash flow, and reliance on a few carrier partners."
+      },
+      {
+        "ticker": "FLY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "FLY has strong credibility from the first private lunar landing, a low debt-to-equity ratio, and a lower P/S ratio (10.0x). However, the author ranks it below ASTS for 2027 due to government budget dependence, launch-execution risk, continued losses, and shares trading below the $45 IPO price."
+      },
+      {
+        "ticker": "T",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "AT&T is a definitive commercial partner and equity holder in ASTS, a positive for ASTS's prospects, but the article does not assess AT&T's own performance."
+      },
+      {
+        "ticker": "TBB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "AT&T is a definitive commercial partner and equity holder in ASTS, a positive for ASTS's prospects, but the article does not assess AT&T's own performance."
+      },
+      {
+        "ticker": "TpA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "AT&T is a definitive commercial partner and equity holder in ASTS, a positive for ASTS's prospects, but the article does not assess AT&T's own performance."
+      },
+      {
+        "ticker": "TpC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "AT&T is a definitive commercial partner and equity holder in ASTS, a positive for ASTS's prospects, but the article does not assess AT&T's own performance."
+      },
+      {
+        "ticker": "VZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Verizon is a definitive commercial partner and equity holder in ASTS, supporting ASTS's go-to-market plan, but the article does not evaluate Verizon's stock."
+      },
+      {
+        "ticker": "LMT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Lockheed Martin is cited as a private-sector partner and customer of Firefly, with no assessment of its stock."
+      },
+      {
+        "ticker": "NOC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Northrop Grumman is named as a diversified aerospace competitor that Firefly must navigate, which the article frames as a competitive threat to Firefly."
+      },
+      {
+        "ticker": "IRDM",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Iridium is cited as a competitor for spectrum and market share that poses a risk to ASTS's business model."
+      },
+      {
+        "ticker": "GSAT",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Globalstar is named as a competitor for spectrum and market share that poses a risk to ASTS."
+      },
+      {
+        "ticker": "SPCX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article says its IPO drew attention to space businesses, which the author views as a positive for Firefly and the broader sector."
+      },
+      {
+        "ticker": "VOD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Vodafone is listed among ASTS's potential clients and equity holders, with no assessment of its stock."
+      },
+      {
+        "ticker": "GOOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is listed among ASTS's potential clients and equity holders, with no assessment of its stock."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is listed among ASTS's potential clients and equity holders, with no assessment of its stock."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is listed among ASTS's potential clients and equity holders, with no assessment of its stock."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is listed among ASTS's potential clients and equity holders, with no assessment of its stock."
+      },
+      {
+        "ticker": "AMT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "American Tower is listed among ASTS's equity holders and potential clients, with no assessment of its stock."
+      },
+      {
+        "ticker": "TU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Telus is listed among ASTS's equity holders and potential clients, with no assessment of its stock."
+      },
+      {
+        "ticker": "RKUNY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Rakuten is listed among ASTS's equity holders and potential clients, with no assessment of its stock."
+      }
+    ]
+  },
+  {
+    "id": "08f9bc43f09c9421e0207a6d4d096768f3905f0f618300030a0d603a2593a6c5",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "AST SpaceMobile vs. Redwire: Which Space Infrastructure Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-11-20T18:30:02Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/11/20/ast-spacemobile-vs-redwire-which-space-infrastructure-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+    "tickers": [
+      "ASTS",
+      "RDW",
+      "T",
+      "TBB",
+      "TpA",
+      "TpC",
+      "VZ",
+      "IRDM",
+      "RKLB",
+      "BA",
+      "BApA",
+      "LLY",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "AMT"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd03c7cb427e716e7464f66f2d61d88cb0e56e3fd-1280x848.png&w=1200&op=resize",
+    "description": "The article compares two space infrastructure stocks: AST SpaceMobile, which is building a satellite-based cellular broadband network with 671% revenue growth but significant losses and liquidity concerns, versus Redwire, a diversified aerospace supplier with 46% revenue growth, stronger balance sheet metrics, and a major $1.8B government contract. The author recommends Redwire for 2027 based on its more reasonable valuation and established revenue streams, despite both companies facing profitability challenges.",
+    "keywords": [
+      "space infrastructure",
+      "satellite broadband",
+      "aerospace defense",
+      "government contracts",
+      "space economy",
+      "valuation comparison",
+      "balance sheet analysis"
+    ],
+    "insights": [
+      {
+        "ticker": "ASTS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While the company shows exceptional revenue growth (671%) and strategic partnerships with major carriers, it faces significant challenges including massive net losses ($628.3M), negative free cash flow (-$1.1B), high customer concentration risk, and substantial capital requirements. The high valuation (P/S ratio of 73.2x) and liquidity risks offset growth potential."
+      },
+      {
+        "ticker": "RDW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Redwire demonstrates solid revenue growth (46%), a much stronger balance sheet with lower debt-to-equity ratio (0.2x), a major $1.8B government contract win with potential expansion to $6B, and a reasonable valuation (P/S ratio of 3.8x). The author explicitly recommends this stock for 2027 based on 'buy good companies at good prices' principle."
+      },
+      {
+        "ticker": "T",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a strategic partner and equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided in the article."
+      },
+      {
+        "ticker": "TBB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a strategic partner and equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided in the article."
+      },
+      {
+        "ticker": "TpA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a strategic partner and equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided in the article."
+      },
+      {
+        "ticker": "TpC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a strategic partner and equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided in the article."
+      },
+      {
+        "ticker": "VZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a strategic partner and equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided in the article."
+      },
+      {
+        "ticker": "IRDM",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Mentioned as a traditional terrestrial provider competitor to AST SpaceMobile, currently in merger discussions with Rocket Lab."
+      },
+      {
+        "ticker": "RKLB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as merging with Iridium Communications, relevant to the competitive landscape but no direct sentiment provided."
+      },
+      {
+        "ticker": "BA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Identified as a larger aerospace peer posing intense competition to Redwire in the defense and aerospace sectors."
+      },
+      {
+        "ticker": "BApA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Identified as a larger aerospace peer posing intense competition to Redwire in the defense and aerospace sectors."
+      },
+      {
+        "ticker": "LLY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a commercial partner with Redwire for microgravity research, indicating business relationship but no sentiment analysis provided."
+      },
+      {
+        "ticker": "GOOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as an equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as an equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as an equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as an equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided."
+      },
+      {
+        "ticker": "AMT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as an equity holder in AST SpaceMobile, indicating involvement in the space broadband sector, but no specific sentiment analysis provided."
+      }
+    ]
+  },
+  {
+    "id": "ce287076da928c826bbaa45ccb592462d20fde45bf96231c658c6e800b49a95f",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "SpaceX's New Deal with Qualcomm Aims to Take on Mobile Carriers. History Says It's Going to Be an Uphill Battle.",
+    "author": "Chris Neiger",
+    "published_utc": "2026-11-12T15:21:02Z",
+    "article_url": "https://www.fool.com/investing/2026/11/12/spacex-s-new-deal-with-qualcomm-aims-to-take-on-mobile-carriers-history-says-it-s-going-to-be-an-uphill-battle/?source=iedfolrf0000001",
+    "tickers": [
+      "SPCX",
+      "QCOM",
+      "T",
+      "TBB",
+      "TpA",
+      "TpC",
+      "VZ",
       "TMUS",
       "TMUSI",
       "TMUSL",
       "TMUSZ",
-      "ASTS",
-      "RIVN",
-      "AMZN"
+      "AMT"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6464a95ef5b0c7eed43707092d73f742f795a40a-1280x720.jpg%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Oil prices surged 5% following the U.S. cancellation of Iran sanctions waivers and ceasefire declaration, triggering a market pullback with the Nasdaq down 5%. However, analysts suggest this may be overblown volatility driven by algorithmic trading rather than fundamental concerns. The market remains up 9% year-to-date despite sector rotation, with tech stocks experiencing significant swings. The podcast also discusses emerging low-cost EV options like Fiat's Topolino and Slate's $25,000 truck, questioning whether Americans will embrace practical, affordable vehicles. American Tower's debt is deemed manageable due to sticky telecom contracts, while satellite technology is unlikely to disrupt traditional tower infrastructure in the near term.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F10c86fc49094c42764c2a45c72a8893126fb3288-1290x860.jpg&w=1200&op=resize",
+    "description": "SpaceX announced a partnership with Qualcomm to launch Starlink Mobile, a new cellular carrier service to compete with AT&T, Verizon, and T-Mobile. While history suggests this is a difficult challenge\u2014as previous fourth carriers like Boost Mobile failed\u2014SpaceX has advantages including an established 13.6 million Starlink subscriber base, potential acquisition of Boost Mobile, and proven ability to scale internet services profitably.",
     "keywords": [
-      "oil prices",
-      "market volatility",
-      "inflation concerns",
-      "electric vehicles",
-      "tech stocks",
-      "interest rates",
-      "sector rotation",
-      "satellite technology",
-      "telecom infrastructure"
+      "Starlink Mobile",
+      "cellular carrier",
+      "mobile network",
+      "Qualcomm partnership",
+      "wireless competition",
+      "satellite internet",
+      "MVNO",
+      "market expansion"
     ],
     "insights": [
       {
-        "ticker": "MU",
+        "ticker": "SPCX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "SpaceX has significant growth potential with Starlink Mobile and strong existing subscriber base, but faces substantial competitive headwinds from entrenched carriers and uncertain capital expenditure requirements that could pressure stock price."
+      },
+      {
+        "ticker": "QCOM",
         "sentiment": "positive",
-        "sentiment_reasoning": "Despite recent 21% decline from highs, stock is up 200% year-to-date, demonstrating strong long-term performance despite short-term volatility"
-      },
-      {
-        "ticker": "SNDK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Down 31% from highs but part of memory/chip sector that has seen significant gains; volatility reflects sector momentum shifts"
-      },
-      {
-        "ticker": "F",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Ford Maverick positioned as competitive alternative to emerging low-cost EVs; established production and features provide advantage over startups"
-      },
-      {
-        "ticker": "FpB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Ford Maverick positioned as competitive alternative to emerging low-cost EVs; established production and features provide advantage over startups"
-      },
-      {
-        "ticker": "FpC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Ford Maverick positioned as competitive alternative to emerging low-cost EVs; established production and features provide advantage over startups"
-      },
-      {
-        "ticker": "FpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Ford Maverick positioned as competitive alternative to emerging low-cost EVs; established production and features provide advantage over startups"
-      },
-      {
-        "ticker": "STLA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Topolino positioned as golf cart/micromobility vehicle rather than practical EV; limited market appeal for actual transportation needs"
-      },
-      {
-        "ticker": "AMT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Debt of $45 billion is manageable due to sticky multi-year telecom contracts providing predictable cash flows; satellite technology unlikely to disrupt core business"
-      },
-      {
-        "ticker": "VZ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Long-term telecom partnerships with tower REITs remain stable; satellite technology will supplement rather than replace terrestrial networks"
+        "sentiment_reasoning": "Qualcomm benefits from providing network infrastructure and technology (Dragonwing) to SpaceX's new venture, representing a significant revenue opportunity from a major customer."
       },
       {
         "ticker": "T",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Core telecom business supported by tower infrastructure partnerships; satellite technology poses minimal disruption threat"
+        "sentiment_reasoning": "AT&T is an established competitor with over 100 million subscribers and strong Q3 customer additions, but faces potential long-term competitive pressure from SpaceX's entry into the market."
       },
       {
         "ticker": "TBB",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Core telecom business supported by tower infrastructure partnerships; satellite technology poses minimal disruption threat"
+        "sentiment_reasoning": "AT&T is an established competitor with over 100 million subscribers and strong Q3 customer additions, but faces potential long-term competitive pressure from SpaceX's entry into the market."
       },
       {
         "ticker": "TpA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Core telecom business supported by tower infrastructure partnerships; satellite technology poses minimal disruption threat"
+        "sentiment_reasoning": "AT&T is an established competitor with over 100 million subscribers and strong Q3 customer additions, but faces potential long-term competitive pressure from SpaceX's entry into the market."
       },
       {
         "ticker": "TpC",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Core telecom business supported by tower infrastructure partnerships; satellite technology poses minimal disruption threat"
+        "sentiment_reasoning": "AT&T is an established competitor with over 100 million subscribers and strong Q3 customer additions, but faces potential long-term competitive pressure from SpaceX's entry into the market."
+      },
+      {
+        "ticker": "VZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Verizon maintains market dominance with 406,000 net Q3 additions and 100+ million subscribers, but could face competitive pressure from SpaceX's satellite-based mobile service."
       },
       {
         "ticker": "TMUS",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Telecom partnerships with tower operators remain valuable; satellite technology unlikely to replace terrestrial network economics"
+        "sentiment_reasoning": "T-Mobile is a strong competitor with solid Q3 growth, but faces potential disruption from SpaceX's entry into the mobile carrier market."
       },
       {
         "ticker": "TMUSI",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Telecom partnerships with tower operators remain valuable; satellite technology unlikely to replace terrestrial network economics"
+        "sentiment_reasoning": "T-Mobile is a strong competitor with solid Q3 growth, but faces potential disruption from SpaceX's entry into the mobile carrier market."
       },
       {
         "ticker": "TMUSL",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Telecom partnerships with tower operators remain valuable; satellite technology unlikely to replace terrestrial network economics"
+        "sentiment_reasoning": "T-Mobile is a strong competitor with solid Q3 growth, but faces potential disruption from SpaceX's entry into the mobile carrier market."
       },
       {
         "ticker": "TMUSZ",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Telecom partnerships with tower operators remain valuable; satellite technology unlikely to replace terrestrial network economics"
+        "sentiment_reasoning": "T-Mobile is a strong competitor with solid Q3 growth, but faces potential disruption from SpaceX's entry into the mobile carrier market."
       },
-      {
-        "ticker": "ASTS",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Satellite technology faces physics limitations and spectrum licensing constraints; unlikely to replace terrestrial networks for primary phone connectivity"
-      },
-      {
-        "ticker": "RIVN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "EV startup mentioned in context of Amazon investments; faces challenges in competitive low-cost EV market"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Invested in Rivian and Slate through CEO Bezos; diversifying into EV infrastructure but outcomes remain uncertain"
-      }
-    ]
-  },
-  {
-    "id": "0c61edb915872ce975dd5a3a6741c55eb5bc3b91691706f45daf5e8b98438cd4",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "AI Is Starting to Scare Wall Street -  We\u2019re Calmly Buying Dividends Up to 12.3%",
-    "author": "Michael Foster",
-    "published_utc": "2026-07-02T09:09:00Z",
-    "article_url": "https://www.investing.com/analysis/ai-is-starting-to-scare-wall-street---were-calmly-buying-dividends-up-to-123-200683196",
-    "tickers": [
-      "WELL",
-      "PLD",
-      "EQIX",
-      "AMT"
-    ],
-    "amp_url": "https://m.investing.com/analysis/ai-is-starting-to-scare-wall-street---were-calmly-buying-dividends-up-to-123-200683196?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "While AI concerns create market volatility and the S&P 500 trades at a pricey 25x P/E ratio, the article recommends three closed-end funds offering attractive dividend yields and trading at discounts to their net asset values. These funds provide exposure to bonds, real estate, and regional banks while benefiting indirectly from AI growth.",
-    "keywords": [
-      "AI investment",
-      "dividend yields",
-      "closed-end funds",
-      "market valuation",
-      "bond funds",
-      "REIT funds",
-      "regional banks"
-    ],
-    "insights": [
-      {
-        "ticker": "WELL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as top holding in NRO fund; senior-care REIT benefiting from AI-driven efficiencies, but no independent analysis provided."
-      },
-      {
-        "ticker": "PLD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as major warehouse REIT holding in NRO; benefits from AI boom through data center and logistics demand, but no independent assessment."
-      },
-      {
-        "ticker": "EQIX",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Data-center giant held in NRO; directly benefits from AI infrastructure needs, but presented only as portfolio component without independent analysis."
-      },
-      {
-        "ticker": "AMT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Cell-tower landlord held in NRO; indirectly benefits from AI growth, but no independent commentary provided."
-      }
-    ]
-  },
-  {
-    "id": "deb001f559ad4fff2d695f926fa8ba647a766a275cf1d0be5a0ea59c1dd0135a",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "American Tower vs. Crown Castle: Which Real Estate Stock Is a Better Buy in 2026?",
-    "author": "Pamela Kock",
-    "published_utc": "2026-06-12T02:30:14Z",
-    "article_url": "https://www.fool.com/coverage/better-buy/2026/06/11/american-tower-vs-crown-castle-which-real-estate-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
-    "tickers": [
-      "AMT",
-      "CCI"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7089e9c275d4f6f9668a8e5e172ac46be0ed0aaa-1200x800.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "American Tower and Crown Castle are both telecommunications infrastructure REITs with different strategies. American Tower operates globally with ~150,000 sites across 20+ countries and diversified data center assets, generating $10.6B in FY2025 revenue with a 23.8% net margin. Crown Castle focuses on the U.S. market with ~40,000 towers, reporting $4.3B in FY2025 revenue after a 35.1% decline and executing a turnaround strategy. Both face customer concentration risks with major carriers (T-Mobile, AT&T, Verizon) dominating revenue. American Tower trades at a forward P/E of 29.1x versus Crown Castle's 44.2x. The article recommends American Tower for conservative investors seeking steady growth, while Crown Castle appeals to those willing to bet on its turnaround.",
-    "keywords": [
-      "cell tower REIT",
-      "telecommunications infrastructure",
-      "5G expansion",
-      "customer concentration",
-      "dividend stocks",
-      "real estate investment trusts"
-    ],
-    "insights": [
       {
         "ticker": "AMT",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong global diversification across 20+ countries with 150,000 sites, healthy 23.8% net margin, robust $3.8B free cash flow, growing dividend, and successful recovery from Sprint lease losses. Lower valuation at 29.1x forward P/E and better positioned for steady long-term growth."
-      },
-      {
-        "ticker": "CCI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Executing turnaround strategy with improving profitability (10.4% net margin vs. prior loss), but faces significant headwinds including 35.1% revenue decline, tight liquidity (0.3x current ratio), negative debt-to-equity ratio, legal disputes with DISH Wireless, and higher valuation at 44.2x forward P/E. Potential rewards if turnaround succeeds, but higher risk profile."
+        "sentiment_reasoning": "American Tower could benefit from SpaceX's need to rent tower space for Starlink Mobile's ground-based cellular infrastructure buildout."
       }
     ]
   },
   {
-    "id": "683c0374e93d0031931c24e3171201d16c38ec90ede860729ed7b8d951d563b2",
+    "id": "d61ee2ed6d64966dc13eff1522f5685d35a57d1301a50fbb09dc2bb10fc849c6",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "REET vs. GQRE: Which Global Real Estate ETF Is the Better Buy?",
-    "author": "Andy Gould",
-    "published_utc": "2026-05-14T15:18:50Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/05/14/reet-vs-gqre-which-global-real-estate-etf-is-the-better-buy/?source=iedfolrf0000001",
+    "title": "Want Better Returns? Don't Ignore These 2 Finance Stocks Set to Beat Earnings",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-03T12:55:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3021534/want-better-returns-don-t-ignore-these-2-finance-stocks-set-to-beat-earnings?cid=CS-ZC-FT-fundamental_analysis|zacks_education_earnings_esp-3021534",
     "tickers": [
-      "REET",
-      "GQRE",
-      "AMT",
-      "PLD",
-      "WELL",
-      "EQIX"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe2a7a839652ce1e4b5e887767e5794b4ba7e66f4-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The article compares two global real estate ETFs: iShares Global REIT ETF (REET) and FlexShares Global Quality Real Estate Index Fund (GQRE). REET offers a lower expense ratio (0.14% vs 0.45%), broader diversification with 323 holdings, and lower historical drawdown, making it ideal for cost-conscious investors. GQRE provides higher dividend yield (4.3% vs 3.4%) through quality-focused screening but carries higher costs and volatility, appealing to income-focused investors. Both funds hold similar core positions in large-cap REITs like Prologis and Welltower.",
-    "keywords": [
-      "global real estate ETF",
-      "REIT",
-      "expense ratio",
-      "dividend yield",
-      "portfolio diversification",
-      "drawdown",
-      "income investing"
-    ],
-    "insights": [
-      {
-        "ticker": "REET",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Highlighted as the superior choice for most investors due to significantly lower expense ratio (0.14%), broader portfolio diversification (323 holdings), lower maximum drawdown (32.1%), and lower concentration risk. Recommended as a solid core holding for cost-efficient global real estate exposure."
-      },
-      {
-        "ticker": "GQRE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Presented as a viable alternative with specific appeal to income-focused investors due to higher dividend yield (4.3%), but offset by higher expense ratio (0.45%), deeper historical drawdown (35.1%), and more concentrated portfolio (178 holdings). Positioned as a niche option rather than a broadly superior choice."
-      },
-      {
-        "ticker": "AMT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a major holding in GQRE (6.0% position) but no independent analysis or sentiment provided; included only as portfolio composition data."
-      },
-      {
-        "ticker": "PLD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as a dominant large-cap REIT held in both funds (4.3% in GQRE, 7.4% in REET), indicating market prominence but no independent sentiment expressed."
-      },
-      {
-        "ticker": "WELL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a core holding in both ETFs (4.0% in GQRE, 8.5% in REET), demonstrating its significance in the global REIT landscape but without independent analysis."
-      },
-      {
-        "ticker": "EQIX",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a major holding in REET (5.9%) but included only as portfolio composition information without independent evaluation."
-      }
-    ]
-  },
-  {
-    "id": "3411d82a8d3f8224fd4748c46ec3a5db7975c992b53ca512075a6571998225d4",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "AST SpaceMobile Plummets on Q1 Miss: Can Integration Save the SpaceX Rival?",
-    "author": "Jessica Mitacek",
-    "published_utc": "2026-05-14T15:14:00Z",
-    "article_url": "https://www.investing.com/analysis/ast-spacemobile-plummets-on-q1-miss-can-integration-save-the-spacex-rival-200680324",
-    "tickers": [
-      "ASTS",
-      "VZ",
-      "T",
-      "TBB",
-      "TpA",
-      "TpC",
+      "XP",
       "AMT"
     ],
-    "amp_url": "https://m.investing.com/analysis/ast-spacemobile-plummets-on-q1-miss-can-integration-save-the-spacex-rival-200680324?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "AST SpaceMobile reported a significant Q1 2026 earnings miss with EPS of -$0.66 versus expectations of -$0.23, and revenue of $14.74M missing the $39.01M consensus. The stock fell over 13% in after-hours trading. However, the company maintains a strong balance sheet with $3.5B in cash and is advancing its BlueBird satellite fleet with 95% vertical integration. Despite high volatility (beta of 2.60) and a consensus Reduce rating, institutional investors remain bullish with $3B in net inflows over the past year.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default296.jpg",
+    "description": "Zacks highlights two finance stocks with positive Earnings Surprise Prediction (ESP) figures that are likely to beat upcoming quarterly earnings expectations. XP Inc.A has a +1.25% ESP ahead of its November 16, 2026 earnings report with a Hold rating, while American Tower has a +0.85% ESP before its February 23, 2027 earnings report. Both stocks show potential for positive earnings surprises based on analyst estimate revisions.",
     "keywords": [
-      "satellite broadband",
-      "space-based cellular",
-      "earnings miss",
-      "BlueBird satellites",
-      "low Earth orbit",
-      "direct-to-device connectivity",
-      "vertical integration",
-      "institutional investment"
+      "earnings surprise",
+      "ESP filter",
+      "quarterly earnings",
+      "analyst estimates",
+      "finance stocks",
+      "earnings season"
     ],
     "insights": [
       {
-        "ticker": "ASTS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company reported a dramatic double-miss on Q1 earnings (-$0.66 vs -$0.23 expected) and revenue ($14.74M vs $39.01M expected), causing a 13% after-hours selloff. Stock carries high volatility (beta 2.60) and consensus Reduce rating from analysts."
-      },
-      {
-        "ticker": "VZ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a strategic partner for AST SpaceMobile's direct-to-device cellular broadband service, but no specific impact or developments disclosed in the article."
-      },
-      {
-        "ticker": "T",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a strategic partner for AST SpaceMobile's services, but no specific business impact or developments mentioned."
-      },
-      {
-        "ticker": "TBB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a strategic partner for AST SpaceMobile's services, but no specific business impact or developments mentioned."
-      },
-      {
-        "ticker": "TpA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a strategic partner for AST SpaceMobile's services, but no specific business impact or developments mentioned."
-      },
-      {
-        "ticker": "TpC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a strategic partner for AST SpaceMobile's services, but no specific business impact or developments mentioned."
+        "ticker": "XP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Stock has a positive Earnings ESP of +1.25%, indicating the Most Accurate Estimate ($0.54) exceeds the Zacks Consensus Estimate ($0.53), suggesting a high probability of beating earnings expectations"
       },
       {
         "ticker": "AMT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a strategic partnership with AST SpaceMobile, but no material impact or developments disclosed."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Stock has a positive Earnings ESP of +0.85%, with the Most Accurate Estimate ($2.76) exceeding the Zacks Consensus Estimate ($2.74), indicating a good chance of positively surprising on earnings"
       }
     ]
   }

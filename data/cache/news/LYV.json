@@ -1,221 +1,299 @@
 [
   {
-    "id": "dfed6eb797f85d869a231dcb14efc6c00ea5d886e4bf2632965f6241da19c3c5",
+    "id": "ac42d922993d8488f7c8cb82e7b034321fb2ec158d7b4bbf0393ace6f8f6abab",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "3 Stocks Under $10 to Buy in May",
-    "author": "Rick Munarriz",
-    "published_utc": "2026-05-11T10:12:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/11/3-stocks-under-10-to-buy-in-may/?source=iedfolrf0000001",
+    "title": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
+    "author": "Jeremy Bowman",
+    "published_utc": "2026-12-22T02:30:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/21/will-netflix-bounce-back-in-2027-hollywood-execs-think-it-s-a-buy/?source=iedfolrf0000001",
     "tickers": [
-      "ACHR",
-      "ACHR.WS",
-      "SNAP",
-      "STUB",
-      "JOBY",
-      "JOBY.WS",
+      "NFLX",
+      "SKYD",
+      "SKYD.WS",
+      "AAPL",
+      "DIS",
+      "SPOT",
       "LYV"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F869394%2Fgettyimages-104212737.jpg&w=1200&op=resize",
-    "description": "The article recommends three sub-$10 stocks with market caps over $2 billion: Archer Aviation (eVTOL aircraft company with Olympic Games partnership), Snap (social media platform with 956M users and improving profitability), and StubHub (ticket resale marketplace trading at low valuation despite recent IPO struggles and regulatory risks).",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1f2f1d79b46492870ce645ceabb4edf711f753cf-1280x720.png&w=1200&op=resize",
+    "description": "Netflix shares are down 33% in 2026 on weak engagement, slowing revenue growth, and doubts about its future after its bid for Warner Bros. Discovery failed. The streamer still has scale with more than 350 million subscribers, double-digit revenue growth, and proven pricing power. A Bloomberg survey of Hollywood executives ranked Netflix as the top stock to invest in, though it fell to third as a place to sell TV shows. The article argues the low valuation makes a 2027 recovery plausible, citing a theatrical release test, the FIFA Women's World Cup rights, expanded live programming, an ad-tier expansion, and a Las Vegas Netflix House.",
     "keywords": [
-      "stocks under $10",
-      "eVTOL aircraft",
-      "social media",
-      "ticket marketplace",
-      "IPO",
-      "profitability",
-      "regulatory risk"
+      "Netflix",
+      "streaming",
+      "stock recovery",
+      "2027 outlook",
+      "Hollywood executives survey",
+      "valuation",
+      "price-to-earnings ratio",
+      "Warner Bros. Discovery",
+      "Skydance",
+      "FIFA Women's World Cup",
+      "live sports",
+      "advertising tier",
+      "theatrical releases",
+      "pricing power",
+      "subscriber growth"
     ],
     "insights": [
       {
-        "ticker": "ACHR",
+        "ticker": "NFLX",
         "sentiment": "positive",
-        "sentiment_reasoning": "Trading at one-third the enterprise value of competitor Joby with higher revenue forecasts starting 2028. Has secured partnerships with airlines, Olympic Games contract, and U.S. Air Force interest. Clear growth runway despite near-term profitability challenges."
+        "sentiment_reasoning": "Despite a 33% decline in 2026, the article argues Netflix has scale, pricing power, and double-digit growth expectations, and Hollywood executives named it the top stock to invest in. Its low valuation (P/E around 18) and planned 2027 initiatives support a buy view, though engagement concerns and falling interest as a seller of TV shows temper the outlook."
       },
       {
-        "ticker": "ACHR.WS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Trading at one-third the enterprise value of competitor Joby with higher revenue forecasts starting 2028. Has secured partnerships with airlines, Olympic Games contract, and U.S. Air Force interest. Clear growth runway despite near-term profitability challenges."
-      },
-      {
-        "ticker": "SNAP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Growing user base (956M monthly active users, +5% YoY), improving revenue per user (+7%), and narrowing losses with positive free cash flow. Trading at attractive valuations (10x forward adjusted earnings) with analyst expectations of profitability by next year."
-      },
-      {
-        "ticker": "STUB",
+        "ticker": "SKYD",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Trading at low valuation (6x next year's earnings) following IPO decline, but faces significant headwinds including regulatory risks (UK/Canada restrictions on above-face-value ticket sales), declining revenue (-1% last year), and potential business model obsolescence. Recent legal wins provide some support."
+        "sentiment_reasoning": "Skydance acquired Warner Bros. Discovery instead of Netflix, which triggered the termination fee. The article is factual about the deal and does not judge Skydance's business outlook."
       },
       {
-        "ticker": "JOBY",
+        "ticker": "SKYD.WS",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as competitor to Archer in eVTOL space with investor interest, but trading at higher enterprise value than Archer despite lower projected revenues, suggesting less attractive valuation."
+        "sentiment_reasoning": "Skydance acquired Warner Bros. Discovery instead of Netflix, which triggered the termination fee. The article is factual about the deal and does not judge Skydance's business outlook."
       },
       {
-        "ticker": "JOBY.WS",
+        "ticker": "AAPL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Apple TV ranked second in the survey of where Hollywood executives would want to sell their shows, ahead of Netflix. The article presents this as a sign of its growing appeal to content suppliers, without deeper analysis."
+      },
+      {
+        "ticker": "DIS",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as competitor to Archer in eVTOL space with investor interest, but trading at higher enterprise value than Archer despite lower projected revenues, suggesting less attractive valuation."
-      },
-      {
-        "ticker": "LYV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Mentioned in context of monopolistic pricing liability verdict and potential forced separation from Ticketmaster subsidiary, creating regulatory headwinds for the entertainment ticketing industry."
-      }
-    ]
-  },
-  {
-    "id": "6607fca626a924c4769b8c29de3521c76af8c5ad6bdd0fb2fb56e311170d0823",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Ticketmaster Lays Off 8% Of Workforce Following Live Nation Q1 Report",
-    "author": "Erica Kollmann",
-    "published_utc": "2026-05-07T18:08:54Z",
-    "article_url": "https://www.benzinga.com/news/movers-shakers/26/05/52382088/ticketmaster-lays-off-8-of-workforce-following-live-nation-q1-report?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "LYV"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/07/Konskie--Poland---May-18--2018-Live-Nati.jpeg?width=1200&height=800&fit=crop",
-    "description": "Ticketmaster laid off 8% of its global workforce (350 employees) across engineering, product, and design roles following Live Nation's Q1 earnings report. Despite strong ticketing revenue growth of 10% year-over-year to $765 million, management framed the cuts as a forward-looking strategic move to optimize operations for the next 12-24 months. Live Nation reported Q1 revenue of $3.79 billion, beating estimates, but posted a $370.5 million operating loss partly due to a $450 million legal accrual.",
-    "keywords": [
-      "layoffs",
-      "Ticketmaster",
-      "Live Nation",
-      "Q1 earnings",
-      "workforce reduction",
-      "ticketing revenue",
-      "restructuring"
-    ],
-    "insights": [
-      {
-        "ticker": "LYV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "While Q1 ticketing revenue showed strong 10% growth and beat revenue estimates, the company reported a significant $370.5 million operating loss, a $450 million legal accrual, and announced an 8% workforce reduction. The layoffs signal management concerns about future profitability despite current strong demand, and the stock declined 3.03% on the news."
-      }
-    ]
-  },
-  {
-    "id": "51ed2d7f8baaab76512f1c925ece3e5de636a26f04fd633e41e3c9d2ae7960bd",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "A $39 Billion Empire and a 5% Dividend From Nashville's Front Porch",
-    "author": "Bryan White",
-    "published_utc": "2026-03-19T19:05:00Z",
-    "article_url": "https://www.fool.com/investing/2026/03/19/a-39-billion-empire-and-a-5-dividend-from-nashvill/?source=iedfolrf0000001",
-    "tickers": [
-      "LYV",
-      "RHP"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F860447%2Fconcert-happy-vibes-dancing.jpg&w=1200&op=resize",
-    "description": "The article compares two live entertainment investment opportunities: Live Nation Entertainment, which dominates the U.S. concert industry with 80% control of primary ticketing and 460 venues globally, and Ryman Hospitality Properties, a hotel REIT offering a 5% dividend yield while owning iconic Nashville venues like the Grand Ole Opry and Ryman Auditorium. Both companies are investing in hard-to-replicate physical assets positioned to profit from growing demand for live entertainment.",
-    "keywords": [
-      "live entertainment",
-      "concert industry",
-      "ticketing market",
-      "venue ownership",
-      "dividend yield",
-      "physical assets",
-      "country music",
-      "convention hotels"
-    ],
-    "insights": [
-      {
-        "ticker": "LYV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Dominates the U.S. concert industry with ~80% control of primary ticketing, operates 460 venues globally (tripled since 2020), captures majority of fan spending, and has guided for double-digit adjusted operating income growth in 2026 with strong sponsorship deal bookings."
-      },
-      {
-        "ticker": "RHP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Offers attractive 5% dividend yield, owns iconic irreplaceable assets (Grand Ole Opry, Ryman Auditorium), operates five of the 10 largest nongaming convention hotels in the U.S., has recovered from pandemic with AFFO and dividends up 23-29% from 2019 levels, and benefits from predictable convention business with years-in-advance bookings."
-      }
-    ]
-  },
-  {
-    "id": "344b3cda6b1f13cef3baf7b227d55dcc98113874501a2f3de3d5fbd267b06156",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Billionaire Investor Adds Spotify, Doubles Down On Live Nation\u2014Is He Seeing A Different Entertainment Cycle?",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-03-09T18:35:12Z",
-    "article_url": "https://www.benzinga.com/markets/large-cap/26/03/51139568/billionaire-investor-adds-spotify-doubles-down-on-live-nation-is-he-seeing-a-different-entertai?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "LYV",
-      "SPOT"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/09/investor-charts-ai4.png?width=1200&height=800&fit=crop",
-    "description": "Hedge fund billionaire Daniel Loeb increased entertainment exposure through Third Point LLC, opening a new 100,000-share position in Spotify and boosting Live Nation holdings to 1.73 million shares. Live Nation beat Q4 earnings estimates and received analyst price target increases following a DOJ antitrust settlement. Spotify also exceeded Q4 earnings expectations with strong revenue growth, though Q1 2026 guidance came slightly below consensus.",
-    "keywords": [
-      "hedge fund investment",
-      "entertainment sector",
-      "Live Nation",
-      "Spotify",
-      "antitrust settlement",
-      "earnings beat",
-      "analyst upgrades"
-    ],
-    "insights": [
-      {
-        "ticker": "LYV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Beat Q4 revenue and earnings estimates, received multiple analyst price target increases (BofA from $170 to $180, UBS from $164 to $181), DOJ antitrust settlement removes regulatory uncertainty, and billionaire investor increased position by 280,000 shares signaling confidence in future growth."
+        "sentiment_reasoning": "Disney is mentioned only as one of the entertainment stocks executives ranked below Netflix for an investment of $1 million. The article gives no separate evaluation of the company."
       },
       {
         "ticker": "SPOT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Exceeded Q4 earnings per share ($5.16 vs $2.95 consensus) and revenue expectations, demonstrated strong operational performance with 17% compounded revenue growth and 20% gross profit growth under new co-CEO structure. New billionaire investor position indicates institutional confidence despite slightly below-consensus Q1 2026 guidance."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Spotify appears only in the executive survey, ranked below Netflix as an entertainment stock to invest in. The article offers no further analysis of its performance."
+      },
+      {
+        "ticker": "LYV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Live Nation is named only in the executive survey, ranked below Netflix as an entertainment investment. The article does not analyze the company further."
       }
     ]
   },
   {
-    "id": "2264f4cc43f8947822568bf32fb03732de5ea5259c6fd940b28ca9ae30790dc3",
+    "id": "cf180faad4bd2a80a678b48e770d1e3af64ae20e8342bc19ca774374648e5ae0",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Carnival Gears Up for Q4 Earnings: Strong Bookings vs. Cost Pressures",
+    "author": "Na",
+    "published_utc": "2026-12-16T14:33:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3046272/carnival-gears-up-for-q4-earnings-strong-bookings-vs-cost-pressures?cid=CS-ZC-FT-analyst_blog|earnings_preview-3046272",
+    "tickers": [
+      "CCL",
+      "MAR",
+      "HLT",
+      "LYV"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/bb/618.jpg",
+    "description": "Carnival Corporation (CCL) is set to report fiscal fourth-quarter 2026 results on Dec. 18. Zacks consensus expects EPS of 23 cents, down 32.4% year over year, and revenue of $6.46 billion, up 2%. Improving booking momentum, stronger close-in demand, raised yield expectations, and higher onboard spending, aided by Celebration Key, support revenue growth; Zacks models passenger ticket revenue up 1.7% and onboard revenue up 1%. However, elevated fuel prices, inflation, higher logistics costs, and a roughly 0.6-point yield headwind from the Carnival Rewards loyalty program's revenue deferral may pressure earnings. Zacks' model does not conclusively predict an earnings beat, with an Earnings ESP of -1.50% and a Zacks Rank #3 (Hold). The article also highlights Marriott, Hilton, and Live Nation as companies with positive Earnings ESP.",
+    "keywords": [
+      "Carnival Corporation",
+      "CCL",
+      "fourth-quarter earnings",
+      "fiscal 2026",
+      "cruise demand",
+      "bookings",
+      "onboard spending",
+      "Celebration Key",
+      "fuel prices",
+      "Carnival Rewards",
+      "loyalty program accounting",
+      "Earnings ESP",
+      "Zacks Rank",
+      "earnings surprise"
+    ],
+    "insights": [
+      {
+        "ticker": "CCL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong bookings, rising onboard spending, and raised yield expectations support revenue growth, but elevated fuel costs, inflation, and a loyalty-program accounting headwind are likely to weigh on earnings. The Zacks model shows a negative Earnings ESP (-1.50%) and a Hold rank, so no conclusive beat is predicted."
+      },
+      {
+        "ticker": "MAR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Earnings ESP of +2.18% and a Zacks Rank #2 (Buy). Beat consensus in three of the last four quarters, averaging a 3.3% surprise, and shares rose 28.4% over the past year."
+      },
+      {
+        "ticker": "HLT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Earnings ESP of +0.53% and Zacks Rank #3. Beat consensus in three of the last four quarters with an average surprise of 2.6%, and shares rose 20% over the past year, though the signal is modest."
+      },
+      {
+        "ticker": "LYV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Earnings ESP of +1.26% and Zacks Rank #3. Beat consensus three times in the last four quarters with an average surprise of 18.5%, and shares gained 41.7% over the past year."
+      }
+    ]
+  },
+  {
+    "id": "f29b273e1e967ac249a5c0a9aa9e0b8c184acb5717034e0a855cb2f670032230",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Forge\u2019s LDI 2026 (Live Design International) Electrifies Las Vegas, Showcasing the Innovation, Talent, and Technology Shaping the Future of Live Entertainment",
+    "author": "Charlene Soucy, Ldi (Media Contact)",
+    "published_utc": "2026-12-14T20:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/14/3421145/0/en/forge-s-ldi-2026-live-design-international-electrifies-las-vegas-showcasing-the-innovation-talent-and-technology-shaping-the-future-of-live-entertainment.html",
+    "tickers": [
+      "DIS",
+      "SPHR",
+      "CCZ",
+      "CMCSA",
+      "NFLX",
+      "AMZN",
+      "AAPL",
+      "LYV"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/dae2cd9a-f0e2-410f-953f-e20a2bff2382",
+    "description": "LDI 2026 ran December 2\u20138 at the Las Vegas Convention Center, drawing 14,000 attendees from 85 countries, nearly 400 exhibitors (69 first-time), and over 275 speakers. The show featured new lighting, audio, projection, and AI technologies, 185 educational sessions, and events such as a VJ Challenge, a drone show, and Battle of the Busk. Attendees included major entertainment and tech firms. LDI 2027 moves to New Orleans, October 15\u201321, 2027.",
+    "keywords": [
+      "LDI 2026",
+      "live entertainment",
+      "trade show",
+      "Las Vegas",
+      "Expo Hall",
+      "lighting",
+      "projection mapping",
+      "AI",
+      "education",
+      "LDI 2027",
+      "New Orleans",
+      "Forge"
+    ],
+    "insights": [
+      {
+        "ticker": "DIS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Disney is named only as an attendee among many companies. The article gives no financial or business performance information."
+      },
+      {
+        "ticker": "SPHR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Sphere is listed only as an attendee. The article contains no performance or outlook data for the company."
+      },
+      {
+        "ticker": "CCZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Universal Creative is mentioned only as an attendee. Its parent company, Comcast, is not discussed, and the article offers no financial signal."
+      },
+      {
+        "ticker": "CMCSA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Universal Creative is mentioned only as an attendee. Its parent company, Comcast, is not discussed, and the article offers no financial signal."
+      },
+      {
+        "ticker": "NFLX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Netflix appears only in the attendee list, with no financial or strategic information provided."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Prime Video is listed only as an attendee. Its parent, Amazon, is not discussed, and the article has no performance data."
+      },
+      {
+        "ticker": "AAPL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Apple is named only among attendees, with no product or financial context in the article."
+      },
+      {
+        "ticker": "LYV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Live Nation is mentioned only as an attendee. The article does not discuss its business or results."
+      }
+    ]
+  },
+  {
+    "id": "2ee44b2d85013042e83af4a51f969d87e673fd1aceafe370d85ed0bd844b1d18",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Should You Buy Live Nation Entertainment Stock Before Feb. 19?",
-    "author": "Anders Bylund",
-    "published_utc": "2026-02-16T21:27:00Z",
-    "article_url": "https://www.fool.com/investing/2026/02/16/should-you-buy-live-nation-entertainment-stock-now/?source=iedfolrf0000001",
+    "title": "Live Nation: 3 Key Takeaways for Long-Term Investors",
+    "author": "The Motley Fool Team",
+    "published_utc": "2026-12-12T22:49:51Z",
+    "article_url": "https://www.fool.com/earnings/takeaways/2026/12/12/live-nation-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
     "tickers": [
       "LYV"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F855721%2Ffans-at-a-concert-screaming-enthusiastic-phones.jpg&w=1200&op=resize",
-    "description": "Live Nation Entertainment reports Q4 earnings on Feb. 19 with mixed signals for investors. While stadium shows drove strong Q3 profits and 2026 ticket sales are up double digits, the stock trades at a high P/E ratio of 115 and has delivered negative earnings surprises in three consecutive quarters. The company faces regulatory uncertainty from an upcoming DOJ antitrust trial in March.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize",
+    "description": "On its Q3 2026 earnings call (Nov. 5, 2026), Live Nation reported record concert attendance of over 60 million fans, up almost 20%, with double-digit attendance growth internationally. Ticketmaster added over 20 million net new tickets this year, driven by international client expansion and strong on-sales for major tours. Management raised its full-year adjusted operating income outlook for ticketing to high single-digit growth, citing above-prior-year sell-through rates and fewer tour cancellations. Management is also tracking prepaid tour advertising costs and venue pre-opening spend, which may affect near-term cash flow.",
     "keywords": [
-      "Live Nation Entertainment",
-      "earnings report",
-      "concert industry",
-      "ticket sales",
-      "antitrust trial",
+      "Live Nation",
       "Ticketmaster",
-      "stock valuation",
-      "earnings surprises"
+      "concert attendance",
+      "international expansion",
+      "venue ownership",
+      "adjusted operating income",
+      "ticket sales",
+      "cash flow",
+      "live events",
+      "Q3 2026 earnings"
     ],
     "insights": [
       {
         "ticker": "LYV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Record attendance above 60 million, strong international growth, over 20 million net new tickets, raised AOI guidance to high single-digit growth, and strong consumer demand. Near-term cash flow pressure from prepaid advertising and venue pre-opening costs tempers the outlook slightly."
+      }
+    ]
+  },
+  {
+    "id": "81d8db1b8ca94d31a655b0eae0ac37f0b8b946ea2e5d2586595f700e2855d996",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Live Music Market Size to Exceed USD 77 Billion by 2032 Driven by Premium Ticketing and Expanding Festival Ecosystems, Reports Mordor Intelligence",
+    "author": "Mordor Intelligence",
+    "published_utc": "2026-11-27T11:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/11/27/3411134/0/en/live-music-market-size-to-exceed-usd-77-billion-by-2032-driven-by-premium-ticketing-and-expanding-festival-ecosystems-reports-mordor-intelligence.html",
+    "tickers": [
+      "LYV",
+      "CEVMY"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/416870ff-5134-4fb2-8605-50f7b688dd33",
+    "description": "The global live music market is projected to grow from USD 54.53 billion in 2026 to USD 77.89 billion by 2032, with a CAGR of 6.18%. Growth is driven by premium ticketing, VIP monetization, brand sponsorships, and expanding festival ecosystems. North America leads with 49.58% market share, while Asia-Pacific shows fastest growth at 6.7% CAGR. However, rising production costs and ticket price sensitivity remain challenges.",
+    "keywords": [
+      "live music market",
+      "premium ticketing",
+      "VIP packages",
+      "festival ecosystems",
+      "brand sponsorship",
+      "multi-city touring",
+      "concert promotion",
+      "ticketing infrastructure",
+      "experiential marketing",
+      "fan engagement"
+    ],
+    "insights": [
+      {
+        "ticker": "LYV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company demonstrated strong growth with sponsorship revenue of USD 641.6 million (15% YoY increase), 20% increase in strategic partners generating over USD 1 million annually, and staged approximately 1,000 more shows in H1 2026. Strategic acquisition of SD Concerts and doubled North American stadium fan count in 2025 indicate robust market expansion."
+      },
+      {
+        "ticker": "CEVMY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "The article presents a balanced view with both positive and negative factors. Positives include strong Q3 stadium show growth (60% YoY), bullish 2026 ticket sales guidance (double-digit growth), and international expansion. However, negatives include underperformance vs. market (-4% vs. +12%), high P/E ratio of 115, three consecutive negative earnings surprises, regulatory uncertainty from the DOJ antitrust trial in March, and the author's explicit recommendation against loading up before earnings. The mixed track record and valuation concerns offset the positive operational metrics."
+        "sentiment_reasoning": "Mentioned as a key competitor in the market landscape but no specific performance metrics or developments provided in the article."
       }
     ]
   }

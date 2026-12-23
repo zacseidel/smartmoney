@@ -1,200 +1,365 @@
 [
   {
-    "id": "0a45caabdb8e9df0645bc93937bd7a6967eb48dbb811ce7dfd22dcff58afebbd",
+    "id": "f81813b4e86413d322951bcc1d693462d03eae60875289c1d97d78bf7cb51dca",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Watsco Completes Acquisition of Jackson Supply Company",
+    "title": "Top Stock Reports for SpaceX, Salesforce & Eaton",
+    "author": "Mark Vickery",
+    "published_utc": "2026-12-07T20:02:00Z",
+    "article_url": "https://www.zacks.com/commentary/3040628/top-stock-reports-for-spacex-salesforce-eaton?cid=CS-ZC-FT-research_daily-3040628",
+    "tickers": [
+      "SPCX",
+      "CRM",
+      "ETN",
+      "KLNG",
+      "COF",
+      "COFpI",
+      "COFpJ",
+      "COFpK",
+      "COFpL",
+      "COFpN",
+      "KKR",
+      "KKRS",
+      "KKRT",
+      "KKRpD",
+      "WSO",
+      "WSO.B",
+      "WHD",
+      "INSP",
+      "IOT",
+      "INSW",
+      "AU",
+      "SGI",
+      "EFC",
+      "EFCpB",
+      "EFCpC",
+      "EFCpD"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/f5/84923.jpg",
+    "description": "Zacks Research Daily highlights new research on 16 stocks, including SpaceX, Salesforce, Eaton, and microcap Koil Energy Solutions. SpaceX benefits from its launch platform and Starlink growth but faces heavy investment outlays. Salesforce's CRM franchise and AI adoption are strengths, though it has underperformed sharply this year. Eaton is supported by electrification and data center demand despite debt and integration risks. Koil Energy shows strong revenue and profit growth but faces working-capital and customer credit concerns. Brief analyst notes also cover Capital One, KKR, Watsco, Lincoln, ORKA, Cactus, Inspire Medical, Coach, Samsara, International Seaways, AngloGold Ashanti, Somnigroup, and Ellington Financial.",
+    "keywords": [
+      "Zacks Research Daily",
+      "SpaceX",
+      "Salesforce",
+      "Eaton",
+      "Koil Energy Solutions",
+      "microcap stocks",
+      "Starlink",
+      "Agentforce",
+      "electrification",
+      "data center expansion",
+      "analyst research",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "SPCX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Reusable launch platform, expanding Starlink subscribers, and new AI cloud contracts support growth, but shares have underperformed the industry, and investment outlays outpace operating cash generation, leaving returns dependent on execution."
+      },
+      {
+        "ticker": "CRM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Leading CRM franchise, recurring subscription revenue, and Agentforce adoption are positives, but shares are down 31.5% year-to-date, with budget scrutiny, competition, and higher debt and AI costs constraining flexibility."
+      },
+      {
+        "ticker": "ETN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Electrification, data center growth, and aerospace demand, along with raised guidance and projected revenue growth through 2028, support the outlook, though rising debt, integration challenges, and commodity costs add balance."
+      },
+      {
+        "ticker": "KLNG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Q1 2026 revenue rose 56%, net income turned positive, and adjusted EBITDA grew 69%, with new customers and a improving subsea cycle, though rising working-capital needs and customer credit risk temper the view."
+      },
+      {
+        "ticker": "COF",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strength in credit card and online banking, decent loan growth, and acquisitions are supportive, but weak asset quality and higher expenses offset these gains."
+      },
+      {
+        "ticker": "COFpI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strength in credit card and online banking, decent loan growth, and acquisitions are supportive, but weak asset quality and higher expenses offset these gains."
+      },
+      {
+        "ticker": "COFpJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strength in credit card and online banking, decent loan growth, and acquisitions are supportive, but weak asset quality and higher expenses offset these gains."
+      },
+      {
+        "ticker": "COFpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strength in credit card and online banking, decent loan growth, and acquisitions are supportive, but weak asset quality and higher expenses offset these gains."
+      },
+      {
+        "ticker": "COFpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strength in credit card and online banking, decent loan growth, and acquisitions are supportive, but weak asset quality and higher expenses offset these gains."
+      },
+      {
+        "ticker": "COFpN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strength in credit card and online banking, decent loan growth, and acquisitions are supportive, but weak asset quality and higher expenses offset these gains."
+      },
+      {
+        "ticker": "KKR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Expanding investment strategies drive AUM growth, but elevated expenses may limit bottom-line performance."
+      },
+      {
+        "ticker": "KKRS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Expanding investment strategies drive AUM growth, but elevated expenses may limit bottom-line performance."
+      },
+      {
+        "ticker": "KKRT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Expanding investment strategies drive AUM growth, but elevated expenses may limit bottom-line performance."
+      },
+      {
+        "ticker": "KKRpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Expanding investment strategies drive AUM growth, but elevated expenses may limit bottom-line performance."
+      },
+      {
+        "ticker": "WSO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recovering residential HVAC demand, acquisitions, and improving cash flow are positives, offset by high operating costs and commercial HVAC weakness."
+      },
+      {
+        "ticker": "WSO.B",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recovering residential HVAC demand, acquisitions, and improving cash flow are positives, offset by high operating costs and commercial HVAC weakness."
+      },
+      {
+        "ticker": "WHD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Spoolable expansion, integration savings, and funding flexibility are positives, while tariffs, cyclical spending, and capital commitments weigh on the outlook."
+      },
+      {
+        "ticker": "INSP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Clinical progress and regulatory expansion support growth, while reimbursement hurdles, coding uncertainty, and GLP-1 competition may weigh on it."
+      },
+      {
+        "ticker": "IOT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Rising adoption among large customers, higher multi-product usage, and strong retention are supporting subscription growth."
+      },
+      {
+        "ticker": "INSW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Exceptional tanker demand, constrained fleet supply, a modernizing fleet, and balance sheet strength are tailwinds."
+      },
+      {
+        "ticker": "AU",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Mounting cost pressures, production disruptions, and heavy capital spending, combined with gold price volatility and regulatory hurdles, threaten cash flows."
+      },
+      {
+        "ticker": "SGI",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Persistent demand headwinds, subdued consumer confidence, and weak discretionary spending are weighing on sales growth."
+      },
+      {
+        "ticker": "EFC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Rising costs, squeezed margins, uneven securitization gains, higher rates, leverage, and weaker home prices threaten earnings and book value."
+      },
+      {
+        "ticker": "EFCpB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Rising costs, squeezed margins, uneven securitization gains, higher rates, leverage, and weaker home prices threaten earnings and book value."
+      },
+      {
+        "ticker": "EFCpC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Rising costs, squeezed margins, uneven securitization gains, higher rates, leverage, and weaker home prices threaten earnings and book value."
+      },
+      {
+        "ticker": "EFCpD",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Rising costs, squeezed margins, uneven securitization gains, higher rates, leverage, and weaker home prices threaten earnings and book value."
+      }
+    ]
+  },
+  {
+    "id": "d7b3c2c54491f4de882229c997fc88b0629429fb4b1ec1dc6548d1c090b0aacc",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Otis Worldwide (OTIS) Up 5.8% Since Last Earnings Report: Can It Continue?",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-27T15:30:23Z",
+    "article_url": "https://www.zacks.com/stock/news/3036686/otis-worldwide-otis-up-5-8-since-last-earnings-report-can-it-continue?cid=CS-ZC-FT-realtime_blog-3036686",
+    "tickers": [
+      "OTIS",
+      "WSO",
+      "WSO.B"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default205.jpg",
+    "description": "Otis Worldwide reported Q3 2026 earnings that beat estimates with adjusted EPS of $1.05 vs. consensus of $1.00, and net sales of $3.91B exceeding the $3.85B estimate. Strong Service segment growth driven by modernization and repair activity was offset by weaker New Equipment profitability and margin compression. The company maintained its full-year guidance but estimates have trended downward since the report, earning a Zacks Rank #3 (Hold) with an expected in-line return.",
+    "keywords": [
+      "Q3 2026 earnings",
+      "earnings beat",
+      "Service segment growth",
+      "modernization orders",
+      "margin compression",
+      "estimate revisions",
+      "guidance maintained",
+      "Zacks Rank Hold"
+    ],
+    "insights": [
+      {
+        "ticker": "OTIS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While the company beat earnings estimates and reported strong Service segment growth with 20% organic modernization sales growth, operating margins contracted significantly (110 bps overall, 150 bps in New Equipment). Post-earnings, estimate revisions have trended downward, and the stock received a Zacks Rank #3 (Hold) with expectations for in-line returns, indicating limited upside despite the recent 5.8% gain."
+      },
+      {
+        "ticker": "WSO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Watsco reported Q3 2026 revenues up 7.4% year-over-year but EPS declined from $3.98 to $3.77. The stock gained only 2.4% over the past month and also carries a Zacks Rank #3 (Hold) with a VGM Score of D, indicating neutral performance expectations despite modest revenue growth."
+      },
+      {
+        "ticker": "WSO.B",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Watsco reported Q3 2026 revenues up 7.4% year-over-year but EPS declined from $3.98 to $3.77. The stock gained only 2.4% over the past month and also carries a Zacks Rank #3 (Hold) with a VGM Score of D, indicating neutral performance expectations despite modest revenue growth."
+      }
+    ]
+  },
+  {
+    "id": "e6c1979f829a68af097853e867755aeeea2b6a0531006e676607b17b1141971a",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Why Is Watsco (WSO) Up 6.7% Since Last Earnings Report?",
     "author": "Na",
-    "published_utc": "2026-06-02T11:30:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/06/g52933026/watsco-completes-acquisition-of-jackson-supply-company?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "published_utc": "2026-11-26T15:30:20Z",
+    "article_url": "https://www.zacks.com/stock/news/3035959/why-is-watsco-wso-up-6-7-since-last-earnings-report?cid=CS-ZC-FT-realtime_blog-3035959",
     "tickers": [
       "WSO",
-      "WSO.B"
+      "WSO.B",
+      "GGG"
     ],
-    "image_url": "https://cdn.benzinga.com/files/imagecache/bz2_opengraph_meta_image_400x300/sites/all/themes/bz2/images/bz-icon.png",
-    "description": "Watsco (NYSE:WSO) has completed its acquisition of Jackson Supply Company, a major independent HVAC distributor with $230 million in 2025 sales. Jackson Supply will maintain its name, leadership, and brand identity while joining Watsco's portfolio. The acquisition adds 25 locations and approximately 5,000 contractor customers across the Sunbelt region, strengthening Watsco's position in the estimated $74 billion North American HVAC/R distribution market.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default24.jpg",
+    "description": "Watsco reported Q3 2026 earnings of $3.77 per share, missing the consensus estimate of $4.13 by 8.7%, while revenues of $2.22 billion exceeded expectations. The earnings miss was driven by lower gross margins due to unfavorable customer and end-market mix, and reduced manufacturer pricing actions. Despite challenges, residential HVAC sales improved 7%, and the company completed major acquisitions of Jackson Supply and Granite Group, adding 107 locations and $730 million in annualized revenues. Analyst estimates have shifted downward 12.77% since the earnings release.",
     "keywords": [
-      "acquisition",
-      "HVAC distribution",
-      "Jackson Supply Company",
-      "Watsco",
-      "market expansion",
-      "Sunbelt region",
-      "contractor customers"
+      "earnings miss",
+      "gross margin contraction",
+      "HVAC equipment",
+      "acquisitions",
+      "residential demand",
+      "pricing pressure",
+      "cash flow improvement"
     ],
     "insights": [
       {
         "ticker": "WSO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The successful completion of the Jackson Supply acquisition represents strategic growth expansion, adding $230 million in sales, 25 locations, and 5,000 contractor customers across high-growth Sunbelt markets. The deal strengthens Watsco's position as the largest distributor in the fragmented North American HVAC/R market and demonstrates management's commitment to growth and market consolidation."
+        "sentiment": "negative",
+        "sentiment_reasoning": "EPS missed consensus estimates by 8.7%, gross margins contracted 110 basis points, operating income declined 4.1%, and analyst estimates have shifted downward 12.77% post-earnings. The company received a Zacks Rank #3 (Hold) with an F momentum score, indicating weakness despite revenue growth and strategic acquisitions."
       },
       {
         "ticker": "WSO.B",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The successful completion of the Jackson Supply acquisition represents strategic growth expansion, adding $230 million in sales, 25 locations, and 5,000 contractor customers across high-growth Sunbelt markets. The deal strengthens Watsco's position as the largest distributor in the fragmented North American HVAC/R market and demonstrates management's commitment to growth and market consolidation."
+        "sentiment": "negative",
+        "sentiment_reasoning": "EPS missed consensus estimates by 8.7%, gross margins contracted 110 basis points, operating income declined 4.1%, and analyst estimates have shifted downward 12.77% post-earnings. The company received a Zacks Rank #3 (Hold) with an F momentum score, indicating weakness despite revenue growth and strategic acquisitions."
+      },
+      {
+        "ticker": "GGG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Graco reported solid Q3 results with 7.9% revenue growth and EPS of $0.81 (up from $0.73 year-over-year). However, it also carries a Zacks Rank #3 (Hold) with a D VGM Score and minimal estimate revision changes (-1% over 30 days), suggesting stable but unexceptional performance."
       }
     ]
   },
   {
-    "id": "4f85afa27c848422b059048fe486cc73f2a08aa8125f587ac6f95c2c38eebd8c",
+    "id": "399b6dd9ab635db17cc5b0da8ee708040e88417862557a20ff3953166c2310a7",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Watsco Declares $3.30 Quarterly Dividend",
-    "author": "Na",
-    "published_utc": "2026-04-01T11:30:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/04/g51594356/watsco-declares-3-30-quarterly-dividend?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Watsco: 3 Key Takeaways for Long-Term Investors",
+    "author": "The Motley Fool Team",
+    "published_utc": "2026-11-10T17:00:02Z",
+    "article_url": "https://www.fool.com/earnings/takeaways/2026/11/10/watsco-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
     "tickers": [
       "WSO",
       "WSO.B"
     ],
-    "image_url": "https://www.benzinga.com/next-assets/images/benzinga-schema-image-default.png",
-    "description": "Watsco, Inc. (NYSE:WSO) announced a regular quarterly cash dividend of $3.30 per share, representing a 10% increase to an annual rate of $13.20. The company has paid dividends for 52 consecutive years and attributes the increase to its strong financial position, solid balance sheet, and confidence in its business. Watsco is investing in AI-driven initiatives and digital platforms to enhance customer experience and capture market share in the HVAC/R distribution industry.",
-    "keywords": [
-      "dividend increase",
-      "quarterly dividend",
-      "HVAC/R distribution",
-      "digital platforms",
-      "AI initiatives",
-      "shareholder returns",
-      "balance sheet"
-    ],
-    "insights": [
-      {
-        "ticker": "WSO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company declared a 10% dividend increase, demonstrating confidence in its business fundamentals and strong financial position. The 52-year consecutive dividend payment history and investments in growth initiatives (AI-driven solutions, digital platforms) with approximately 73,000 engaged contractors indicate solid operational performance and future growth prospects."
-      },
-      {
-        "ticker": "WSO.B",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company declared a 10% dividend increase, demonstrating confidence in its business fundamentals and strong financial position. The 52-year consecutive dividend payment history and investments in growth initiatives (AI-driven solutions, digital platforms) with approximately 73,000 engaged contractors indicate solid operational performance and future growth prospects."
-      }
-    ]
-  },
-  {
-    "id": "64d4cab5aaa37610870bc02564ba220e626d969298534671e8741d359fae3c8d",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Watsco Boosts Annual Dividend 10% to $13.20 Per Share",
-    "author": "Globe Newswire",
-    "published_utc": "2026-02-17T12:30:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/02/g50645917/watsco-boosts-annual-dividend-10-to-13-20-per-share?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "WSO",
-      "WSO.B"
-    ],
-    "image_url": "https://www.benzinga.com/next-assets/images/benzinga-schema-image-default.png",
-    "description": "Watsco Inc. announced a 10% increase in its annual dividend to $13.20 per share, effective with the April 2026 quarterly payment. The increase reflects the company's confidence in its business prospects, supported by strong cash flow and balance sheet. Watsco has maintained consecutive dividend payments for 52 years and remains the largest HVAC/R distributor in North America.",
-    "keywords": [
-      "dividend increase",
-      "shareholder returns",
-      "cash flow",
-      "HVAC/R distribution",
-      "financial strength",
-      "digital innovation"
-    ],
-    "insights": [
-      {
-        "ticker": "WSO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company announced a 10% dividend increase to $13.20 per share, demonstrating confidence in business prospects and strong financial health. The 52-year consecutive dividend payment history and management's emphasis on robust cash flow and conservative balance sheet further support positive sentiment. The company's market leadership in HVAC/R distribution and AI-driven growth initiatives add to the positive outlook."
-      },
-      {
-        "ticker": "WSO.B",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company announced a 10% dividend increase to $13.20 per share, demonstrating confidence in business prospects and strong financial health. The 52-year consecutive dividend payment history and management's emphasis on robust cash flow and conservative balance sheet further support positive sentiment. The company's market leadership in HVAC/R distribution and AI-driven growth initiatives add to the positive outlook."
-      }
-    ]
-  },
-  {
-    "id": "1f2cb667ae8a71b5377a672c163c3f0f1df73b2b392c326c4db0af6b5ad2712f",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Watsco Reports Record Full-Year Gross Margin, Meets Inventory Reduction Target and Generates Record 4th Quarter Cash Flow in Challenging Market Conditions",
-    "author": "Globe Newswire",
-    "published_utc": "2026-02-17T12:30:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/02/g50645933/watsco-reports-record-full-year-gross-margin-meets-inventory-reduction-target-and-generates-record?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "WSO",
-      "WSO.B"
-    ],
-    "image_url": "https://www.benzinga.com/next-assets/images/benzinga-schema-image-default.png",
-    "description": "Watsco, the largest North American HVAC distributor, reported record full-year gross margin of 28.0% and record Q4 operating cash flow of $400 million despite a 5% revenue decline to $7.24 billion. The company successfully reduced inventory by 30% to $1.4 billion after the A2L refrigerant transition and increased its annual dividend by 10% to $13.20 per share. With $780 million in cash and no debt, Watsco is positioned for growth through technology investments and its fragmented market opportunity.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb4204f36ed605fc54d4ba32e2cb31d1dd892afd6-800x450.jpg&w=1200&op=resize",
+    "description": "Watsco reported 7% sales growth to $2.22 billion in Q3 2026, driven by HVAC volume and pricing gains. The company is expanding into plumbing distribution, leveraging its debt-free balance sheet and proprietary software to increase contractor loyalty and market share. Management targets a 30% gross margin through operational efficiency and views strategic M&A as key to compounding market share over the next three to five years.",
     "keywords": [
       "HVAC distribution",
+      "e-commerce growth",
+      "plumbing expansion",
+      "proprietary software",
+      "debt-free balance sheet",
       "gross margin expansion",
-      "inventory reduction",
-      "cash flow",
-      "dividend increase",
-      "A2L refrigerant transition",
-      "digital technology platforms",
-      "e-commerce",
-      "acquisition strategy"
+      "M&A strategy",
+      "contractor loyalty",
+      "digital platforms"
     ],
     "insights": [
       {
         "ticker": "WSO",
         "sentiment": "positive",
-        "sentiment_reasoning": "Despite challenging market conditions and a 5% revenue decline, Watsco achieved record gross margins (28.0%, +120 bps), record Q4 cash flow ($400 million), successfully executed a major inventory reduction (30% decline), and increased dividends by 10%. The company maintains a strong balance sheet with $780 million in cash and no debt, positioning it well for future growth. Strong execution on technology investments and market share gains in a fragmented industry support positive outlook."
+        "sentiment_reasoning": "Strong Q3 2026 results with 7% sales growth, expanding into adjacent plumbing market, zero debt balance sheet, e-commerce reaching 37% of sales, 79% YoY increase in operating cash flow, and clear path to 30% gross margin target. Management demonstrates confidence in organic growth acceleration and M&A opportunities."
       },
       {
         "ticker": "WSO.B",
         "sentiment": "positive",
-        "sentiment_reasoning": "Despite challenging market conditions and a 5% revenue decline, Watsco achieved record gross margins (28.0%, +120 bps), record Q4 cash flow ($400 million), successfully executed a major inventory reduction (30% decline), and increased dividends by 10%. The company maintains a strong balance sheet with $780 million in cash and no debt, positioning it well for future growth. Strong execution on technology investments and market share gains in a fragmented industry support positive outlook."
+        "sentiment_reasoning": "Strong Q3 2026 results with 7% sales growth, expanding into adjacent plumbing market, zero debt balance sheet, e-commerce reaching 37% of sales, 79% YoY increase in operating cash flow, and clear path to 30% gross margin target. Management demonstrates confidence in organic growth acceleration and M&A opportunities."
       }
     ]
   },
   {
-    "id": "0f3bfc148b6b13bcd627f7fd635b64b566fc5a21208f05572f13568b538800b1",
+    "id": "bd2c00d3e2eb85959439386c92eddca5b71bbf7cc1728cd00f115e381cd5f184",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Watsco Schedules Conference Call to Review 2025 Fourth Quarter Performance and Annual Results",
-    "author": "Na",
-    "published_utc": "2026-01-30T21:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/01/30/3229765/0/en/Watsco-Schedules-Conference-Call-to-Review-2025-Fourth-Quarter-Performance-and-Annual-Results.html",
+    "title": "Watsco (WSO) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates",
+    "author": "Zacks.Com",
+    "published_utc": "2026-10-27T13:30:01Z",
+    "article_url": "https://www.zacks.com/stock/news/3016126/watsco-wso-q3-earnings-how-key-metrics-compare-to-wall-street-estimates?cid=CS-ZC-FT-fundamental_analysis|nfm-3016126",
     "tickers": [
       "WSO",
       "WSO.B"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/2a8fdcea-1fe8-492e-b588-03fbba943e5a",
-    "description": "Watsco, Inc. announced it will hold a conference call on February 17, 2026 at 10:00 a.m. ET to discuss its 2025 fourth quarter performance and annual results. The earnings will be released before market open, with prepared remarks followed by a Q&A session with senior management. The company also declared a $3.00 quarterly dividend.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default80.jpg",
+    "description": "Watsco reported Q3 2026 revenue of $2.22 billion, up 7.4% year-over-year and slightly beating the consensus estimate of $2.21 billion. However, EPS of $3.77 missed expectations of $4.13, representing an 8.72% shortfall. The company's same-store sales matched analyst estimates at 4%, while HVAC equipment revenue exceeded expectations. The stock carries a Zacks Rank #3 (Hold) rating and has underperformed the broader market over the past month.",
     "keywords": [
-      "earnings call",
-      "Q4 2025 results",
-      "HVAC/R distribution",
-      "quarterly dividend",
-      "investor conference"
+      "Q3 earnings",
+      "revenue beat",
+      "EPS miss",
+      "HVAC equipment",
+      "same-store sales",
+      "commercial refrigeration",
+      "stock performance"
     ],
     "insights": [
       {
         "ticker": "WSO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company is maintaining regular dividend payments ($3.00 quarterly) and demonstrating confidence in its financial position by scheduling earnings announcements. The article highlights Watsco's market leadership position as the largest North American HVAC/R distributor with strong historical performance (17% compounded annual total-shareholder return) and ongoing investments in AI-driven initiatives and digital platforms to drive future growth."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mixed earnings results with revenue slightly beating estimates (+0.28%) but EPS significantly missing expectations (-8.72%). Year-over-year revenue growth of 7.4% is solid, but the EPS decline and stock underperformance (-2.5% vs. -0.8% for S&P 500) offset positive revenue metrics. The Hold rating reflects expected market-in-line performance."
       },
       {
         "ticker": "WSO.B",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company is maintaining regular dividend payments ($3.00 quarterly) and demonstrating confidence in its financial position by scheduling earnings announcements. The article highlights Watsco's market leadership position as the largest North American HVAC/R distributor with strong historical performance (17% compounded annual total-shareholder return) and ongoing investments in AI-driven initiatives and digital platforms to drive future growth."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mixed earnings results with revenue slightly beating estimates (+0.28%) but EPS significantly missing expectations (-8.72%). Year-over-year revenue growth of 7.4% is solid, but the EPS decline and stock underperformance (-2.5% vs. -0.8% for S&P 500) offset positive revenue metrics. The Hold rating reflects expected market-in-line performance."
       }
     ]
   }

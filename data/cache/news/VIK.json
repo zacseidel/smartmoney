@@ -1,344 +1,253 @@
 [
   {
-    "id": "9d29b266273b392bda7840c4dd610d9aaedfb072501e0688f3a4c96e2cb260f5",
+    "id": "226b2d66c6ae584d06bcc46e1f54387fe99f43d1ac076f57015b344b2ba385a8",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Dow Jones Rally Looks Fragile With Inflation Data Running Hot",
-    "author": "Itai Smidt",
-    "published_utc": "2026-05-14T16:54:00Z",
-    "article_url": "https://www.investing.com/analysis/dow-jones-rally-looks-fragile-with-inflation-data-running-hot-200680331",
+    "title": "Viking (VIK) Down 5.2% Since Last Earnings Report: Can It Rebound?",
+    "author": "Na",
+    "published_utc": "2026-12-17T15:30:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3047210/viking-vik-down-5-2-since-last-earnings-report-can-it-rebound?cid=CS-ZC-FT-realtime_blog-3047210",
     "tickers": [
-      "CSCO",
-      "NVDA",
-      "MU",
-      "DOCS",
-      "BLSH",
-      "STUB",
-      "YETI",
-      "BIIB",
       "VIK",
-      "GOOG",
-      "GOOGL",
-      "MSFT",
-      "AMZN",
-      "META",
-      "TSLA",
-      "AAPL",
-      "BA",
-      "BApA"
+      "TH"
     ],
-    "amp_url": "https://m.investing.com/analysis/dow-jones-rally-looks-fragile-with-inflation-data-running-hot-200680331?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "The Dow Jones climbed back above 50,000 driven by Cisco's strong earnings beat and guidance raise, while Nvidia gained on news of Chinese H200 chip approvals. However, the rally appears fragile as inflation data runs hot with import prices spiking 1.9% and energy costs surging, offsetting positive consumer resilience metrics. The Trump-Xi summit in Beijing provided mild sentiment support but delivered limited concrete deliverables.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default32.jpg",
+    "description": "Viking Holdings reported Q3 2026 adjusted EPS of $1.11, down 7.5% year over year, as historically low European river levels disrupted itineraries, prompted cancellations, and cut quarterly revenue and adjusted gross margin by roughly $100 million each. Revenue rose 9.2% to $2.18 billion on 10.2% capacity growth, but occupancy fell to 91.3% from 96% and vessel operating expenses rose 17.6%. Bookings remain strong, with 2027 advance bookings up 17% and 2027 capacity growth planned at 15%, though the 2027 yield goal was lowered to low-to-mid single digits. Since the report, consensus estimates have fallen about 10.4%, the stock has lost about 5.2% over the past month, and Zacks assigns Viking a Zacks Rank #5 (Strong Sell) with an aggregate VGM Score of F. The article also covers Target Hospitality, a peer with rising revenue but a Zacks Rank #3 (Hold).",
     "keywords": [
-      "Dow Jones",
-      "inflation",
-      "Cisco earnings",
-      "Nvidia China",
-      "semiconductor IPO",
-      "retail sales",
-      "import prices",
-      "energy prices",
-      "Trump-Xi summit",
-      "mega-cap technology"
+      "Viking Holdings",
+      "VIK",
+      "Q3 2026 earnings",
+      "river disruptions",
+      "European river levels",
+      "net yield",
+      "occupancy",
+      "advance bookings",
+      "consensus estimate revisions",
+      "Zacks Rank",
+      "VGM Score",
+      "Target Hospitality",
+      "Leisure and Recreation Services",
+      "cruise"
     ],
     "insights": [
       {
-        "ticker": "CSCO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Delivered strong fiscal Q3 earnings beat with $1.16-$1.18 adjusted EPS vs $1.07 consensus and $16.7-$16.9B revenue vs $15.82B expected. Announced strategic workforce reduction and repositioning as AI infrastructure play, driving 13-15% stock surge."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 2-2.5% on regulatory approval for Chinese firms to purchase H200 accelerators, reducing China overhang that has persisted for two years. CEO Jensen Huang's presence at Beijing summit reinforces thaw in U.S.-China relations."
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Co-led chip rally on Wednesday with strength extending into memory sector alongside logic chips, benefiting from broader semiconductor momentum."
-      },
-      {
-        "ticker": "DOCS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 19-23% after Q4 adjusted EPS of $0.26 missed $0.28 consensus and both Q1 and full-year revenue guidance came in below expectations, triggering worst performer status."
-      },
-      {
-        "ticker": "BLSH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 8-9% on adjusted net income of $20.3M vs $23.9M expected and adjusted revenue of $92.8M vs $94.9M estimate, missing on both earnings and revenue lines."
-      },
-      {
-        "ticker": "STUB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 13-14% on Q1 revenue of $446M and adjusted EBITDA of $72.1M, both comfortably exceeding Street estimates of $432M and $65.1M respectively."
-      },
-      {
-        "ticker": "YETI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 10-12% after adjusted EPS of $0.26 crushed $0.18 estimate and revenue of $380.4M exceeded $374.7M expected, delivering decisive beats on both metrics."
-      },
-      {
-        "ticker": "BIIB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 4% despite missing Phase 2 primary endpoint for Alzheimer's drug, as market focused on demonstrated cognitive benefit and advancement to Phase 3 trial."
-      },
-      {
         "ticker": "VIK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 3% on managed CEO succession with CFO Leah Talactac taking helm and founder Torstein Hagen moving to Executive Chairman, providing continuity and orderly transition."
+        "sentiment": "negative",
+        "sentiment_reasoning": "Q3 adjusted EPS fell 7.5%, occupancy dropped to 91.3% from 96%, river disruptions cut margins by about $100 million, 2027 yield growth guidance was lowered, consensus estimates fell about 10.4%, the stock is down about 5.2% in a month, and it holds a Zacks Rank #5 (Strong Sell) and an F aggregate VGM Score. Offsetting positives include strong advance bookings and revenue growth."
       },
       {
-        "ticker": "GOOG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Named preferred holding by Morgan Stanley citing strong forward earnings at undemanding valuations. Cloud growth accelerated to multi-year highs, supporting value thesis."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Named preferred holding by Morgan Stanley citing strong forward earnings at undemanding valuations. Cloud growth accelerated to multi-year highs, supporting value thesis."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Included in Morgan Stanley's preferred mega-cap holdings with strong forward earnings and valuation metrics. Cloud growth accelerated to multi-year highs."
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Named preferred holding by Morgan Stanley with strong forward earnings at undemanding valuations. Cloud growth accelerated to multi-year highs, up ~30% over two months."
-      },
-      {
-        "ticker": "META",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Included in Morgan Stanley's preferred mega-cap holdings. Posted fastest revenue growth since 2021, rebounded 25%+ from late-March lows."
-      },
-      {
-        "ticker": "TSLA",
+        "ticker": "TH",
         "sentiment": "neutral",
-        "sentiment_reasoning": "CEO Elon Musk participated in Trump's Beijing CEO delegation, providing positive geopolitical sentiment, but no company-specific catalysts mentioned in article."
-      },
-      {
-        "ticker": "AAPL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "CEO Tim Cook participated in Trump's Beijing CEO delegation providing geopolitical support, but no company-specific catalysts or earnings data mentioned."
-      },
-      {
-        "ticker": "BA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "CEO Kelly Ortberg participated in Trump's Beijing delegation, providing geopolitical sentiment, but no company-specific catalysts mentioned."
-      },
-      {
-        "ticker": "BApA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "CEO Kelly Ortberg participated in Trump's Beijing delegation, providing geopolitical sentiment, but no company-specific catalysts mentioned."
+        "sentiment_reasoning": "Revenue rose 29.9% year over year to $129.06 million and the stock gained 0.7% over the past month, but EPS was negative at -$0.08, the consensus estimate was unchanged, and it holds a Zacks Rank #3 (Hold) with an F VGM Score, indicating mixed signals."
       }
     ]
   },
   {
-    "id": "90b7aabe2d963e6f7082f9c955e4d13091b764bb708f061c95db9e45c3229ee4",
+    "id": "85ba1acf9515cd9b6fb799892c6f80ee29e7b3818d1f89eddbd8442397ddf147",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "EXPE or VIK: Which Is the Better Value Stock Right Now?",
+    "author": "Na",
+    "published_utc": "2026-12-16T15:40:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3046401/expe-or-vik-which-is-the-better-value-stock-right-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3046401",
+    "tickers": [
+      "EXPE",
+      "VIK"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default5.jpg",
+    "description": "The article compares Expedia (EXPE) and Viking Holdings (VIK) as value investments. Expedia holds a Zacks Rank #2 (Buy) reflecting stronger earnings estimate revisions, a forward P/E of 10.75, a PEG ratio of 0.44, a P/B of 9.31, and a Value grade of A. Viking Holdings has a Zacks Rank #5 (Strong Sell), a forward P/E of 31.90, a PEG of 1.24, a P/B of 23.27, and a Value grade of F. The author concludes Expedia is the superior value option based on its earnings outlook and valuation metrics.",
+    "keywords": [
+      "Expedia",
+      "Viking Holdings",
+      "value investing",
+      "Zacks Rank",
+      "Style Scores",
+      "forward P/E",
+      "PEG ratio",
+      "P/B ratio",
+      "earnings estimates",
+      "Leisure and Recreation Services"
+    ],
+    "insights": [
+      {
+        "ticker": "EXPE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expedia has a Zacks Rank #2 (Buy) with strong earnings estimate revisions, a low forward P/E of 10.75, a PEG ratio of 0.44, and a Value grade of A, leading the author to deem it the superior value option."
+      },
+      {
+        "ticker": "VIK",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Viking Holdings has a Zacks Rank #5 (Strong Sell), indicating weakening earnings outlook, along with a high forward P/E of 31.90, PEG of 1.24, P/B of 23.27, and a Value grade of F."
+      }
+    ]
+  },
+  {
+    "id": "fa354756d7d4a13b208af02dcdf5598d05c147a528da66722ed01154224294ee",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Down 25% in 1 Month, Is Carnival Stock a Bargain or a Trap? Here's the Honest Answer.",
-    "author": "Will Healy",
-    "published_utc": "2026-04-28T11:20:00Z",
-    "article_url": "https://www.fool.com/investing/2026/04/28/is-carnival-stock-a-bargain-or-trap-honest-answer/?source=iedfolrf0000001",
+    "title": "Lululemon Is Writing Off Next Year -- and Investors Should Probably Take the Hint",
+    "author": "Anders Bylund",
+    "published_utc": "2026-12-09T14:45:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/09/lululemon-is-writing-off-next-year-and-investors-should-probably-take-the-hint/?source=iedfolrf0000001",
     "tickers": [
-      "CCL",
-      "RCL",
-      "NCLH",
-      "VIK"
+      "LULU",
+      "SFM",
+      "CPRI",
+      "VIK",
+      "ABNB",
+      "SBUX"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F866576%2Fcarnival-cruise-line-ship-celebration_carnival_cruise_lines_ccl.jpg&w=1200&op=resize",
-    "description": "Carnival stock has dropped 25% due to surging fuel prices, which could impact profits by over $500 million in fiscal 2026. However, the company benefits from record occupancy (103%), strong bookings extending into 2028, and a low P/E ratio of 12x compared to competitors. Despite fuel cost headwinds, earnings are still expected to grow modestly, and the cheap valuation could offer upside if fuel prices decline.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbf083975e4b3d2e0562892e78294be7a7f93af32-1290x860.jpg&w=1200&op=resize",
+    "description": "Lululemon beat lowered Q3 earnings estimates, but its Q3 profit was inflated by $0.56 per share in one-time tariff refunds. Excluding that, earnings fell more than 50% year over year, and revenue dropped 9% with Americas comparable sales down 19%. Management cut its full-year outlook for the fourth straight time, called 2027 a \"reset year,\" and expects revenue growth to resume only in 2028. The author attributes the slump to execution problems rather than the economy, since other consumer companies are still growing. Despite trading near 8 times trailing earnings, the stock looks like a value trap until comparable sales stabilize.",
     "keywords": [
-      "cruise line",
-      "fuel prices",
-      "valuation",
+      "Lululemon",
       "earnings",
-      "occupancy rates",
-      "travel demand",
-      "stock bargain"
+      "tariff refunds",
+      "comparable sales",
+      "guidance cut",
+      "turnaround",
+      "value trap",
+      "buyback",
+      "athleisure",
+      "consumer spending",
+      "Heidi O'Neill",
+      "retail"
     ],
     "insights": [
       {
-        "ticker": "CCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Despite near-term fuel cost headwinds reducing fiscal 2026 earnings guidance, Carnival maintains strong fundamentals including record 103% occupancy, record bookings extending into 2028, and a low 12x P/E ratio well below competitors. Earnings are still expected to grow year-over-year, and the cheap valuation positions the stock for upside if fuel prices decline."
-      },
-      {
-        "ticker": "RCL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point, trading at a higher P/E ratio than Carnival. No specific company performance or outlook information provided."
-      },
-      {
-        "ticker": "NCLH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point, trading at a higher P/E ratio than Carnival. No specific company performance or outlook information provided."
-      },
-      {
-        "ticker": "VIK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point, trading at a higher P/E ratio than Carnival. No specific company performance or outlook information provided."
-      }
-    ]
-  },
-  {
-    "id": "b091e2151459e9db146c465556f41de0860e6cb197e289e415b92b142f13ab37",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "2 Cruise Line Stocks to Buy, Even in Today's Market Environment",
-    "author": "Will Healy",
-    "published_utc": "2026-04-12T07:35:00Z",
-    "article_url": "https://www.fool.com/investing/2026/04/12/2-cruise-line-stocks-to-buy-even-in-todays-market/?source=iedfolrf0000001",
-    "tickers": [
-      "RCL",
-      "VIK",
-      "CCL"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F864573%2Fcouple-views-sunset-from-a-cruise-ship.jpg&w=1200&op=resize",
-    "description": "Despite rising fuel costs pressuring cruise line margins, Royal Caribbean and Viking are well-positioned to thrive due to strong bookings at record levels. Royal Caribbean's premium-lite positioning and fuel cost hedging (60%) have resulted in 110% occupancy and 48% net income growth in 2025, with the stock down 20% since February offering value at a P/E of 18. Viking's upscale niche strategy targeting high-end customers has driven 22% revenue growth and 95% occupancy, justifying its P/E of 33 despite recent strength.",
-    "keywords": [
-      "cruise lines",
-      "fuel costs",
-      "occupancy rates",
-      "premium pricing",
-      "bookings",
-      "net income growth",
-      "hedging strategy"
-    ],
-    "insights": [
-      {
-        "ticker": "RCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong 110% occupancy rate, 48% net income growth in 2025, 60% fuel cost hedging providing protection, stock down 20% offering attractive valuation at P/E of 18, and ability to fill cabins with less discounting due to premium-lite positioning."
-      },
-      {
-        "ticker": "VIK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Exceptional 22% revenue growth in 2025, net income surged from $153M to $1.1B, 95% occupancy rate, successful niche positioning in upscale market, strong investor reception since IPO, and P/E of 33 justified by aggressive growth trajectory."
-      },
-      {
-        "ticker": "CCL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as larger budget-friendly rival to Royal Caribbean but not recommended; implicitly positioned as less differentiated and more vulnerable to economic downturns compared to the two featured stocks."
-      }
-    ]
-  },
-  {
-    "id": "ba5b5e99d53437e06327bc907dbcdf3f306da89e421ccf01e99f6a9fda2a909d",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Are Cruise Line Stocks Finally Too Cheap to Ignore?",
-    "author": "Rick Munarriz",
-    "published_utc": "2026-03-24T18:19:34Z",
-    "article_url": "https://www.fool.com/investing/2026/03/24/are-cruise-line-stocks-finally-too-cheap-to-ignore/?source=iedfolrf0000001",
-    "tickers": [
-      "RCL",
-      "CCL",
-      "NCLH",
-      "VIK"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F862086%2Fgettyimages-487190592.jpg&w=1200&op=resize",
-    "description": "Cruise line stocks have plummeted in March due to rising oil prices from Middle East conflicts and concerns about passenger demand, but they now trade at low valuations. While near-term headwinds are real, long-term fundamentals remain strong. Royal Caribbean and Viking offer better value than Norwegian Cruise Line, while Carnival presents potential value despite economic downturn vulnerability.",
-    "keywords": [
-      "cruise lines",
-      "Iran conflict",
-      "oil prices",
-      "wave season",
-      "valuation",
-      "demand concerns",
-      "earnings season"
-    ],
-    "insights": [
-      {
-        "ticker": "RCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Consistently delivers healthier margins and growth, first to return to profitability post-pandemic and reinstate dividends, commands market premium justifiably, and has beaten the market over the past year."
-      },
-      {
-        "ticker": "CCL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Largest by revenue but most vulnerable to economic downturns; currently offers potential value at low multiples, recently reinstated dividend, but faces cost pressures and demand uncertainty."
-      },
-      {
-        "ticker": "NCLH",
+        "ticker": "LULU",
         "sentiment": "negative",
-        "sentiment_reasoning": "Smallest operator with negative returns over the past year; analysts have lowered profit expectations for 2026 while raising them for competitors, suggesting it may be a value trap despite low valuation multiples."
+        "sentiment_reasoning": "Earnings beat was driven by one-time tariff refunds, underlying profit fell over 50%, revenue and Americas comps declined sharply, full-year outlook was cut for the fourth straight time, and management expects no revenue growth until 2028. The author views the stock as a value trap."
+      },
+      {
+        "ticker": "SFM",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Cited as missing Street targets amid falling comparable sales, a pattern the author links to Lululemon's struggles."
+      },
+      {
+        "ticker": "CPRI",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Described as a 2026 struggler whose top products are slumping under new management."
       },
       {
         "ticker": "VIK",
         "sentiment": "positive",
-        "sentiment_reasoning": "Outperforming the market and larger peers with faster historical growth; operates in specialized luxury niche with loyal wealthy customer base; has resorted to discounts but maintains strong fundamentals and analyst upgrades."
+        "sentiment_reasoning": "Cited as evidence that consumers are still willingly spending on travel such as cruises, undermining the macroeconomic explanation for Lululemon's decline."
+      },
+      {
+        "ticker": "ABNB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Cited as evidence that consumers continue booking trips, showing that overall consumer spending remains healthy."
+      },
+      {
+        "ticker": "SBUX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Cited as a brand where consumers keep making daily purchases, supporting the view that consumer spending has not broadly collapsed."
       }
     ]
   },
   {
-    "id": "38e23583bbff099fa9344f1fb052a735b06babc6cca4c05b6410df951d8bdd36",
+    "id": "ddd02e08d26de6dc5da9909f271be23f346165dc4faa8acffba56835403cd21f",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Royal Caribbean Is Cruising Toward a New All-Time High",
-    "author": "Jordan Chussler",
-    "published_utc": "2026-02-23T14:32:00Z",
-    "article_url": "https://www.investing.com/analysis/royal-caribbean-is-cruising-toward-a-new-alltime-high-200675484",
+    "title": "RCL or VIK: Which Is the Better Value Stock Right Now?",
+    "author": "Na",
+    "published_utc": "2026-11-23T15:40:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3033973/rcl-or-vik-which-is-the-better-value-stock-right-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3033973",
     "tickers": [
       "RCL",
-      "CCL",
-      "NCLH",
       "VIK"
     ],
-    "amp_url": "https://m.investing.com/analysis/royal-caribbean-is-cruising-toward-a-new-alltime-high-200675484?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Royal Caribbean (RCL) is outperforming the consumer discretionary sector with a nearly 10% year-to-date gain, driven by its Perfecta strategic plan targeting 20% annualized EPS growth. The company reported record full-year 2025 earnings of $15.61 per share and $17.9 billion in revenue, with strong demand and onboard spending. With 19 of 23 analysts assigning Buy ratings and a consensus price target of $348 (12.28% upside), RCL continues expanding its fleet and private island destinations while maintaining a healthy dividend with a 35% five-year growth rate.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default27.jpg",
+    "description": "A comparison of two leisure and recreation stocks shows Royal Caribbean (RCL) presents a better value opportunity than Viking Holdings (VIK). RCL has a Zacks Rank of #2 (Buy) with a forward P/E of 16.52 and Value grade of B, while VIK has a Zacks Rank of #4 (Sell) with a forward P/E of 32.14 and Value grade of D. RCL's stronger earnings outlook and more attractive valuation metrics make it the preferred choice for value investors.",
     "keywords": [
-      "cruise lines",
-      "earnings growth",
-      "consumer discretionary",
-      "fleet expansion",
-      "dividend",
-      "analyst ratings",
-      "financial performance"
+      "value investing",
+      "leisure stocks",
+      "P/E ratio",
+      "Zacks Rank",
+      "valuation metrics",
+      "cruise industry"
     ],
     "insights": [
       {
         "ticker": "RCL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong year-to-date performance (+10%), record earnings and revenue, consistent EPS growth of 20% annualized, robust analyst coverage with 19 Buy ratings out of 23, healthy dividend with 35% five-year growth rate, and strategic expansion plans including new megaships and private islands."
-      },
-      {
-        "ticker": "CCL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a peer in the cruise industry with year-to-date gains of more than 2%, underperforming Royal Caribbean but still showing positive returns despite sector headwinds."
-      },
-      {
-        "ticker": "NCLH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Peer company with year-to-date gains of more than 4%, outperforming the broader consumer discretionary sector but trailing Royal Caribbean's performance."
+        "sentiment_reasoning": "RCL has a Zacks Rank #2 (Buy) indicating positive earnings estimate revisions, a lower forward P/E of 16.52 compared to competitor, a Value grade of B, and a more attractive P/B ratio of 6.66, making it the better value opportunity."
       },
       {
         "ticker": "VIK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitor controlling 50% of the global river cruise market; Royal Caribbean plans to compete in this space with 10 additional river cruise ships by 2031."
+        "sentiment": "negative",
+        "sentiment_reasoning": "VIK has a Zacks Rank #4 (Sell) indicating weaker earnings outlook, a significantly higher forward P/E of 32.14, a Value grade of D, and a less attractive P/B ratio of 23.44, making it less appealing for value investors."
+      }
+    ]
+  },
+  {
+    "id": "7a75bcd16f34585ca7ebe3b1545bfa0caac9be9b5ab0090f9c517d07aa9c8fd1",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Viking Is the Latest Cruise Line Stock to Survive the Market's Wild Waves",
+    "author": "Rick Munarriz",
+    "published_utc": "2026-11-19T16:57:02Z",
+    "article_url": "https://www.fool.com/investing/2026/11/19/viking-is-the-latest-cruise-line-stock-to-survive-the-market-s-wild-waves/?source=iedfolrf0000001",
+    "tickers": [
+      "VIK",
+      "CCL",
+      "RCL",
+      "NCLH"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5996c821c9931c783771ed51d82bf443e3bdf036-1280x856.png&w=1200&op=resize",
+    "description": "All four major cruise line stocks (Viking, Carnival, Royal Caribbean, and Norwegian Cruise Line Holdings) delivered strong earnings results this season, with Viking posting 93% occupancy for 2026 and 68% booking for 2027. Despite mixed quarterly metrics, the stocks rallied on positive forward guidance and capacity expansion plans, with valuations remaining reasonable even after recent gains.",
+    "keywords": [
+      "cruise line stocks",
+      "earnings season",
+      "Viking",
+      "river cruise",
+      "occupancy rates",
+      "capacity expansion",
+      "travel demand",
+      "fuel costs",
+      "luxury travel"
+    ],
+    "insights": [
+      {
+        "ticker": "VIK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong forward guidance with 93% 2026 occupancy and 68% 2027 bookings; 15% capacity increase planned; expected 20%+ revenue growth in 2027; reasonable valuation at <24x forward earnings; market dominance in premium river-cruise segment with recession-resilient luxury clientele."
+      },
+      {
+        "ticker": "CCL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong third-quarter earnings beat in late September with robust advance bookings; stock up 28% since earnings report; demonstrated ability to overcome rising fuel costs headwinds."
+      },
+      {
+        "ticker": "RCL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Beat-and-raise earnings performance; stock up 11% in past month; positive analyst sentiment supporting the cruise line sector recovery."
+      },
+      {
+        "ticker": "NCLH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Delivered encouraging earnings report with at least six analysts raising price targets; stock up 15% in past month; demonstrated resilience as smallest of the three major ocean cruise operators."
       }
     ]
   }

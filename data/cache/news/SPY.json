@@ -1,225 +1,572 @@
 [
   {
-    "id": "1dde358f129bac4278508e82f9997f51b82813b7aee7044308637f4c6dcdb97e",
+    "id": "c21cdf38a2f83b85cfc6c980ee8501179010849a54b2981e875204e306b5b103",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "VanEck Semiconductor ETF Is Flashing an Ominous Warning Sign",
-    "author": "Geoff Bysshe",
-    "published_utc": "2026-06-29T08:23:00Z",
-    "article_url": "https://www.investing.com/analysis/vaneck-semiconductor-etf-is-flashing-an-ominous-warning-sign-200682943",
+    "title": "5 Dividend ETFs That Beat the S&P 500 in 2026",
+    "author": "Na",
+    "published_utc": "2026-12-22T12:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048686/5-dividend-etfs-that-beat-the-s-p-500-in-2026?cid=CS-ZC-FT-etf_news_and_commentary-3048686",
     "tickers": [
-      "SMH",
+      "SCHD",
+      "VYM",
+      "LVHI",
+      "FDL",
+      "SPYD",
       "SPY",
       "QQQ"
     ],
-    "amp_url": "https://m.investing.com/analysis/vaneck-semiconductor-etf-is-flashing-an-ominous-warning-sign-200682943?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "The VanEck Semiconductor ETF (SMH) is showing warning signs of a potential market top, with bearish divergence in momentum indicators and price closing below prior week support for the second time in four weeks. While the broader market shows some positive internals and healthy sector rotation, a correction in SMH, SPY, and QQQ could be healthy for the bull market, with July presenting typical conditions for trend reversals and breakouts.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b2/190720.webp",
+    "description": "Market volatility in 2026, driven by AI sustainability concerns, geopolitical tensions, energy-led inflation, higher interest rates, and AI financing difficulties, has boosted interest in dividend ETFs as a steadier source of income. As of Dec. 18, 2026, SPY was up about 6.5% and QQQ about 10.6% year to date. Several dividend ETFs outperformed the S&P 500 (yielding 1.36%), including SCHD (up 23.3%, 3.09% yield), FDL (up 13.0%, 3.95% yield), LVHI (up 11.6%, 4.01% yield), VYM (up 9.1%, 2.97% yield), and SPYD (up 8.7%, 4.35% yield).",
     "keywords": [
-      "semiconductor ETF",
-      "technical analysis",
-      "bearish divergence",
-      "market correction",
-      "momentum indicators",
-      "support levels",
-      "sector rotation",
-      "July seasonality"
+      "dividend ETFs",
+      "high yield",
+      "S&P 500",
+      "market volatility",
+      "AI boom",
+      "interest rates",
+      "inflation",
+      "geopolitical tensions",
+      "outperformance",
+      "2026"
     ],
     "insights": [
       {
-        "ticker": "SMH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "SMH closed below prior week support for the second time in four weeks, showing a key reversal pattern. Daily chart displays bearish divergence in Real Motion momentum indicator with price at all-time highs while momentum struggles above its 50-day average. Negatively stacked moving averages suggest resumption of short-term downtrend, indicating potential significant correction."
+        "ticker": "SCHD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 23.3% year to date, the best performer among the funds listed, with a 3.09% yield and low 0.06% expense ratio, tracking high-dividend U.S. companies with consistent payment records and strong fundamentals."
+      },
+      {
+        "ticker": "VYM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 9.1% year to date, outperforming the S&P 500, with a 2.97% yield and a very low 0.04% expense ratio, offering broad exposure to above-average dividend payers."
+      },
+      {
+        "ticker": "LVHI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 11.6% year to date, with the highest yield at 4.01%, focusing on developed international stocks with low volatility, which appeals in a bumpy market, though its 0.40% expense ratio is higher."
+      },
+      {
+        "ticker": "FDL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 13.0% year to date, outperforming the S&P 500, with a 3.95% yield, selecting stocks with proven dividend consistency and sustainability."
+      },
+      {
+        "ticker": "SPYD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 8.7% year to date, outperforming the S&P 500, with a high 4.35% yield and low 0.07% expense ratio, holding the top 80 highest-yielding S&P 500 dividend payers."
       },
       {
         "ticker": "SPY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "SPY closed below its 50-day moving average but within recent range with weak risk-on reading. However, market internals improved with McClellan Oscillator moving positive and positive breadth trends. Overall cautiously bullish environment despite weakness, with potential healthy correction setting up for July."
+        "sentiment_reasoning": "Up about 6.5% year to date, trailing the other funds and the QQQ, serving as the benchmark for comparison and reflecting broader market volatility."
       },
       {
         "ticker": "QQQ",
         "sentiment": "neutral",
-        "sentiment_reasoning": "QQQ showed sizable sell-off with weak volume patterns diverging from neutral readings in other indices. Color charts show mixed readings with short-term looking weak. Despite weakness, broader market internals and seasonality support modest risk-on stance through end of July."
+        "sentiment_reasoning": "Up 10.6% year to date, a stronger gain than SPY but driven by a tech-heavy portfolio exposed to AI sustainability concerns, and it is not a dividend fund."
       }
     ]
   },
   {
-    "id": "2c66446d1f2d3517c4decc27cbfd50ab968c6b5aff2a5cd061e8672f7b1f2baa",
+    "id": "f6b009f29504f08e1acd2bef78cb76e76221c974a60c0d0538f9da3f0c51a9e1",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "VOO vs. SPY: Which Popular S&P 500 ETF Is the Better Buy?",
-    "author": "Andy Gould",
-    "published_utc": "2026-06-28T17:03:01Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/06/28/voo-vs-spy-which-popular-s-and-p-500-etf-is-the-better-buy/?source=iedfolrf0000001",
+    "title": "Is VOO Still the Best S&P 500 ETF to Own in 2027? Here's My Honest Assessment.",
+    "author": "Keith Speights",
+    "published_utc": "2026-12-22T09:38:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/is-voo-still-the-best-sp-500-etf-to-own-in-2027-heres-my-honest-assessment/?source=iedfolrf0000001",
     "tickers": [
       "VOO",
       "SPY",
+      "SPYM",
+      "RSP",
       "AAPL",
+      "NVDA",
       "MSFT",
-      "NVDA"
+      "AMZN",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe2a7a839652ce1e4b5e887767e5794b4ba7e66f4-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The Vanguard S&P 500 ETF (VOO) offers a clearer advantage over the State Street SPDR S&P 500 ETF Trust (SPY) for long-term investors due to its significantly lower expense ratio of 0.03% versus SPY's 0.09%, combined with structural advantages in dividend reinvestment and securities lending. While both funds track the S&P 500 and deliver nearly identical performance, VOO's cost advantage compounds meaningfully over decades, making it the better choice for multi-decade investment horizons.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdc701ca5412947445d250edb119aad095ca10f6c-4500x2531.jpg&w=1200&op=resize",
+    "description": "The article reviews whether Vanguard's VOO remains the best S&P 500 ETF for 2027. VOO is still praised for its size ($1.10T AUM) and low 0.03% expense ratio, but SPY is recommended for options traders due to superior liquidity and expiration dates despite its higher 0.0945% fee, and SPYM now offers the lowest cost at 0.02%. With valuations stretched (Shiller CAPE near its second-highest level), the equal-weight RSP may offer better returns and downside protection, though its 0.2% expense ratio is a drawback. The author concludes the best choice depends on the investor's priorities.",
     "keywords": [
-      "S&P 500 ETF",
       "VOO",
+      "S&P 500 ETF",
       "SPY",
+      "SPYM",
+      "RSP",
       "expense ratio",
-      "long-term investing",
       "index funds",
-      "dividend reinvestment"
+      "equal weight",
+      "options trading",
+      "Shiller CAPE",
+      "valuations",
+      "passive investing"
     ],
     "insights": [
       {
         "ticker": "VOO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "VOO is recommended as the superior choice with a lower 0.03% expense ratio, structural advantages in dividend reinvestment and securities lending, and better long-term compounding potential for investors with multi-decade horizons."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Still a strong choice due to its large AUM, low 0.03% expense ratio, and broad S&P 500 exposure, but no longer the lowest-cost option and not the best for options traders, so the author sees it as fitting some investors rather than everyone."
       },
       {
         "ticker": "SPY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "SPY is described as an excellent vehicle for S&P 500 exposure suitable for most long-term investors, but carries disadvantages including a higher 0.09% expense ratio and structural limitations as a unit investment trust that restrict dividend reinvestment and securities lending."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the better pick for options traders because of greater liquidity, narrower bid-ask spreads, and the most frequent expiration dates, though its 0.0945% expense ratio is higher."
+      },
+      {
+        "ticker": "SPYM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Praised for having the lowest expense ratio among S&P 500 ETFs at 0.02%, suitable for investors not trading options, though its trading volume is much lower than VOO's."
+      },
+      {
+        "ticker": "RSP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Viewed as potentially the smartest S&P 500 ETF for 2027 because equal weighting reduces reliance on high-valuation mega-caps and could offer better returns and downside protection, though its 0.2% expense ratio is a downside."
       },
       {
         "ticker": "AAPL",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Apple is mentioned as a major holding in both ETFs (7.0-7.1% allocation) but is not the focus of analysis; included for portfolio composition context."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Microsoft is mentioned as a major holding in both ETFs (5.1% allocation) but is not the focus of analysis; included for portfolio composition context."
+        "sentiment_reasoning": "Mentioned only as one of VOO's top holdings (8.15%), with no specific opinion offered on the company itself."
       },
       {
         "ticker": "NVDA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Nvidia is mentioned as the largest holding in both ETFs (7.9% allocation) but is not the focus of analysis; included for portfolio composition context."
+        "sentiment_reasoning": "Mentioned only as one of VOO's top holdings (5.82%), with no specific opinion offered on the company itself."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as one of VOO's top holdings (5.71%), with no specific opinion offered on the company itself."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as one of VOO's top holdings, with no specific opinion offered on the company itself."
+      },
+      {
+        "ticker": "GOOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as one of VOO's top holdings (Google parent, GOOG/GOOGL), with no specific opinion offered on the company itself."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as one of VOO's top holdings (Google parent, GOOG/GOOGL), with no specific opinion offered on the company itself."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as one of VOO's top holdings (Google parent, GOOG/GOOGL), with no specific opinion offered on the company itself."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as one of VOO's top holdings (Google parent, GOOG/GOOGL), with no specific opinion offered on the company itself."
       }
     ]
   },
   {
-    "id": "78b946c949f7520823838c8ed0be35a263e3b92301acb47d790a5da59e4495cb",
+    "id": "afed05c69d201735b495e957262bf0d2b685a9d3838c6c3473a7d8675a10b217",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "This Fund Crushed It in 2025: It\u2019s a Trap in 2026",
-    "author": "Michael Foster",
-    "published_utc": "2026-06-22T16:07:00Z",
-    "article_url": "https://www.investing.com/analysis/this-fund-crushed-it-in-2025-its-a-trap-in-2026-200682536",
+    "title": "A Recession Signal That Preceded the Last 10 Downturns Is Close to Flashing Again. Here's What Investors Should Do Now",
+    "author": "Jonathan Ponciano",
+    "published_utc": "2026-12-21T13:05:35Z",
+    "article_url": "https://www.fool.com/investing/2026/12/21/a-recession-signal-that-preceded-the-last-10-downturns-is-close-to-flashing-again-here-s-what-investors-should-do-now/?source=iedfolrf0000001",
     "tickers": [
+      "AMJB",
+      "JPM",
+      "JPMpC",
+      "JPMpD",
+      "JPMpJ",
+      "JPMpK",
+      "JPMpL",
+      "JPMpM",
+      "VYLD",
+      "BAC",
+      "BACpB",
+      "BACpE",
+      "BACpK",
+      "BACpL",
+      "BACpM",
+      "BACpN",
+      "BACpO",
+      "BACpP",
+      "BACpQ",
+      "BACpS",
+      "BMLpG",
+      "BMLpH",
+      "BMLpJ",
+      "BMLpL",
+      "MERpK",
       "SPY"
     ],
-    "amp_url": "https://m.investing.com/analysis/this-fund-crushed-it-in-2025-its-a-trap-in-2026-200682536?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "ASA Gold and Precious Metals fund, which massively outperformed in 2025 due to gold's surge, is now viewed as a value trap in 2026. Despite gold's historical safe-haven appeal, the metal is flat this year as market uncertainties were already priced in. The fund faces additional headwinds from governance concerns following COO Axel Merk's resignation, which could widen its discount to net asset value.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7ece26a0a149d5f029c45b39d3d0413b52ca569a-5472x3648.jpg&w=1200&op=resize",
+    "description": "The gap between the 10-year and 2-year Treasury yields has nearly vanished, with the 10-year at 4.98% and the 2-year at 4.81%, moving toward an inversion that has historically preceded U.S. recessions. Inversions have not always meant stock losses: the S&P 500 rose over the following 12 months in four of six episodes since 1990, though declines came later in some cases. The article notes the 10-year vs. 3-month spread, a measure seen as more reliable, is further from inverting. Investors are advised not to sell everything on this signal alone, but to review portfolio weak spots, favor companies with strong balance sheets and steady cash flow, keep index investing on a regular schedule, and hold some cash or short-term Treasuries for flexibility.",
     "keywords": [
-      "closed-end funds",
-      "gold",
-      "precious metals",
-      "value trap",
-      "governance concerns",
-      "net asset value discount",
-      "market performance"
+      "yield curve",
+      "inversion",
+      "recession",
+      "Treasury yields",
+      "Federal Reserve",
+      "S&P 500",
+      "interest rates",
+      "portfolio strategy",
+      "banks",
+      "index funds"
     ],
     "insights": [
+      {
+        "ticker": "AMJB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Banks earn more when long-term rates exceed short-term rates, so a flattening or inverted curve can squeeze lending profits; the article suggests a closer look rather than a clear buy or sell call."
+      },
+      {
+        "ticker": "JPM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Banks earn more when long-term rates exceed short-term rates, so a flattening or inverted curve can squeeze lending profits; the article suggests a closer look rather than a clear buy or sell call."
+      },
+      {
+        "ticker": "JPMpC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Banks earn more when long-term rates exceed short-term rates, so a flattening or inverted curve can squeeze lending profits; the article suggests a closer look rather than a clear buy or sell call."
+      },
+      {
+        "ticker": "JPMpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Banks earn more when long-term rates exceed short-term rates, so a flattening or inverted curve can squeeze lending profits; the article suggests a closer look rather than a clear buy or sell call."
+      },
+      {
+        "ticker": "JPMpJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Banks earn more when long-term rates exceed short-term rates, so a flattening or inverted curve can squeeze lending profits; the article suggests a closer look rather than a clear buy or sell call."
+      },
+      {
+        "ticker": "JPMpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Banks earn more when long-term rates exceed short-term rates, so a flattening or inverted curve can squeeze lending profits; the article suggests a closer look rather than a clear buy or sell call."
+      },
+      {
+        "ticker": "JPMpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Banks earn more when long-term rates exceed short-term rates, so a flattening or inverted curve can squeeze lending profits; the article suggests a closer look rather than a clear buy or sell call."
+      },
+      {
+        "ticker": "JPMpM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Banks earn more when long-term rates exceed short-term rates, so a flattening or inverted curve can squeeze lending profits; the article suggests a closer look rather than a clear buy or sell call."
+      },
+      {
+        "ticker": "VYLD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Banks earn more when long-term rates exceed short-term rates, so a flattening or inverted curve can squeeze lending profits; the article suggests a closer look rather than a clear buy or sell call."
+      },
+      {
+        "ticker": "BAC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BACpS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BMLpG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BMLpH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BMLpJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "BMLpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
+      {
+        "ticker": "MERpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As with JPMorgan, a flat or inverted yield curve can compress lending margins, so the article flags it for closer review without a definitive directional call."
+      },
       {
         "ticker": "SPY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Used as a benchmark comparison showing 10% returns in 2025 versus ASA's outperformance. No specific investment recommendation or criticism is provided; it serves as a performance reference point."
+        "sentiment_reasoning": "The article suggests long-term investors can keep buying this broad index fund on a regular schedule, while noting past inversions were followed by mixed stock performance and possible later downturns."
       }
     ]
   },
   {
-    "id": "03a99e768c8d4a60ac068cdad7414adf661ae502a5c08b87722fa35ad9a573ca",
+    "id": "65248ac1e6f25b0d1c2f2968dff464b508ac6e08eb14848074cbc91f62e1f5bf",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Forget The June Fed Pause: Citadel Warns 'Second-Round Effects' Will Force A September Rate Hike",
-    "author": "Rishabh Mishra",
-    "published_utc": "2026-06-18T11:33:40Z",
-    "article_url": "https://www.benzinga.com/markets/economic-data/26/06/53271236/forget-the-june-fed-pause-citadel-warns-second-round-effects-will-force-a-september-rate-hi?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Value ETF Beats Growth in 2026: What Lies Ahead in 2027?",
+    "author": "Na",
+    "published_utc": "2026-12-21T13:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048285/value-etf-beats-growth-in-2026-what-lies-ahead-in-2027?cid=CS-ZC-FT-etf_news_and_commentary-3048285",
     "tickers": [
+      "SPYV",
+      "SPYG",
       "SPY",
       "QQQ",
-      "DIA"
+      "VTV",
+      "DVY",
+      "AVLV",
+      "VFLO",
+      "IWS"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/18/Fed-Wording-With-Up-And-Down-Arrow-On-Us_0.jpeg",
-    "description": "Citadel Securities warns that despite the Fed's June pause on interest rates, underlying economic indicators suggest a more aggressive monetary policy ahead. The firm predicts 'second-round effects' from supply shocks, easy financial conditions, and a massive AI capex cycle will force rate hikes starting in September 2026, with consecutive hikes expected through March 2027. Markets are currently underpricing this hawkish pivot.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/bd/484.jpg",
+    "description": "Value stocks have outperformed growth stocks in 2026 amid worries over AI trade sustainability, high interest rates, geopolitical risks and energy-driven inflation. SPYV is up about 9.9% year to date versus about 4.3% for SPYG, and value now trades at a P/E premium to growth. Growth ETFs remain concentrated in AI stocks, which has hurt them. AI capex is expected to keep rising in 2027 but at a slower pace, facing financing, power, permit and political constraints, though Fitch projects at least $1 trillion in AI-related spending in 2027. Markets may expect the Fed to turn less hawkish in the second half of 2027, which could help growth later in the year. Experts say rotating into value is not too late, but caution against chasing recent winners. The article highlights five low-P/E value ETFs: VTV (P/E 18.51X), DVY (P/E 13.27X, yield 3.45%), AVLV (P/E 15.15X), VFLO (P/E 13.97X) and IWS (P/E 17.79X).",
     "keywords": [
-      "Federal Reserve",
-      "interest rate hike",
-      "monetary policy",
-      "inflation",
-      "second-round effects",
-      "supply chain disruption",
-      "AI capex cycle",
-      "Taylor Rule",
-      "economic projections"
+      "value stocks",
+      "growth stocks",
+      "low P/E",
+      "value ETFs",
+      "AI trade",
+      "interest rates",
+      "market rotation",
+      "diversification",
+      "AI capital expenditure",
+      "Fed policy",
+      "2027 outlook"
     ],
     "insights": [
       {
-        "ticker": "SPY",
+        "ticker": "SPYV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up about 9.9% year to date as of Dec. 18, 2026, outperforming growth peers; value benefits from high-rate environment and growth concentration risk, though its P/E of 21.18X is the benchmark for the cheaper picks."
+      },
+      {
+        "ticker": "SPYG",
         "sentiment": "negative",
-        "sentiment_reasoning": "Equity markets face headwinds from anticipated rate hikes; SPY closed down 1.25% on Wednesday and premarket showed modest gains, reflecting uncertainty about future Fed tightening"
+        "sentiment_reasoning": "Up only about 4.3% year to date, lagging value; heavy AI concentration and high borrowing costs weighed on growth-oriented funds in 2026, though growth may improve in late 2027."
+      },
+      {
+        "ticker": "SPY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Gained about 6.5% year to date, a modest return reflecting mixed pressures from AI worries, geopolitical concerns and rising rates."
       },
       {
         "ticker": "QQQ",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tech-heavy index vulnerable to rate hikes; QQQ declined 1.01% on Wednesday despite premarket gains, as higher rates negatively impact growth and AI-related valuations"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Jumped about 10.6% year to date but is tech-heavy and exposed to AI sustainability and financing concerns, so its outlook is mixed."
       },
       {
-        "ticker": "DIA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Dow tracker showed modest movements (0.99% gain Wednesday, 0.30% premarket), reflecting mixed sentiment as large-cap stocks balance growth concerns with rate hike expectations"
+        "ticker": "VTV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 14.1% year to date with a relatively low P/E of 18.51X, offering value exposure and diversification from growth and AI concentration."
+      },
+      {
+        "ticker": "DVY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Lowest P/E of the group at 13.27X with a 3.45% yield, though its year-to-date gain of 5.1% is the weakest among the picks."
+      },
+      {
+        "ticker": "AVLV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 16.3% year to date with a P/E of 15.15X, suggesting room for further gains given its lower valuation."
+      },
+      {
+        "ticker": "VFLO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strongest year-to-date gain at 24.5% and a low P/E of 13.97X, indicating attractive valuation and momentum, though recent winners warrant caution."
+      },
+      {
+        "ticker": "IWS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 15.2% year to date with a P/E of 17.79X, providing value exposure and diversification benefits for 2027."
       }
     ]
   },
   {
-    "id": "36726f11f79573f0f8a264fe0ce3ad52d9586f37ad04dc25d7fcdcf4c5686199",
+    "id": "814f2ee40da4ea069866525d6ee9f9479568abb517baeb3895c120ae6147194c",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Warsh's Hawkish Fed Debut Shocks Markets: 'This Committee Will Deliver Price Stability'",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-17T20:17:30Z",
-    "article_url": "https://www.benzinga.com/markets/economic-data/26/06/53264024/warsh-hawkish-fed-debut-scraps-forward-guidance-inflation-market-reactions?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "5 International ETFs That Beat the U.S. Market in 2026",
+    "author": "Na",
+    "published_utc": "2026-12-21T12:30:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048246/5-international-etfs-that-beat-the-u-s-market-in-2026?cid=CS-ZC-FT-etf_news_and_commentary-3048246",
     "tickers": [
-      "SPY"
+      "DBEF",
+      "LVHI",
+      "IVAL",
+      "FYLD",
+      "SPY",
+      "QQQ",
+      "FXI",
+      "VGK",
+      "EZU",
+      "ILF",
+      "EEM",
+      "AIA",
+      "EWJ",
+      "ACWX"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/17/Federal-Reserve-Chair-Kevin-Warsh-Delive_3.jpeg",
-    "description": "Federal Reserve Chair Kevin Warsh delivered a hawkish first press conference, pledging decisive action against inflation and signaling a potential rate hike this year instead of cuts. The announcement triggered a broad market selloff, with the S&P 500 falling 1.2%, Nasdaq 100 dropping 1.2%, and the Russell 2000 sinking 2%. Warsh eliminated forward guidance and announced five task forces to review Fed operations and inflation frameworks.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/af/155338.webp",
+    "description": "Some international ETFs have beaten the S&P 500 in 2026 as markets face AI, geopolitical, inflation and interest-rate concerns. As of Dec. 18, SPY was up about 6.5% and QQQ about 10.6%, while Chinese (FXI, down 23.2%) and European (VGK down 2.3%, EZU down 3.7%) equities lagged, Latin America (ILF down 5.3%) slumped, EEM rose 1.4%, AIA gained 6.9%, and Japan (EWJ) rose about 9%. The IMF projects global growth of 3.1% in 2026 with inflation rising to 4.7%. Five international ETFs topped the S&P 500: IDHQ (+17.7%), DBEF (+12.1%), LVHI (+11.6%), IVAL (+11.5%) and FYLD (+11.1%), each highlighted for its quality, hedging, low-volatility, value or shareholder-yield strategy.",
     "keywords": [
-      "Federal Reserve",
-      "Kevin Warsh",
+      "international ETFs",
+      "S&P 500",
+      "2026 performance",
+      "AI boom",
       "inflation",
       "interest rates",
-      "monetary policy",
-      "market selloff",
-      "forward guidance",
-      "rate hike"
+      "Iran war",
+      "geopolitical tensions",
+      "Japan equities",
+      "China underperformance",
+      "Europe underperformance",
+      "IMF global growth",
+      "quality investing",
+      "dividend ETFs",
+      "currency hedging"
     ],
     "insights": [
       {
+        "ticker": "DBEF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 12.1% year to date, beating the S&P 500, and hedges currency exposure to dollar fluctuations, with a 2.29% yield."
+      },
+      {
+        "ticker": "LVHI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 11.6% year to date, outperforming the S&P 500, with low volatility and high dividend yield of about 4.01%."
+      },
+      {
+        "ticker": "IVAL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 11.5% year to date, outperforming the S&P 500, with an active quantitative value approach and a 2.95% yield."
+      },
+      {
+        "ticker": "FYLD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 11.1% year to date, beating the S&P 500, and targets foreign developed stocks with high cash distributions, yielding 4.87%."
+      },
+      {
         "ticker": "SPY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Up about 6.5% year to date, a moderate gain that trails the highlighted international winners and QQQ."
+      },
+      {
+        "ticker": "QQQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 10.6% year to date, a stronger gain than SPY, though the article notes AI-related concerns weighing on sentiment."
+      },
+      {
+        "ticker": "FXI",
         "sentiment": "negative",
-        "sentiment_reasoning": "The S&P 500 ETF fell 1.2% following Warsh's hawkish remarks and the Fed's signal of a potential rate hike, indicating negative market reaction to tighter monetary policy expectations."
+        "sentiment_reasoning": "Down 23.2% year to date, the weakest performance among the cited international ETFs."
+      },
+      {
+        "ticker": "VGK",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Down 2.3% year to date, reflecting European underperformance amid inflation and three Eurozone rate hikes."
+      },
+      {
+        "ticker": "EZU",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Down about 3.7% year to date, reflecting weakness in Eurozone equities amid rate hikes and inflation."
+      },
+      {
+        "ticker": "ILF",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Down about 5.3% year to date, a notable decline among the cited regional ETFs."
+      },
+      {
+        "ticker": "EEM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Up about 1.4% year to date, a modest gain that is essentially flat."
+      },
+      {
+        "ticker": "AIA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 6.9% year to date, a solid gain in a moderate international backdrop."
+      },
+      {
+        "ticker": "EWJ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up about 9% year to date, described as a true winner among key economies."
+      },
+      {
+        "ticker": "ACWX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Up about 1.4% year to date, reflecting a moderate overall international equity performance."
       }
     ]
   }

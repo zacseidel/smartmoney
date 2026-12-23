@@ -1,328 +1,233 @@
 [
   {
-    "id": "4503bc3a2a7852b4bbac8b733a4c6a6989916604f13f53092536860219378b0d",
+    "id": "6210049c776e646c4fa966ac15e059701d28c629ed713cfd9ab20f312fb8d643",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Accenture Is Getting Paid to Make AI Actually Work",
+    "author": "Timothy Green",
+    "published_utc": "2026-12-21T18:43:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/21/accenture-is-getting-paid-to-make-ai-actually-work/?source=iedfolrf0000001",
+    "tickers": [
+      "ACN",
+      "NOW",
+      "MSFT",
+      "BRK.A",
+      "BRK.B"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F51edd589c1e99523d885d795cb6f4a00a4c1384f-1290x860.jpg&w=1200&op=resize",
+    "description": "Accenture faces AI-driven losses, such as shrinking content moderation work worth $1 billion and falling operations bookings, but its consulting business is growing as clients struggle to redesign processes and drive adoption for AI tools. Rebuilding workflows and managing change requires expertise that is hard for rivals to copy, though software makers like ServiceNow are competing for this work. At under 16 times earnings, the author views the stock as a buy despite messy results.",
+    "keywords": [
+      "Accenture",
+      "AI adoption",
+      "consulting",
+      "process redesign",
+      "change management",
+      "content moderation",
+      "operations bookings",
+      "ServiceNow",
+      "coding agents",
+      "earnings valuation"
+    ],
+    "insights": [
+      {
+        "ticker": "ACN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Consulting bookings rose 10% and revenue grew 5%, showing demand for AI redesign work. Its expertise in process change is hard to copy, and the stock trades at under 16 times earnings, which the author sees as undervalued despite AI threats to some business lines and messy results."
+      },
+      {
+        "ticker": "NOW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ServiceNow is presented as a new competitor for redesign work, with its engineers embedded at customers improving time-to-value. This suggests competitive pressure on Accenture, but the article does not give a clear judgment on ServiceNow's own prospects."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is cited as an example of how giving employees AI tools alone did not change how work got done, and that process redesign drove the biggest gains. It is used as supporting evidence rather than as a direct investment call."
+      },
+      {
+        "ticker": "BRK.A",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Berkshire Hathaway is referenced through Warren Buffett's 1985 shareholder letter on how competitors matching cost reductions erode pricing. The mention is illustrative and not a direct assessment of the company."
+      },
+      {
+        "ticker": "BRK.B",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Berkshire Hathaway is referenced through Warren Buffett's 1985 shareholder letter on how competitors matching cost reductions erode pricing. The mention is illustrative and not a direct assessment of the company."
+      }
+    ]
+  },
+  {
+    "id": "45560d1601c4068bd77240750e3876832fafb43c5d86c7b2ef575a62b2ffe595",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "MCO Embeds Connected Intelligence in AI Platforms to Support Growth",
+    "title": "Accenture (ACN) Reliance on International Sales: What Investors Need to Know",
     "author": "Na",
-    "published_utc": "2026-11-25T12:41:00Z",
-    "article_url": "https://www.zacks.com/stock/news/3034989/mco-embeds-connected-intelligence-in-ai-platforms-to-support-growth?cid=CS-ZC-FT-analyst_blog|company_news_finance_sector-3034989",
-    "tickers": [
-      "MCO",
-      "ACN",
-      "FDS"
-    ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/8a/676.jpg",
-    "description": "Moody's Corporation is integrating proprietary data and connected intelligence into enterprise AI platforms through zero-copy data sharing and Model Context Protocol connectors. The company's Analytics segment generated $3.6B in revenues in 2025, with ARR reaching $3.69B as of September 2026, up 8% year-over-year. However, challenges including migration delays, limited AI adoption, and competitive pressures may limit near-term profitability.",
-    "keywords": [
-      "AI integration",
-      "zero-copy data sharing",
-      "connected intelligence",
-      "analytics business",
-      "recurring revenue",
-      "enterprise AI platforms",
-      "credit risk assessment"
-    ],
-    "insights": [
-      {
-        "ticker": "MCO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While the company is making strategic investments in AI integration and expanding its analytics business with strong ARR growth of 8% YoY, the Zacks Rank #4 (Sell) rating, stock decline of 0.3% over the past year, and headwinds including migration delays, limited AI adoption, and competitive pressures offset the positive developments."
-      },
-      {
-        "ticker": "ACN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company is successfully leveraging AI to drive enterprise transformation demand with over 400 clients initiating advanced AI projects, bookings from AI partners tripling, and a growing base of 110,000 AI professionals supporting revenue growth and client engagement."
-      },
-      {
-        "ticker": "FDS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "FactSet is experiencing strong AI adoption with over 650 clients consuming MCP data, AI solutions contributing over 10% of new annual subscription value, and clients using AI solutions recording twice the ASV growth rate, demonstrating successful monetization of AI capabilities."
-      }
-    ]
-  },
-  {
-    "id": "2268dfa85d89b151219cbb358fe7aaf7899dd4a1e9aedbd3f1490dfdfb108444",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?",
-    "author": "Erin Kennedy",
-    "published_utc": "2026-11-24T12:08:02Z",
-    "article_url": "https://www.fool.com/coverage/better-buy/2026/11/24/accenture-vs-palo-alto-networks-which-tech-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-    "tickers": [
-      "ACN",
-      "PANW",
-      "GOOG",
-      "GOOGL",
-      "GOOGM",
-      "GOOGN",
-      "MSFT",
-      "FLEX"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Facb498be8c9c3094902ab1fd71a95856e8851e31-8000x4750.jpg&w=1200&op=resize",
-    "description": "The article compares Accenture and Palo Alto Networks as investment options for 2027. Accenture offers stable revenue ($74.2B) with strong client relationships and a low P/E ratio of 14.9, but has underperformed over the past decade. Palo Alto Networks shows rapid growth (30.3% revenue expansion) with AI-powered cybersecurity solutions, though it trades at a much higher valuation (P/E of 84.8). The author recommends Palo Alto Networks for 2027, citing cybersecurity as a must-have service that is more essential than consulting services.",
-    "keywords": [
-      "tech stocks",
-      "cybersecurity",
-      "AI-powered solutions",
-      "professional services",
-      "valuation comparison",
-      "revenue growth",
-      "investment recommendation"
-    ],
-    "insights": [
-      {
-        "ticker": "ACN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Accenture demonstrates solid fundamentals with $74.2B revenue, strong client relationships, and conservative financial metrics (debt-to-equity 0.4, free cash flow $11.6B). However, it faces criticism for stagnant stock performance over the past decade, trailing the Nasdaq by 200+ percentage points, and lower growth rates (6.5%) compared to competitors."
-      },
-      {
-        "ticker": "PANW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Palo Alto Networks receives the author's recommendation for 2027 based on rapid revenue growth (30.3%), strong gross margins (63.65%), and leadership in the essential AI-powered cybersecurity market. Despite higher valuation concerns and integration risks from acquisitions, the author views cybersecurity as a must-have service more critical than consulting."
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitive threat to Palo Alto Networks in the cybersecurity space, indicating market competition but no direct investment recommendation or analysis provided."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitive threat to Palo Alto Networks in the cybersecurity space, indicating market competition but no direct investment recommendation or analysis provided."
-      },
-      {
-        "ticker": "GOOGM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitive threat to Palo Alto Networks in the cybersecurity space, indicating market competition but no direct investment recommendation or analysis provided."
-      },
-      {
-        "ticker": "GOOGN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitive threat to Palo Alto Networks in the cybersecurity space, indicating market competition but no direct investment recommendation or analysis provided."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitive threat to Palo Alto Networks in the cybersecurity space, indicating market competition but no direct investment recommendation or analysis provided."
-      },
-      {
-        "ticker": "FLEX",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as a third-party manufacturing partner for Palo Alto Networks hardware, representing a dependency risk but not directly evaluated as an investment."
-      }
-    ]
-  },
-  {
-    "id": "bd477a9a0c2ee51dd425e4e5e815f49d89226f56337dc7a9c4b010abd3bbc8ff",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Management Consulting Services Market: $487.7B by 2032 Driven by Digital Transformation and AI Adoption, Reports Mordor Intelligence",
-    "author": "Mordor Intelligence",
-    "published_utc": "2026-11-24T07:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/11/24/3409022/0/en/management-consulting-services-market-487-7b-by-2032-driven-by-digital-transformation-and-ai-adoption-reports-mordor-intelligence.html",
+    "published_utc": "2026-12-21T13:15:14Z",
+    "article_url": "https://www.zacks.com/stock/news/3048311/accenture-acn-reliance-on-international-sales-what-investors-need-to-know?cid=CS-ZC-FT-fundamental_analysis|nfm_international_revenues-3048311",
     "tickers": [
       "ACN"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/416870ff-5134-4fb2-8605-50f7b688dd33",
-    "description": "The global management consulting services market is projected to grow from $374.7 billion in 2026 to $487.7 billion by 2032, with a CAGR of 4.45%. Growth is driven by digital transformation initiatives, AI adoption, regulatory complexity, and increased outsourcing of strategy and operations. Asia-Pacific leads regional growth at 10.2% CAGR, while North America holds 36.64% market share. However, talent shortages, competition from low-cost platforms, and pressure for outcome-based fees pose challenges.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default29.jpg",
+    "description": "Accenture (ACN) reported $19.44 billion in quarterly revenue, up 3.7%, with Asia Pacific contributing $2.74 billion (14.1%), a 26.16% beat versus analyst expectations. Europe, Middle East and Africa (EMEA) brought in $7.19 billion (37%), missing estimates by 3.1%. Analysts project total revenue of $76.97 billion for the full year, up 3.8%. Accenture holds a Zacks Rank #4 (Sell), implying possible near-term underperformance, though its shares rose 26.1% over the past three months.",
     "keywords": [
-      "management consulting",
-      "digital transformation",
-      "artificial intelligence",
-      "regulatory compliance",
-      "Asia-Pacific growth",
-      "talent shortage",
-      "business transformation"
-    ],
-    "insights": [
-      {
-        "ticker": "ACN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Accenture is specifically mentioned as reporting strong local-currency consulting revenue growth in Asia-Pacific during fiscal 2026, indicating solid performance in the fastest-growing regional market."
-      }
-    ]
-  },
-  {
-    "id": "561d5cb2f3a8ab21a5279c7368378a425f17642c3172b0e47f838b553cbbbe27",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "BigBear.ai vs. Innodata: Which Technology Stock Is a Better Buy for 2027?",
-    "author": "Sara Appino",
-    "published_utc": "2026-11-20T22:29:10Z",
-    "article_url": "https://www.fool.com/coverage/better-buy/2026/11/20/bigbearai-vs-innodata-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
-    "tickers": [
-      "BBAI",
-      "BBAI.WS",
-      "INOD",
-      "MSFT",
-      "AMZN",
+      "Accenture",
       "ACN",
-      "CTSH"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F497213577468110e4ae04f3160ed91a99378c474-1280x853.jpg&w=1200&op=resize",
-    "description": "The article compares two AI-focused technology stocks: BigBear.ai, which provides decision intelligence for government and defense sectors, and Innodata, which specializes in data engineering for major tech companies' AI training. Innodata is recommended as the better buy for 2027 due to its profitability, strong revenue growth of 46.9%, positive cash flow, and lower valuation metrics, despite both companies facing customer concentration risks. BigBear.ai, while serving critical national security contracts, remains unprofitable with declining revenue growth and negative free cash flow.",
-    "keywords": [
-      "artificial intelligence",
-      "data engineering",
-      "government contracts",
-      "AI training",
-      "profitability",
-      "revenue growth",
-      "customer concentration",
-      "valuation comparison"
+      "international revenue",
+      "Asia Pacific",
+      "Europe, Middle East and Africa",
+      "earnings estimates",
+      "Zacks Rank",
+      "revenue forecasts",
+      "currency fluctuations",
+      "geopolitical uncertainty"
     ],
     "insights": [
       {
-        "ticker": "BBAI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company is unprofitable with net loss of $180.2M, declining revenue growth of -1.5%, negative free cash flow of -$46.3M, high customer concentration risk (51% from one contract), and faces intense competition from larger tech firms. Stock has fallen sharply and carries significant execution risk."
-      },
-      {
-        "ticker": "BBAI.WS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company is unprofitable with net loss of $180.2M, declining revenue growth of -1.5%, negative free cash flow of -$46.3M, high customer concentration risk (51% from one contract), and faces intense competition from larger tech firms. Stock has fallen sharply and carries significant execution risk."
-      },
-      {
-        "ticker": "INOD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Company is profitable with net income of $48.5M, strong revenue growth of 46.9% over 13 consecutive quarters, positive free cash flow of $35.6M, attractive valuation metrics (P/S ratio of 3.0x vs 5.8x for competitor), and expanding customer base. Despite customer concentration risk and margin compression, management raised growth outlook and expects to replace lost programs."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitive threat to BigBear.ai in the AI decision intelligence space, but no specific analysis provided regarding its own performance or investment merit."
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitive threat to BigBear.ai in the AI decision intelligence space, but no specific analysis provided regarding its own performance or investment merit."
-      },
-      {
         "ticker": "ACN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitor to Innodata in the data engineering space, but no specific analysis provided regarding its own performance or investment merit."
-      },
-      {
-        "ticker": "CTSH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitor to Innodata in the data engineering space, but no specific analysis provided regarding its own performance or investment merit."
+        "sentiment": "negative",
+        "sentiment_reasoning": "The Zacks Rank #4 (Sell) signals expected near-term underperformance driven by earnings estimate revisions. The EMEA revenue miss of 3.1% against expectations weighed on the outlook, partly offset by a strong 26.16% beat in Asia Pacific, steady full-year growth projections, and a 26.1% share gain over three months."
       }
     ]
   },
   {
-    "id": "cade081ae092b425a0b7a337d20a8f6c37a50faa3262e0222ef34c7dedb58cae",
+    "id": "1005b653bc4b47e605a355de954134d31c0e645cd701dd7ff38d9a356463eccc",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "ServiceNow vs. UiPath: Which Technology Stock Is a Better Buy for 2027?",
-    "author": "Brendan Coffey",
-    "published_utc": "2026-11-19T18:43:02Z",
-    "article_url": "https://www.fool.com/coverage/better-buy/2026/11/19/servicenow-vs-uipath-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+    "title": "Should You Sell Palantir Stock After Michael Burry's Latest Bubble Warning?",
+    "author": "Daniel Sparks",
+    "published_utc": "2026-12-18T06:52:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/18/should-you-sell-palantir-stock-after-michael-burry-s-latest-bubble-warning/?source=iedfolrf0000001",
     "tickers": [
-      "NOW",
-      "PATH",
-      "ORCL",
-      "ORCLpD",
-      "SAP",
-      "CRM",
-      "WDAY",
-      "AMZN",
-      "MSFT",
+      "PLTR",
       "NVDA",
-      "ACN",
-      "SNOW"
+      "ACN"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F32a89d8dd60fa4236db576b226b1669481702f9f-1291x726.jpg&w=1200&op=resize",
-    "description": "The article compares ServiceNow and UiPath as investment opportunities in the AI-driven automation space. ServiceNow offers faster growth (21.8% revenue growth, $15.4B revenue) with a higher valuation (P/E 65.28), while UiPath provides a cheaper entry point (P/E 17.45) with solid fundamentals and 18 of its 20 largest deals involving AI. Both face risks from AI potentially eroding their competitive advantages, but UiPath is positioned as the more forgiving investment for long-term appreciation.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Feeb2d55bcdee5c43491112335249c46bc6db4281-1290x860.png&w=1200&op=resize",
+    "description": "Michael Burry, who is betting against Palantir with put options, told his newsletter readers he has nothing new to report on that bet and still views Palantir as a bubble stock worth far less than its roughly $191 share price. The article argues his case hasn't changed, while Palantir's quarterly revenue has nearly doubled since his bet became public in November 2025 and its operating margin has widened. The stock, at about 133 times earnings, is still expensive and needs years of fast growth to justify its valuation. Early signs of slowing growth, including a weaker contract-signing trend, could be a reason to sell later, but the author does not think Burry's warning alone justifies selling.",
     "keywords": [
-      "enterprise automation",
-      "AI-driven efficiency",
-      "robotic process automation",
-      "SaaS valuation concerns",
-      "business orchestration",
-      "generative AI",
-      "software platforms"
+      "Palantir",
+      "Michael Burry",
+      "AI bubble",
+      "put options",
+      "valuation",
+      "price-to-earnings",
+      "revenue growth",
+      "operating margin",
+      "Nvidia",
+      "Accenture",
+      "Anthropic",
+      "AI software",
+      "contract signings"
     ],
     "insights": [
       {
-        "ticker": "NOW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong revenue growth of 21.8% to $15.4B, solid net income of $1.4B, healthy balance sheet with 0.2x debt-to-equity ratio, and strategic AI integration through GenAI tools. However, elevated valuation (P/E 65.28) and competitive pressures temper enthusiasm."
-      },
-      {
-        "ticker": "PATH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Attractive valuation (P/E 17.45, P/S 4.0x) below S&P 500 average, strong balance sheet with no significant debt (0.0x debt-to-equity), robust current ratio of 2.5x, and AI becoming central to business with 18 of 20 largest deals involving AI. Positioned as more forgiving entry point for long-term investors despite slower 15% revenue growth."
-      },
-      {
-        "ticker": "ORCL",
+        "ticker": "PLTR",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitive threat to ServiceNow in the enterprise software space, but no specific performance data or analysis provided."
-      },
-      {
-        "ticker": "ORCLpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitive threat to ServiceNow in the enterprise software space, but no specific performance data or analysis provided."
-      },
-      {
-        "ticker": "SAP",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as a competitor to ServiceNow in enterprise solutions, but lacks detailed analysis or performance metrics in the article."
-      },
-      {
-        "ticker": "CRM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a competitive rival to ServiceNow, but no substantive analysis or performance commentary provided."
-      },
-      {
-        "ticker": "WDAY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitor in the enterprise software market, but receives no detailed evaluation."
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a strategic partner of ServiceNow, indicating positive business relationships, but not evaluated as an investment."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Named as a partner to ServiceNow, suggesting collaborative relationships, but not analyzed as an investment opportunity."
+        "sentiment_reasoning": "The author calls the business excellent and finds Burry's warning unconvincing given revenue nearly doubling and margins widening. However, the stock trades at about 133 times earnings, which the author sees as a high price that requires years of fast growth, and early signs of slowing contract signings add caution. The mixed view of strong fundamentals against a rich valuation supports a neutral rating."
       },
       {
         "ticker": "NVDA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a partner to ServiceNow, but no specific analysis or investment commentary provided."
+        "sentiment_reasoning": "Nvidia is mentioned only as the stock Burry has shifted his bet on, having closed his put options and begun buying call options. The article offers no opinion on Nvidia's prospects, so the sentiment is neutral."
       },
       {
         "ticker": "ACN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a global integrator partner for both ServiceNow and UiPath, but not evaluated independently."
-      },
+        "sentiment_reasoning": "Accenture is cited as a comparison point, as Burry likens Palantir's financials to Accenture's consulting model. The article notes Accenture's roughly 15% operating margin to show how Palantir's higher margins differ, without giving a view on Accenture's stock."
+      }
+    ]
+  },
+  {
+    "id": "81ec4b5ba1795666a770fcd2e83844d11b18b8989cf0f1bf0521a8a3e9afc75a",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "3 Things Long-Term Investors Should Know About Accenture Earnings",
+    "author": "The Motley Fool Team",
+    "published_utc": "2026-12-17T19:46:00Z",
+    "article_url": "https://www.fool.com/earnings/takeaways/2026/12/17/3-things-long-term-investors-should-know-about-accenture-earnings/?source=iedfolrf0000001",
+    "tickers": [
+      "ACN"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F51edd589c1e99523d885d795cb6f4a00a4c1384f-1290x860.jpg&w=1200&op=resize",
+    "description": "Accenture reported first-quarter fiscal 2027 local currency revenue growth of 5% to $19.4 billion and kept its full-year growth target of 3% to 6%. Client demand for cybersecurity grew at a high double-digit rate, and the company spent $4.6 billion on acquisitions, including $3 billion for operational technology security deals. Consulting revenue rose 5% to $9.8 billion, with consulting bookings reaching $10.8 billion as clients pursued AI-driven reinventions. However, AI automation is eroding demand in the roughly $1 billion Trust and Safety unit. Management guided operating margins to 15.9% to 16.1% and reduced reported EPS guidance to $14.11 to $14.53 due to foreign exchange shifts, while planning\u81f3\u5c11 $9.5 billion in shareholder returns.",
+    "keywords": [
+      "Accenture",
+      "earnings",
+      "fiscal 2027",
+      "AI automation",
+      "cybersecurity",
+      "consulting",
+      "Trust and Safety",
+      "acquisitions",
+      "guidance",
+      "shareholder returns",
+      "free cash flow"
+    ],
+    "insights": [
       {
-        "ticker": "SNOW",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as an alliance partner for UiPath, but receives no independent analysis."
+        "ticker": "ACN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue grew 5% in local currency, consulting bookings reached $10.8 billion, cybersecurity demand is strong, and management kept its growth target and planned at least $9.5 billion in shareholder returns. Offsetting concerns include AI disruption in Trust and Safety, lowered reported EPS guidance from currency shifts, and heavy acquisition spending."
+      }
+    ]
+  },
+  {
+    "id": "439f6ba8b5348320dc6de3c01bb8e4d04b6072db8248aed86bbfaa5f582e9504",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Accenture's Q1 Earnings Beat Estimates, Revenues Increase 3.7% Y/Y",
+    "author": "Na",
+    "published_utc": "2026-12-17T16:38:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047289/accenture-s-q1-earnings-beat-estimates-revenues-increase-3-7-y-y?cid=CS-ZC-FT-analyst_blog|earnings_article-3047289",
+    "tickers": [
+      "ACN"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/86/1911.jpg",
+    "description": "Accenture reported first-quarter fiscal 2027 EPS of $4.06, beating the Zacks consensus of $3.90, with revenue up 3.7% to $19.44 billion (5% in local currency) and bookings of $21.45 billion (book-to-bill 1.1). Operating margin rose to 17.2% as prior-year optimization costs ended, though GAAP EPS and cash flow were mixed: operating cash flow fell to $1.02 billion and free cash flow to $0.78 billion. Accenture raised its quarterly dividend 5% to $1.71 and returned $2.81 billion through buybacks and dividends. Guidance for full-year local-currency revenue growth (3-6%) and operating margin (15.9-16.1%) held, but EPS guidance was cut to $14.11-$14.53 solely due to currency assumptions, with Q2 revenue guidance of $17.85-$18.50 billion below the consensus of $18.56 billion.",
+    "keywords": [
+      "Accenture",
+      "ACN",
+      "first-quarter earnings",
+      "fiscal 2027",
+      "bookings",
+      "book-to-bill",
+      "local-currency growth",
+      "foreign exchange",
+      "operating margin",
+      "free cash flow",
+      "dividend",
+      "share repurchases",
+      "EPS guidance",
+      "AI",
+      "IAV acquisition",
+      "Jio Platforms",
+      "Zacks Consensus Estimate"
+    ],
+    "insights": [
+      {
+        "ticker": "ACN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "EPS beat consensus by 4.1%, revenue rose 3.7% with 5% local-currency growth, bookings of $21.45B gave a 1.1 book-to-bill, operating margin expanded to 17.2%, and the dividend was raised 5%. Offsetting this, operating and free cash flow declined sharply, full-year EPS guidance was cut on currency, and Q2 revenue guidance sits below consensus."
       }
     ]
   }

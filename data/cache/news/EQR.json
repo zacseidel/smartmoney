@@ -1,5 +1,113 @@
 [
   {
+    "id": "01a96a8f60ad2dd0c92a1cbe140232c579bebbcc4ebe553e4c7ed6eafb2cdb1e",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Reddit Joins the S&P 500 Tuesday. Here's What History Says Could Come Next -- and What Investors Should Know.",
+    "author": "Daniel Sparks",
+    "published_utc": "2026-08-15T14:34:00Z",
+    "article_url": "https://www.fool.com/investing/2026/08/15/reddit-joins-the-sp-500-tuesday-heres-what-history/?source=iedfolrf0000001",
+    "tickers": [
+      "RDDT",
+      "AVB",
+      "EQR",
+      "TSLA"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F883741%2Frddt.png&w=1200&op=resize",
+    "description": "Reddit will join the S&P 500 on Tuesday, Aug. 18, replacing AvalonBay Communities. While the stock surged 13% on the announcement, historical research shows the index inclusion bump has shrunk significantly over decades\u2014from 7.4% in the 1990s to less than 1% in the 2010s. Reddit's strong revenue growth and profitability are offset by concerns about Google's AI-generated search answers reducing referral traffic, and the stock's 40x earnings valuation leaves little room for disappointment.",
+    "keywords": [
+      "S&P 500 inclusion",
+      "index addition",
+      "stock rally",
+      "search referral traffic",
+      "AI-generated answers",
+      "valuation concerns"
+    ],
+    "insights": [
+      {
+        "ticker": "RDDT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While the stock jumped 13% on S&P 500 inclusion news, historical data shows such rallies typically fade. Reddit has strong fundamentals (60%+ YoY revenue growth, profitable), but faces structural headwinds from Google's AI search answers reducing traffic. Trading at 40x earnings leaves limited margin for error."
+      },
+      {
+        "ticker": "AVB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Being removed from the S&P 500 due to acquisition by Equity Residential. Historical data shows deletions have minimal impact in recent years (0.6% in 2010s), so the removal itself is unlikely to significantly affect the stock."
+      },
+      {
+        "ticker": "EQR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Acquiring AvalonBay Communities, which is a neutral corporate action with no clear positive or negative implications mentioned in the article."
+      },
+      {
+        "ticker": "TSLA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Referenced as an exception to the declining S&P 500 inclusion effect, with a notable 2020 inclusion rally. Used as an example of when the index badge can still deliver significant value."
+      }
+    ]
+  },
+  {
+    "id": "80d6043d0ad9e0f0f043c220c9dd710be48a741a21a15035b53de90dceef8872",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Halper Sadeh LLC is Investigating Whether LPRO, EQR, LEG, MDV are Obtaining Fair Deals for their Shareholders",
+    "author": "Halper Sadeh Llc",
+    "published_utc": "2026-06-30T18:58:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/06/30/3320073/0/en/Halper-Sadeh-LLC-is-Investigating-Whether-LPRO-EQR-LEG-MDV-are-Obtaining-Fair-Deals-for-their-Shareholders.html",
+    "tickers": [
+      "LPRO",
+      "EQR",
+      "LEG",
+      "MDV",
+      "MDVpA"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/54cbaf70-16fe-4ac1-8956-c2d21ff8ae45",
+    "description": "Halper Sadeh LLC, an investor rights law firm, is investigating four companies for potential securities law violations and breaches of fiduciary duties related to proposed mergers and acquisitions. The firm is examining whether shareholders are receiving fair consideration and whether insider benefits may be prioritized over ordinary shareholder interests.",
+    "keywords": [
+      "merger investigation",
+      "shareholder rights",
+      "fiduciary duty",
+      "securities law",
+      "fair value",
+      "corporate transactions"
+    ],
+    "insights": [
+      {
+        "ticker": "LPRO",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Under investigation for potential securities law violations related to its $3.15 per share sale to ANV Group Holdings Ltd., raising concerns about fair valuation for shareholders."
+      },
+      {
+        "ticker": "EQR",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Under investigation regarding its merger with AvalonBay Communities, with concerns that shareholders may not be receiving fair consideration despite owning 48.8% of the combined entity."
+      },
+      {
+        "ticker": "LEG",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Under investigation for potential fiduciary duty breaches in its sale to Somnigroup International Inc., with shareholders receiving only approximately 9% ownership in the combined company."
+      },
+      {
+        "ticker": "MDV",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Under investigation regarding its sale to Global Net Lease, Inc., with concerns about fair dealing as shareholders will own only approximately 11% of the combined entity."
+      },
+      {
+        "ticker": "MDVpA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Under investigation regarding its sale to Global Net Lease, Inc., with concerns about fair dealing as shareholders will own only approximately 11% of the combined entity."
+      }
+    ]
+  },
+  {
     "id": "4d39b988adfeb46acdd01e6cb3e46587ae387feae69efd5347337b8f250c060a",
     "publisher": {
       "name": "Benzinga",
@@ -145,136 +253,6 @@
         "ticker": "CPT",
         "sentiment": "neutral/positive",
         "sentiment_reasoning": "Focused on Sun Belt region properties, sensitive to job and population growth, offers 4.07% dividend yield, with potential upside if housing affordability trends continue, but slightly riskier due to regional concentration"
-      }
-    ]
-  },
-  {
-    "id": "9e69a1ad9a016e80e6a28043004c0ff0452d6942f71c622a02d4438f7dfc4de9",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Multifamily REITs Set For Revenue Boost As Supply Pressures Ease, Says Goldman Sachs",
-    "author": "Lekha Gupta",
-    "published_utc": "2024-09-04T18:54:27Z",
-    "article_url": "https://www.benzinga.com/analyst-ratings/analyst-color/24/09/40716722/multifamily-reits-set-for-revenue-boost-as-supply-pressures-ease-says-goldman-sachs",
-    "tickers": [
-      "INVH",
-      "MAA",
-      "MAApI",
-      "AMH",
-      "AMHpG",
-      "AMHpH",
-      "CPT",
-      "EQR",
-      "ESS",
-      "UDR"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2024/09/04/Wealthy-Americans-Are-Opting-To-Rent-Ins.jpeg?width=1200&height=800&fit=crop",
-    "description": "Goldman Sachs initiated coverage on several multifamily and single-family rental REITs. The analyst expects strong demand and easing supply pressures to drive revenue growth for companies like Invitation Homes, Mid-America Apartment, and American Homes 4 Rent. However, the analyst is more cautious on Equity Residential and UDR due to supply challenges in their markets.",
-    "keywords": [
-      "multifamily REITs",
-      "single-family rental REITs",
-      "revenue growth",
-      "supply pressures"
-    ],
-    "insights": [
-      {
-        "ticker": "INVH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The analyst expects strong demand and easing supply pressures to drive re-accelerating same-store revenue growth for Invitation Homes in 2025 and 2026."
-      },
-      {
-        "ticker": "MAA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The analyst expects Mid-America Apartment Communities to experience the highest same-store revenue growth among the covered stocks in 2025, and its upcoming development projects will enable superior external growth."
-      },
-      {
-        "ticker": "MAApI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The analyst expects Mid-America Apartment Communities to experience the highest same-store revenue growth among the covered stocks in 2025, and its upcoming development projects will enable superior external growth."
-      },
-      {
-        "ticker": "AMH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The analyst expects strong demand and easing supply pressures to drive re-accelerating same-store revenue growth for American Homes 4 Rent in 2025 and 2026."
-      },
-      {
-        "ticker": "AMHpG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The analyst expects strong demand and easing supply pressures to drive re-accelerating same-store revenue growth for American Homes 4 Rent in 2025 and 2026."
-      },
-      {
-        "ticker": "AMHpH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The analyst expects strong demand and easing supply pressures to drive re-accelerating same-store revenue growth for American Homes 4 Rent in 2025 and 2026."
-      },
-      {
-        "ticker": "CPT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The analyst initiated coverage on Camden Property Trust with a Neutral rating."
-      },
-      {
-        "ticker": "EQR",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The analyst expects Equity Residential to encounter a significant supply challenge in its urban submarkets."
-      },
-      {
-        "ticker": "ESS",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The analyst initiated coverage on Essex Property Trust with a Neutral rating."
-      },
-      {
-        "ticker": "UDR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The analyst initiated coverage on UDR with a Sell rating, expecting solid rent growth to be partially offset by outmigration from urban areas, and higher same-store expense growth compared to consensus."
-      }
-    ]
-  },
-  {
-    "id": "0d06e8c358ff9f7f3d094f681169e7d0d7690a08c800604c7d23a5a05c8bdded",
-    "publisher": {
-      "name": "Zacks Investment Research",
-      "homepage_url": "https://www.zacks.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
-    },
-    "title": "Is it Wise to Hold Equity Residential (EQR) in Your Portfolio? - Zacks Investment Research",
-    "author": "Zacks Investment Research",
-    "published_utc": "2024-07-11T15:32:06Z",
-    "article_url": "https://www.zacks.com/stock/news/2300217/is-it-wise-to-hold-equity-residential-eqr-in-your-portfolio",
-    "tickers": [
-      "EQR",
-      "INVH",
-      "ESS"
-    ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/8e/695.jpg",
-    "description": "Equity Residential (EQR) is well-positioned to benefit from its portfolio of high-quality apartment units in key U.S. markets, diversification efforts, and technological enhancements. However, the company faces concerns over elevated rental supply and high interest rates.",
-    "keywords": [
-      "Equity Residential",
-      "apartment units",
-      "diversification",
-      "technology",
-      "rental supply",
-      "interest rates"
-    ],
-    "insights": [
-      {
-        "ticker": "EQR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights Equity Residential's strong positioning in key markets, diversification efforts, and technological advancements, which are expected to drive growth and performance."
-      },
-      {
-        "ticker": "INVH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Invitation Homes is mentioned as a better-ranked stock in the residential REIT sector, indicating a positive outlook."
-      },
-      {
-        "ticker": "ESS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Essex Property Trust, Inc. is also mentioned as a better-ranked stock in the residential REIT sector, suggesting a positive sentiment."
       }
     ]
   }

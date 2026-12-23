@@ -1,5 +1,62 @@
 [
   {
+    "id": "ff1609b8564fb591940bbbf3f43f11c77ed3d7855d3df3411346fcd51c203f56",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Why MaxLinear Stock Surged 22.3% This Week",
+    "author": "Scott Levine",
+    "published_utc": "2026-12-20T18:40:16Z",
+    "article_url": "https://www.fool.com/coverage/market-movers/2026/12/20/why-maxlinear-stock-surged-22-3-this-week/?source=iedfolrf0000001",
+    "tickers": [
+      "MXL",
+      "ALAB",
+      "LSCC",
+      "PI"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1752f93642e8c1f2bae62685dffcf50e12c01d06-2560x1709.jpg&w=1200&op=resize",
+    "description": "MaxLinear (MXL) stock jumped 22.3% in the week ended December 18, 2026, after management raised its 2026 optical revenue forecast to about $260 million from $100 million and projected data center and infrastructure sales would double in 2027. The stock remains down 58.4% from its 52-week high of $128.30. Its trailing price-to-sales ratio of 7.4 is below peers, though the article notes its larger exposure to lower-margin broadband markets explains part of the gap. Investors will watch the January 27, 2027 earnings report to see whether wafer and substrate supply constraints can support the expanded optical volume.",
+    "keywords": [
+      "MaxLinear",
+      "MXL",
+      "optical chips",
+      "data center",
+      "800G",
+      "1.6T",
+      "optical interconnect",
+      "revenue guidance",
+      "price-to-sales",
+      "semiconductors",
+      "supply constraints",
+      "AI stocks"
+    ],
+    "insights": [
+      {
+        "ticker": "MXL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The raised 2026 optical revenue forecast, expected doubling of data center sales in 2027, and a 22.3% weekly gain signal strong demand momentum. The low trailing P/S of 7.4 adds appeal, though supply constraints and reliance on lower-margin broadband revenue add risk."
+      },
+      {
+        "ticker": "ALAB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a peer with a higher trailing P/S of 27.9. The article gives no direct news about its performance, so the comparison alone does not imply a clear positive or negative view."
+      },
+      {
+        "ticker": "LSCC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a peer with a trailing P/S of 31.5. No company-specific news is discussed, so the reference is purely comparative."
+      },
+      {
+        "ticker": "PI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a peer with a trailing P/S of 16.3. No company-specific news is discussed, so the reference is purely comparative."
+      }
+    ]
+  },
+  {
     "id": "68a71b892486c07c35262cadc6401dba7beaca0bd86c655838f0011839278ccc",
     "publisher": {
       "name": "The Motley Fool",
@@ -197,40 +254,6 @@
         "ticker": "WMT",
         "sentiment": "neutral",
         "sentiment_reasoning": "Mentioned only as an adopter of Impinj's RFID technology; no direct investment thesis provided."
-      }
-    ]
-  },
-  {
-    "id": "f294c79d4559a520208ebb05c5529d85e4c90cc97c0739746943bf34a20fad59",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Why Impinj Stock Dropped Today",
-    "author": "Rich Smith",
-    "published_utc": "2026-01-14T17:09:15Z",
-    "article_url": "https://www.fool.com/investing/2026/01/14/why-impinj-stock-dropped-today/?source=iedfolrf0000001",
-    "tickers": [
-      "PI"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F851326%2F1-red-arrow-going-down.jpg&w=1200&op=resize",
-    "description": "Impinj stock fell 8.15% despite hinting it would beat Q4 sales expectations, with revenue expected toward the high end of $90-93 million guidance. However, the company is expected to report a GAAP loss for 2025 and trade at over 300x forward earnings, prompting analyst concerns about valuation.",
-    "keywords": [
-      "Impinj",
-      "Q4 sales guidance",
-      "GAAP loss",
-      "valuation",
-      "Internet of Things",
-      "earnings",
-      "stock decline"
-    ],
-    "insights": [
-      {
-        "ticker": "PI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock dropped 8.15% despite beating revenue guidance expectations. The company is expected to report a GAAP loss for 2025 and trade at over 300x forward earnings, which the analyst considers excessive valuation. Even with expected 2026 earnings recovery, it will be less than half of 2024 earnings, justifying investor selling pressure."
       }
     ]
   }

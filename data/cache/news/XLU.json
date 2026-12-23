@@ -1,118 +1,319 @@
 [
   {
-    "id": "2e21e8433eb51d6153baf59fe93d7b5524e454e4c738fa8948cea8b8e450d3cc",
+    "id": "fa4cc0482c4e2c109380a126fc76f41ee6ecd9a5be09c81f05ae3886ec1a6e78",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Dow Jones Hit Record Highs As Oil Drops To $77: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-16T17:12:55Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/06/53232072/dow-jones-record-highs-tech-slips-oil-sinks-warsh-fed-debut-markets-tuesday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "ETFs in Focus as EIA Data Error Could Ease U.S. Natural Gas Prices",
+    "author": "Na",
+    "published_utc": "2026-12-18T16:33:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048062/etfs-in-focus-as-eia-data-error-could-ease-u-s-natural-gas-prices?cid=CS-ZC-FT-etf_news_and_commentary-3048062",
     "tickers": [
-      "TLN",
-      "WDC",
-      "MRNA",
-      "CBOE",
-      "HUN",
-      "OLN",
-      "XLF",
+      "VG",
       "XLU",
-      "XLK",
-      "XLE"
+      "VPU",
+      "XLI",
+      "XLB"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/16/Portland--Or--Usa---Mar-12--2020-Dow-Jon_0.jpeg",
-    "description": "U.S. stocks showed mixed performance on Tuesday as investors rotated out of technology into financials, utilities, and industrials. The Dow Jones reached record highs at 52,185.49, while the Nasdaq 100 declined 1.4%. Oil prices fell to $77/barrel on expectations of a Strait of Hormuz reopening deal. Federal Reserve Chair Kevin Warsh prepares for his first policy meeting with markets pricing in a 97% probability of unchanged rates.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/cd/196643.webp",
+    "description": "The EIA is investigating a possible reporting error of about 1 Bcf/d in Louisiana natural gas consumption data, flagged by SynMax, which may stem from LNG-bound gas (Gator Express pipeline feeding Venture Global's Plaquemines LNG) being misclassified as industrial use and double counted. If confirmed, U.S. demand could be overstated, potentially lowering natural gas prices. Lower prices could benefit utilities, industrials and materials sectors, with ETFs such as XLU, VPU, XLI and XLB cited as potential opportunities, though storage levels already sit about 219 Bcf above the five-year average.",
     "keywords": [
-      "stock market rotation",
-      "Dow Jones record high",
-      "oil prices decline",
-      "Federal Reserve",
-      "Kevin Warsh",
-      "technology sector weakness",
-      "financials strength",
-      "crude oil",
-      "Strait of Hormuz"
+      "EIA",
+      "natural gas demand",
+      "reporting error",
+      "Louisiana",
+      "LNG exports",
+      "Plaquemines LNG",
+      "Venture Global",
+      "SynMax",
+      "Texas Eastern Transmission",
+      "industrial consumption",
+      "natural gas prices",
+      "storage inventories",
+      "utilities ETF",
+      "industrials ETF",
+      "materials ETF"
     ],
     "insights": [
       {
-        "ticker": "TLN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock jumped 7.2% after closing a $2.55 billion acquisition of three Western PJM gas plants that is immediately accretive and adds over 15% to cash flow per share"
-      },
-      {
-        "ticker": "WDC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 7.0% following Monday's 16% rally, continuing upward momentum"
-      },
-      {
-        "ticker": "MRNA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 7.3% after announcing organizational revamp to prepare for multiple product launches in 2027-2028 and closely watched melanoma vaccine trial readout"
-      },
-      {
-        "ticker": "CBOE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 6.2% as competitors launched high-profile SpaceX equity options across rival exchanges, stoking fears of lost market share"
-      },
-      {
-        "ticker": "HUN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Cratered 17.9% after announcing all-stock merger with Olin Corp; investors greeted deal with skepticism due to exposure to soft, cyclical end-markets"
-      },
-      {
-        "ticker": "OLN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 7.5% following announcement of all-stock merger with Huntsman; investor skepticism due to cyclical market exposure"
-      },
-      {
-        "ticker": "XLF",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 1.6% as banks rallied ahead of Federal Reserve decision"
+        "ticker": "VG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as operator of the Plaquemines LNG terminal that may be linked to the misclassified gas volumes; the article does not state a direct financial impact on the company."
       },
       {
         "ticker": "XLU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Added 1.3% as defensive sector benefited from market rotation"
+        "sentiment_reasoning": "Lower natural gas prices could reduce input costs for gas-fired power producers, making utilities potential beneficiaries if the error is confirmed."
       },
       {
-        "ticker": "XLK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 1.7% as megacap and chip names retreated after Monday's rally"
+        "ticker": "VPU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "\u540c\u6837 benefits from potentially lower gas prices reducing operating expenses for gas-reliant power generators."
       },
       {
-        "ticker": "XLE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slipped 0.7% in sympathy with crude oil decline to $77/barrel"
+        "ticker": "XLI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Energy-intensive industrial companies could see lower production costs and improved margins, though benefits depend on individual exposure and pass-through ability."
+      },
+      {
+        "ticker": "XLB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Chemical and fertilizer makers using natural gas as fuel and feedstock could see reduced manufacturing costs and improved margins if gas prices fall."
       }
     ]
   },
   {
-    "id": "a8e98c0353a329c7c2f1dcbfcc999484d297812aba60fc556441a66766903fbe",
+    "id": "de35fe75a7b1c8207b58ff0ba6e1acf026414eda29ddecb95eec48b58806133b",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Nasdaq 100 Falls 1% As 30-Year Yields Spike To 19-Year Highs: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-19T18:08:24Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52672922/long-bond-19-year-high-chip-trade-unwinds-iran-standoff-markets-tuesday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Should You Invest in the First Trust Utilities AlphaDEX ETF (FXU)?",
+    "author": "Na",
+    "published_utc": "2026-12-16T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3046151/should-you-invest-in-the-first-trust-utilities-alphadex-etf-fxu?cid=CS-ZC-FT-sector_etf-3046151",
     "tickers": [
-      "QQQM",
-      "RSSL",
-      "AMZN",
-      "TSLA",
-      "GOOG",
-      "GOOGL",
-      "META",
-      "MSFT",
-      "NVDA",
+      "FXU",
+      "VPU",
+      "XLU",
+      "EIX",
+      "PCG",
+      "PCGpA",
+      "PCGpB",
+      "PCGpC",
+      "PCGpD",
+      "PCGpE",
+      "PCGpG",
+      "PCGpH",
+      "PCGpI",
+      "PCGpX",
+      "ED"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default31.jpg",
+    "description": "This Zacks report reviews the First Trust Utilities AlphaDEX ETF (FXU), a passively managed fund launched in 2007 that tracks the StrataQuant Utilities Index with about $742 million in assets. FXU has a 0.61% expense ratio, a 2.53% trailing dividend yield, roughly 95% exposure to utilities, and a 4.92% year-to-date gain as of 12/16/2026. Zacks gives FXU a Zacks ETF Rank of 4 (Sell) and calls it a poor choice for utilities exposure. The article recommends Vanguard Utilities Index Fund ETF Shares (VPU) and State Street Utilities Select Sector SPDR ETF (XLU) as better alternatives because of their lower expense ratios and larger asset bases.",
+    "keywords": [
+      "FXU",
+      "First Trust Utilities AlphaDEX ETF",
+      "Utilities sector ETF",
+      "AlphaDEX",
+      "StrataQuant Utilities Index",
+      "Zacks ETF Rank",
+      "expense ratio",
+      "dividend yield",
+      "VPU",
+      "XLU",
+      "beta",
+      "passive ETF"
+    ],
+    "insights": [
+      {
+        "ticker": "FXU",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The article gives FXU a Zacks ETF Rank of 4 (Sell), cites its 0.61% expense ratio as one of the more expensive in the space, and states it is not a great choice for utilities exposure."
+      },
+      {
+        "ticker": "VPU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article presents VPU as a better alternative, citing its low 0.09% expense ratio and $7.84 billion in assets."
+      },
+      {
+        "ticker": "XLU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article presents XLU as a better alternative, citing its very low 0.08% expense ratio and $22.45 billion in assets."
+      },
+      {
+        "ticker": "EIX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "EIX is mentioned only as FXU's largest holding at about 4.42% of assets, with no performance or outlook commentary."
+      },
+      {
+        "ticker": "PCG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "PCGpA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "PCGpB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "PCGpC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "PCGpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "PCGpE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "PCGpG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "PCGpH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "PCGpI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "PCGpX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "PCG is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      },
+      {
+        "ticker": "ED",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "ED is mentioned only as a top FXU holding, with no company-specific performance or outlook commentary."
+      }
+    ]
+  },
+  {
+    "id": "f2d2b3338cd6c12042116c0d95f65c11bcae5060c880ff9d58e6f3dfbe2de3dc",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Here's Why Investors Should Go Defensive Now: ETFs in Focus",
+    "author": "Na",
+    "published_utc": "2026-11-24T13:42:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3034471/here-s-why-investors-should-go-defensive-now-etfs-in-focus?cid=CS-ZC-FT-etf_news_and_commentary-3034471",
+    "tickers": [
+      "QQQ",
+      "SPY",
+      "DIA",
+      "XLP",
       "XLV",
       "XLU",
+      "ORCL",
+      "ORCLpD",
+      "META",
+      "METAM",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default92.jpg",
+    "description": "Major stock indices fell sharply last week as sticky inflation, Fed rate hike concerns, and geopolitical risks weighed on markets. U.S. companies are increasingly issuing new shares rather than buying back stock, adding supply pressure. Defensive sector ETFs are recommended as safer alternatives during market volatility.",
+    "keywords": [
+      "market downturn",
+      "inflation",
+      "Fed rate hikes",
+      "share issuance",
+      "defensive sectors",
+      "geopolitical risks",
+      "technical breakdown"
+    ],
+    "insights": [
+      {
+        "ticker": "QQQ",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Experienced worst week since March 2020 with Nasdaq Composite plunging 10%; down 0.8% year-to-date as of Nov. 22, 2026"
+      },
+      {
+        "ticker": "SPY",
+        "sentiment": "negative",
+        "sentiment_reasoning": "S&P 500 retreated 8.6% last week, broke below 200-day moving average triggering further selling; up only 1% year-to-date"
+      },
+      {
+        "ticker": "DIA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Dow Jones fell 8.1% last week and closed in correction territory; down 0.5% year-to-date"
+      },
+      {
+        "ticker": "XLP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as defensive exposure; consumer staples provide essential products people buy regardless of economic conditions"
+      },
+      {
+        "ticker": "XLV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as defensive exposure; healthcare services remain essential during market downturns"
+      },
+      {
+        "ticker": "XLU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as defensive exposure; utilities provide essential services with stable demand during volatility"
+      },
+      {
+        "ticker": "ORCL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recently issued new shares to raise capital, indicating potential concerns about valuation but no specific performance data provided"
+      },
+      {
+        "ticker": "ORCLpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recently issued new shares to raise capital, indicating potential concerns about valuation but no specific performance data provided"
+      },
+      {
+        "ticker": "META",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recently issued new shares to raise capital, indicating potential concerns about valuation but no specific performance data provided"
+      },
+      {
+        "ticker": "METAM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recently issued new shares to raise capital, indicating potential concerns about valuation but no specific performance data provided"
+      },
+      {
+        "ticker": "GOOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recently issued new shares to raise capital, indicating potential concerns about valuation but no specific performance data provided"
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recently issued new shares to raise capital, indicating potential concerns about valuation but no specific performance data provided"
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recently issued new shares to raise capital, indicating potential concerns about valuation but no specific performance data provided"
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recently issued new shares to raise capital, indicating potential concerns about valuation but no specific performance data provided"
+      }
+    ]
+  },
+  {
+    "id": "7f30ad3b47e0c710c43a25a253e728b2d184a8fa2d8dbda32fba37cff4686645",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Should You Invest in the iShares U.S. Utilities ETF (IDU)?",
+    "author": "Na",
+    "published_utc": "2026-11-24T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3034225/should-you-invest-in-the-ishares-u-s-utilities-etf-idu?cid=CS-ZC-FT-sector_etf-3034225",
+    "tickers": [
+      "IDU",
       "NEE",
       "NEEpN",
       "NEEpS",
@@ -120,460 +321,314 @@
       "NEEpU",
       "NEEpV",
       "NEEpW",
-      "D",
-      "XLE",
-      "XLP",
-      "XLB",
-      "XLY",
-      "PBW",
-      "GDX",
-      "JETS",
-      "HD",
-      "QCOM",
-      "AVGO",
-      "AMD",
-      "STX",
-      "MRVL",
-      "ALAB",
-      "MU",
-      "SNDK",
-      "SFM",
-      "KR",
-      "RKLB"
+      "SO",
+      "SOJC",
+      "SOJD",
+      "SOJE",
+      "SOJF",
+      "SOMN",
+      "SONN",
+      "DUK",
+      "DUKB",
+      "DUKH",
+      "DUKU",
+      "DUKpA",
+      "VPU",
+      "XLU"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/19/Treasury-Yields-Drive-Mortgage-Moves.jpeg",
-    "description": "U.S. stocks declined midday Tuesday as 30-year Treasury yields surged to 19-year highs amid an unresolved U.S.-Iran standoff keeping oil prices elevated. The Nasdaq 100 fell 1%, S&P 500 dropped 0.6%, and Russell 2000 slid 1.3%. Defensive sectors like healthcare and utilities outperformed, while chipmakers and clean energy faced significant losses. Mega-cap tech stocks including Amazon, Tesla, and Alphabet declined, though some semiconductor stocks like Marvell and Astera Labs rallied on analyst upgrades.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default222.jpg",
+    "description": "The iShares U.S. Utilities ETF (IDU) is a passively managed fund with $1.37 billion in assets, offering broad exposure to the utilities sector with a low 0.37% expense ratio and 2.33% dividend yield. The fund holds 50 companies with top positions in NextEra Energy (10.86%), Southern Company, and Duke Energy. With a beta of 0.54 and medium risk profile, IDU received a Zacks ETF Rank of 3 (Hold). Comparable alternatives include Vanguard Utilities Index Fund (VPU) with lower fees at 0.09% and State Street Utilities Select Sector SPDR ETF (XLU) at 0.08%.",
     "keywords": [
-      "Treasury yields",
-      "stock market decline",
-      "chipmakers",
-      "Iran standoff",
-      "oil prices",
-      "defensive sectors",
-      "semiconductor stocks"
+      "utilities ETF",
+      "passive management",
+      "dividend yield",
+      "expense ratio",
+      "sector exposure",
+      "diversification"
     ],
     "insights": [
       {
-        "ticker": "QQQM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Index fell 1% to 28,703, experiencing its third straight session of declines as AI infrastructure trade extended pullback"
-      },
-      {
-        "ticker": "RSSL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Worst performing major benchmark, sliding 1.3% to 2,740 as small caps caught brunt of yield move"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 3.3% as part of Magnificent Seven tech selloff amid rising yields and chipmaker trade unwinding"
-      },
-      {
-        "ticker": "TSLA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 2.8% as mega-cap tech stocks declined on Treasury yield spike"
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 2.0% amid broad-based tech sector losses"
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 2.0% amid broad-based tech sector losses"
-      },
-      {
-        "ticker": "META",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 1.2% as part of mega-cap tech selloff"
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Shed 1% amid tech sector weakness"
-      },
-      {
-        "ticker": "NVDA",
+        "ticker": "IDU",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Lost only 0.5%, holding up better than peers with earnings report on deck Wednesday"
+        "sentiment_reasoning": "The ETF is presented as a reasonable option with competitive features (low expense ratio, diversified holdings), but receives a Hold rating rather than a strong recommendation. Performance metrics are moderate, and it has more concentrated exposure than peers."
       },
       {
-        "ticker": "XLV",
+        "ticker": "NEE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding in IDU at 10.86% of assets, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "NEEpN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding in IDU at 10.86% of assets, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "NEEpS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding in IDU at 10.86% of assets, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "NEEpT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding in IDU at 10.86% of assets, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "NEEpU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding in IDU at 10.86% of assets, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "NEEpV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding in IDU at 10.86% of assets, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "NEEpW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as the largest holding in IDU at 10.86% of assets, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "SO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a top holding in the ETF, but no specific analysis or sentiment is provided."
+      },
+      {
+        "ticker": "SOJC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a top holding in the ETF, but no specific analysis or sentiment is provided."
+      },
+      {
+        "ticker": "SOJD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a top holding in the ETF, but no specific analysis or sentiment is provided."
+      },
+      {
+        "ticker": "SOJE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a top holding in the ETF, but no specific analysis or sentiment is provided."
+      },
+      {
+        "ticker": "SOJF",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a top holding in the ETF, but no specific analysis or sentiment is provided."
+      },
+      {
+        "ticker": "SOMN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a top holding in the ETF, but no specific analysis or sentiment is provided."
+      },
+      {
+        "ticker": "SONN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a top holding in the ETF, but no specific analysis or sentiment is provided."
+      },
+      {
+        "ticker": "DUK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as a top holding in the ETF, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "DUKB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as a top holding in the ETF, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "DUKH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as a top holding in the ETF, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "DUKU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as a top holding in the ETF, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "DUKpA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as a top holding in the ETF, but no specific performance commentary or sentiment is provided."
+      },
+      {
+        "ticker": "VPU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 1.3%, best-performing S&P 500 sector as defensive sectors outperformed amid market decline"
+        "sentiment_reasoning": "Presented as a competitive alternative with significantly lower expense ratio (0.09% vs IDU's 0.37%) and substantially larger assets ($8.12 billion), making it a more cost-efficient option."
       },
       {
         "ticker": "XLU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Added 0.8% on continued M&A buzz after NextEra Energy announced $67 billion acquisition of Dominion Energy"
+        "sentiment_reasoning": "Highlighted as an alternative with the lowest expense ratio (0.08%) and the largest asset base ($23.26 billion) among the three compared utilities ETFs."
+      }
+    ]
+  },
+  {
+    "id": "78f634649738c6808d63d1a96fa85cd32b675f6010094efe5bf770a681783191",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Utility ETFs to Buy as Data Center Electricity Usage Is Set to Double by 2030",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-20T16:58:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3033433/utility-etfs-to-buy-as-data-center-electricity-usage-is-set-to-double-by-2030?cid=CS-ZC-FT-etf_news_and_commentary-3033433",
+    "tickers": [
+      "D",
+      "NEE",
+      "NEEpN",
+      "NEEpS",
+      "NEEpT",
+      "NEEpU",
+      "NEEpV",
+      "NEEpW",
+      "AEP",
+      "SO",
+      "SOJC",
+      "SOJD",
+      "SOJE",
+      "SOJF",
+      "SOMN",
+      "DUK",
+      "DUKB",
+      "DUKH",
+      "DUKU",
+      "DUKpA",
+      "NRG",
+      "XLU",
+      "VPU",
+      "IDU"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/f8/4049.jpg",
+    "description": "Global data center electricity consumption is projected to double by 2030, with AI driving 75% of growth. This creates significant opportunities for utility companies and ETFs positioned in key markets like Texas and Virginia. Major utilities like Dominion Energy, NextEra Energy, Southern Company, Duke Energy, and American Electric Power are securing long-term contracts with hyperscalers, while utility ETFs like XLU, VPU, and IDU offer diversified exposure to this structural growth trend.",
+    "keywords": [
+      "data center electricity demand",
+      "AI infrastructure",
+      "utility stocks",
+      "utility ETFs",
+      "grid infrastructure investment",
+      "Texas data centers",
+      "Virginia data centers",
+      "hyperscaler contracts"
+    ],
+    "insights": [
+      {
+        "ticker": "D",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Serves Northern Virginia's 'Data Center Alley' with 54 GW of data center capacity in various stages of contracting, including 12 GW under executed agreements, representing 13% year-over-year growth."
       },
       {
         "ticker": "NEE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Announced largest U.S. power sector takeover with $67 billion acquisition of Dominion Energy, driving utilities sector gains"
+        "sentiment_reasoning": "Secured major contracts including $22 billion energy infrastructure facility for 5 GW data center campus and $3.3 billion funding for up to 10 GW of natural gas generation across Texas and Pennsylvania."
       },
       {
         "ticker": "NEEpN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Announced largest U.S. power sector takeover with $67 billion acquisition of Dominion Energy, driving utilities sector gains"
+        "sentiment_reasoning": "Secured major contracts including $22 billion energy infrastructure facility for 5 GW data center campus and $3.3 billion funding for up to 10 GW of natural gas generation across Texas and Pennsylvania."
       },
       {
         "ticker": "NEEpS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Announced largest U.S. power sector takeover with $67 billion acquisition of Dominion Energy, driving utilities sector gains"
+        "sentiment_reasoning": "Secured major contracts including $22 billion energy infrastructure facility for 5 GW data center campus and $3.3 billion funding for up to 10 GW of natural gas generation across Texas and Pennsylvania."
       },
       {
         "ticker": "NEEpT",
         "sentiment": "positive",
-        "sentiment_reasoning": "Announced largest U.S. power sector takeover with $67 billion acquisition of Dominion Energy, driving utilities sector gains"
+        "sentiment_reasoning": "Secured major contracts including $22 billion energy infrastructure facility for 5 GW data center campus and $3.3 billion funding for up to 10 GW of natural gas generation across Texas and Pennsylvania."
       },
       {
         "ticker": "NEEpU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Announced largest U.S. power sector takeover with $67 billion acquisition of Dominion Energy, driving utilities sector gains"
+        "sentiment_reasoning": "Secured major contracts including $22 billion energy infrastructure facility for 5 GW data center campus and $3.3 billion funding for up to 10 GW of natural gas generation across Texas and Pennsylvania."
       },
       {
         "ticker": "NEEpV",
         "sentiment": "positive",
-        "sentiment_reasoning": "Announced largest U.S. power sector takeover with $67 billion acquisition of Dominion Energy, driving utilities sector gains"
+        "sentiment_reasoning": "Secured major contracts including $22 billion energy infrastructure facility for 5 GW data center campus and $3.3 billion funding for up to 10 GW of natural gas generation across Texas and Pennsylvania."
       },
       {
         "ticker": "NEEpW",
         "sentiment": "positive",
-        "sentiment_reasoning": "Announced largest U.S. power sector takeover with $67 billion acquisition of Dominion Energy, driving utilities sector gains"
+        "sentiment_reasoning": "Secured major contracts including $22 billion energy infrastructure facility for 5 GW data center campus and $3.3 billion funding for up to 10 GW of natural gas generation across Texas and Pennsylvania."
       },
       {
-        "ticker": "D",
+        "ticker": "AEP",
         "sentiment": "positive",
-        "sentiment_reasoning": "Target of $67 billion acquisition by NextEra Energy, largest takeover in U.S. power sector"
+        "sentiment_reasoning": "Initiated Daleville Area Project to power Google Data Center Campus in Virginia, including new substation construction and transmission line upgrades."
       },
       {
-        "ticker": "XLE",
+        "ticker": "SO",
         "sentiment": "positive",
-        "sentiment_reasoning": "Ticked up 0.6% on firm crude print amid Iran standoff keeping oil prices elevated"
+        "sentiment_reasoning": "Georgia Power subsidiary supplies electricity to dozens of Georgia data centers and signed long-term agreement with OpenAI for AI data center in Effingham County."
       },
       {
-        "ticker": "XLP",
+        "ticker": "SOJC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rose 0.5% as defensive sector outperformed during market decline"
+        "sentiment_reasoning": "Georgia Power subsidiary supplies electricity to dozens of Georgia data centers and signed long-term agreement with OpenAI for AI data center in Effingham County."
       },
       {
-        "ticker": "XLB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 1.8%, among heaviest hit sectors on the day"
-      },
-      {
-        "ticker": "XLY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 1.6%, among heaviest hit sectors amid market decline"
-      },
-      {
-        "ticker": "PBW",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 4% as clean energy sector cratered amid rising yields"
-      },
-      {
-        "ticker": "GDX",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 3.7% in sympathy with gold falling 1.4% amid rising yields and stronger dollar"
-      },
-      {
-        "ticker": "JETS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 2.6% on fuel-cost concerns amid elevated oil prices"
-      },
-      {
-        "ticker": "HD",
+        "ticker": "SOJD",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rose 0.8% after beating Street estimates with Q1 EPS of $3.43 vs $3.41 expected and revenue of $41.77B vs $41.54B consensus"
+        "sentiment_reasoning": "Georgia Power subsidiary supplies electricity to dozens of Georgia data centers and signed long-term agreement with OpenAI for AI data center in Effingham County."
       },
       {
-        "ticker": "QCOM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 3.1% as chipmaker trade unwound amid crowded positioning"
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 1.9% as chipmaker sector faced losses from trade unwinding"
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 1% amid chipmaker sector weakness and crowded trade unwinding"
-      },
-      {
-        "ticker": "STX",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Extended weekly slide to roughly 10% after cautious storage outlook spooked AI infrastructure complex"
-      },
-      {
-        "ticker": "MRVL",
+        "ticker": "SOJE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 6.6% after Evercore ISI and Melius Research raised price targets ahead of May 27 earnings"
+        "sentiment_reasoning": "Georgia Power subsidiary supplies electricity to dozens of Georgia data centers and signed long-term agreement with OpenAI for AI data center in Effingham County."
       },
       {
-        "ticker": "ALAB",
+        "ticker": "SOJF",
         "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 10% on fresh price-target hikes from JPMorgan, RBC Capital, and Roth Capital, plus high-profile J.P. Morgan conference presentation"
+        "sentiment_reasoning": "Georgia Power subsidiary supplies electricity to dozens of Georgia data centers and signed long-term agreement with OpenAI for AI data center in Effingham County."
       },
       {
-        "ticker": "MU",
+        "ticker": "SOMN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Soared 4.5% amid selective semiconductor strength"
+        "sentiment_reasoning": "Georgia Power subsidiary supplies electricity to dozens of Georgia data centers and signed long-term agreement with OpenAI for AI data center in Effingham County."
       },
       {
-        "ticker": "SNDK",
+        "ticker": "DUK",
         "sentiment": "positive",
-        "sentiment_reasoning": "Edged 2.6% higher amid memory chip sector gains"
+        "sentiment_reasoning": "Signed contracts with multiple hyperscalers (Amazon, Microsoft, Google, Meta) for approximately 6.7 GW of new data center load across Carolinas systems."
       },
       {
-        "ticker": "SFM",
+        "ticker": "DUKB",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 6.3% as Bank of America's May 13 price-target lift to $100 fueled positive momentum on 2026 store-expansion plan"
+        "sentiment_reasoning": "Signed contracts with multiple hyperscalers (Amazon, Microsoft, Google, Meta) for approximately 6.7 GW of new data center load across Carolinas systems."
       },
       {
-        "ticker": "KR",
+        "ticker": "DUKH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 4.2% in sympathy with Sprouts as defensive consumer names caught a bid"
+        "sentiment_reasoning": "Signed contracts with multiple hyperscalers (Amazon, Microsoft, Google, Meta) for approximately 6.7 GW of new data center load across Carolinas systems."
       },
       {
-        "ticker": "RKLB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 7% in profit-taking after surging 34% earlier in month and hitting all-time high of $133.18 on May 14"
-      }
-    ]
-  },
-  {
-    "id": "bab571896a3939c39bc5a1117a55c72cb4f8eafef886fe7684b617b87d51c497",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Are Defensive Stocks the Right Call Heading Into a Slower Economy?",
-    "author": "James Brumley",
-    "published_utc": "2026-05-05T17:32:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/05/are-defensive-stocks-the-right-call-heading-into-a/?source=iedfolrf0000001",
-    "tickers": [
-      "VDC",
-      "XLP",
-      "XLU"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F868375%2Fworried-investor-looking-at-computer.jpg&w=1200&op=resize",
-    "description": "While defensive stocks like consumer staples and utilities are traditionally considered safer during economic downturns, the article argues that sector-wide defensive positioning no longer reliably works in modern markets. Historical data shows defensive sectors have frequently underperformed or lost value during recessions, requiring perfect timing to be effective. The author recommends selecting individual proven stocks rather than relying on defensive sector strategies.",
-    "keywords": [
-      "defensive stocks",
-      "economic slowdown",
-      "sector rotation",
-      "consumer staples",
-      "utilities",
-      "market timing",
-      "portfolio strategy"
-    ],
-    "insights": [
-      {
-        "ticker": "VDC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While mentioned as a traditional defensive holding, the article notes it lost value in 2001-2002 despite being marketed as defensive, undermining its reliability as a recession hedge."
-      },
-      {
-        "ticker": "XLP",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Similar to VDC, presented as a defensive option but historical performance shows it failed to protect investors during downturns, questioning its effectiveness."
-      },
-      {
-        "ticker": "XLU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The article highlights utilities' poor track record: lost 15% in 2008, gained less than 2% in 2022, and were worst performers in 2021 and 2023, demonstrating unreliable defensive characteristics."
-      }
-    ]
-  },
-  {
-    "id": "235418cdd54fe0a298e86f4d8ca6128b9fbd8232a8bfcf42ac700b229ac8253e",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "How to Profit and Grab Big Dividends as Activists Shake Up CEFs",
-    "author": "Michael Foster",
-    "published_utc": "2026-03-30T10:02:00Z",
-    "article_url": "https://www.investing.com/analysis/how-to-profit-and-grab-big-dividends-as-activists-shake-up-cefs-200677498",
-    "tickers": [
-      "CP",
-      "XLU"
-    ],
-    "amp_url": "https://m.investing.com/analysis/how-to-profit-and-grab-big-dividends-as-activists-shake-up-cefs-200677498?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "An activist battle between GAMCO Investors and Saba Capital Management over CEF board representation could lead to shrinking discounts in high-yielding closed-end funds. The article analyzes the Gabelli Utility Trust (GUT) and Saba funds, recommending investors focus on undervalued equity CEFs trading at discounts rather than trying to predict activist outcomes.",
-    "keywords": [
-      "activist investing",
-      "closed-end funds",
-      "CEF discounts",
-      "dividend yields",
-      "value investing",
-      "board representation",
-      "NAV returns"
-    ],
-    "insights": [
-      {
-        "ticker": "CP",
+        "ticker": "DUKU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Historical example of successful activist play where Bill Ackman's intervention more than doubled the stock price over five years, demonstrating the potential upside of activist-driven value unlocking."
+        "sentiment_reasoning": "Signed contracts with multiple hyperscalers (Amazon, Microsoft, Google, Meta) for approximately 6.7 GW of new data center load across Carolinas systems."
       },
       {
-        "ticker": "XLU",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Used as benchmark for GUT performance comparison. No direct investment recommendation, serves as performance reference point showing GUT's underperformance."
-      }
-    ]
-  },
-  {
-    "id": "59bd193dbe32a210d4650ec956b5e64054ce3b8109b57845f86e6355100692e1",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Nasdaq 100 Enters Correction As 30-Year Yields Near 5%: What's Moving Markets Friday?",
-    "author": "Piero Cingari",
-    "published_utc": "2026-03-27T17:09:48Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/03/51517275/iran-oil-price-today-nasdaq-correction-inflation-treasury-yields-stock-market-news-today-friday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "META",
-      "ASTS",
-      "DDOG",
-      "OKTA",
-      "FOUR",
-      "FOURpA",
-      "SRPT",
-      "U",
-      "ETR",
-      "TFX",
-      "CPB",
-      "GDX",
-      "XLE",
-      "XLP",
-      "XLU",
-      "XLY",
-      "IGV",
-      "FDN",
-      "JETS"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/27/Nasdaq-100-way-down.jpeg?width=1200&height=800&fit=crop",
-    "description": "U.S. equities tumbled to their lowest levels in nearly seven months on Friday as the Nasdaq 100 officially entered correction territory, down over 10% from January highs. The decline was driven by geopolitical tensions with Iran rejecting ceasefire options, surging crude oil prices, deteriorating consumer sentiment, and rising inflation expectations. The 30-year Treasury yield climbed to 4.958%, threatening to breach 5% for the first time since July 2025, while the Fed rate hike probability by December jumped to nearly 50%.",
-    "keywords": [
-      "market correction",
-      "Nasdaq 100",
-      "geopolitical tensions",
-      "Iran",
-      "crude oil",
-      "Treasury yields",
-      "inflation",
-      "consumer sentiment",
-      "safe-haven assets",
-      "sector rotation"
-    ],
-    "insights": [
-      {
-        "ticker": "META",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Extended steep three-day decline with additional 3.4% drop on Friday, cumulative loss of 10% since Wednesday due to mass layoffs and court ruling on addictive platforms for minors"
-      },
-      {
-        "ticker": "ASTS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Listed among Russell 1000 top losers with 6.48% decline on the day amid broad tech sector weakness"
-      },
-      {
-        "ticker": "DDOG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Software stock experiencing significant losses (6.66%) as iShares Expanded Tech-Software ETF declined 2.6% during market downturn"
-      },
-      {
-        "ticker": "OKTA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Software company down 6.61% as software sector led losses during Friday's market decline"
-      },
-      {
-        "ticker": "FOUR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Among Russell 1000 top losers with 7.46% decline amid broad market weakness and consumer discretionary sector pressure"
-      },
-      {
-        "ticker": "FOURpA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Among Russell 1000 top losers with 7.46% decline amid broad market weakness and consumer discretionary sector pressure"
-      },
-      {
-        "ticker": "SRPT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Listed among Russell 1000 top losers with 7.11% decline during market downturn"
-      },
-      {
-        "ticker": "U",
+        "ticker": "DUKpA",
         "sentiment": "positive",
-        "sentiment_reasoning": "Top gainer with 10.88% gain, outperforming broader market decline"
+        "sentiment_reasoning": "Signed contracts with multiple hyperscalers (Amazon, Microsoft, Google, Meta) for approximately 6.7 GW of new data center load across Carolinas systems."
       },
       {
-        "ticker": "ETR",
+        "ticker": "NRG",
         "sentiment": "positive",
-        "sentiment_reasoning": "Top gainer with 8.11% gain as utilities sector benefited from defensive rotation amid market stress"
-      },
-      {
-        "ticker": "TFX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Top gainer with 5.39% gain, benefiting from defensive sector rotation"
-      },
-      {
-        "ticker": "CPB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Top gainer with 5.32% gain as consumer staples sector gained 1.3% during defensive rotation"
-      },
-      {
-        "ticker": "GDX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 4.2% with strongest single-session gain in recent weeks as gold rebounded above $4,500 on safe-haven demand"
-      },
-      {
-        "ticker": "XLE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Advanced 1.9% as leading S&P 500 sector, benefiting from surging crude oil prices (WTI +3.9%, Brent +3.3%)"
-      },
-      {
-        "ticker": "XLP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 1.3% as investors rotated defensively into yield-bearing and non-cyclical plays"
+        "sentiment_reasoning": "Outlined $3.2 billion Texas data center power project with hyperscaler for 1.2 GW first phase, scalable to 2.4 GW."
       },
       {
         "ticker": "XLU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Added 1.6% as defensive sector benefited from investor rotation into yield-bearing plays amid market stress"
+        "sentiment_reasoning": "Offers diversified exposure to 31 utility companies with significant weightings in key beneficiaries (NEE 12.94%, SO 7.94%, DUK 7.42%, AEP 5.04%, D 4.34%), $23.35 billion AUM, low 8 bps fees, and high trading volume."
       },
       {
-        "ticker": "XLY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 1.7% as worst-performing sector, pressured by soaring energy costs and sharp drop in consumer confidence"
+        "ticker": "VPU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Provides broad exposure to 68 utility companies with strategic weightings in data center-focused utilities, $8.2 billion AUM, and low 9 bps fees."
       },
       {
-        "ticker": "IGV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 2.6% as software stocks led losses during market downturn"
-      },
-      {
-        "ticker": "FDN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 2.3% amid Meta's continued decline and broader internet sector weakness"
-      },
-      {
-        "ticker": "JETS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 1.2% as rising fuel costs from surging crude oil prices weighed on airlines"
+        "ticker": "IDU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Includes 46 U.S. utility companies with exposure to key data center beneficiaries, though smaller AUM ($1.36 billion) and higher fees (37 bps) compared to peers."
       }
     ]
   }

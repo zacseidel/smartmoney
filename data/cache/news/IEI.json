@@ -1,5 +1,87 @@
 [
   {
+    "id": "4624e3c3c9fb1dc5a1111a045202a19e7032af372725dc22bb30b8c4b6b820d9",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Should ETF Investors Flock to Municipal Bonds or Treasuries in 2026?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-08-03T21:01:01Z",
+    "article_url": "https://www.fool.com/coverage/etfs/2026/08/03/should-etf-investors-flock-to-municipal-bonds-or-treasuries-in-2026/?source=iedfolrf0000001",
+    "tickers": [
+      "MUB",
+      "IEI"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4db1f9dc6b521047b90577456a50b49560e87c49-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
+    "description": "The article compares two bond ETFs: iShares National Muni Bond ETF (MUB) and iShares 3-7 Year Treasury Bond ETF (IEI). MUB offers lower costs (0.05% expense ratio), stronger 5-year returns (5.4% vs 2.2%), and tax advantages, while IEI provides government backing and higher current yield (3.7% vs 3.2%). The article recommends MUB for investors seeking security with income, particularly those in high-income tax states.",
+    "keywords": [
+      "municipal bonds",
+      "treasury bonds",
+      "bond ETFs",
+      "fixed-income investing",
+      "tax-exempt income",
+      "expense ratios",
+      "dividend yield"
+    ],
+    "insights": [
+      {
+        "ticker": "MUB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "MUB is recommended as the better choice with lower expense ratio (0.05%), superior 5-year returns (5.4%), broader diversification (6,727 holdings), and tax advantages for investors. The article concludes MUB is the wiser choice for security with income."
+      },
+      {
+        "ticker": "IEI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "IEI is presented as a viable alternative with advantages including U.S. government backing, higher current yield (3.7%), and high liquidity. However, it has higher expense ratio (0.15%), lower returns, and is not recommended over MUB, making it a neutral but less favorable option."
+      }
+    ]
+  },
+  {
+    "id": "cc6ea877ebe99fc8d62dfa904c7bd3a69ba7c0e39fc3a5da46ffbd2f9ec74d93",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Which iShares Bond ETF Is the Better Buy: Treasury-Focused IEI or Corporate IGIB?",
+    "author": "Sara Appino",
+    "published_utc": "2026-07-23T19:25:43Z",
+    "article_url": "https://www.fool.com/coverage/etfs/2026/07/23/which-ishares-bond-etf-is-the-better-buy-treasury-focused-iei-or-corporate-igib/?source=iedfolrf0000001",
+    "tickers": [
+      "IEI",
+      "IGIB"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3f28864d917b18e124dc110dee6614eac0a6339c-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
+    "description": "The article compares two iShares bond ETFs: IEI (Treasury-focused) and IGIB (Corporate bonds). IGIB offers lower fees (0.04% vs 0.15%) and higher yields (4.90% vs 3.70%), but carries greater volatility with a 20.60% maximum drawdown over five years. IEI provides more stability and true equity diversification with only a 13.90% drawdown. The choice depends on investor priorities: IEI for stability and risk reduction, IGIB for income and cost efficiency.",
+    "keywords": [
+      "bond ETFs",
+      "Treasury bonds",
+      "corporate bonds",
+      "intermediate-term bonds",
+      "expense ratio",
+      "dividend yield",
+      "investment-grade",
+      "credit spreads",
+      "portfolio diversification"
+    ],
+    "insights": [
+      {
+        "ticker": "IEI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended for investors prioritizing stability and true diversification away from equity risk. Offers lower volatility (13.90% max drawdown), government backing, and moves independently of stock market during economic stress."
+      },
+      {
+        "ticker": "IGIB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended for income-focused investors seeking cost efficiency. Features significantly lower expense ratio (0.04%), higher yield (4.90%), and excellent diversification with 2,995 holdings, though with higher volatility (20.60% max drawdown)."
+      }
+    ]
+  },
+  {
     "id": "a448bdd97df2c0d5a9f0fcd5da3468853c7bdcead1c0f070bbb15062e0a1c256",
     "publisher": {
       "name": "The Motley Fool",
@@ -119,86 +201,6 @@
         "ticker": "IEI",
         "sentiment": "positive",
         "sentiment_reasoning": "IEI is positioned favorably for conservative investors due to its lower expense ratio (0.15%), lower volatility (beta 0.69), maximum capital preservation through Treasury-only focus, and significantly larger AUM ($18.7B) providing superior liquidity. Its passive management keeps costs minimal."
-      }
-    ]
-  },
-  {
-    "id": "e270a26f05603c13479cbebd51520d8eeca7a6ad1c2d64b17e5b4cb81c77c848",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Vanguard BND Offers Broader Bond Mix Than BlackRock's IEI",
-    "author": "Ad\u00e9 Hennis",
-    "published_utc": "2026-02-15T06:18:27Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/02/15/vanguard-bnd-offers-broader-bond-mix-than-blackrock-s-iei/?source=iedfolrf0000001",
-    "tickers": [
-      "BND",
-      "IEI"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff2894ef3e59a57033e3d12497757ed4ec0c197b2-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "The Vanguard Total Bond Market ETF (BND) and iShares 3-7 Year Treasury Bond ETF (IEI) both offer core bond exposure but differ in approach. BND provides broader investment-grade bond diversification with a lower 0.03% expense ratio, while IEI focuses exclusively on intermediate-term U.S. Treasuries with a 0.15% expense ratio. Both funds show similar one-year returns (~4.2%), but BND has experienced greater long-term drawdown over five years.",
-    "keywords": [
-      "bond ETF comparison",
-      "fixed-income investing",
-      "expense ratio",
-      "investment-grade bonds",
-      "U.S. Treasuries",
-      "dividend yield",
-      "portfolio diversification"
-    ],
-    "insights": [
-      {
-        "ticker": "BND",
-        "sentiment": "positive",
-        "sentiment_reasoning": "BND is highlighted for its significantly lower expense ratio (0.03% vs 0.15%), broader diversification across 15,000 securities, and strong AAA-rated bond holdings (72%). The article positions it as a better choice for long-term, cost-conscious investors seeking balanced bond exposure."
-      },
-      {
-        "ticker": "IEI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "IEI is presented as a viable alternative for investors preferring concentrated U.S. Treasury exposure with minimal credit risk and AA-rated bonds. However, it carries a higher expense ratio and shows worse five-year performance, making it a more specialized choice rather than an outright positive recommendation."
-      }
-    ]
-  },
-  {
-    "id": "360f480bb773382402a7f5211beccfbc9f33b769e020601237baaf90ba6af90e",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "FIGB Offers Higher Yield Than IEI With Broader Bond Mix but Lower 1-Year Return",
-    "author": "Sarah Sidlow",
-    "published_utc": "2026-02-08T20:31:03Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/02/08/figb-offers-higher-yield-than-iei-with-broader-bond-mix/?source=iedfolrf0000001",
-    "tickers": [
-      "FIGB",
-      "IEI"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff2894ef3e59a57033e3d12497757ed4ec0c197b2-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "The Fidelity Investment Grade Bond ETF (FIGB) offers a higher dividend yield and broader bond portfolio with 689 holdings across government and corporate debt, but charges double the expense ratio of the iShares 3-7 Year Treasury Bond ETF (IEI) and has underperformed IEI over the past four years with larger drawdowns. IEI provides a safer, more focused approach with exclusive U.S. Treasury exposure and lower costs.",
-    "keywords": [
-      "bond ETF comparison",
-      "investment-grade bonds",
-      "Treasury bonds",
-      "dividend yield",
-      "expense ratio",
-      "fixed income",
-      "portfolio diversification"
-    ],
-    "insights": [
-      {
-        "ticker": "FIGB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "FIGB offers advantages (higher yield of 4.15%, broader diversification with 689 holdings, 50% government backing) but is offset by disadvantages (higher expense ratio of 0.36%, lower 1-year return of 2.2%, larger maximum drawdown of -15.62%, underperformance vs IEI over 4 years). The mixed performance profile warrants a neutral stance."
-      },
-      {
-        "ticker": "IEI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "IEI demonstrates superior characteristics including lower expense ratio (0.15%), better 1-year return (2.7%), smaller maximum drawdown (-10.86%), exclusive U.S. Treasury backing offering maximum safety, and stronger 4-year performance ($941 vs $881 for FIGB). The article identifies it as 'the safer of the two' with a favorable risk-return profile."
       }
     ]
   }

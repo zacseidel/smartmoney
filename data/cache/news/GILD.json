@@ -1,323 +1,283 @@
 [
   {
-    "id": "0a649809c55b08e8b773ffe6cde3544e905cc152325ebf50a27b05e34cd10e41",
+    "id": "21546b539c424e929cb81b2bc0a8af2822bcf53e136c33ec9ad662f088670cfb",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Better Healthcare ETF: Invesco's Biotech-Focused IBBQ vs. iShares' Broad IYH",
-    "author": "Robert Izquierdo",
-    "published_utc": "2026-09-23T02:04:16Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/09/22/better-healthcare-etf-invesco-s-biotech-focused-ibbq-vs-ishares-broad-iyh/?source=iedfolrf0000001",
+    "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+    "author": "Rj Fulton",
+    "published_utc": "2026-12-22T22:54:02Z",
+    "article_url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/?source=iedfolrf0000001",
     "tickers": [
-      "IBBQ",
-      "IYH",
-      "LLY",
-      "JNJ",
-      "ABBV",
-      "AMGN",
-      "VRTX",
+      "NVDA",
+      "CDNS",
+      "FLO",
       "GILD"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3f28864d917b18e124dc110dee6614eac0a6339c-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The Invesco Nasdaq Biotechnology ETF (IBBQ) offers lower costs (0.19% expense ratio) and higher 1-year returns (44.6%), making it suitable for growth-focused investors willing to accept volatility. The iShares U.S. Healthcare ETF (IYH) provides broader diversification across 100 healthcare holdings with higher dividend yield (1.1%) and lower volatility, appealing to conservative investors seeking stability and income.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6bed94039085ab0e598f1900dcfa3ba0c2291f3d-3590x2680.jpg&w=1200&op=resize",
+    "description": "Wall Street closed lower on Tuesday as tighter U.S. restrictions on advanced semiconductor exports to China triggered a broad tech sell-off. The Nasdaq Composite fell 1.08% and the S&P 500 slipped 0.44%, while the Dow edged down 0.04%. Nvidia dropped 4.62% after a credit rating downgrade from S&P Global Ratings and the export restrictions, and Cadence Design Systems plunged 13.86% amid the chip sector sell-off. Flowers Foods surged 16.89% after activist investor Hestia Capital called for board and strategy changes, and Gilead Sciences rose 3.76% on accelerated FDA approval for its multiple myeloma cell therapy. Congress passed the Export Controls Modernization Act 331-0, which awaits presidential approval, raising concerns about weaker demand for U.S. chip suppliers.",
     "keywords": [
-      "ETF comparison",
-      "biotech exposure",
-      "healthcare sector",
-      "dividend yield",
-      "expense ratio",
-      "volatility",
-      "diversification"
+      "stock market",
+      "semiconductor",
+      "export controls",
+      "China",
+      "Nasdaq",
+      "S&P 500",
+      "AI stocks",
+      "chip restrictions",
+      "Nvidia",
+      "Cadence Design Systems",
+      "Flowers Foods",
+      "Gilead Sciences",
+      "Export Controls Modernization Act",
+      "Treasury yield",
+      "sell-off"
     ],
     "insights": [
       {
-        "ticker": "IBBQ",
+        "ticker": "NVDA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares fell 4.62% due to tighter proposed advanced chip export restrictions to China and a credit rating downgrade from S&P Global Ratings citing governance and regulatory concerns."
+      },
+      {
+        "ticker": "CDNS",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares plunged 13.86% as the broader semiconductor sell-off weighed heavily on chip design software companies, which may face weaker demand from Chinese customers."
+      },
+      {
+        "ticker": "FLO",
         "sentiment": "positive",
-        "sentiment_reasoning": "Lower expense ratio (0.19%), significantly higher 1-year returns (44.6%), and concentrated exposure to high-growth biotech sector. Suitable for growth-oriented investors despite higher volatility."
-      },
-      {
-        "ticker": "IYH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Broader diversification with 100 holdings, higher dividend yield (1.1%), lower volatility with smaller max drawdown (17.9%), and larger AUM ($3.9B). Better for conservative, income-focused investors."
-      },
-      {
-        "ticker": "LLY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as largest holding in IYH (14.57%). No specific performance commentary provided."
-      },
-      {
-        "ticker": "JNJ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Second-largest holding in IYH (10.30%). No specific performance commentary provided."
-      },
-      {
-        "ticker": "ABBV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Third-largest holding in IYH (7.40%). No specific performance commentary provided."
-      },
-      {
-        "ticker": "AMGN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Top holding in IBBQ (8.05%). No specific performance commentary provided."
-      },
-      {
-        "ticker": "VRTX",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Second-largest holding in IBBQ (7.98%). No specific performance commentary provided."
+        "sentiment_reasoning": "Shares surged 16.89% after activist investor Hestia Capital Management called for changes to the company's board and business strategy, signaling investor optimism about potential improvements."
       },
       {
         "ticker": "GILD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Third-largest holding in IBBQ (7.85%). No specific performance commentary provided."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares climbed 3.76% after receiving accelerated FDA approval for Zenddmya, a cell therapy for multiple myeloma, which supports its growth outlook."
       }
     ]
   },
   {
-    "id": "e22f4338056039a759cbc381ac4b72f9b7988a95672cccea4bbd31ff5d99b6dd",
+    "id": "5b032889f4df039d68bb9fb0d738cacbb8ce7c8c8655ba3310a0ff5bddf2a888",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Co-development Deals in Pharmaceuticals and Biotechnology 2016-2026 | Pharmaceutical Co-Development Deals Reshape R&D Strategies as Companies Share Risk, Costs and Commercial Opportunities",
-    "author": "Researchandmarkets.Com",
-    "published_utc": "2026-09-22T14:59:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/09/22/3366610/28124/en/co-development-deals-in-pharmaceuticals-and-biotechnology-2016-2026-pharmaceutical-co-development-deals-reshape-r-d-strategies-as-companies-share-risk-costs-and-commercial-opportun.html",
+    "title": "Meet the 3 Healthcare Stocks Crushing the \"Magnificent Seven\" in 2026",
+    "author": "Rick Orford",
+    "published_utc": "2026-12-21T18:23:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/21/meet-the-3-healthcare-stocks-crushing-the-magnificent-seven-in-2026/?source=iedfolrf0000001",
     "tickers": [
-      "AMGN",
-      "PFE",
-      "NVS",
-      "GILD",
-      "REGN"
+      "MRNA",
+      "RVMD",
+      "GILD"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
-    "description": "A comprehensive market research report analyzing co-development deals in pharmaceuticals and biotechnology from 2016-2026 has been released. The report covers deal structures, financial terms, the top 25 most active dealmakers, and provides access to actual SEC-filed contract documents. Co-development partnerships are highlighted as a strategic approach for companies to share R&D costs, risks, and commercial opportunities while accelerating product development timelines.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F173103391efb2348248ff67aa56435e673be5d27-2560x1707.jpg&w=1200&op=resize",
+    "description": "Moderna, Revolution Medicines, and Gilead Sciences have outperformed the Magnificent Seven in 2026, with the S&P 500 Magnificent 7 index down 8.4% through Dec. 16 while Moderna is up 649%, Revolution Medicines up 120%, and Gilead up 27%. Moderna is expanding beyond COVID-19 vaccines into personalized cancer vaccines with Merck, but its high price-to-sales ratio of about 36 and analyst hold ratings pose risks. Revolution Medicines won FDA approval for daraxonrasib (Rasonque) for RAS-driven cancers, with most analysts bullish, but it relies on a single approved drug and trades at about 184 times sales. Gilead is broadening into HIV prevention, oncology, and inflammatory diseases, trading at the lowest price-to-sales multiple (6.4) with most analysts rating it a buy, making it the most conservative of the three.",
     "keywords": [
-      "co-development deals",
-      "pharmaceutical partnerships",
-      "biotechnology",
-      "R&D strategy",
-      "deal structures",
-      "risk sharing",
-      "commercialization rights",
-      "milestone payments"
+      "Magnificent Seven",
+      "healthcare stocks",
+      "Moderna",
+      "Revolution Medicines",
+      "Gilead Sciences",
+      "personalized cancer vaccine",
+      "RAS inhibitor",
+      "daraxonrasib",
+      "lenacapavir",
+      "HIV prevention",
+      "price-to-sales ratio",
+      "analyst ratings",
+      "stock momentum"
     ],
     "insights": [
       {
-        "ticker": "AMGN",
+        "ticker": "MRNA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as one of the featured companies in the co-development deals report, indicating active participation in partnerships, but no specific deal performance or strategic implications mentioned."
+        "sentiment_reasoning": "The stock is up 649% in 2026 and its cancer vaccine pipeline with Merck is promising, but it trades at a price-to-sales ratio of about 36, 15 of 23 analysts rate it a hold, and the mean price target implies up to 24.8% downside, with risks in oncology commercialization and vaccine demand."
       },
       {
-        "ticker": "PFE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Included among featured companies in co-development activities, suggesting engagement in partnership strategies, but no specific deal outcomes or performance metrics provided."
-      },
-      {
-        "ticker": "NVS",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a featured company in the report's analysis of co-development dealmakers, but without specific deal details or strategic outcomes mentioned."
+        "ticker": "RVMD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "FDA approval of daraxonrasib and its launch in the U.S. are significant, and 26 of 27 analysts rate it a buy or strong buy with a mean target implying up to 54% upside. However, reliance on a single approved drug and a valuation of about 184 times sales add risk, tempering the outlook."
       },
       {
         "ticker": "GILD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned among companies engaged in co-development partnerships, but no specific deal information or performance indicators are provided in the article."
-      },
-      {
-        "ticker": "REGN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Featured in the list of active co-development dealmakers, indicating partnership activity, but lacking specific deal details or strategic implications."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Gilead is up 27% in 2026, has growth drivers in lenacapavir for HIV prevention and oncology, and 22 of 29 analysts rate it a buy or strong buy with a mean target implying up to 14.8% upside. Its low price-to-sales multiple of 6.4 and established business support stability, though competition and pricing pressure are risks."
       }
     ]
   },
   {
-    "id": "01944ea503843525d2354310322fb5fc8f9beca38f6d01306cb7945bbbadc328",
+    "id": "b2393bed4a138d627870af6226bd321fd712df13afeae2488cbba9d390f03c53",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Can AstraZeneca's Broad Pipeline Offset Recent Setbacks?",
+    "title": "AstraZeneca Looks to Rekindle Pipeline Momentum in 2027",
     "author": "Na",
-    "published_utc": "2026-09-18T13:23:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2991905/can-astrazeneca-s-broad-pipeline-offset-recent-setbacks?cid=CS-ZC-FT-analyst_blog|quick_take-2991905",
+    "published_utc": "2026-12-21T14:49:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048394/astrazeneca-looks-to-rekindle-pipeline-momentum-in-2027?cid=CS-ZC-FT-analyst_blog|quick_take-3048394",
     "tickers": [
       "AZN",
-      "IONS",
       "LLY",
+      "JNJ",
       "ABBV",
-      "MRK",
-      "GILD",
-      "JNJ"
+      "GILD"
     ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/39/612.jpg",
-    "description": "AstraZeneca's stock has declined following several late-stage pipeline failures including Wainua in ATTR-CM, Ultomiris in HSCT-TMA, volrustomig in NSCLC, and Etcamah in breast cancer. However, the company maintains a broad pipeline with over 20 expected high-value readouts in the next 18 months, particularly in oncology. The stock trades at a reasonable valuation of 16.29x forward earnings, below industry average, though 2026-2027 earnings estimates have been revised downward.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/13/11325.jpg",
+    "description": "AstraZeneca (AZN) suffered several late-stage pipeline setbacks in 2026, including failed phase III trials for Wainua in ATTR-CM, Ultomiris in transplant-associated thrombotic microangiopathy, and Ultomiris in kidney transplant recipients, plus discontinuation of volrustomig in NSCLC and Etcamah's failure in SERENA-4. Despite this, the company expects more than 20 key phase III readouts in 2027, with a combined non-risk-adjusted peak revenue opportunity above $20 billion, and FDA decisions for three candidates expected in the first half of 2027. Growth must offset patent expirations for Farxiga, Brilinta, Symbicort and Soliris. The stock is down 5.8% year to date versus a 16.6% industry gain, but trades at a discount on valuation (15.41 forward earnings vs. 18.10 for the industry), and the Zacks Rank is #3 (Hold).",
     "keywords": [
+      "AstraZeneca",
+      "AZN",
+      "phase III readouts",
       "pipeline setbacks",
-      "clinical trial failures",
-      "late-stage development",
-      "oncology",
-      "drug approvals",
-      "earnings estimates",
+      "2027 catalysts",
+      "patent expirations",
+      "generic competition",
+      "biosimilar competition",
+      "Wainua",
+      "Ultomiris",
+      "volrustomig",
+      "Etcamah",
       "valuation",
-      "regulatory decisions"
+      "Zacks Rank"
     ],
     "insights": [
       {
         "ticker": "AZN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Multiple phase III trial failures (Wainua, Ultomiris, volrustomig, Etcamah) across key programs, stock down 9.7% YTD, and significant downward revisions to 2026-2027 earnings estimates. Assigned Zacks Rank #5 (Strong Sell). However, negative sentiment is partially offset by deep pipeline with 20+ upcoming catalysts."
-      },
-      {
-        "ticker": "IONS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Co-developer of Wainua, which failed its phase III ATTR-CM study, eliminating a significant commercial expansion opportunity for the partnership."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Multiple 2026 late-stage failures and patent expirations weigh on growth, but a robust 2027 pipeline with over 20 phase III readouts, several near-term FDA decisions, and a reasonable valuation balance the outlook. The Zacks Rank of #3 (Hold) supports a neutral stance."
       },
       {
         "ticker": "LLY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point; AstraZeneca trades cheaper than Eli Lilly. No direct news impact."
+        "sentiment_reasoning": "Mentioned only as a large drugmaker whose valuation is higher than AstraZeneca's, with no specific performance or news developments discussed."
+      },
+      {
+        "ticker": "JNJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a large drugmaker trading at a higher valuation than AstraZeneca, with no specific performance or news developments discussed."
       },
       {
         "ticker": "ABBV",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point. No direct news impact."
-      },
-      {
-        "ticker": "MRK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point. No direct news impact."
+        "sentiment_reasoning": "Mentioned only as a large drugmaker trading at a higher valuation than AstraZeneca, with no specific performance or news developments discussed."
       },
       {
         "ticker": "GILD",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point. No direct news impact."
-      },
-      {
-        "ticker": "JNJ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point. No direct news impact."
+        "sentiment_reasoning": "Mentioned only as a large drugmaker trading at a higher valuation than AstraZeneca, with no specific performance or news developments discussed."
       }
     ]
   },
   {
-    "id": "97891d278c0dc60be52f878b6fd9f2818e0603fb6d85a5a727eb8c74930a818a",
+    "id": "f27625e1d971b6aca442480a689820f371999195850a34df1911bcefff0af3f0",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "J&J Up 18% in Three Months: Buy, Sell or Hold the Stock?",
+    "title": "Investors Heavily Search Gilead Sciences, Inc. (GILD): Here is What You Need to Know",
     "author": "Na",
-    "published_utc": "2026-09-18T13:05:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2991871/j-j-up-18-in-three-months-buy-sell-or-hold-the-stock?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-2991871",
+    "published_utc": "2026-12-17T13:00:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3046905/investors-heavily-search-gilead-sciences-inc-gild-here-is-what-you-need-to-know?cid=CS-ZC-FT-fundamental_analysis|most_searched_stocks_v1-3046905",
     "tickers": [
-      "JNJ",
-      "PTGX",
-      "LLY",
       "GILD"
     ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/12/31139.jpg",
-    "description": "Johnson & Johnson's stock has risen 18.3% in three months, driven by strong Innovative Medicine segment growth (6.2% organic), successful new drug launches (Icotyde, Imaavy, Inlexzo), and progress on talc litigation resolution. The company targets $100 billion in 2026 revenues and expects double-digit growth excluding Stelara impact. However, J&J faces headwinds from Stelara's patent expiration, MedTech slowdown, and upcoming generic competition for other drugs. Despite these challenges, analysts recommend staying invested given the company's diversified portfolio, strong pipeline, and confident guidance.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default3.jpg",
+    "description": "Gilead Sciences (GILD) shares have fallen 8.1% over the past month, underperforming the Zacks S&P 500 composite's -5.9% decline, while its industry gained 1.1%. Current-quarter EPS estimates ($1.12) have dipped 1.2% over 30 days, and the current fiscal year consensus was cut 7.1% in the same period, though revenue growth is expected at roughly 6-7% and Gilead has beaten EPS and revenue estimates in each of the last four quarters. The stock holds a Zacks Rank #3 (Hold), suggesting in-line performance with the broader market near term, and receives a C grade for valuation, indicating it trades at par with peers.",
     "keywords": [
-      "Johnson & Johnson",
-      "pharmaceutical growth",
-      "patent expiration",
-      "new drug launches",
-      "medical devices",
-      "talc litigation",
-      "earnings growth",
-      "pipeline strength"
+      "Gilead Sciences",
+      "GILD",
+      "Zacks Rank",
+      "earnings estimate revisions",
+      "EPS surprise",
+      "revenue growth",
+      "valuation",
+      "Zacks Value Style Score",
+      "HIV",
+      "hepatitis C",
+      "biomedical"
     ],
     "insights": [
       {
-        "ticker": "JNJ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong organic growth in Innovative Medicine (6.2%), successful new product launches with significant sales potential, $100 billion 2026 revenue target on track, talc litigation near resolution ($5.5B settlement), and confident guidance for double-digit growth excluding Stelara. Stock outperformance and rising analyst estimates support positive outlook despite near-term headwinds."
-      },
-      {
-        "ticker": "PTGX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Partnership with J&J on Icotyde, an oral IL-23 receptor inhibitor for plaque psoriasis with potential to become J&J's largest product ever with $10 billion in sales potential. Strong launch performance noted in recent quarters."
-      },
-      {
-        "ticker": "LLY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point, with J&J trading at lower P/E multiples than Eli Lilly. No specific performance or outlook information provided."
-      },
-      {
         "ticker": "GILD",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a valuation comparison point, with J&J trading at lower P/E multiples than Gilead. No specific performance or outlook information provided."
+        "sentiment_reasoning": "The article cites mixed signals: shares underperformed the S&P 500 over the past month and current-year EPS estimates were lowered, but the company has consistently beaten EPS and revenue consensus estimates, revenue growth is projected at about 6-7%, and the Zacks Rank #3 (Hold) and C valuation grade point to in-line expectations rather than a clear directional call."
       }
     ]
   },
   {
-    "id": "0addc55828bca67ae126292e47dc3dbe838b7157e1f630bf9f91bf388396d984",
+    "id": "57e42167becee6e4cc8923fb3d3c8c62a5970649cbc6d1c38694a7c8af1da497",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Should You Invest in the VanEck Biotech ETF (BBH)?",
+    "title": "Should You Invest in the Invesco Biotechnology & Genome ETF (PBE)?",
     "author": "Na",
-    "published_utc": "2026-09-16T10:20:02Z",
-    "article_url": "https://www.zacks.com/stock/news/2990326/should-you-invest-in-the-vaneck-biotech-etf-bbh?cid=CS-ZC-FT-sector_etf-2990326",
+    "published_utc": "2026-12-17T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3046789/should-you-invest-in-the-invesco-biotechnology-genome-etf-pbe?cid=CS-ZC-FT-sector_etf-3046789",
     "tickers": [
-      "BBH",
-      "AMGN",
+      "PBE",
+      "REGN",
       "GILD",
-      "VRTX",
-      "IBB",
-      "XBI"
+      "BIIB",
+      "XBI",
+      "IBB"
     ],
-    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default14.jpg",
-    "description": "The VanEck Biotech ETF (BBH) offers low-cost exposure to the biotech sector with a 0.35% expense ratio and $462.7 million in assets. The fund tracks the MVIS US Listed Biotech 25 Index and holds 26 companies with top holdings including Amgen, Gilead Sciences, and Vertex Pharmaceuticals. BBH has returned 21.89% year-to-date and 39.46% over the past year, but carries higher risk with a beta of 0.70 and 19.89% standard deviation. The fund received a Zacks ETF Rank of 2 (Buy).",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default25.jpg",
+    "description": "The article profiles the Invesco Biotechnology & Genome ETF (PBE), a passively managed fund launched in 2005 that tracks the Dynamic Biotech & Genome Intellidex Index and holds about 32 healthcare stocks. It has roughly $432 million in assets, a 0.59% expense ratio, and a 1.35% trailing dividend yield. Its top holdings are Regeneron, Gilead, and Biogen, and the top 10 make up about 50% of assets. The fund is up about 24.76% over the past year, with a beta of 0.71 and a three-year standard deviation of 20.29%, which the article calls high risk. Zacks gives PBE a Hold rating (ETF Rank 3), and the article compares it with the larger XBI (0.35% fee) and IBB (0.44% fee).",
     "keywords": [
-      "biotech ETF",
-      "healthcare sector",
-      "passive management",
-      "low expense ratio",
-      "concentrated holdings",
-      "sector exposure"
+      "PBE",
+      "Invesco Biotechnology & Genome ETF",
+      "sector ETF",
+      "healthcare",
+      "biotech",
+      "passive investing",
+      "expense ratio",
+      "Zacks ETF Rank",
+      "XBI",
+      "IBB"
     ],
     "insights": [
       {
-        "ticker": "BBH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The ETF is rated as a 'Buy' by Zacks with low expense ratio (0.35%), strong year-to-date and one-year returns (21.89% and 39.46% respectively), and transparent holdings. However, positive sentiment is tempered by concentrated exposure and higher risk profile."
+        "ticker": "PBE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article cites strong one-year returns (about 24.76%) and a top-25% sector rank, but it gives the fund a Hold (Rank 3) rating, a high-risk label based on its volatility, and only average size, so the overall view is balanced."
       },
       {
-        "ticker": "AMGN",
+        "ticker": "REGN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as the largest holding in BBH at 16.17% of assets, but no performance or fundamental analysis provided."
+        "sentiment_reasoning": "Regeneron is mentioned only as the largest holding, at about 5.86% of fund assets, with no company-specific performance or outlook discussed."
       },
       {
         "ticker": "GILD",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a top holding in BBH, but no specific analysis or sentiment indicators provided."
+        "sentiment_reasoning": "Gilead is named only as a second-tier holding in the fund, with no company-specific commentary."
       },
       {
-        "ticker": "VRTX",
+        "ticker": "BIIB",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding in BBH, but no performance metrics or analysis provided."
-      },
-      {
-        "ticker": "IBB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Presented as an alternative option with $10.28 billion in assets and 0.44% expense ratio, but no comparative advantage or disadvantage highlighted."
+        "sentiment_reasoning": "Biogen is mentioned only as one of the fund's key holdings, with no company-specific performance or outlook discussed."
       },
       {
         "ticker": "XBI",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as an alternative biotech ETF with $10.19 billion in assets and 0.35% expense ratio, comparable to BBH but no distinct advantages noted."
+        "sentiment_reasoning": "XBI is presented as an alternative with $10.14 billion in assets and a 0.35% expense ratio, with no performance judgment offered."
+      },
+      {
+        "ticker": "IBB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "IBB is presented as an alternative with $11.66 billion in assets and a 0.44% expense ratio, with no performance judgment offered."
       }
     ]
   }

@@ -1,5 +1,57 @@
 [
   {
+    "id": "4c600fad34a3930936895e6bed617a7b436bf563fc8eedf09411a2691e23fad8",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Most Beginning Investors Ignore Market Cap. That's a Costly Mistake.",
+    "author": "Thomas Niel",
+    "published_utc": "2026-09-30T09:15:00Z",
+    "article_url": "https://www.fool.com/investing/2026/09/30/begin-investors-ignore-market-cap-costly-mistake/?source=iedfolrf0000001",
+    "tickers": [
+      "NVDA",
+      "META",
+      "WTM",
+      "ABEV"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F888578%2Fgettyimages-1353595066-1200x800-5b2df79.jpg&w=1200&op=resize",
+    "description": "Beginning investors often mistake share price for a stock's true size and value, but market capitalization is the key metric to assess a company's scale and long-term potential. While market cap alone isn't sufficient for investment decisions, it provides crucial context when combined with valuation metrics like P/E and EV/EBITDA ratios. Smaller market cap stocks theoretically offer greater appreciation potential but come with higher volatility.",
+    "keywords": [
+      "market capitalization",
+      "share price",
+      "stock valuation",
+      "market cap classification",
+      "stock splits",
+      "investment metrics",
+      "long-term potential"
+    ],
+    "insights": [
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Used as an example of a megacap stock with over $5 trillion market cap. While praised for its AI-driven growth (surged over tenfold in 5 years), the article notes it will take considerably longer to achieve another tenfold valuation increase, suggesting limited near-term upside potential relative to its size."
+      },
+      {
+        "ticker": "META",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as part of the Magnificent Seven with a $1.9 trillion market cap. Used as a comparative example to illustrate how share price doesn't correlate with market cap; no specific investment recommendation or criticism provided."
+      },
+      {
+        "ticker": "WTM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Used as an example of a company with a high share price ($2,000+) but midsized market cap ($4.8 billion), demonstrating how share price can be arbitrary and unrelated to company size."
+      },
+      {
+        "ticker": "ABEV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cited as an example of a large-cap stock ($44 billion market cap) with a low share price (under $3), illustrating the impact of stock splits and price drops on share valuation metrics."
+      }
+    ]
+  },
+  {
     "id": "7e22c90eac8edfa9ddf2f4de92c5aeed6228839ac995ace04c793fe76b8198d3",
     "publisher": {
       "name": "GlobeNewswire Inc.",
@@ -143,79 +195,6 @@
         "ticker": "MAX",
         "sentiment": "positive",
         "sentiment_reasoning": "Contributed positive mark-to-market gains with climbing share price"
-      }
-    ]
-  },
-  {
-    "id": "a1bb1d83d422841518a4dca331381697cbbdf1d38200dcac4a50348da3ca8ca8",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Nasdaq Sell-Off: 5 Unstoppable Stocks to Buy That Can Protect Your Principal and Grow Your Wealth in an Unpredictable Market",
-    "author": "The Motley Fool",
-    "published_utc": "2024-08-09T08:06:00Z",
-    "article_url": "https://www.fool.com/investing/2024/08/09/nasdaq-sell-off-5-unstoppable-stocks-to-buy-wealth/?source=iedfolrf0000001",
-    "tickers": [
-      "T",
-      "TBB",
-      "TBC",
-      "TpA",
-      "TpC",
-      "AZO",
-      "WTM",
-      "JNJ"
-    ],
-    "image_url": "https://g.foolcdn.com/editorial/images/786257/stock-market-chart-crash-correction-buy-investment-planning-laptop-getty.jpg",
-    "description": "The article recommends 5 stocks that can protect investors' principal and grow their wealth during the Nasdaq sell-off: AT&T, AutoZone, NextEra Energy, White Mountains Insurance Group, and Johnson & Johnson.",
-    "keywords": [
-      "Nasdaq sell-off",
-      "unstoppable stocks",
-      "stock recommendations",
-      "market volatility"
-    ],
-    "insights": [
-      {
-        "ticker": "T",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights AT&T's strong operating performance, improved balance sheet, and ability to provide a basic necessity service, making it well-positioned to succeed in the current economic climate."
-      },
-      {
-        "ticker": "TBB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights AT&T's strong operating performance, improved balance sheet, and ability to provide a basic necessity service, making it well-positioned to succeed in the current economic climate."
-      },
-      {
-        "ticker": "TBC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights AT&T's strong operating performance, improved balance sheet, and ability to provide a basic necessity service, making it well-positioned to succeed in the current economic climate."
-      },
-      {
-        "ticker": "TpA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights AT&T's strong operating performance, improved balance sheet, and ability to provide a basic necessity service, making it well-positioned to succeed in the current economic climate."
-      },
-      {
-        "ticker": "TpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights AT&T's strong operating performance, improved balance sheet, and ability to provide a basic necessity service, making it well-positioned to succeed in the current economic climate."
-      },
-      {
-        "ticker": "AZO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article notes AutoZone's advantage in the growing demand for auto parts due to people keeping their vehicles longer, as well as its robust share repurchase program."
-      },
-      {
-        "ticker": "WTM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights White Mountains Insurance Group's strong track record of delivering returns to shareholders, its diversified insurance business, and its Berkshire Hathaway-like investment portfolio."
-      },
-      {
-        "ticker": "JNJ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article cites Johnson & Johnson's consistent growth in adjusted operating earnings, its defensive healthcare industry, and its focus on its higher-margin pharmaceutical segment as reasons for its recommendation."
       }
     ]
   }

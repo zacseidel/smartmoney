@@ -1,199 +1,235 @@
 [
   {
-    "id": "bae14008396fb8f0c6c1a2e51abe69a4a2dedadc21da56b7892c419209de7bbb",
+    "id": "39509ca58855653e4f454a798b65515b4fe61e169339fa4966e30233f1b76231",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Which Long-Term Bond ETF Is the Better Buy: iShares' IGLB or Its Treasury Rival TLT?",
-    "author": "Sara Appino",
-    "published_utc": "2026-06-16T15:35:28Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/06/16/which-long-term-bond-etf-is-the-better-buy-ishares-iglb-or-its-treasury-rival-tlt/?source=iedfolrf0000001",
+    "title": "Prediction: 1 of the Worst Investments of the Past 5 Years Could Be 1 of the Best in 2027.",
+    "author": "David Dierking",
+    "published_utc": "2026-12-20T13:02:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/20/predict-worst-investments-past-5-years-could-be-best-in-2027/?source=iedfolrf0000001",
     "tickers": [
-      "IGLB",
-      "TLT"
+      "TLT",
+      "VGLT",
+      "EDV"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3f28864d917b18e124dc110dee6614eac0a6339c-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The article compares two long-term bond ETFs: IGLB (10+ Year Investment Grade Corporate Bond ETF) and TLT (20+ Year Treasury Bond ETF). IGLB offers lower costs (0.04% vs 0.15% expense ratio), higher yields (5.20% vs 4.60%), and better 5-year returns ($908 vs $714 on $1,000 invested), while TLT provides pure government debt exposure with lower credit risk but higher interest rate sensitivity. The choice depends on whether investors prefer corporate credit risk or interest rate risk.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F704a433b15a6c8b0f36bf1b59e85fb698bbfb77a-3653x2033.jpg&w=1200&op=resize",
+    "description": "The article predicts long-term U.S. Treasury bonds, which have lost roughly a third of their value over five years due to aggressive Federal Reserve rate hikes, could rebound strongly in 2027 if growth and inflation cool. A 1% drop in long-term yields could yield about a 15% price gain for the iShares 20+ Year Treasury Bond ETF, given its roughly 15-year duration. The author favors the iShares 20+ Year Treasury Bond ETF and the Vanguard Long-Term Treasury ETF as wiser choices, while calling the higher-duration Vanguard Extended Duration Treasury ETF too volatile.",
     "keywords": [
-      "bond ETF",
-      "corporate bonds",
-      "treasury bonds",
-      "expense ratio",
-      "dividend yield",
-      "interest rate sensitivity",
-      "credit risk",
-      "long-duration bonds"
+      "Treasury bonds",
+      "long-term Treasuries",
+      "interest rates",
+      "duration",
+      "bond ETFs",
+      "Federal Reserve",
+      "yields",
+      "inflation",
+      "flight to safety",
+      "rate sensitivity"
     ],
     "insights": [
       {
-        "ticker": "IGLB",
+        "ticker": "TLT",
         "sentiment": "positive",
-        "sentiment_reasoning": "IGLB is presented as the superior choice with lower expense ratio (0.04%), higher dividend yield (5.20%), better 5-year performance ($908 vs $714), and lower maximum drawdown (-34.10% vs -43.70%), making it more cost-effective and rewarding for income-focused investors."
+        "sentiment_reasoning": "The author predicts double-digit returns in 2027 if yields fall, citing its roughly 15-year duration, 5.2% yield, and low 0.15% expense ratio, and names it a wiser option."
+      },
+      {
+        "ticker": "VGLT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Described as a wiser option with a 13.4-year duration offering lower rate sensitivity than TLT, a 5.33% dividend yield, and a very low 0.03% expense ratio, making it a reasonable choice if rates fall."
+      },
+      {
+        "ticker": "EDV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Offers the highest upside in a falling-rate environment with a 24-year duration, but the author views it as overly volatile and not suitable for most investors seeking to bet on rates."
+      }
+    ]
+  },
+  {
+    "id": "3fa8dab98d30bf2963af19f9898674e222051681d8c115764375b59cb1beb43f",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Is F/m US Treasury 30 Year Bond ETF (UTHY) a Strong ETF Right Now?",
+    "author": "Na",
+    "published_utc": "2026-11-23T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3033567/is-f-m-us-treasury-30-year-bond-etf-uthy-a-strong-etf-right-now?cid=CS-ZC-FT-smart_beta_etf-3033567",
+    "tickers": [
+      "TLH",
+      "TLT"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default19.jpg",
+    "description": "UTHY, a smart beta ETF tracking 30-year US Treasury bonds, has declined 2.9% year-to-date and 4.18% over the past year. With $226.59 million in assets and a 0.15% expense ratio, it offers a 4.98% dividend yield but has concentrated exposure with only 2 holdings. The article compares it to alternatives like TLH and TLT, which offer broader diversification and significantly larger asset bases.",
+    "keywords": [
+      "smart beta ETF",
+      "Treasury bonds",
+      "30-year bonds",
+      "expense ratio",
+      "dividend yield",
+      "Government Bond ETFs",
+      "market performance"
+    ],
+    "insights": [
+      {
+        "ticker": "TLH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "TLH is presented as a superior alternative with significantly larger assets ($14.28 billion), matching UTHY's competitive 0.15% expense ratio, and offering broader diversification through exposure to the 10-20 year Treasury segment rather than concentrated 30-year holdings."
+      },
+      {
+        "ticker": "TLT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "TLT is highlighted as the strongest alternative with the largest asset base ($48.11 billion), identical 0.15% expense ratio, and broader diversification across 20+ year Treasuries, making it a more attractive option for risk-averse investors seeking lower-cost exposure."
+      }
+    ]
+  },
+  {
+    "id": "6e5d4b568ef9bad87d688fad2b654999a6d998c6246b2cd9bb331232659dc1f1",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Which Long-Term Bond ETF Is the Better Buy: State Street\u2019s SPLB or iShares\u2019 TLT?",
+    "author": "Sara Appino",
+    "published_utc": "2026-11-11T22:55:01Z",
+    "article_url": "https://www.fool.com/coverage/etfs/2026/11/11/which-long-term-bond-etf-is-the-better-buy-state-street-s-splb-or-ishares-tlt/?source=iedfolrf0000001",
+    "tickers": [
+      "SPLB",
+      "TLT"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F497213577468110e4ae04f3160ed91a99378c474-1280x853.jpg&w=1200&op=resize",
+    "description": "The article compares two long-term bond ETFs: State Street's SPLB (corporate bonds) and iShares' TLT (Treasury bonds). SPLB offers a lower expense ratio (0.04% vs 0.15%), higher yield (6.3% vs 5.2%), and better 5-year performance with smaller drawdowns. TLT provides safer government-backed securities with higher liquidity. For most long-term investors willing to accept corporate credit risk, SPLB is recommended as the better buy due to lower costs and superior income generation.",
+    "keywords": [
+      "bond ETF",
+      "corporate bonds",
+      "Treasury bonds",
+      "expense ratio",
+      "dividend yield",
+      "long-term investing",
+      "interest rate sensitivity",
+      "credit risk"
+    ],
+    "insights": [
+      {
+        "ticker": "SPLB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "SPLB is recommended as the better buy for most long-term investors. It offers a significantly lower expense ratio (0.04%), higher dividend yield (6.3%), better 5-year performance ($840 vs $674 on $1,000 invested), smaller maximum drawdown (34.4% vs 43.7%), and greater diversification with 2,971 holdings."
+      },
+      {
+        "ticker": "TLT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "TLT is presented as a viable alternative with specific advantages: minimal default risk due to U.S. government backing, much larger asset base ($47.9B vs $1.2B) providing better liquidity, and suitability for risk-averse investors. However, it underperformed SPLB over 5 years and has higher fees, making it secondary choice for most investors."
+      }
+    ]
+  },
+  {
+    "id": "d8d5a0ae081de425cb823ab8a19ff9e7df73894abf1e00c3b9a5369868a1f20a",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Should You Invest in a Bond ETF Right Now? Here's What History Suggests.",
+    "author": "Todd Shriber",
+    "published_utc": "2026-10-13T13:30:00Z",
+    "article_url": "https://www.fool.com/investing/2026/10/13/should-you-invest-in-a-bond-etf-right-now-heres/?source=iedfolrf0000001",
+    "tickers": [
+      "BND",
+      "TLT",
+      "NVDA"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F890722%2Fgettyimages-513232938-1.jpg&w=1200&op=resize",
+    "description": "Despite bond ETF prices declining due to rising Treasury yields (now at 24-year highs), the article argues this may present a buying opportunity. High current yields allow investors to lock in attractive income rates, potentially offering value similar to buying stocks after price pullbacks. With yields around 5.3% on 10-year Treasuries, bond ETFs could help investors outpace inflation better than equity dividends.",
+    "keywords": [
+      "bond ETF",
+      "Treasury yields",
+      "fixed income",
+      "value investing",
+      "inflation protection",
+      "high yields"
+    ],
+    "insights": [
+      {
+        "ticker": "BND",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Highlighted as potentially appealing with a 5.1% 30-day SEC yield and 4.18% dividend yield. Positioned as a value opportunity for long-term investors seeking inflation protection and income generation despite recent price declines."
+      },
+      {
+        "ticker": "TLT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended for higher risk tolerance investors, offering a 5.6% 30-day yield. Despite being down 8.4% year-to-date, the article suggests the high yield presents value and income-locking opportunities in the current environment."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a market capitalization reference point for comparison with U.S. national debt; no investment recommendation or analysis provided."
+      }
+    ]
+  },
+  {
+    "id": "cb19b6bcadf02b955ad6af77918897b7172d7016e8734cfecb38025727e5013d",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Time for Inverse Bond ETFs as IMF Warns of Bond Market Risks?",
+    "author": "Na",
+    "published_utc": "2026-10-13T12:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3005793/time-for-inverse-bond-etfs-as-imf-warns-of-bond-market-risks?cid=CS-ZC-FT-etf_news_and_commentary-3005793",
+    "tickers": [
+      "TBT",
+      "TBF",
+      "PST",
+      "SJB",
+      "TLT"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/bd/484.jpg",
+    "description": "The IMF has warned that rising inflation, mounting public debt, and AI-related borrowing could trigger sharp spikes in government bond yields, potentially causing broader market losses. As yields climb to multidecade highs, inverse Treasury ETFs have gained significantly, offering exposure to bond market declines.",
+    "keywords": [
+      "IMF warning",
+      "bond market stress",
+      "rising yields",
+      "government debt",
+      "AI borrowing",
+      "inverse ETFs",
+      "Treasury bonds",
+      "financial stability"
+    ],
+    "insights": [
+      {
+        "ticker": "TBT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 20.3% year to date and 6.8% over the past month, benefiting from rising Treasury yields and bond market decline as warned by the IMF."
+      },
+      {
+        "ticker": "TBF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 10.3% year to date and 3.0% over the past month, gaining from the bond market rout driven by elevated yields."
+      },
+      {
+        "ticker": "PST",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 14.0% year to date and 2.8% over the past month, profiting from rising yields in the intermediate Treasury bond segment."
+      },
+      {
+        "ticker": "SJB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Up only 1.1% year to date and 0.8% over the past month, showing minimal gains compared to other inverse bond ETFs despite market stress."
       },
       {
         "ticker": "TLT",
         "sentiment": "negative",
-        "sentiment_reasoning": "TLT is portrayed unfavorably with higher expense ratio (0.15%), lower yield (4.60%), significantly worse 5-year returns, and severe interest rate sensitivity that caused nearly 50% peak-to-trough losses during 2022-2024 rate increases, contradicting typical assumptions about government bond safety."
-      }
-    ]
-  },
-  {
-    "id": "cbb17df2c46f7a0ad59f79c78bc2cfc3cdcdbc315b319b5b6106f9be41460956",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "VGLT vs. TLT: Which Treasury Bond ETF Is the Better Buy?",
-    "author": "Andy Gould",
-    "published_utc": "2026-06-14T12:11:21Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/06/14/vglt-vs-tlt-which-treasury-bond-etf-is-the-better-buy/?source=iedfolrf0000001",
-    "tickers": [
-      "VGLT",
-      "TLT"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe2a7a839652ce1e4b5e887767e5794b4ba7e66f4-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The Vanguard Long-Term Treasury ETF (VGLT) emerges as the more attractive option compared to the iShares 20+ Year Treasury Bond ETF (TLT) for long-term investors, primarily due to its significantly lower expense ratio of 0.03% versus TLT's 0.15%. While both funds offer similar dividend yields around 4.6%, VGLT has delivered better performance with higher 12-month returns and lower volatility, making it the more cost-efficient choice for buy-and-hold investors.",
-    "keywords": [
-      "Treasury Bond ETF",
-      "expense ratio",
-      "long-term investing",
-      "fixed income",
-      "interest rate sensitivity",
-      "dividend yield",
-      "bond duration"
-    ],
-    "insights": [
-      {
-        "ticker": "VGLT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "VGLT is presented as the superior choice with a significantly lower expense ratio (0.03% vs 0.15%), better 1-year returns (3.30% vs 2.89%), lower maximum drawdown over 5 years, and superior total return growth over the period. The article explicitly recommends it as the better long-term choice for cost-conscious investors."
-      },
-      {
-        "ticker": "TLT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "TLT is presented as a functional alternative but with notable disadvantages. While it offers similar dividend yields and serves the same core purpose, it carries a higher expense ratio, greater interest rate sensitivity due to longer duration, and has underperformed VGLT on recent returns and drawdown metrics. The comparison is factual rather than negative, but the fund is clearly positioned as the less attractive option."
-      }
-    ]
-  },
-  {
-    "id": "55c2a8c1166d4256804490f4209b897784f9ad4d590924b4f0e40b685d426875",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Don't Wait: Right Now Is an Excellent Opportunity to Rebalance Your Portfolio",
-    "author": "Adam Levy",
-    "published_utc": "2026-06-07T01:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/06/dont-wait-right-now-is-an-excellent-opportunity-to/?source=iedfolrf0000001",
-    "tickers": [
-      "TLT"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F873327%2Fgettyimages-antique-scale-with-one-side-higher-than-the-other.jpg&w=1200&op=resize",
-    "description": "With stocks up 27% over the past year while bonds have stagnated, many portfolios have become unbalanced. Despite strong corporate earnings and market performance, the risk premium for stocks has compressed to historically low levels, suggesting mean reversion may occur. Investors should consider rebalancing now by taking gains on stocks and buying bonds at lower prices.",
-    "keywords": [
-      "portfolio rebalancing",
-      "stock market performance",
-      "bonds",
-      "risk premium",
-      "earnings growth",
-      "interest rates",
-      "asset allocation"
-    ],
-    "insights": [
-      {
-        "ticker": "TLT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Bonds have underperformed recently but are now attractively priced. The article recommends buying bonds on the cheap as part of portfolio rebalancing, suggesting better relative value ahead."
-      }
-    ]
-  },
-  {
-    "id": "dfa169b5a307652f226091ea41acfca38590f9b7ae17daaa1d7e74220f9600a2",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "EXCLUSIVE: The Biggest Risk To S&P 500's Historic Run Could Be One Number: 5%",
-    "author": "Surbhi Jain",
-    "published_utc": "2026-05-22T17:22:29Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52752358/stock-market-analysis-sp-500-biggest-risk-yields?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "EDV",
-      "TLT"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/22/SP-500-Set-To-Surge-Like-Never-Before-Be.jpeg",
-    "description": "WisdomTree's Kevin Flanagan warns that a 10-year Treasury yield reaching 5% could pose a significant threat to the S&P 500's rally. As Treasury yields have climbed to 4.57% amid inflation concerns from Middle East tensions, higher yields reduce the appeal of equities and pressure stock valuations, particularly for growth-oriented sectors. While stocks continue near record highs, the bond market may be signaling that investors should prepare for sustained elevated interest rates.",
-    "keywords": [
-      "S&P 500",
-      "Treasury yields",
-      "10-year yield",
-      "inflation",
-      "interest rates",
-      "stock valuations",
-      "bond market",
-      "Federal Reserve",
-      "growth stocks"
-    ],
-    "insights": [
-      {
-        "ticker": "EDV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The ETF is mentioned as a tool investors have used to position for declining interest rates, but the article suggests this thesis could be complicated by sustained higher yields, creating uncertainty about its performance outlook."
-      },
-      {
-        "ticker": "TLT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Similar to EDV, this ETF is mentioned as a fixed-income positioning tool, but faces uncertainty if rates remain elevated for longer than expected."
-      }
-    ]
-  },
-  {
-    "id": "cec148137d4e97e1530b1975320e52ee3e1f3fa1a48472b5831f722da18384dd",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Nike Stock Soars As Energy Prices And Bond Yields Drop",
-    "author": "Evette Mitkov",
-    "published_utc": "2026-05-20T19:07:16Z",
-    "article_url": "https://www.benzinga.com/trading-ideas/movers/26/05/52702102/nike-stock-soars-as-energy-prices-and-bond-yields-drop?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "NKE",
-      "TLT"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/20/Nike-Q2-Earnings-Slip.jpeg",
-    "description": "Nike shares climbed 4.08% to $44.15 as consumer discretionary stocks benefited from falling energy prices and easing Treasury yields. WTI crude dropped 5.1% to $98.83 and the 10-year Treasury yield slipped to 4.59%, reducing borrowing costs and competition from government debt. However, Nike remains technically challenged, trading 6.2% below its 50-day moving average and 29.52% down over the past 12 months, with key resistance at $47.00.",
-    "keywords": [
-      "Nike stock",
-      "energy prices",
-      "bond yields",
-      "consumer discretionary",
-      "crude oil",
-      "Treasury yields",
-      "technical analysis",
-      "moving averages"
-    ],
-    "insights": [
-      {
-        "ticker": "NKE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While Nike shares rose 4.08% on favorable macro conditions (falling energy prices and yields), the article emphasizes this is early stabilization rather than a confirmed trend reversal. The stock remains significantly underperforming (down 29.52% YoY) and faces substantial technical headwinds with the death cross still in place and price well below key moving averages."
-      },
-      {
-        "ticker": "TLT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The ETF received significant inflows of $652.41 million on May 19 and approximately $1.7 billion over the past month, reflecting investor positioning for a more stable rate environment as long-term yields eased."
+        "sentiment_reasoning": "Lost approximately 10% over the past six months due to rising Treasury yields and bond market decline as warned by the IMF."
       }
     ]
   }

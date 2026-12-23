@@ -1,380 +1,205 @@
 [
   {
-    "id": "f7094b12a36666eb6460bc384ddf973f064a584ea0de1cf58d80a097d8fb5365",
+    "id": "bde73b1a418c807199fec92269a5fe9fbdaeb8a6067379a4728d437df15d220a",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Nasdaq Tops 29,000 Records, Micron Soars 13%: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-08T17:36:32Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52422543/nasdaq-100-record-highs-tech-rally-semiconductor-performance-micron-best-week-since-2008-friday-?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Cracker Barrel vs. Texas Roadhouse: Which Stock Is a Better Buy?",
+    "author": "Na",
+    "published_utc": "2026-12-21T16:19:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048485/cracker-barrel-vs-texas-roadhouse-which-stock-is-a-better-buy?cid=CS-ZC-FT-analyst_blog|comparison_of_stocks-3048485",
     "tickers": [
-      "MU",
-      "SNDK",
-      "NET",
-      "HUBS",
-      "UPWK",
-      "AMD",
-      "QCOM",
-      "INTC",
-      "AMAT",
-      "INOD",
-      "RKLB",
-      "FROG",
-      "SYNA",
-      "AKAM",
-      "TXRH",
-      "MNST",
-      "DBX",
-      "EXPE",
-      "TOST",
-      "CRWV",
-      "MELI",
-      "SOUN",
-      "SOUNW",
-      "MSI",
-      "SMH",
-      "SOXX",
-      "XLK",
-      "XLV"
+      "CBRL",
+      "TXRH"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/08/New-York--Ny--Usa---August-21--2022-The-.jpeg?width=1200&height=800&fit=crop",
-    "description": "U.S. equities reached fresh record highs on Friday, with the Nasdaq 100 jumping 1.6% above 29,000 and the S&P 500 climbing 0.8% to near 7,400. A strong April jobs report (115,000 jobs added) and a semiconductor rally led gains, with Micron Technology surging 13.5% for its best week since 2008. However, mixed earnings results saw software stocks stumble, with Cloudflare and HubSpot falling over 20% on weak guidance.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/1a/1039.jpg",
+    "description": "The article compares Cracker Barrel (CBRL) and Texas Roadhouse (TXRH) in the casual dining sector. Cracker Barrel's turnaround is gaining traction, with fiscal first-quarter comparable restaurant sales up 5.8%, rising loyalty membership, improved retail sales, margin recovery, and debt down $208.1 million, though no new restaurants are planned for fiscal 2027. Its fiscal 2027 EPS estimates have risen 68% over 60 days, and it trades at a steep forward P/S discount (0.42) versus Texas Roadhouse (1.69). Texas Roadhouse shows steady comparable sales growth of 4.3% and a strong development pipeline, but faces commodity and labor inflation, moderating sales in early fourth quarter, downward 2027 earnings revisions, and roughly $425 million in planned capital expenditures. The article concludes Cracker Barrel offers the more compelling risk-reward profile (Zacks Rank #1), while Texas Roadhouse warrants a more measured approach (Zacks Rank #3).",
     "keywords": [
-      "Nasdaq record high",
-      "semiconductor rally",
-      "jobs report",
-      "Micron Technology",
-      "tech sector leadership",
-      "earnings results",
-      "market volatility"
+      "Cracker Barrel",
+      "Texas Roadhouse",
+      "casual dining",
+      "turnaround",
+      "comparable sales",
+      "earnings estimates",
+      "valuation",
+      "price-to-sales",
+      "restaurant development",
+      "commodity inflation",
+      "Zacks Rank",
+      "risk-reward"
     ],
     "insights": [
       {
-        "ticker": "MU",
+        "ticker": "CBRL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Stock rallied 13.5% on the session with week-to-date gains of 35%, marking its best week since December 2008. Strong momentum in memory-linked chipmaker sector."
-      },
-      {
-        "ticker": "SNDK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Soared 13% in sympathy with semiconductor rally, with year-to-date gains of 450%."
-      },
-      {
-        "ticker": "NET",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 23% despite beating earnings estimates, due to announced layoffs tied to AI-first strategy shift."
-      },
-      {
-        "ticker": "HUBS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell more than 20% on weak forward guidance despite earnings results."
-      },
-      {
-        "ticker": "UPWK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined more than 20% on weak guidance."
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 7.9% on strong semiconductor sector momentum and outsized moves."
-      },
-      {
-        "ticker": "QCOM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 9.3% as part of semiconductor sector strength."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Advanced 7.4% benefiting from semiconductor sector rally."
-      },
-      {
-        "ticker": "AMAT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 5.5% as part of semiconductor equipment sector strength."
-      },
-      {
-        "ticker": "INOD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Soared 77% on strong AI-related demand and massive EPS beat."
-      },
-      {
-        "ticker": "RKLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 27% on record revenue and upbeat guidance."
-      },
-      {
-        "ticker": "FROG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 24% after topping earnings estimates."
-      },
-      {
-        "ticker": "SYNA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied approximately 20% on strong earnings results and guidance."
-      },
-      {
-        "ticker": "AKAM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied approximately 20% on strong earnings results and guidance."
+        "sentiment_reasoning": "Comparable sales rose 5.8%, traffic and check grew, retail sales up 6%, labor costs fell 150 basis points, debt declined sharply, earnings estimates rose 68% in 60 days, and the stock trades at a deep valuation discount. The article rates it a Zacks Rank #1 (Strong Buy) and the preferred pick, though no new openings are planned and shares have already rallied 44%."
       },
       {
         "ticker": "TXRH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 15% on positive earnings results."
-      },
-      {
-        "ticker": "MNST",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 15% on positive earnings results."
-      },
-      {
-        "ticker": "DBX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 13% on positive earnings results."
-      },
-      {
-        "ticker": "EXPE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 7% despite 56.8% EPS beat and revenue topping estimates, due to weak travel commentary."
-      },
-      {
-        "ticker": "TOST",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 15% on negative earnings results."
-      },
-      {
-        "ticker": "CRWV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 14% on negative market sentiment."
-      },
-      {
-        "ticker": "MELI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 12% on negative market sentiment."
-      },
-      {
-        "ticker": "SOUN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined approximately 11% on negative market sentiment."
-      },
-      {
-        "ticker": "SOUNW",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined approximately 11% on negative market sentiment."
-      },
-      {
-        "ticker": "MSI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell approximately 11% on negative market sentiment."
-      },
-      {
-        "ticker": "SMH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged on outsized moves in semiconductor stocks driven by sector rally."
-      },
-      {
-        "ticker": "SOXX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged on outsized moves in semiconductor stocks driven by sector rally."
-      },
-      {
-        "ticker": "XLK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Ripped 2.6% to fresh highs, outpacing all other sector groups with best six-week run on record."
-      },
-      {
-        "ticker": "XLV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slipped 0.7% as biotech and managed-care names underperformed."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Third-quarter comparable sales rose 4.3%, restaurant-level margins improved, and the development pipeline and franchise expansion are strong. However, sales growth slowed to 1.5% early in the fourth quarter, 2027 EPS estimates fell 5.6%, commodity and labor inflation are expected, and heavy capital spending is planned. The article rates it Zacks Rank #3 (Hold), warranting a measured approach."
       }
     ]
   },
   {
-    "id": "6729999e3746c4a8d4f8393876e636bde76da790a0b0ccace0c28c33d921f14d",
+    "id": "4d9bdf66fe08c8122f491d1e29eb07d5dd840c09c49159be6d83e041e6151ab4",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Texas Roadhouse, Inc. to Announce First Quarter Earnings on May 7, 2026",
+    "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble",
+    "author": "Micah Zimmerman",
+    "published_utc": "2026-12-16T21:19:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/16/the-smartest-consumer-stocks-to-buy-while-tech-stocks-stumble/?source=iedfolrf0000001",
+    "tickers": [
+      "TXRH",
+      "DPZ"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc08780b0274d97dd29d42e168f639bd4e48bd8d3-3999x2666.jpg&w=1200&op=resize",
+    "description": "The Nasdaq Composite fell more than 3% on Dec. 10, 2026, after worries about financing for AI companies. The author argues that restaurant stocks, which have no AI financing exposure, offer a useful alternative. Texas Roadhouse has posted positive comparable sales in every quarter of 2026 despite a social media hoax, and plans about 35 new company restaurants in 2027. Domino's has weak U.S. same-store sales (0.3%) but growing orders and profit, so the author sees it as a smaller, patient position. The author suggests starting with Texas Roadhouse and dollar-cost averaging into both.",
+    "keywords": [
+      "consumer stocks",
+      "restaurant stocks",
+      "tech stocks",
+      "AI financing",
+      "Nasdaq",
+      "Texas Roadhouse",
+      "Domino's Pizza",
+      "same-store sales",
+      "comparable sales",
+      "dollar-cost averaging",
+      "franchise model",
+      "consumer discretionary"
+    ],
+    "insights": [
+      {
+        "ticker": "TXRH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Q3 revenue rose 9.5% to $1.57 billion and EPS rose 8.6% to $1.36. Every brand posted positive comparable sales in every 2026 quarter. The September slowdown from a hoax was reportedly found false, comps were up 1.5% in early Q4, and the company plans about 35 openings in 2027. Beef inflation is a risk, but the author views the brand as dented, not broken."
+      },
+      {
+        "ticker": "DPZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "U.S. same-store sales grew only 0.3% and customers bought fewer items per order, which the author calls weak. Orders grew for carryout and delivery, income from operations rose 8.5% (excluding currency and refranchising effects), and the company added a net 175 stores. The author calls it the trickier pick and recommends only a smaller, patient position until sales improve."
+      }
+    ]
+  },
+  {
+    "id": "93c1360669733afd7e3a42d7f53dec87ba56f1d401ff3a363004182715671d20",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "CAKE's Younger Guest Appeal: Can It Sustain Brand Relevance?",
     "author": "Na",
-    "published_utc": "2026-04-09T13:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/09/3271003/0/en/Texas-Roadhouse-Inc-to-Announce-First-Quarter-Earnings-on-May-7-2026.html",
+    "published_utc": "2026-11-16T14:02:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3030343/cake-s-younger-guest-appeal-can-it-sustain-brand-relevance?cid=CS-ZC-FT-analyst_blog|quick_take-3030343",
+    "tickers": [
+      "CAKE",
+      "EAT",
+      "TXRH"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b1/1922.jpg",
+    "description": "The Cheesecake Factory is successfully attracting younger guests through social media engagement, menu innovation, and digital initiatives. Q3 2026 results showed comparable sales growth of 15.2% and traffic growth of 9.5%, outperforming casual dining peers. The stock trades at a forward P/S ratio of 1.24 below the industry average of 3.25, with 2026 EPS estimates rising 24.9%, earning a Zacks Rank #2 (Buy) rating.",
+    "keywords": [
+      "casual dining",
+      "younger consumers",
+      "social media marketing",
+      "menu innovation",
+      "digital engagement",
+      "comparable sales growth",
+      "restaurant industry",
+      "valuation"
+    ],
+    "insights": [
+      {
+        "ticker": "CAKE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong Q3 2026 performance with 15.2% comparable sales growth and 9.5% traffic growth outperforming industry peers. Successful digital initiatives and younger consumer engagement strategy. Stock valuation attractive at 1.24 forward P/S ratio below industry average. 2026 EPS estimates rising 24.9% with Zacks Rank #2 (Buy) rating."
+      },
+      {
+        "ticker": "EAT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Successfully attracting younger consumers through viral social media campaigns (Triple Dipper on TikTok) and menu innovation with value-focused offerings, demonstrating effective digital engagement strategy."
+      },
+      {
+        "ticker": "TXRH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Effectively building brand relevance among younger consumers through emphasis on food quality, hospitality, engaging restaurant atmosphere, and social media promotion, demonstrating strong traditional restaurant strengths."
+      }
+    ]
+  },
+  {
+    "id": "c3459447608d6b6c106c8dabba2a97ace07a5dc141bfed4ba0fedb7b30cbeed3",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Texas Roadhouse: 3 Key Takeaways for Long-Term Investors",
+    "author": "The Motley Fool Team",
+    "published_utc": "2026-11-06T10:22:15Z",
+    "article_url": "https://www.fool.com/earnings/takeaways/2026/11/06/texas-roadhouse-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
     "tickers": [
       "TXRH"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/f47d8d9e-49a2-4d13-b1aa-93e6b3e1ac00",
-    "description": "Texas Roadhouse, Inc. announced it will release first quarter 2026 financial results on May 7, 2026, followed by a conference call. The company also appointed Lisa Ingram to its Board of Directors. Texas Roadhouse operates over 820 restaurants across 49 states, one U.S. territory, and ten foreign countries.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize",
+    "description": "Texas Roadhouse reported Q3 2026 revenue of $1.6 billion with 9.5% growth and 4.3% same-store sales increase. The company is expanding internationally through franchise agreements in Vietnam and Japan, implementing proprietary mobile POS technology in 100 stores, and planning to open 35 company-owned restaurants in 2027. Management noted positive traffic momentum heading into Q4 with improving sales trends.",
     "keywords": [
-      "earnings release",
-      "Q1 2026",
-      "board appointment",
-      "casual dining",
+      "Texas Roadhouse",
+      "Q3 2026 earnings",
+      "international expansion",
+      "franchise agreements",
+      "mobile POS technology",
+      "same-store sales growth",
       "restaurant expansion"
     ],
     "insights": [
       {
         "ticker": "TXRH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The article contains routine corporate announcements regarding earnings release scheduling and board appointment. No financial performance data, growth metrics, or material business developments are disclosed that would indicate positive or negative sentiment. These are standard administrative announcements."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong Q3 revenue growth of 9.5% to $1.6 billion, positive same-store sales increase of 4.3%, strategic international expansion into Vietnam and Japan without heavy capital investment, proprietary technology improvements in 100 stores, and management commentary indicating improving traffic momentum and positive sales trends heading into Q4 all support a positive outlook for long-term investors."
       }
     ]
   },
   {
-    "id": "5678fea8de832fdf0107c684e15ed2d20a155a8a180f1ee3246dba760edaf0ee",
+    "id": "c55d20c2da50fdba36ab0775ca6ce3aa1104e73c9618d15c2d7d2693ec117ea0",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Chili's Is Winning on Value, Yet Its Parent Company's Stock Still Looks Cheap",
-    "author": "Bryan White",
-    "published_utc": "2026-03-07T19:05:00Z",
-    "article_url": "https://www.fool.com/investing/2026/03/07/chilis-is-winning-on-value-yet-its-parent-companys/?source=iedfolrf0000001",
+    "title": "Texas Roadhouse (TXRH) Reports Q3 Earnings: What Key Metrics Have to Say",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-06T01:00:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3025162/texas-roadhouse-txrh-reports-q3-earnings-what-key-metrics-have-to-say?cid=CS-ZC-FT-fundamental_analysis|nfm-3025162",
     "tickers": [
-      "EAT",
-      "DRI",
-      "TXRH",
-      "CMG"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F859072%2Fgettyimages-622007868-1.jpg&w=1200&op=resize",
-    "description": "Brinker International's Chili's brand has successfully repositioned itself as a value leader in casual dining, with restaurant-level profits doubling over three years and same-store sales growth of 16.3% in 2025. Despite strong operational improvements and free cash flow growth averaging 60% annually, Brinker's stock trades at a significant discount (14x forward earnings) compared to peers Darden and Texas Roadhouse (20x and 28x respectively), suggesting potential undervaluation.",
-    "keywords": [
-      "casual dining",
-      "value positioning",
-      "same-store sales growth",
-      "restaurant profitability",
-      "valuation discount",
-      "comparable company analysis"
-    ],
-    "insights": [
-      {
-        "ticker": "EAT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong operational turnaround with restaurant-level profits doubling, consistent comp growth (16.3% in 2025, 8.6% in Q2 2026), expanding margins (11.9% to 19.1%), and 60% average annual free cash flow growth. Stock trades at significant discount to peers despite strong fundamentals."
-      },
-      {
-        "ticker": "DRI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Used as a peer comparison trading at 20x forward earnings, higher than Brinker's 14x multiple. No specific operational or performance data provided about the company itself."
-      },
-      {
-        "ticker": "TXRH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Used as a peer comparison trading at 28x forward earnings, the highest multiple among casual dining peers mentioned. No specific operational or performance data provided about the company itself."
-      },
-      {
-        "ticker": "CMG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a price comparison point for Chili's value positioning (Chili's meal costs similar to Chipotle bowl). The Motley Fool has positions and options recommendations in this stock, but no performance analysis provided in the article."
-      }
-    ]
-  },
-  {
-    "id": "3007fbded9357626f79fbad07557224f3f7e3c761955a1440f4e6cb4a35b047e",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Casual Dining's Awakening: Chili's 8.6% Same-Store Sales Growth Leads the Way",
-    "author": "Bryan White",
-    "published_utc": "2026-02-20T06:21:00Z",
-    "article_url": "https://www.fool.com/investing/2026/02/20/casual-dinings-awakening-chilis-86-same-store-sale/?source=iedfolrf0000001",
-    "tickers": [
-      "EAT",
-      "TXRH",
-      "DRI"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F855946%2Ffriends-restaurant-group-out-to-eat-eating-food.jpg&w=1200&op=resize",
-    "description": "The casual dining sector is experiencing a significant rotation as consumers shift away from expensive fast-food chains toward full-service restaurants. Chili's parent company Brinker International leads with 8.6% same-store sales growth, while Texas Roadhouse and Darden Restaurants also show strong performance with 6.1% and 4.3% comps growth respectively. The trend is driven by fast-food chains losing their cost advantage through aggressive pricing, making sit-down dining more attractive to budget-conscious diners.",
-    "keywords": [
-      "casual dining",
-      "same-store sales growth",
-      "consumer spending",
-      "restaurant rotation",
-      "fast-food pricing",
-      "full-service restaurants",
-      "beef prices",
-      "value dining"
-    ],
-    "insights": [
-      {
-        "ticker": "EAT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Chili's delivered industry-leading 8.6% comps growth for the 19th consecutive quarter, stock up 60% since November lows, raised guidance, and trades at attractive 15x forward earnings with strong value positioning through 3 for Me platform."
-      },
-      {
-        "ticker": "TXRH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Posted solid 6.1% comps growth with 4.3% guest count increase, maintains disciplined strategy avoiding aggressive discounting, completed digital kitchen transition, and has active expansion pipeline with 35 locations planned for 2026."
-      },
-      {
-        "ticker": "DRI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reported 4.3% comps growth with all concepts contributing positively, Olive Garden resilient at 4.7% comps, LongHorn strong at 5.9%, leverages scale to maintain pricing advantage, and offers 2.8% dividend yield at reasonable 20x forward P/E."
-      }
-    ]
-  },
-  {
-    "id": "1c47fa2dafa16fac17668001310bd010a2af7b8b351a45c6631ecbe8860b2059",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Restaurant Stocks See Traffic-Driven Rotation as Dining Patterns Shift",
-    "author": "Brett Schafer",
-    "published_utc": "2026-02-17T21:05:00Z",
-    "article_url": "https://www.fool.com/investing/2026/02/17/restaurant-stocks-see-traffic-driven-rotation-as-d/?source=iedfolrf0000001",
-    "tickers": [
-      "CMG",
-      "EAT",
-      "MCD",
       "TXRH"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F856136%2Fguy-taking-photo-of-burger.jpg&w=1200&op=resize",
-    "description": "A significant shift in U.S. dining patterns is occurring as price hikes at fast-casual restaurants like Chipotle have made dine-in chains such as Chili's more competitive. Customers are rotating away from fast-casual concepts toward sit-down restaurants, while fast-food chains are implementing heavy discounts. This trend has benefited dine-in restaurant stocks while pressuring fast-casual players.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default40.jpg",
+    "description": "Texas Roadhouse reported Q3 2026 revenue of $1.57 billion, up 9.5% year-over-year, with EPS of $1.36 versus $1.25 prior year. However, the company missed both revenue and EPS consensus estimates, with comparable restaurant sales growth for company-owned locations falling short of analyst expectations at 4.3% versus 5.3% estimated. The stock carries a Zacks Rank #4 (Sell) rating despite gaining 20.9% over the past month.",
     "keywords": [
-      "restaurant stocks",
-      "dining patterns",
-      "fast-casual",
-      "dine-in chains",
-      "price hikes",
-      "same-store sales",
-      "consumer rotation",
-      "value proposition"
+      "Q3 earnings",
+      "revenue growth",
+      "comparable sales",
+      "restaurant expansion",
+      "EPS miss",
+      "franchise performance"
     ],
     "insights": [
       {
-        "ticker": "CMG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock down 50% from all-time highs; same-store sales declined 2.5% in Q4 signaling traffic loss; facing pricing pressure from both discounting fast-food chains and equally-priced sit-down competitors; losing its historical value proposition advantage."
-      },
-      {
-        "ticker": "EAT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock up nearly 300% in three years; Chili's brand achieved 8.6% same-store sales growth last quarter with impressive two-year growth of 43%; benefiting from customer traffic rotation toward sit-down dining at competitive prices."
-      },
-      {
-        "ticker": "MCD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recently hit three-year high after implementing price resets and heavy discounts; rebounding as fast-food chains recognize pricing power limits and adjust strategy to remain competitive."
-      },
-      {
         "ticker": "TXRH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Highlighted as thriving dine-in chain offering great value to consumers at reasonable prices; benefiting from the broader rotation toward sit-down restaurants with strong value propositions."
+        "sentiment": "negative",
+        "sentiment_reasoning": "While Texas Roadhouse showed year-over-year revenue and EPS growth, it missed both consensus estimates (revenue -0.44%, EPS -8.73%). Comparable restaurant sales for company-owned locations underperformed expectations (4.3% vs 5.3% estimated), and franchise royalties declined 0.8% year-over-year. The Zacks Rank #4 (Sell) rating further indicates underperformance expectations relative to the broader market."
       }
     ]
   }

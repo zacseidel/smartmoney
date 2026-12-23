@@ -1,173 +1,279 @@
 [
   {
-    "id": "9e5a30b0079e3572ed93d41ab4ea6bf13b49efbd39b118b9fd65a83a3fcdaaaa",
+    "id": "882f47a0ceae8349416d39f70cb989dfcd69fe8d4952618503037f9b1fb9b43b",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "F2G and Shionogi Announce Positive Topline Results From Global Phase 3 OASIS Study Evaluating Oral Olorofim Versus AmBisome\u00ae Followed by Standard of Care in Patients With Invasive Aspergillosis",
-    "author": "F2G Ltd And Shionogi & Co., Ltd",
-    "published_utc": "2026-06-18T04:01:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/18/3313911/0/en/F2G-and-Shionogi-Announce-Positive-Topline-Results-From-Global-Phase-3-OASIS-Study-Evaluating-Oral-Olorofim-Versus-AmBisome-Followed-by-Standard-of-Care-in-Patients-With-Invasive-A.html",
+    "title": "AI in Healthcare Quality Management Market Forecast to Grow from $0.45 Billion (2026) to $0.97 Billion by 2031, Profiling Epic Systems, Oracle Health, Philips Healthcare & Other Key Players",
+    "author": "N/A",
+    "published_utc": "2026-12-23T15:56:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/23/3426947/28124/en/ai-in-healthcare-quality-management-market-forecast-to-grow-from-0-45-billion-2026-to-0-97-billion-by-2031-profiling-epic-systems-oracle-health-philips-healthcare-other-key-players.html",
     "tickers": [
-      "SGIOY"
+      "ORCL",
+      "ORCLpD",
+      "PHG",
+      "ILMN",
+      "AZN",
+      "MRK",
+      "LLY",
+      "RHHBY",
+      "SGIOY",
+      "HTHIY"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/59089d52-3744-457b-8497-2347514e4753",
-    "description": "F2G and Shionogi announced positive results from the Phase 3 OASIS study of olorofim, an investigational oral antifungal drug for invasive aspergillosis. The study met its primary non-inferiority endpoint with all-cause mortality at Day 42 of 23.8% for olorofim versus 24.3% for AmBisome followed by standard care. Olorofim showed a better safety profile with 35.8% drug-related adverse events compared to 63.9% for the comparator, primarily due to fewer renal events. If approved, olorofim would be the first novel mechanism antifungal for invasive aspergillosis in over 20 years.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "A market research report projects the global AI in healthcare quality management market to grow from $0.45 billion in 2026 to $0.97 billion by 2031, a 16.47% CAGR. Growth is driven by quality-reporting regulations, rapidly expanding healthcare data, clinical trial optimization, and predictive quality tools. Software leads with 58.23% of 2025 revenue, while services, natural language processing, clinical trial optimization, and Asia-Pacific are forecast to grow fastest. Privacy and compliance requirements and implementation costs remain key barriers, especially for smaller organizations.",
     "keywords": [
-      "olorofim",
-      "invasive aspergillosis",
-      "Phase 3 clinical trial",
-      "antifungal therapy",
-      "non-inferiority study",
-      "oral medication",
-      "breakthrough therapy designation",
-      "orphan drug status"
+      "AI in healthcare",
+      "quality management",
+      "market forecast",
+      "CAGR",
+      "regulatory mandates",
+      "healthcare data growth",
+      "clinical trial optimization",
+      "natural language processing",
+      "predictive analytics",
+      "HIPAA",
+      "GDPR",
+      "Asia-Pacific",
+      "software",
+      "services",
+      "WISeR model",
+      "EU AI Act",
+      "European Health Data Space"
     ],
     "insights": [
       {
+        "ticker": "ORCL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a profiled key player in the report title and competitive landscape, with no specific news or results given."
+      },
+      {
+        "ticker": "ORCLpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a profiled key player in the report title and competitive landscape, with no specific news or results given."
+      },
+      {
+        "ticker": "PHG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a profiled key player in the report title and competitive landscape, with no specific news or results given."
+      },
+      {
+        "ticker": "ILMN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its Billion Cell Atlas program is expected to generate 20 petabytes of data annually, which the article says creates opportunities for AI quality and validation platforms."
+      },
+      {
+        "ticker": "AZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed only as a participant in Illumina's Billion Cell Atlas program, with no direct performance impact described."
+      },
+      {
+        "ticker": "MRK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed only as a participant in Illumina's Billion Cell Atlas program, with no direct performance impact described."
+      },
+      {
+        "ticker": "LLY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed only as a participant in Illumina's Billion Cell Atlas program, with no direct performance impact described."
+      },
+      {
+        "ticker": "RHHBY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its secure AWS deployment for protocol deviation classification is cited as an example of the growing preference for controlled enterprise AI environments."
+      },
+      {
         "ticker": "SGIOY",
         "sentiment": "positive",
-        "sentiment_reasoning": "As F2G's development and commercialization partner, Shionogi benefits from positive Phase 3 results that support regulatory submissions in Europe and Asia. The successful trial validates their partnership strategy in infectious disease R&D and positions them to bring an innovative antifungal therapy to underserved patient populations."
+        "sentiment_reasoning": "With Hitachi, it launched a generative AI solution in February 2026 that cut clinical study report preparation time by 50% and protocol drafting time by 20%."
+      },
+      {
+        "ticker": "HTHIY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Co-developed the generative AI solution with Shionogi that delivered substantial time savings in clinical study documentation."
       }
     ]
   },
   {
-    "id": "0680ed90f167d0eb48d520db146106a31252e8641a0615a4230c9c7b5af29cc6",
+    "id": "145bed9e1a537e399501a7c474802da05b69300035f9df0a21420b184ed1c948",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "BioVersys to Present Data on Clinical and Preclinical Pipeline Programs at ESCMID Global 2026",
-    "author": "Bioversys Ag",
-    "published_utc": "2026-04-15T05:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/15/3274109/0/en/BioVersys-to-Present-Data-on-Clinical-and-Preclinical-Pipeline-Programs-at-ESCMID-Global-2026.html",
+    "title": "Skape Bio Appoints Aman Kant as Chief Business Officer",
+    "author": "Na",
+    "published_utc": "2026-12-22T13:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/22/3425885/0/en/skape-bio-appoints-aman-kant-as-chief-business-officer.html",
     "tickers": [
-      "SGIOY"
+      "GSK",
+      "KYKOY",
+      "SGIOY",
+      "DSNKY"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/37dee549-5eb0-418f-a16c-11d8422babfb",
-    "description": "BioVersys announced its participation in the 36th ESCMID Congress (April 17-21, 2026 in Munich), where it will present preclinical and clinical data on BV100 for carbapenem-resistant Acinetobacter baumannii infections and BV500 for non-tuberculosis mycobacteria infections. CEO Marc Gitzinger will also speak on funding and policy priorities in infectious disease research. BV100 is in Phase 3 clinical trials with FDA QIDP designation, while BV500 is under collaboration with Shionogi & Co., Ltd.",
+    "image_url": "https://www.globenewswire.com/news-release/2026/12/22/3425885/0/en/skape-bio-appoints-aman-kant-as-chief-business-officer.html",
+    "description": "Skape Bio, a Danish biotech developing AI-designed biologics for G protein-coupled receptors (GPCRs), appointed Aman Kant as Chief Business Officer. He will lead business development, strategic partnerships, and the company's upcoming financing round, and expand its presence in the U.S. and internationally. Kant brings over 20 years of AI and drug discovery experience, including company formation, licensing, and more than 150 global collaborations. Skape Bio says its platform can screen up to 100,000 protein designs against full-length GPCRs in living human cells, and it aims to scale this across hundreds of receptors to speed GPCR drug discovery and advance programs into the clinic.",
     "keywords": [
-      "BV100",
-      "BV500",
-      "CRABC",
-      "NTM infections",
-      "Phase 3 clinical trial",
-      "antimicrobial resistance",
-      "ESCMID Congress",
-      "rifabutin",
-      "Acinetobacter baumannii"
+      "Skape Bio",
+      "Aman Kant",
+      "Chief Business Officer",
+      "GPCR",
+      "AI drug discovery",
+      "biologics",
+      "financing round",
+      "strategic partnerships",
+      "business development",
+      "Institute for Protein Design",
+      "Nature publication",
+      "clinical development"
     ],
     "insights": [
+      {
+        "ticker": "GSK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "GSK is mentioned only as one of many past collaboration partners of Aman Kant's previous company. The article gives no new information about GSK's performance or prospects."
+      },
+      {
+        "ticker": "KYKOY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Kyowa Kirin is named only as a past collaborator in the AI drug discovery partnership work of Aman Kant's prior company. The article provides no financial or business outlook for it."
+      },
       {
         "ticker": "SGIOY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Company has a global research collaboration and exclusive license option agreement for BV500, representing a potential future asset. However, the agreement is still in option stage with no financial details disclosed, making it a neutral development at this stage."
-      }
-    ]
-  },
-  {
-    "id": "05e6d8f083ef15412f23c3681799d582cef4faf7a2a13faf97c94fc7338a363b",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "BioVersys Strengthens Ansamycin Platform and NTM Research Through Collaboration and License Agreement with Hackensack Meridian Health",
-    "author": "Bioversys Ag",
-    "published_utc": "2026-03-31T05:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/03/31/3265142/0/en/BioVersys-Strengthens-Ansamycin-Platform-and-NTM-Research-Through-Collaboration-and-License-Agreement-with-Hackensack-Meridian-Health.html",
-    "tickers": [
-      "SGIOY"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/37dee549-5eb0-418f-a16c-11d8422babfb",
-    "description": "BioVersys has entered into an exclusive ansamycin drug discovery collaboration and license agreement with Hackensack Meridian Health's Center for Discovery and Innovation to advance antimicrobial candidates for treating non-tuberculous mycobacteria (NTM) infections. The partnership combines BioVersys' proprietary Ansamycin Chemistry platform with novel ansamycin chemistry developed by HMH researchers, strengthening the company's pool of potent, orally bioavailable anti-NTM lead candidates being progressed with Shionogi as part of the BV500 program.",
-    "keywords": [
-      "ansamycin chemistry platform",
-      "non-tuberculous mycobacteria (NTM)",
-      "drug discovery collaboration",
-      "antimicrobial resistance",
-      "clinical stage biopharmaceutical",
-      "BV500 program",
-      "Shionogi partnership"
-    ],
-    "insights": [
+        "sentiment_reasoning": "Shionogi is listed only as a past collaboration partner. The article contains no information that would indicate a positive or negative outlook."
+      },
       {
-        "ticker": "SGIOY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Shionogi is collaborating with BioVersys on the BV500 program for broad-spectrum NTM clinical candidates, positioning the company to potentially bring novel treatments to market for a significant unmet medical need in infectious disease."
-      }
-    ]
-  },
-  {
-    "id": "aa0353dc95b22912d70c899e787ca29b7c7f780f1b5cf6a06ac5043bb42709f5",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Nxera Pharma Submits Marketing Authorization Application for Daridorexant in South Korea",
-    "author": "Nxera Pharma Co., Ltd.",
-    "published_utc": "2026-03-04T08:54:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/03/04/3249090/0/en/Nxera-Pharma-Submits-Marketing-Authorization-Application-for-Daridorexant-in-South-Korea.html",
-    "tickers": [
-      "SGIOY"
-    ],
-    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/5cc74d52-c86f-4e21-8684-3496281fee15",
-    "description": "Nxera Pharma has submitted a marketing authorization application (MAA) to South Korea's Ministry of Food and Drug Safety for daridorexant, a dual orexin receptor antagonist for treating adult insomnia. The submission follows positive Phase 3 trial results meeting primary and secondary efficacy endpoints. The company anticipates regulatory approval in 2027. Daridorexant is already approved and marketed in Japan as QUVIVIQ\u00ae and in multiple other markets globally.",
-    "keywords": [
-      "daridorexant",
-      "orexin receptor antagonist",
-      "insomnia treatment",
-      "marketing authorization application",
-      "South Korea",
-      "Phase 3 trial",
-      "QUVIVIQ",
-      "regulatory approval"
-    ],
-    "insights": [
-      {
-        "ticker": "SGIOY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "As the commercialization partner for daridorexant in Japan under the QUVIVIQ\u00ae brand, Shionogi benefits from the drug's successful market presence and potential expansion into additional Asian markets like South Korea."
-      }
-    ]
-  },
-  {
-    "id": "6f799d73aeb35292ba6d4af1cda918b55267f74a0dc4e93135f36522dab9526c",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Nxera Pharma Receives a Manufacturing Approval Partial Amendment Regarding the Addition of a Manufacturing Site in Asia for QUVIVIQ\u00ae 25 and 50 mg",
-    "author": "Nxera Pharma",
-    "published_utc": "2025-10-31T06:37:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/10/31/3178105/0/en/Nxera-Pharma-Receives-a-Manufacturing-Approval-Partial-Amendment-Regarding-the-Addition-of-a-Manufacturing-Site-in-Asia-for-QUVIVIQ-25-and-50-mg.html",
-    "tickers": [
-      "SGIOY"
-    ],
-    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/5cc74d52-c86f-4e21-8684-3496281fee15",
-    "description": "Nxera Pharma received a manufacturing approval to add a second API manufacturing site in Asia for QUVIVIQ\u00ae, aiming to improve supply resilience and reduce manufacturing costs for its insomnia treatment across the Asia-Pacific region.",
-    "keywords": [
-      "manufacturing",
-      "insomnia",
-      "pharmaceutical",
-      "API",
-      "cost reduction"
-    ],
-    "insights": [
-      {
-        "ticker": "SGIOY",
+        "ticker": "DSNKY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a commercial partnership for distribution and sales of QUVIVIQ\u00ae in Japan with a sales forecast of JPY 2.5 billion"
+        "sentiment_reasoning": "Daiichi Sankyo is mentioned as the source of an in-licensed lead therapeutic program at Invea Therapeutics. This is a historical deal reference without current performance details."
+      }
+    ]
+  },
+  {
+    "id": "5c1780f0de876a37295c37917eaf19c51188243b6b6ccb695e9daa3da1d81e84",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "SGIOY vs. UTHR: Which Stock Should Value Investors Buy Now?",
+    "author": "Na",
+    "published_utc": "2026-12-04T15:40:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3040399/sgioy-vs-uthr-which-stock-should-value-investors-buy-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3040399",
+    "tickers": [
+      "SGIOY",
+      "UTHR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default62.jpg",
+    "description": "This Zacks article compares Shionogi & Co., Ltd. Unsponsored ADR (SGIOY) and United Therapeutics (UTHR) as value investments. SGIOY holds a Zacks Rank #2 (Buy) and a Value grade of B, with a forward P/E of 12.59, PEG of 3.72, and P/B of 1.62. UTHR holds a Zacks Rank #3 (Hold) and a Value grade of C, with a forward P/E of 22.52, PEG of 3.75, and P/B of 3.83. The author concludes SGIOY is the superior value option due to its improving earnings outlook and more attractive valuation metrics.",
+    "keywords": [
+      "value investing",
+      "Zacks Rank",
+      "Style Scores",
+      "Shionogi",
+      "United Therapeutics",
+      "forward P/E",
+      "PEG ratio",
+      "P/B ratio",
+      "medical drugs",
+      "undervalued stocks",
+      "earnings estimate revisions"
+    ],
+    "insights": [
+      {
+        "ticker": "SGIOY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "SGIOY has a Zacks Rank #2 (Buy) reflecting positive earnings estimate revisions, a Value grade of B, a lower forward P/E (12.59) and P/B (1.62), and the article concludes it is the superior value option, though its PEG of 3.72 is relatively high."
+      },
+      {
+        "ticker": "UTHR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "UTHR has a Zacks Rank #3 (Hold), a Value grade of C, and a higher forward P/E (22.52) and P/B (3.83) than SGIOY, with a PEG of 3.75, making it appear less attractively valued, though not explicitly negative."
+      }
+    ]
+  },
+  {
+    "id": "f67f282d5d9e1f849a9a796430adf559f9a7e2b3834cee194c38505fdf55a170",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Classiq Powers Award-Winning Quantum Application Development at Japan\u2019s NEDO Challenge",
+    "author": "Classiq",
+    "published_utc": "2026-11-17T12:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/11/17/3404424/0/en/classiq-powers-award-winning-quantum-application-development-at-japan-s-nedo-challenge.html",
+    "tickers": [
+      "SGIOY",
+      "SFTBY"
+    ],
+    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/eccc68cd-52eb-423e-873d-407a7d18dada",
+    "description": "Three Japanese enterprises\u2014Shionogi, KDDI Research, and SoftBank\u2014received awards in Japan's NEDO quantum computing challenge for developing quantum applications in drug discovery, blockchain, and drone delivery optimization using Classiq's quantum software platform. Shionogi won first prize in the Quality of Life category, KDDI Research received third prize in Society 5.0, and SoftBank earned an Outstanding Research Award.",
+    "keywords": [
+      "quantum computing",
+      "drug discovery",
+      "blockchain",
+      "drone delivery optimization",
+      "NEDO challenge",
+      "quantum software platform",
+      "enterprise adoption"
+    ],
+    "insights": [
+      {
+        "ticker": "SGIOY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Won first prize in NEDO's Quality of Life category for developing Deep QSCI method that reduces quantum resource requirements for drug discovery research, demonstrating innovation and competitive advantage in pharmaceutical research."
+      },
+      {
+        "ticker": "SFTBY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Earned Outstanding Research Award for quantum-powered drone delivery optimization research showing 2.31% improvement in delivery efficiency, demonstrating practical quantum computing applications for logistics."
+      }
+    ]
+  },
+  {
+    "id": "36df7835dfa3276f07d43dfca20489069c4c33f040da76dc09f075fa243b28c5",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "SGIOY or UTHR: Which Is the Better Value Stock Right Now?",
+    "author": "Na",
+    "published_utc": "2026-11-16T15:40:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3030476/sgioy-or-uthr-which-is-the-better-value-stock-right-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3030476",
+    "tickers": [
+      "SGIOY",
+      "UTHR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default221.jpg",
+    "description": "In a comparison of two medical-drugs sector stocks, Shionogi & Co., Ltd. Unsponsored ADR (SGIOY) emerges as the better value opportunity for investors compared to United Therapeutics (UTHR). SGIOY holds a Zacks Rank #2 (Buy) with stronger estimate revisions and more attractive valuation metrics, including a lower forward P/E ratio of 11.89 versus UTHR's 23.57, and a superior Value grade of B compared to UTHR's C grade.",
+    "keywords": [
+      "value investing",
+      "medical-drugs sector",
+      "valuation metrics",
+      "P/E ratio",
+      "Zacks Rank",
+      "estimate revisions"
+    ],
+    "insights": [
+      {
+        "ticker": "SGIOY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "SGIOY has a Zacks Rank #2 (Buy), stronger positive earnings estimate revisions, lower forward P/E ratio (11.89), lower PEG ratio (3.52), lower P/B ratio (1.5), and a superior Value grade of B, making it more attractive for value investors."
+      },
+      {
+        "ticker": "UTHR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "UTHR has a Zacks Rank #3 (Hold) with less favorable valuation metrics including higher forward P/E ratio (23.57), higher PEG ratio (3.93), higher P/B ratio (4.01), and a lower Value grade of C, positioning it as the weaker choice between the two stocks."
       }
     ]
   }

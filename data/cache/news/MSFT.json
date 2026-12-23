@@ -1,288 +1,392 @@
 [
   {
-    "id": "cce6aaa8208b508e96e6ec586453dc501ffe811378e7cd58da83f5f4f05a56e6",
+    "id": "b67453bfbb35718f726233e213d47db076c38b7925a67ff08d6e10d757d77d71",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Prediction: Colette Kress Is More Vital to Nvidia\u2019s Future Than Her Interim CEO Title Implies",
-    "author": "Daniel Foelber",
-    "published_utc": "2026-11-18T11:45:02Z",
-    "article_url": "https://www.fool.com/investing/2026/11/18/prediction-colette-kress-is-more-vital-to-nvidia-s-future-than-her-interim-ceo-title-implies/?source=iedfolrf0000001",
+    "title": "Prediction: This Will Be the Price of Vanguard's Chip-Heavy Tech ETF by the End of 2027",
+    "author": "Daniel Sparks",
+    "published_utc": "2026-12-23T03:23:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/prediction-this-will-be-the-price-of-vanguard-s-chip-heavy-tech-etf-by-the-end-of-2027/?source=iedfolrf0000001",
     "tickers": [
+      "VGT",
+      "MU",
       "NVDA",
-      "AMZN",
-      "MSFT",
-      "GOOG",
-      "GOOGL",
-      "GOOGM",
-      "GOOGN",
-      "META",
-      "METAM",
       "AAPL",
-      "TSLA",
-      "AVGO"
+      "MSFT"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5129cc85e67acf9267c99f604e89668cf96e455d-1290x860.jpg&w=1200&op=resize",
-    "description": "Following Jensen Huang's resignation as Nvidia CEO due to personal scandals, CFO Colette Kress has assumed the interim CEO role. The article argues that Kress, who has historically balanced Huang's visionary but risky bets with financial discipline, may fundamentally shift Nvidia's strategy toward a more cautious approach. This could slow growth but reduce vulnerability to AI spending downturns, potentially transforming Nvidia from a high-growth stock into a value-oriented investment.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0040dbe48350aa318c092758f4f72f6b11bf608e-1290x860.png&w=1200&op=resize",
+    "description": "Author Daniel Sparks predicts Vanguard Information Technology ETF (VGT) will finish 2027 near $123 a share, about 15% above its $107.13 price at writing, yet still about 5% below its October 2026 record. He notes that chipmakers Micron and Nvidia, plus equipment makers, provide close to half of the fund's earnings despite being roughly 35% of its assets, making the fund's outlook heavily dependent on the semiconductor industry. He assumes fund earnings grow about 15% and the valuation holds near 26 times earnings. If chip profits were halved, the fund could fall to around $75, so he recommends keeping the position small.",
     "keywords": [
-      "CEO transition",
-      "Jensen Huang resignation",
-      "Colette Kress",
-      "AI infrastructure financing",
-      "corporate strategy shift",
-      "financial discipline",
-      "stock buybacks",
-      "dividend increases"
+      "Vanguard Information Technology ETF",
+      "VGT",
+      "semiconductors",
+      "chip stocks",
+      "earnings",
+      "price prediction",
+      "tech ETF",
+      "Micron",
+      "Nvidia",
+      "Apple",
+      "valuation",
+      "concentration risk"
     ],
     "insights": [
       {
+        "ticker": "VGT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The author expects a roughly 15% gain to about $123 by end of 2027, which is attractive, but he warns that heavy reliance on chip industry earnings creates downside risk to around $75, so he advises a small position."
+      },
+      {
+        "ticker": "MU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Micron trades at about 7 times earnings and contributes significantly to fund earnings, but its gross margin jump from 56% to 86.7% leaves little room for improvement and chip profits can fall quickly."
+      },
+      {
         "ticker": "NVDA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "While the leadership transition creates uncertainty and near-term volatility, the article suggests Kress's more disciplined approach could benefit long-term investors by reducing risky bets and maintaining high margins. The stock is down significantly, but the fundamental business remains strong with potential for steady compounding rather than boom-bust cycles."
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a hyperscaler with concerns about sustained cash burn in AI infrastructure spending, which sparked the recent AI stock sell-off. No specific positive or negative outlook is provided."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a hyperscaler with cash burn concerns related to AI infrastructure investments, contributing to the broader AI stock sell-off. No specific company-level analysis provided."
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a hyperscaler facing cash burn concerns in AI spending, which triggered the recent market sell-off in AI stocks. No detailed company-specific assessment is offered."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a hyperscaler facing cash burn concerns in AI spending, which triggered the recent market sell-off in AI stocks. No detailed company-specific assessment is offered."
-      },
-      {
-        "ticker": "GOOGM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a hyperscaler facing cash burn concerns in AI spending, which triggered the recent market sell-off in AI stocks. No detailed company-specific assessment is offered."
-      },
-      {
-        "ticker": "GOOGN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a hyperscaler facing cash burn concerns in AI spending, which triggered the recent market sell-off in AI stocks. No detailed company-specific assessment is offered."
-      },
-      {
-        "ticker": "META",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Used as a positive example of how a shrewd operator (Sheryl Sandberg) complemented a visionary CEO (Mark Zuckerberg) to create a 'streamlined cash cow,' suggesting Kress could similarly benefit Nvidia through financial discipline and operational excellence."
-      },
-      {
-        "ticker": "METAM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Used as a positive example of how a shrewd operator (Sheryl Sandberg) complemented a visionary CEO (Mark Zuckerberg) to create a 'streamlined cash cow,' suggesting Kress could similarly benefit Nvidia through financial discipline and operational excellence."
+        "sentiment_reasoning": "Nvidia's EPS rose 108% year over year, but the author cites its 55% EPS drop in fiscal 2023 as a warning that chip profits are volatile, and he assumes growth slows for the group."
       },
       {
         "ticker": "AAPL",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a comparable company in terms of CEO importance and as a reference point for Nvidia potentially surpassing it in stock buybacks and dividends. No sentiment-specific analysis provided."
+        "sentiment_reasoning": "Apple is the fund's largest holding at about 20% of assets but trades at about 38 times earnings and contributes around 13% of fund earnings. Its 14% EPS growth is cited as a more moderate benchmark for the fund's expected growth."
       },
-      {
-        "ticker": "TSLA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a comparable example of a founder-led company with significant CEO importance, similar to Nvidia. No specific sentiment assessment is made."
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a comparable semiconductor company with a long-tenured CEO (Hock Tan). Used for context but no specific sentiment analysis provided."
-      }
-    ]
-  },
-  {
-    "id": "5b659b36e58373466c5b4fb0a18a108bef8e5ecfefafc1b764135a2916059f45",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "If You Have $1,000 to Invest in December, These 3 Stocks Are Built to Last a Decade",
-    "author": "Rick Orford",
-    "published_utc": "2026-11-18T11:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/11/18/if-you-have-1000-to-invest-in-december-these-3-sto/?source=iedfolrf0000001",
-    "tickers": [
-      "MSFT",
-      "ASML",
-      "TSM"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F893129%2Fa-woman-looking-at-her-phone.jpg&w=1200&op=resize",
-    "description": "The article recommends three tech stocks for long-term investors: Microsoft, ASML, and TSMC. Microsoft benefits from its integrated ecosystem and AI-driven cloud growth with Azure revenue up 48% YoY. ASML dominates semiconductor lithography equipment with hard-to-replicate competitive advantages. TSMC leads in advanced chip manufacturing with 51% YoY revenue growth. All three are positioned to capitalize on AI demand over the next decade, though each carries specific risks including geopolitical tensions and cyclical spending.",
-    "keywords": [
-      "artificial intelligence",
-      "semiconductor manufacturing",
-      "cloud computing",
-      "lithography equipment",
-      "long-term investing",
-      "competitive advantage",
-      "AI infrastructure"
-    ],
-    "insights": [
       {
         "ticker": "MSFT",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong ecosystem moat, 48% Azure revenue growth YoY, multiple AI monetization paths through Copilot and cloud infrastructure. Wall Street average target implies 21% upside. Described as 'safest option' with reasonable 26x forward P/E valuation."
-      },
-      {
-        "ticker": "ASML",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Extremely difficult-to-replicate competitive advantage in lithography equipment, record Q3 net sales of \u20ac11.7B, customers already placing orders for 2029-2030. Wall Street consensus suggests 50% upside with reasonable 23x forward P/E. Positioned as middle-risk option."
-      },
-      {
-        "ticker": "TSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Dominant foundry business with 51% YoY revenue growth, 79% of wafer revenue from advanced technologies, strong two-nanometer ramp. 20 of 21 analysts rate buy/strong buy with 57% upside potential. Attractive 18x forward P/E valuation, though characterized as higher-risk due to China-Taiwan tensions."
+        "sentiment_reasoning": "Microsoft grew non-GAAP EPS 18% year over year, which the author uses as a reasonable benchmark for steady earnings growth within the fund."
       }
     ]
   },
   {
-    "id": "9bbd0e17d0ba1f124303e74064f6a7f28b4d67c4e8e515982e5c95ea4154e215",
+    "id": "257ca66933b0e55b66820736647343d453f333e7b1b64e5965ed1f3930230f5b",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Nebius Posted Superb Earnings and Crashed Anyway. Buy the Dip.",
-    "author": "Marc Guberti",
-    "published_utc": "2026-11-18T10:30:02Z",
-    "article_url": "https://www.fool.com/investing/2026/11/18/nebius-superb-earnings-crashed-anyway-buy-the-dip/?source=iedfolrf0000001",
+    "title": "Quantum Computing Stocks Sold Off. Are They Buys for 2027?",
+    "author": "Anders Bylund",
+    "published_utc": "2026-12-23T03:23:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/quantum-computing-stocks-sold-off-are-they-buys-for-2027/?source=iedfolrf0000001",
     "tickers": [
-      "NBIS",
+      "QNT",
+      "IONQ",
+      "RGTI",
+      "RGTIW",
+      "QBTS",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
       "MSFT",
+      "IBM",
+      "NVDA"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdb0ed85e1db217aab1e98fc3bde1cf67831a3ace-1365x720.png&w=1200&op=resize",
+    "description": "Quantum computing pure-play stocks have fallen sharply from their peaks, with Rigetti and D-Wave down roughly 80% over two years, though they bounced in the past month. Valuations remain very high (IonQ at 40x sales, D-Wave at 275x, Rigetti at 309x) while commercial fault-tolerant systems are years away and all four leaders are losing money. The author advises small, diversified bets on pure plays, expecting a likely shakeout over five years, and favors building a core quantum exposure through profitable tech giants like Alphabet, Microsoft, IBM, and Nvidia.",
+    "keywords": [
+      "quantum computing",
+      "pure-play stocks",
+      "Quantinuum",
+      "IonQ",
+      "Rigetti Computing",
+      "D-Wave Quantum",
+      "valuation",
+      "sales multiples",
+      "sell-off",
+      "2027 outlook",
+      "diversification",
+      "post-quantum encryption",
+      "Bitcoin",
+      "Alphabet",
+      "Microsoft",
+      "IBM",
+      "Nvidia"
+    ],
+    "insights": [
+      {
+        "ticker": "QNT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The stock sits 28% below its 52-week peak and has a $2.1 billion cash balance, but it is still unprofitable with heavy R&D spending and steep operating losses, and the article urges caution on speculative valuations."
+      },
+      {
+        "ticker": "IONQ",
+        "sentiment": "negative",
+        "sentiment_reasoning": "It trades at about 40 times sales, carries heavy losses and R&D costs, and is down 59% from its two-year high. The article says investors should keep position sizes small given the likely shakeout, even though it is integrating the SkyWater acquisition."
+      },
+      {
+        "ticker": "RGTI",
+        "sentiment": "negative",
+        "sentiment_reasoning": "It is down roughly 80% over two years, trades at about 309 times trailing sales, and has negative EPS and steep losses, making it one of the most stretched valuations discussed."
+      },
+      {
+        "ticker": "RGTIW",
+        "sentiment": "negative",
+        "sentiment_reasoning": "It is down roughly 80% over two years, trades at about 309 times trailing sales, and has negative EPS and steep losses, making it one of the most stretched valuations discussed."
+      },
+      {
+        "ticker": "QBTS",
+        "sentiment": "negative",
+        "sentiment_reasoning": "It is down roughly 80% over two years, trades at about 275 times sales, and posts negative EPS and heavy operating losses, with no near-term profitability path in the article."
+      },
+      {
+        "ticker": "GOOG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its Willow quantum processors advance the field, and it is funded by a profitable core business, making it a calmer harbor for quantum exposure."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its Willow quantum processors advance the field, and it is funded by a profitable core business, making it a calmer harbor for quantum exposure."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its Willow quantum processors advance the field, and it is funded by a profitable core business, making it a calmer harbor for quantum exposure."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its Willow quantum processors advance the field, and it is funded by a profitable core business, making it a calmer harbor for quantum exposure."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its Azure Quantum platform advances the industry, and its profitable core businesses make it a stable option that would weather a slow commercial quantum timeline."
+      },
+      {
+        "ticker": "IBM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its commercial quantum cloud network is advancing the industry, and it is funded by profitable operations, positioning it as a cash-generating core holding."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its CUDA-Q hybrid software bridges the quantum industry and is funded by a profitable core business, though the stock fell 4.6% on the day noted."
+      }
+    ]
+  },
+  {
+    "id": "0b45a4a1775e0b94004a2bc057d413c1e799f1e08eaf15bfa951998fda01bf6b",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+    "author": "Daniel Sparks",
+    "published_utc": "2026-12-23T00:16:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/?source=iedfolrf0000001",
+    "tickers": [
+      "AAPL",
+      "AMZN",
       "NVDA",
-      "IREN"
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "TSLA",
+      "MSFT",
+      "META",
+      "METAM",
+      "AVGO"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F57171685ce2b01e4579d326ef058bddea8497e5f-7680x4896.jpg&w=1200&op=resize",
-    "description": "Nebius stock fell 17% after earnings despite strong fundamentals, primarily due to a delay in reaching $7-9 billion ARR targets from December 2026 to February 2027. The delay stems from colocation facility issues rather than execution problems. The company's business model continues to strengthen with rising megawatt values ($25M+ per megawatt in Q3), improving payback periods, and 75-85% of 2027 capex expected to be covered by prepayments. The analyst views the stock decline as a buying opportunity for long-term investors.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1b3f48157a0010e5aa7ea14f048591af81fb1833-1290x860.png&w=1200&op=resize",
+    "description": "Apple is on track to be the best-performing Magnificent Seven stock of 2026, up about 26% for the year and roughly 7 points ahead of Amazon. History shows last year's leader often underperforms the next year: Apple fell to last place in 2023 after leading in 2022, though its stock still rose 48% that year, and the prior year's winner beat the S&P 500 in nine of 12 cases. Much of Apple's past gains came from a higher price-to-earnings multiple rather than earnings growth, and at about 38 times earnings the stock would need further multiple expansion to match those returns. The author nonetheless rates Apple a buy, citing revenue growth of about 15% to nearly $479 billion, a gross margin that rose from 47% to 49%, and the expectation that the stock can grow in line with earnings over several years, though near-term memory costs may pressure margins.",
     "keywords": [
-      "AI infrastructure",
-      "data centers",
-      "earnings miss",
-      "revenue guidance delay",
-      "capital expenditures",
-      "customer prepayments",
-      "megawatt pricing",
-      "colocation facilities"
+      "Apple",
+      "Magnificent Seven",
+      "AAPL",
+      "stock performance",
+      "2026",
+      "price-to-earnings ratio",
+      "valuation",
+      "gross margin",
+      "historical returns",
+      "S&P 500",
+      "Amazon",
+      "Nvidia",
+      "Tesla",
+      "Alphabet",
+      "Microsoft",
+      "Meta Platforms"
     ],
     "insights": [
       {
-        "ticker": "NBIS",
+        "ticker": "AAPL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Despite a 17% stock decline post-earnings, the article highlights strong underlying fundamentals including rising megawatt values, improving payback periods, strong customer prepayments covering capex, and a shift away from risky colocation models. The ARR delay is characterized as a minor timing issue rather than a structural problem, with the analyst recommending the dip as a buying opportunity."
+        "sentiment_reasoning": "The author believes Apple is a buy. It is on track to lead the Magnificent Seven in 2026, revenue grew about 15% to nearly $479 billion, and gross margin rose from 47% to 49%. Concerns about a valuation near 38 times earnings and higher memory costs temper the view, but the author expects the stock to grow with earnings."
       },
       {
-        "ticker": "MSFT",
+        "ticker": "AMZN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Microsoft is mentioned as a major customer with a $17.4 billion, five-year infrastructure deal with Nebius. The delay in capacity availability is attributed to Microsoft's colocation facility, not Microsoft's performance or strategy. No direct sentiment about Microsoft's business is expressed."
+        "sentiment_reasoning": "Amazon is mentioned only as the second-place stock in 2026, about 7 percentage points behind Apple, with no outlook offered for it."
       },
       {
         "ticker": "NVDA",
         "sentiment": "negative",
-        "sentiment_reasoning": "Mentioned as experiencing negative sentiment due to Jensen Huang's departure, which is cited as contributing to broader AI trade headwinds that have dragged down the entire sector including Nebius."
+        "sentiment_reasoning": "Nvidia is the worst performer of the group in 2026, with shares down about 28%. It also was the only leader that fell the following year in multiple cases, including after leading in 2017 and 2021."
       },
       {
-        "ticker": "IREN",
+        "ticker": "GOOG",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Alphabet, last year's leader, is trading lower in 2026, down about 7% so far, and is one of four of the seven stocks in decline."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Alphabet, last year's leader, is trading lower in 2026, down about 7% so far, and is one of four of the seven stocks in decline."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Alphabet, last year's leader, is trading lower in 2026, down about 7% so far, and is one of four of the seven stocks in decline."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Alphabet, last year's leader, is trading lower in 2026, down about 7% so far, and is one of four of the seven stocks in decline."
+      },
+      {
+        "ticker": "TSLA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a comparison point for owning the entire data center stack, contrasting with Nebius' reliance on colocation facilities. No direct sentiment about Iren's performance is provided."
+        "sentiment_reasoning": "Tesla is cited only for historical context, as one of only two stocks to lead the group in two consecutive years, with no current outlook given."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is mentioned only as a stock that has never led the Magnificent Seven group, with no outlook given."
+      },
+      {
+        "ticker": "META",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Meta Platforms is mentioned only as a stock that has never led the Magnificent Seven group, with no outlook given."
+      },
+      {
+        "ticker": "METAM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Meta Platforms is mentioned only as a stock that has never led the Magnificent Seven group, with no outlook given."
+      },
+      {
+        "ticker": "AVGO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Broadcom appears only in a related article headline comparing it with Apple, with no analysis in the article body."
       }
     ]
   },
   {
-    "id": "6f5fb250f784e88709ab47b89758c73ec6bef690d941345267202ce3390b8a99",
+    "id": "2c93161dc028cd41c273255bff9b0f16d903cd3e6f859078a99278a603c4a968",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Is the Stock Market Really in an AI Bubble? Wall Street's Doomsayers Are Ignoring Crucial Facts.",
-    "author": "Trevor Jennewine",
-    "published_utc": "2026-11-18T10:12:02Z",
-    "article_url": "https://www.fool.com/investing/2026/11/18/stock-market-ai-bubble-wall-street-ignoring-crucial-fact/?source=iedfolrf0000001",
+    "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+    "author": "Robert Izquierdo",
+    "published_utc": "2026-12-22T22:08:02Z",
+    "article_url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?source=iedfolrf0000001",
     "tickers": [
+      "ANT",
       "MSFT",
-      "ACN",
-      "KLAR"
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa99bbe3a2d96c36fc5003a78418bbc54fb20ad36-2560x1440.png&w=1200&op=resize",
-    "description": "While prominent Wall Street bears warn of an AI bubble and potential market crash, the article argues their concerns overlook key facts. The S&P 500's forward price-to-earnings ratio has fallen to its lowest level in three years as earnings growth accelerates, contrasting with the dot-com bubble. AI adoption is outpacing previous technological revolutions with measurable productivity gains, suggesting the boom has genuine economic benefits rather than being purely speculative.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fab523b40f3535bf7431546cc0466bbf791f86fd6-1439x725.png&w=1200&op=resize",
+    "description": "Anthropic (ANT) fell 7.17% to $137.85 on Dec. 22, 2026, on lighter-than-usual volume, as a broader sell-off in AI and chip stocks followed new U.S. Congressional limits banning advanced AI chip sales to China and other countries of concern. The Nasdaq Composite fell 1.08% and the S&P 500 fell 0.42%. Anthropic's drop was amplified by profit-taking after its Dec. 21 Nasdaq-100 debut and by upcoming share lock-up expirations starting Jan. 5, 2027, which could flood the market with new shares. The company's newly launched Claude Opus 5.6 and Sonnet 5.6 models did not help the stock, and investors are awaiting fourth-quarter earnings expected in early 2027. Microsoft and Alphabet were roughly flat, showing mixed trading among sector peers.",
     "keywords": [
-      "AI bubble",
-      "stock market valuation",
-      "forward price-to-earnings ratio",
-      "AI adoption",
-      "productivity gains",
-      "market crash concerns",
-      "technology stocks"
+      "Anthropic",
+      "AI chips",
+      "export limits",
+      "Nasdaq-100",
+      "lock-up expiration",
+      "stock market",
+      "sell-off",
+      "Claude Opus 5.6",
+      "Sonnet 5.6",
+      "earnings"
     ],
     "insights": [
       {
+        "ticker": "ANT",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares fell 7.17% on profit-taking after the Nasdaq-100 debut, pressure from upcoming lock-up expirations that could add supply, and investor uncertainty about how the new AI models will affect the business ahead of earnings."
+      },
+      {
         "ticker": "MSFT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cited as conducting randomized workplace experiments showing AI coding assistants increased completed tasks by 26%, demonstrating measurable economic benefits of AI technology."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares were essentially flat, up 0.03%, showing mixed trading among sector rivals with no significant company-specific news in the article."
       },
       {
-        "ticker": "ACN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Referenced for conducting workplace experiments that validated AI productivity gains, supporting the argument that AI generates real economic value."
+        "ticker": "GOOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares were roughly flat, down 0.08%, reflecting mixed sector performance without company-specific catalysts mentioned in the article."
       },
       {
-        "ticker": "KLAR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Highlighted as a concrete example of AI delivering measurable business value, with its AI assistant performing work of 853 full-time agents and generating $58 million in annual cost savings."
+        "ticker": "GOOGL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares were roughly flat, down 0.08%, reflecting mixed sector performance without company-specific catalysts mentioned in the article."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares were roughly flat, down 0.08%, reflecting mixed sector performance without company-specific catalysts mentioned in the article."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares were roughly flat, down 0.08%, reflecting mixed sector performance without company-specific catalysts mentioned in the article."
       }
     ]
   },
   {
-    "id": "440d1943640a248b94725f1fac4f2582dcf4368fdafe6c0b3ba4abca35000b79",
+    "id": "dcd6d22fc96be4037923ca8a17c9c43751d4394549e8c72496c123963e2a9077",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Eviden \u00e9tend \u00e0 Microsoft Azure sa solution de gestion souveraine des cl\u00e9s cryptographiques",
-    "author": "Eviden/Atos Group",
-    "published_utc": "2026-11-18T10:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/11/18/3405437/0/fr/eviden-%C3%A9tend-%C3%A0-microsoft-azure-sa-solution-de-gestion-souveraine-des-cl%C3%A9s-cryptographiques.html",
+    "title": "AudioCodes: 3 Key Takeaways for Long-Term Investors",
+    "author": "The Motley Fool Team",
+    "published_utc": "2026-12-22T21:50:01Z",
+    "article_url": "https://www.fool.com/earnings/takeaways/2026/12/22/audiocodes-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
     "tickers": [
-      "MSFT",
-      "AEXAY"
+      "AUDC",
+      "MSFT"
     ],
-    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/73854b4d-3753-4ad2-a10b-804b8373f1b1",
-    "description": "Eviden announces new capabilities enabling organizations to maintain full control over encryption keys while using Microsoft Azure. The solution offers two deployment models: keeping cryptographic infrastructure outside Azure under customer control, or running Eviden KMS in a confidential virtual machine on Azure while maintaining Proteccio HSM as an external sovereign root of trust. This allows customers to leverage Azure's cloud performance while preserving data sovereignty and cryptographic control.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize",
+    "description": "AudioCodes reported annual recurring revenue of $87 million in Q3 2026, up 16% year over year, showing a growing recurring-revenue base beyond legacy telephony hardware. Microsoft Teams-linked new contract bookings rose 61% to over $20 million, and VoiceAI grew 40% to 50%. Israeli court approval allows up to $30 million in share repurchases, backed by a $47.1 million cash balance.",
     "keywords": [
-      "cryptographic key management",
-      "data sovereignty",
-      "Azure Key Vault",
-      "external key management",
-      "HSM",
-      "cloud security",
-      "French technology",
-      "ANSSI certification"
+      "AudioCodes",
+      "annual recurring revenue",
+      "Microsoft Teams",
+      "VoiceAI",
+      "UCaaS",
+      "CCaaS",
+      "share repurchase",
+      "session border controller",
+      "long-term investing"
     ],
     "insights": [
       {
-        "ticker": "MSFT",
+        "ticker": "AUDC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Microsoft Azure benefits from this partnership by offering enhanced security and sovereignty features through external key management capabilities, making Azure more attractive to organizations with strict data sovereignty requirements."
+        "sentiment_reasoning": "Annual recurring revenue rose 16% to $87 million, Microsoft Teams bookings climbed 61%, VoiceAI grew 40% to 50%, and the company secured approval for up to $30 million in share repurchases while holding $47.1 million in cash. Management describes the business as on track for growth, though the article is written in a bullish, promotional tone and does not discuss risks."
       },
       {
-        "ticker": "AEXAY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "As the parent company of Eviden, Atos benefits from the expansion of its cybersecurity product portfolio and demonstrates leadership in sovereign cloud security solutions, strengthening its position as a European cybersecurity leader."
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is mentioned only as the platform underpinning AudioCodes' Teams-related products and bookings. The article does not assess Microsoft's own performance, so its sentiment is neutral."
       }
     ]
   }

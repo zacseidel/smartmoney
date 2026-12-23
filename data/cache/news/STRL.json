@@ -1,366 +1,270 @@
 [
   {
-    "id": "1d8be1d37e2bdd41ed24797f0e4efb292182ac8262949633aac42ca5811906e5",
+    "id": "6c976efc91e2dde6cdb15900cf6f0ecb098434dc560f1b760c2ba3b6e3783ec4",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Something Rare Is Powering The Russell 2000's Record Run, And AI Is The Reason",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-27T17:09:24Z",
-    "article_url": "https://www.benzinga.com/markets/economic-data/26/05/52817966/russell-2000-record-high-ai-small-caps?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Sterling to Acquire Birdsong for $405M: A Growth Catalyst for 2027?",
+    "author": "Na",
+    "published_utc": "2026-12-21T16:52:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048529/sterling-to-acquire-birdsong-for-405m-a-growth-catalyst-for-2027?cid=CS-ZC-FT-analyst_blog|quick_take-3048529",
     "tickers": [
-      "IWM",
-      "KRE",
-      "BE",
-      "AAOI",
       "STRL",
-      "CRDO",
-      "DOCN",
-      "MU",
-      "NVDA"
+      "EME",
+      "PRIM"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/27/Russell-2000-Index--Text-On-Notebook-Wit.jpeg",
-    "description": "The Russell 2000 index is reaching record highs driven by AI-related stocks rather than regional banks, which historically led small-cap rallies. Technology and industrial stocks account for over 70% of the index's year-to-date gains, with semiconductor, optical equipment, and data-center infrastructure companies surging. The AI trade has moved downstream to suppliers and builders supporting data-center buildout.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/8f/1613.jpg",
+    "description": "Sterling Infrastructure (STRL) agreed to acquire Mississippi-based Birdsong Construction Company for $405 million ($325 million cash and $80 million stock, plus potential earn-outs), expected to close in Q1 2027. The deal expands Sterling's capacity across Mississippi, Tennessee and Alabama to meet growing demand for data centers and mission-critical infrastructure, as its E-Infrastructure pipeline approaches $7 billion. Integration risks and dilution are concerns, and deal financial contribution is undisclosed. STRL trades at a discount to peers (forward P/E 11.38), and its 2027 earnings consensus of $28.02 implies 29.4% growth. Competitors EMCOR and Primoris are also benefiting from data center and AI infrastructure demand.",
     "keywords": [
-      "Russell 2000",
-      "AI infrastructure",
-      "small-cap stocks",
-      "semiconductors",
+      "Sterling Infrastructure",
+      "Birdsong Construction",
+      "E-Infrastructure",
       "data centers",
-      "regional banks divergence"
+      "mission-critical infrastructure",
+      "acquisition",
+      "earn-out",
+      "EMCOR",
+      "Primoris",
+      "P/E ratio",
+      "earnings estimate revision",
+      "Zacks Rank"
     ],
     "insights": [
       {
-        "ticker": "IWM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Index up 18% year-to-date through May 27, 2026, reaching record highs driven by strong performance in technology and industrial sectors"
-      },
-      {
-        "ticker": "KRE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Regional banks remain stuck below 2022 peaks with only 11% gains in 2026, no longer driving small-cap rallies but not collapsing either"
-      },
-      {
-        "ticker": "BE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Fuel-cell maker supplying power to AI data centers surged 233.60% year-to-date, largest contributor to IWM returns"
-      },
-      {
-        "ticker": "AAOI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Optical components manufacturer for data-center networking gained 416.61% year-to-date, benefiting from AI infrastructure buildout"
-      },
-      {
         "ticker": "STRL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Data-center infrastructure builder climbed 152.17% year-to-date, riding the AI physical buildout wave"
+        "sentiment_reasoning": "The Birdsong acquisition expands capacity to capture rising data center and infrastructure demand, E-Infrastructure pipeline is near $7 billion (up over 130% YoY), 2027 earnings estimates are rising (implying 29.4% growth), the stock trades at a valuation discount to peers, and it holds a Zacks Rank #1 (Strong Buy). Integration risks, dilution, and undisclosed deal financials temper the outlook."
       },
       {
-        "ticker": "CRDO",
+        "ticker": "EME",
         "sentiment": "positive",
-        "sentiment_reasoning": "High-speed connectivity chip designer gained 49.62% year-to-date, benefiting from AI infrastructure demand"
+        "sentiment_reasoning": "EMCOR benefits from rising hyperscale data center investment, with strong electrical and mechanical capabilities and a nationwide network, and enjoys broader exposure across construction and maintenance phases. The article frames it as well positioned to win large-scale projects."
       },
       {
-        "ticker": "DOCN",
+        "ticker": "PRIM",
         "sentiment": "positive",
-        "sentiment_reasoning": "Cloud platform focused on AI inference surged 223.98% year-to-date, among the leaders in the AI trade"
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Memory chip manufacturer mentioned as part of the AI-driven earnings story supporting market gains"
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "AI chip leader mentioned as investors are now diversifying beyond NVIDIA to other AI infrastructure suppliers"
+        "sentiment_reasoning": "Primoris is expanding data center exposure via its PayneCrest Electric acquisition, which strengthens electrical capabilities and creates cross-selling opportunities, and it benefits from AI-driven electricity demand. The article presents its diversified energy and utility capabilities as well positioned."
       }
     ]
   },
   {
-    "id": "2133dd0da568182022bee9b51a431331a4847fa6db0c25f1bfc12307c0c0adb2",
+    "id": "a8d45c1f4870cb9ff4bbf0fc1b39553e9871663f22b57387944e52250b288ef9",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "NIO, Intuit, And Reddit Are Among Top 10 Large-Cap Losers Last Week (May 18-May 22): Are The Others In Your Portfolio?",
-    "author": "Nabaparna Bhattacharya",
-    "published_utc": "2026-05-24T13:26:09Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52763687/nio-intuit-and-reddit-are-among-top-10-large-cap-losers-last-week-may-18-may-22-are-the-others-i?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "KB Home to Post Q4 Earnings: What's in the Cards for the Stock?",
+    "author": "Na",
+    "published_utc": "2026-12-18T16:38:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048067/kb-home-to-post-q4-earnings-what-s-in-the-cards-for-the-stock?cid=CS-ZC-FT-analyst_blog|earnings_preview-3048067",
     "tickers": [
-      "INTU",
-      "NIO",
-      "RDDT",
-      "PS",
-      "VRT",
-      "THC",
-      "BJ",
-      "LI",
-      "STRL",
-      "MSTR",
-      "STRC",
-      "STRD",
-      "STRF",
-      "STRK"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/24/Shanghai-china-november-13th-2021-Large-.jpeg",
-    "description": "Large-cap stocks in software, electric vehicles, data centers, and healthcare faced significant pressure last week due to weak guidance, regulatory concerns, rising bond yields, and competitive risks. Technology and China-linked companies led the declines, with ten major stocks experiencing notable losses ranging from 4.96% to 18.28%.",
-    "keywords": [
-      "large-cap losers",
-      "stock market decline",
-      "technology stocks",
-      "electric vehicles",
-      "data centers",
-      "regulatory concerns",
-      "bond yields",
-      "China-linked stocks"
-    ],
-    "insights": [
-      {
-        "ticker": "INTU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 18.28% after reporting Q3 results with Q4 and 2026 EPS guidance below estimates, plus 17% workforce reduction"
-      },
-      {
-        "ticker": "NIO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Decreased 12.58% following Q1 results and regulatory pressure from China Securities Regulatory Commission on cross-border trading"
-      },
-      {
-        "ticker": "RDDT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 10.87% following reports of Facebook launching a competing app"
-      },
-      {
-        "ticker": "PS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Decreased 13.9% last week"
-      },
-      {
-        "ticker": "VRT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 11.57% as data center-related companies faced headwinds from rising bond yields affecting debt funding"
-      },
-      {
-        "ticker": "THC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 12.46% last week amid healthcare sector pressure"
-      },
-      {
-        "ticker": "BJ",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Decreased 11.37% following first-quarter financial results reporting"
-      },
-      {
-        "ticker": "LI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 5.49% as China-linked stocks faced regulatory and competitive pressures"
-      },
-      {
-        "ticker": "STRL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slipped 7.98% as data center companies faced challenges from rising bond yields impacting funding for major projects"
-      },
-      {
-        "ticker": "MSTR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      },
-      {
-        "ticker": "STRC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      },
-      {
-        "ticker": "STRD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      },
-      {
-        "ticker": "STRF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      },
-      {
-        "ticker": "STRK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      }
-    ]
-  },
-  {
-    "id": "5b1fb4276e38f0331cd1e7e497f403520ff42c33adcb64f8c8bd3ddd2375f00b",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "3 Infrastructure Stocks Fueling the Data Center Building Boom",
-    "author": "Dan Schmidt",
-    "published_utc": "2026-05-18T14:21:00Z",
-    "article_url": "https://www.investing.com/analysis/3-infrastructure-stocks-fueling-the-data-center-building-boom-200680492",
-    "tickers": [
+      "KBH",
       "STRL",
       "PWR",
-      "FIX"
+      "EME"
     ],
-    "amp_url": "https://m.investing.com/analysis/3-infrastructure-stocks-fueling-the-data-center-building-boom-200680492?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "As AI demand drives data center expansion, three infrastructure companies are capitalizing on the need for electrical systems, power grid connections, and cooling solutions. Sterling Infrastructure, Quanta Services, and Comfort Systems USA are benefiting from massive backlogs and strong earnings beats, with electricity consumption expected to grow 1.6% annually over the next 25 years.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/85/609.jpg",
+    "description": "KB Home (KBH) reports fiscal Q4 2026 results on Dec. 22. Zacks consensus expects adjusted EPS of $1.19, down 38% year over year, and revenue of $1.53 billion, down 9.7%. Weak housing demand from higher mortgage rates, affordability constraints, and resale inventory pressure, plus a Southern California delivery mix shift lowering the implied ASP to about $480,000, are expected to weigh on revenue and margins. Backlog visibility (over 80% of expected Q4 deliveries already in backlog) and faster Built to Order construction support deliveries. Zacks does not predict an earnings beat (Earnings ESP 0.00%, Zacks Rank #3). The article also promotes Sterling Infrastructure, Quanta Services, and EMCOR as Zacks Rank #1 picks.",
     "keywords": [
-      "data centers",
-      "AI infrastructure",
-      "electrical systems",
-      "power grid",
-      "HVAC cooling",
-      "construction",
-      "backlogs",
-      "earnings growth"
+      "KB Home",
+      "KBH",
+      "Q4 earnings",
+      "fiscal 2026",
+      "housing market",
+      "mortgage rates",
+      "backlog",
+      "Built to Order",
+      "gross margin",
+      "EPS estimate",
+      "Zacks Rank",
+      "Earnings ESP",
+      "Southern California",
+      "average selling price"
     ],
     "insights": [
       {
+        "ticker": "KBH",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Consensus expects EPS down 38% and revenue down 9.7% year over year, with demand pressured by high mortgage rates, affordability limits, weaker Southern California mix, and margin compression. Zacks model does not predict an earnings beat and the stock holds Zacks Rank #3. Backlog visibility and faster construction provide some support, keeping the view from being fully bearish."
+      },
+      {
         "ticker": "STRL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company reported massive Q1 2026 beats (90% YoY sales growth, 174% E-Infrastructure segment acceleration), raised full-year guidance by 20%, has $3.8B signed backlog plus $6.5B pipeline, and stock up 170% YTD. Main headwind is labor shortage."
+        "sentiment_reasoning": "Cited as a Zacks Rank #1 pick with a 27.3% average trailing four-quarter earnings surprise and consensus 2027 sales and EPS growth of 22.8% and 29.4%. This is part of promotional content, so the rating is weakly positive."
       },
       {
         "ticker": "PWR",
         "sentiment": "positive",
-        "sentiment_reasoning": "Reported strong Q1 2026 results with $7.87B revenue and EPS of $2.68 above expectations. Increased full-year guidance to $34.7-35.2B and maintains record $48.5B backlog. Technical chart shows clean consolidation with positive momentum."
+        "sentiment_reasoning": "Cited as a Zacks Rank #1 pick with a 21.5% average trailing four-quarter earnings surprise and consensus 2027 sales and EPS growth of 18.3% and 20.3%. This is part of promotional content, so the rating is weakly positive."
+      },
+      {
+        "ticker": "EME",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Cited as a Zacks Rank #1 pick with a 16.3% average trailing four-quarter earnings surprise and consensus 2027 sales and EPS growth of 14.6% and 19%. This is part of promotional content, so the rating is weakly positive."
+      }
+    ]
+  },
+  {
+    "id": "e9756a5eba964543d25c984ee106aa5d56ca52f54bccbf4e1343ce2061fc8773",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Will Dycom's Improving FY28 Earnings Outlook Fuel Stock Upside?",
+    "author": "Na",
+    "published_utc": "2026-12-17T15:46:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047236/will-dycom-s-improving-fy28-earnings-outlook-fuel-stock-upside?cid=CS-ZC-FT-analyst_blog|rank_focused-3047236",
+    "tickers": [
+      "DY",
+      "STRL",
+      "MTZ",
+      "FIX"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/83/252.jpg",
+    "description": "Dycom Industries (DY) is seeing improving fiscal 2028 earnings estimates, with the Zacks consensus rising from $20.03 to $20.09 per share over 60 days, driven by data center demand, long-haul fiber opportunities, and a higher-margin Building Systems segment. The company reported a record $12.91 billion backlog up 57% year over year. Communications growth is supported by copper reclamation and BEAD broadband programs. Headwinds include expected declines in fiber-to-the-home revenue, rising operating costs, and execution risks. DY trades at a forward P/E of 9.27, a discount to peers, and carries a Zacks Rank #2 (Buy). The article presents the stock as an attractive entry point despite recent share price weakness.",
+    "keywords": [
+      "Dycom Industries",
+      "DY",
+      "fiscal 2028 earnings",
+      "data center",
+      "Building Systems",
+      "long-haul fiber",
+      "copper reclamation",
+      "record backlog",
+      "fiber-to-the-home",
+      "forward P/E",
+      "Zacks Rank",
+      "digital infrastructure",
+      "BEAD program"
+    ],
+    "insights": [
+      {
+        "ticker": "DY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Rising FY28 earnings estimates, a record $12.91 billion backlog up 57% year over year, strong Building Systems margins, and a discounted forward P/E of 9.27 support a favorable outlook, though declining fiber-to-the-home revenue and cost pressures temper enthusiasm."
+      },
+      {
+        "ticker": "STRL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a peer benefiting from hyperscale data center and semiconductor demand, but its shares fell 42.3% over three months and it trades at a richer 11.17x forward P/E, so the article offers a mixed view."
+      },
+      {
+        "ticker": "MTZ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Described as having a strong $24.5 billion backlog and hyperscaler fiber awards, but softer communications spending, project delays, a 20% three-month decline, and a 14.49x forward P/E temper the outlook."
       },
       {
         "ticker": "FIX",
         "sentiment": "positive",
-        "sentiment_reasoning": "Stock up 300% in last 12 months with record $12.5B backlog and record 26.3% gross margins in Q1 2026. Technical indicators show strong uptrend with no overbought signals, suggesting continued upside potential."
+        "sentiment_reasoning": "Backlog surged 90% year over year to $17.8 billion with strong mechanical, electrical and modular demand, though its shares fell 30.2% over three months and it trades at a 17.51x forward P/E."
       }
     ]
   },
   {
-    "id": "cf387db57e7ba545858d19923a3ea79fb8290415bb606d657027d0c7690b0424",
+    "id": "9de2fe84fbec36427492df55e3738a6731d79f595c898eb14ce965c00b2d1d32",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "DigitalOcean, Micron, And Rocket Lab Are Among Top 10 Large-Cap Gainers Last Week (May 4-May 8): Are the Others in Your Portfolio?",
-    "author": "Nabaparna Bhattacharya",
-    "published_utc": "2026-05-10T13:10:16Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52437231/digitalocean-micron-and-rocket-lab-are-among-top-10-large-cap-gainers-last-week-may-4-may-8-are-?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Can Sterling Deliver 20-30% Annual Profitability Growth in 2027?",
+    "author": "Na",
+    "published_utc": "2026-12-17T14:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047094/can-sterling-deliver-20-30-annual-profitability-growth-in-2027?cid=CS-ZC-FT-analyst_blog|quick_take-3047094",
     "tickers": [
       "STRL",
-      "AAON",
-      "SITM",
-      "DOCN",
-      "FLEX",
-      "DDOG",
-      "AKAM",
-      "MU",
-      "IREN",
-      "RKLB"
+      "MTZ",
+      "ACM"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/10/Rocket-Lab-Beats-Q3-Revenue-Expectations.jpeg?width=1200&height=800&fit=crop",
-    "description": "Wall Street's momentum trade accelerated last week as earnings beats and AI-fueled optimism drove massive rallies across tech and infrastructure stocks. Ten large-cap stocks emerged as top performers, with gains ranging from 32% to 57%, driven by better-than-expected earnings, raised guidance, and major partnerships in cloud computing, semiconductors, and space technology.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/bf/243.jpg",
+    "description": "Sterling Infrastructure (STRL) is targeting 20-30% annual organic profitability growth, with 2027 potentially meeting that framework. Q3 2026 revenues rose 127%, adjusted EPS grew 118% to $7.58, and total scoped work reached nearly $8 billion. E-Infrastructure and CEC drive growth, with CEC expected to exceed $1 billion in full-year revenue and margin improvements targeted. Labor availability, execution capacity, seasonal margin swings, and softer residential demand remain risks. Versus MasTec, which is more diversified with a record $24.5 billion backlog, and AECOM, with a record $28 billion backlog, Sterling offers focused exposure to data center and semiconductor construction. STRL trades at a discount to peers with a forward P/E of 10.77, and Zacks consensus estimates for 2026 and 2027 earnings have risen to $21.65 and $28.02.",
     "keywords": [
-      "earnings beats",
-      "AI optimism",
-      "large-cap gainers",
-      "tech stocks",
-      "infrastructure",
-      "guidance raises",
-      "partnerships"
+      "Sterling Infrastructure",
+      "STRL",
+      "E-Infrastructure",
+      "CEC",
+      "scoped pipeline",
+      "profitability growth",
+      "data center",
+      "semiconductor",
+      "labor availability",
+      "MasTec",
+      "AECOM",
+      "backlog",
+      "Zacks Rank",
+      "forward P/E",
+      "site development"
     ],
     "insights": [
       {
         "ticker": "STRL",
         "sentiment": "positive",
-        "sentiment_reasoning": "57.07% weekly gain driven by better-than-expected Q1 results and FY26 guidance raised above estimates"
+        "sentiment_reasoning": "Strong Q3 2026 revenue and EPS growth, a nearly $8 billion scoped pipeline, rising earnings estimates, a Zacks Rank #1 (Strong Buy), and a valuation discount support a positive view, though labor constraints and execution risks temper it."
       },
       {
-        "ticker": "AAON",
+        "ticker": "MTZ",
         "sentiment": "positive",
-        "sentiment_reasoning": "49.02% weekly gain following better-than-expected Q1 financial results"
+        "sentiment_reasoning": "Revenue grew 30% to $5.2 billion in Q3 2026 with a record $24.5 billion backlog and strong Power Delivery performance, though permitting delays and softer communications spending are headwinds."
       },
       {
-        "ticker": "SITM",
+        "ticker": "ACM",
         "sentiment": "positive",
-        "sentiment_reasoning": "48.62% weekly gain after beating Q1 expectations and issuing Q2 guidance above estimates"
-      },
-      {
-        "ticker": "DOCN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "57.07% weekly gain driven by better-than-expected Q1 results, raised FY26 guidance, Q2 guidance above estimates, and analyst price target increases"
-      },
-      {
-        "ticker": "FLEX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "53.86% weekly gain following better-than-expected Q4 sales and guidance raises for Q1 and FY27"
-      },
-      {
-        "ticker": "DDOG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "42.19% weekly gain after beating Q1 expectations and raising 2026 guidance above estimates"
-      },
-      {
-        "ticker": "AKAM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "41.62% weekly gain driven by better-than-expected Q1 results, raised FY26 guidance, and $1.8 billion computing agreement with Anthropic"
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "33.65% weekly gain as part of historic stretch with ~29% weekly performance, best weekly performance since December 2008"
-      },
-      {
-        "ticker": "IREN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "32.04% weekly gain following Nvidia partnership announcement for 5 gigawatts of AI infrastructure deployment and Nvidia's right to purchase up to 40 million shares"
-      },
-      {
-        "ticker": "RKLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "34.59% weekly gain after beating Q1 sales expectations, issuing above-estimate Q2 guidance, announcing Motiv Space Systems acquisition, and securing $30 million contract from Anduril Industries"
+        "sentiment_reasoning": "FY2026 backlog rose 13% to a record $28 billion and Q4 adjusted operating margin reached a record 18.2%, but modest service revenue growth and construction-management cost overruns limit enthusiasm."
       }
     ]
   },
   {
-    "id": "15683f16461f631043b9b1e7c7999591bdeb1fcc0550ac919076a2f75380fe68",
+    "id": "76de4bf5e5c73e8d73e332d193a99aa517d2dd65f2bb595fd40d4e20a40caeed",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Sterling Infrastructure Stock Hits 52-Week High - Here's Why",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-05-05T13:13:41Z",
-    "article_url": "https://www.benzinga.com/markets/earnings/26/05/52281885/sterling-infrastructure-stock-hits-52-week-high-heres-why?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Sterling vs. Granite: Which Infrastructure Stock Is the Better Buy?",
+    "author": "Na",
+    "published_utc": "2026-12-16T14:55:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3046310/sterling-vs-granite-which-infrastructure-stock-is-the-better-buy?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3046310",
     "tickers": [
-      "STRL"
+      "STRL",
+      "GVA"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/05/Businessman-Analyzing-Candlestick-Chart-_0.jpeg?width=1200&height=800&fit=crop",
-    "description": "Sterling Infrastructure (NASDAQ: STRL) reported strong Q1 2026 results with revenue of $825.7 million (up 92% YoY) and adjusted EPS of $3.59, significantly exceeding analyst expectations. The company raised its full-year 2026 guidance to $18.40-$19.05 EPS and $3.7-$3.8 billion revenue. The CEC acquisition contributed substantially to growth, and backlog reached $5.15 billion. Shares surged 29.46% in premarket trading to a new 52-week high.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/8f/1613.jpg",
+    "description": "Sterling Infrastructure (STRL) and Granite Construction (GVA) both benefit from strong U.S. infrastructure spending tied to AI data centers, advanced manufacturing, transportation and public modernization. Sterling is favored for its mission-critical E-Infrastructure growth, backlog up 78% year over year to $6.14 billion, 34.54% trailing ROIC, lower forward P/E of 10.25X, a Zacks Rank #1 (Strong Buy), and 29.4% projected 2027 EPS growth, though risks include hyperscaler dependence, labor constraints, and lower-margin electrical operations. Granite offers stable highway and bridge demand, a record $7.5 billion Committed and Awarded Projects backlog, and margin improvement targets, but has lower ROIC of 23.79%, a higher forward P/E of 14.70X, a Zacks Rank #3 (Hold), and 15.9% projected EPS growth. The article concludes Sterling has better 2027 upside.",
     "keywords": [
       "Sterling Infrastructure",
-      "Q1 2026 earnings",
-      "revenue growth",
-      "guidance raise",
-      "backlog expansion",
-      "CEC acquisition",
-      "data centers",
-      "semiconductors"
+      "Granite Construction",
+      "STRL",
+      "GVA",
+      "infrastructure",
+      "AI data centers",
+      "mission-critical infrastructure",
+      "ROIC",
+      "forward P/E",
+      "EPS growth",
+      "Zacks Rank",
+      "backlog",
+      "construction sector",
+      "valuation"
     ],
     "insights": [
       {
         "ticker": "STRL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company significantly exceeded earnings expectations ($3.59 vs $2.01 consensus), delivered 92% revenue growth, raised full-year guidance substantially above consensus estimates, achieved record backlog of $5.15 billion, and demonstrated strong organic growth across key segments including mission-critical projects in data centers and semiconductors. Stock reached 52-week high with 29.46% premarket gain."
+        "sentiment_reasoning": "The article cites strong revenue visibility with backlog up 78% to $6.14 billion, high capital efficiency (34.54% ROIC), a discounted forward P/E of 10.25X, rising 2027 EPS estimates (29.4% growth), and a Zacks Rank #1 (Strong Buy), offset by risks such as hyperscaler spending sensitivity, labor constraints, and integration issues."
+      },
+      {
+        "ticker": "GVA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Granite has a record $7.5 billion backlog, a diversified growth path, 10-12% organic growth expectations, and a strong VGM score, but its lower ROIC (23.79%), higher P/E (14.70X), unchanged EPS estimates, Zacks Rank #3 (Hold), and exposure to highway funding and energy cost uncertainties temper its outlook relative to Sterling."
       }
     ]
   }

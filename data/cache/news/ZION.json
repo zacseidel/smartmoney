@@ -1,267 +1,490 @@
 [
   {
-    "id": "36e6b9d8c18325b23f4004bca9069bfecc7aa48043ccbd84ed8f492eb0bfd263",
+    "id": "31534a5b74d0b48d3c21cdd2bb9f6e5da3c14edc84a773a260e38b6f19b6d03a",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "ZIONS BANCORPORATION'S BOARD ANNOUNCES APPROVAL OF SHARE REPURCHASE AND DECLARES DIVIDENDS ON COMMON AND PREFERRED STOCK",
-    "author": "Prnewswire",
-    "published_utc": "2026-05-01T18:22:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/05/n52227657/zions-bancorporations-board-announces-approval-of-share-repurchase-and-declares-dividends-on-commo?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Fed's Hawkish Pivot: Will Big Banks Have Edge Over Regional Lenders?",
+    "author": "Na",
+    "published_utc": "2026-12-10T14:03:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3043949/fed-s-hawkish-pivot-will-big-banks-have-edge-over-regional-lenders?cid=CS-ZC-FT-analyst_blog|industry_focus-3043949",
     "tickers": [
-      "ZION",
-      "ZIONP"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/imagecache/bz2_opengraph_meta_image_400x300/sites/all/themes/bz2/images/bz-icon.png",
-    "description": "Zions Bancorporation announced its board has authorized an additional $225 million in share repurchases for the remainder of 2026, bringing the full-year target to $300 million. The company also declared a regular quarterly dividend of $0.45 per common share and a quarterly cash dividend on its Series A perpetual preferred shares.",
-    "keywords": [
-      "share repurchase",
-      "dividend declaration",
-      "common stock",
-      "preferred shares",
-      "capital allocation"
-    ],
-    "insights": [
-      {
-        "ticker": "ZION",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company is returning capital to shareholders through both share buybacks ($300 million full-year target) and consistent dividend payments, signaling management confidence in the company's financial position and commitment to shareholder returns."
-      },
-      {
-        "ticker": "ZIONP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company is returning capital to shareholders through both share buybacks ($300 million full-year target) and consistent dividend payments, signaling management confidence in the company's financial position and commitment to shareholder returns."
-      }
-    ]
-  },
-  {
-    "id": "053d3a976173c462ca0e45d2bd2e94fb62a40d047c4aa09076aae0dc7a5e0fa5",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Mortgage Rates Hit Three-Month High as Iran War Rattles Spring Housing Market",
-    "author": "Tanya Rawat",
-    "published_utc": "2026-03-20T13:15:28Z",
-    "article_url": "https://www.benzinga.com/real-estate/26/03/51377351/mortgage-rates-hit-three-month-high-as-iran-war-rattles-spring-housing-market?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "DHI",
-      "OPEN",
-      "OPENL",
-      "OPENW",
-      "OPENZ",
-      "RKT",
-      "DOCU",
-      "Z",
-      "ZG",
-      "ZION",
-      "ZIONP"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/20/Real-Estate-Mortgage-Property-Management.jpeg?width=1200&height=800&fit=crop",
-    "description": "U.S. mortgage rates jumped to a three-month high of 6.22% following the Iran conflict, which increased oil prices and inflation expectations. The 10-year Treasury yield rose to 4.26%, while mortgage applications fell 11% and new home sales dropped significantly. President Trump signed an executive order to ease mortgage regulations and modernize home-buying processes.",
-    "keywords": [
-      "mortgage rates",
-      "Iran conflict",
-      "housing market",
-      "Treasury yield",
-      "mortgage applications",
-      "home sales",
-      "regulatory reform"
-    ],
-    "insights": [
-      {
-        "ticker": "DHI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Home builder facing headwinds from rising mortgage rates and declining new home sales (down 18% in January), which reduces demand for new construction."
-      },
-      {
-        "ticker": "OPEN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Real estate platform negatively impacted by higher mortgage rates reducing homeowner incentives to move or refinance, directly affecting transaction volumes."
-      },
-      {
-        "ticker": "OPENL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Real estate platform negatively impacted by higher mortgage rates reducing homeowner incentives to move or refinance, directly affecting transaction volumes."
-      },
-      {
-        "ticker": "OPENW",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Real estate platform negatively impacted by higher mortgage rates reducing homeowner incentives to move or refinance, directly affecting transaction volumes."
-      },
-      {
-        "ticker": "OPENZ",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Real estate platform negatively impacted by higher mortgage rates reducing homeowner incentives to move or refinance, directly affecting transaction volumes."
-      },
-      {
-        "ticker": "RKT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Mortgage lender facing declining mortgage applications (down 11%) due to higher rates, reducing origination volumes and revenue opportunities."
-      },
-      {
-        "ticker": "DOCU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Benefits from Trump's executive order promoting digital modernization of home-buying, including electronic signatures and e-notes, which are DocuSign's core services."
-      },
-      {
-        "ticker": "Z",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Real estate marketplace faces mixed signals: declining home sales from higher rates, but potential benefits from regulatory modernization efforts."
-      },
-      {
-        "ticker": "ZG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Real estate marketplace faces mixed signals: declining home sales from higher rates, but potential benefits from regulatory modernization efforts."
-      },
-      {
-        "ticker": "ZION",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Regional bank exposed to mortgage lending decline and reduced housing market activity from elevated interest rates."
-      },
-      {
-        "ticker": "ZIONP",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Regional bank exposed to mortgage lending decline and reduced housing market activity from elevated interest rates."
-      }
-    ]
-  },
-  {
-    "id": "e02559685ff2fa07a06d498187cfc758507698f201daa9e35f35cf2f42be6383",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "The Regional Bank Survival Guide: Why KRE Is the Ultimate \"Fear Gauge\" Right Now",
-    "author": "Reuben Gregg Brewer",
-    "published_utc": "2026-03-04T13:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/03/04/regional-bank-survival-guide-why-kre-fear-gauge/?source=iedfolrf0000001",
-    "tickers": [
-      "KRE",
+      "AMJB",
+      "JPM",
+      "JPMpC",
+      "JPMpD",
+      "JPMpJ",
+      "JPMpK",
+      "JPMpL",
+      "JPMpM",
+      "VYLD",
+      "BAC",
+      "BACpB",
+      "BACpE",
+      "BACpK",
+      "BACpL",
+      "BACpM",
+      "BACpN",
+      "BACpO",
+      "BACpP",
+      "BACpQ",
+      "BACpS",
+      "BMLpG",
+      "BMLpH",
+      "BMLpJ",
+      "BMLpL",
+      "MERpK",
+      "WFC",
+      "WFCpA",
+      "WFCpC",
+      "WFCpD",
+      "WFCpL",
+      "WFCpY",
+      "WFCpZ",
+      "VLY",
+      "VLYPN",
+      "VLYPO",
+      "VLYPP",
       "ZION",
       "ZIONP",
-      "WAL",
-      "WALpA"
+      "BKU"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F856541%2F23_03_09-a-person-with-the-word-risk-and-a-bag-of-money-balanced-in-front-of-them-on-a-simple-balance-with-an-umbrella-over-the-whole-_mf-dload-gettyimages-1058471606.jpg&w=1200&op=resize",
-    "description": "Regional banks offer growth opportunities through expansion and acquisitions but carry significant risks due to their smaller size. The State Street SPDR S&P Regional Banking ETF (KRE) serves as a sector gauge, providing diversified exposure to regional banks while avoiding idiosyncratic risks of individual bank ownership. Recent loan issues at Zions Bank and Western Alliance highlight ongoing concerns in commercial real estate lending.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/6d/13322.jpg",
+    "description": "The Federal Reserve raised its benchmark rate by 25 bps to 4-4.25% at its Dec. 9, 2026 meeting, and its dot plot points to a median rate of 4.6% by end-2027. Higher rates could support net interest income for large diversified banks like JPMorgan, Bank of America and Wells Fargo, which benefit from strong deposit franchises and diversified revenues. Regional lenders such as Valley National Bancorp, Zions and BankUnited face greater pressure from deposit competition, funding costs and CRE exposure, especially after the November 2026 failure of United Fidelity Bank, though those with favorable asset sensitivity and disciplined funding could still benefit.",
     "keywords": [
+      "Federal Reserve",
+      "interest rates",
+      "dot plot",
+      "U.S. banks",
+      "net interest income",
+      "net interest margin",
+      "deposit costs",
+      "commercial real estate",
       "regional banks",
-      "ETF",
-      "commercial real estate loans",
-      "sector risk",
-      "diversification",
-      "banking sector",
-      "loan defaults"
+      "large banks",
+      "2027 outlook",
+      "monetary tightening"
     ],
     "insights": [
       {
-        "ticker": "KRE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Presented as a useful tracking and diversification tool for the regional banking sector, but the article emphasizes it as a 'fear gauge' reflecting sector-wide risks rather than a bullish investment opportunity."
+        "ticker": "AMJB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposit franchise and diversified revenues, expected to benefit from higher rates; management projects NII excluding Markets of $107 billion for 2027 versus $97.2 billion for 2026."
+      },
+      {
+        "ticker": "JPM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposit franchise and diversified revenues, expected to benefit from higher rates; management projects NII excluding Markets of $107 billion for 2027 versus $97.2 billion for 2026."
+      },
+      {
+        "ticker": "JPMpC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposit franchise and diversified revenues, expected to benefit from higher rates; management projects NII excluding Markets of $107 billion for 2027 versus $97.2 billion for 2026."
+      },
+      {
+        "ticker": "JPMpD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposit franchise and diversified revenues, expected to benefit from higher rates; management projects NII excluding Markets of $107 billion for 2027 versus $97.2 billion for 2026."
+      },
+      {
+        "ticker": "JPMpJ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposit franchise and diversified revenues, expected to benefit from higher rates; management projects NII excluding Markets of $107 billion for 2027 versus $97.2 billion for 2026."
+      },
+      {
+        "ticker": "JPMpK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposit franchise and diversified revenues, expected to benefit from higher rates; management projects NII excluding Markets of $107 billion for 2027 versus $97.2 billion for 2026."
+      },
+      {
+        "ticker": "JPMpL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposit franchise and diversified revenues, expected to benefit from higher rates; management projects NII excluding Markets of $107 billion for 2027 versus $97.2 billion for 2026."
+      },
+      {
+        "ticker": "JPMpM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposit franchise and diversified revenues, expected to benefit from higher rates; management projects NII excluding Markets of $107 billion for 2027 versus $97.2 billion for 2026."
+      },
+      {
+        "ticker": "VYLD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposit franchise and diversified revenues, expected to benefit from higher rates; management projects NII excluding Markets of $107 billion for 2027 versus $97.2 billion for 2026."
+      },
+      {
+        "ticker": "BAC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BACpS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BMLpG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BMLpH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BMLpJ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "BMLpL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "MERpK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Well positioned to navigate higher rates with strong deposits and capital; management anticipates NII growth of at least 8% in 2027 from fixed-rate asset repricing and balance-sheet growth."
+      },
+      {
+        "ticker": "WFC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposits and strong capital positioning it well for tightening; expects 2026 NII of $50 billion as a base for earnings trajectory."
+      },
+      {
+        "ticker": "WFCpA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposits and strong capital positioning it well for tightening; expects 2026 NII of $50 billion as a base for earnings trajectory."
+      },
+      {
+        "ticker": "WFCpC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposits and strong capital positioning it well for tightening; expects 2026 NII of $50 billion as a base for earnings trajectory."
+      },
+      {
+        "ticker": "WFCpD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposits and strong capital positioning it well for tightening; expects 2026 NII of $50 billion as a base for earnings trajectory."
+      },
+      {
+        "ticker": "WFCpL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposits and strong capital positioning it well for tightening; expects 2026 NII of $50 billion as a base for earnings trajectory."
+      },
+      {
+        "ticker": "WFCpY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposits and strong capital positioning it well for tightening; expects 2026 NII of $50 billion as a base for earnings trajectory."
+      },
+      {
+        "ticker": "WFCpZ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Large diversified bank with extensive deposits and strong capital positioning it well for tightening; expects 2026 NII of $50 billion as a base for earnings trajectory."
+      },
+      {
+        "ticker": "VLY",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Regional lender facing deposit repricing, funding pressure and meaningful CRE exposure that could draw investor scrutiny, though favorable asset sensitivity could offer some benefit."
+      },
+      {
+        "ticker": "VLYPN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Regional lender facing deposit repricing, funding pressure and meaningful CRE exposure that could draw investor scrutiny, though favorable asset sensitivity could offer some benefit."
+      },
+      {
+        "ticker": "VLYPO",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Regional lender facing deposit repricing, funding pressure and meaningful CRE exposure that could draw investor scrutiny, though favorable asset sensitivity could offer some benefit."
+      },
+      {
+        "ticker": "VLYPP",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Regional lender facing deposit repricing, funding pressure and meaningful CRE exposure that could draw investor scrutiny, though favorable asset sensitivity could offer some benefit."
       },
       {
         "ticker": "ZION",
         "sentiment": "negative",
-        "sentiment_reasoning": "Disclosed loan issues in late 2025, indicating financial stress and contributing to broader sector concerns about commercial real estate lending."
+        "sentiment_reasoning": "Regional lender exposed to deposit competition, higher funding costs, CRE concentration risk and reliance on spread-based revenues in a prolonged high-rate environment."
       },
       {
         "ticker": "ZIONP",
         "sentiment": "negative",
-        "sentiment_reasoning": "Disclosed loan issues in late 2025, indicating financial stress and contributing to broader sector concerns about commercial real estate lending."
+        "sentiment_reasoning": "Regional lender exposed to deposit competition, higher funding costs, CRE concentration risk and reliance on spread-based revenues in a prolonged high-rate environment."
       },
       {
-        "ticker": "WAL",
+        "ticker": "BKU",
         "sentiment": "negative",
-        "sentiment_reasoning": "Also disclosed loan issues in late 2025, exemplifying the vulnerability of regional banks to concentrated lending risks in commercial real estate."
-      },
-      {
-        "ticker": "WALpA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Also disclosed loan issues in late 2025, exemplifying the vulnerability of regional banks to concentrated lending risks in commercial real estate."
+        "sentiment_reasoning": "Regional lender with greater sensitivity to deposit repricing, credit risk and CRE exposure, which could pressure earnings if rates stay elevated."
       }
     ]
   },
   {
-    "id": "8bf53311377ce984b9b3c2ce89ca62ff0e977684f106f63e45a06154b6d71005",
+    "id": "f9925a62efa530f6fa600c873402fc6812f433a31f74911bc50d8fc79902ba7f",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "ZIONS BANCORPORATION'S BOARD ANNOUNCES APPROVAL OF SHARE REPURCHASE AND DECLARES DIVIDENDS ON COMMON AND PREFERRED STOCK",
-    "author": "Prnewswire",
-    "published_utc": "2026-01-30T19:01:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/01/n50278239/zions-bancorporations-board-announces-approval-of-share-repurchase-and-declares-dividends-on-commo?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Bank of Hawaii Reaches 52-Week Low: What Should Investors Do Now?",
+    "author": "Not Specified",
+    "published_utc": "2026-12-03T15:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3039495/bank-of-hawaii-reaches-52-week-low-what-should-investors-do-now?cid=CS-ZC-FT-analyst_blog|52week_high/low-3039495",
     "tickers": [
+      "BOH",
+      "BOHpA",
+      "BOHpB",
+      "COLB",
       "ZION",
       "ZIONP"
     ],
-    "image_url": "https://www.benzinga.com/next-assets/images/benzinga-schema-image-default.png",
-    "description": "Zions Bancorporation announced its board has authorized a $75 million share repurchase program for Q1 2026 and declared a regular quarterly dividend of $0.45 per common share payable February 19, 2026. The board also declared regular quarterly cash dividends on Series A perpetual preferred shares payable March 16, 2026.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b6/2622.jpg",
+    "description": "Bank of Hawaii (BOH) shares hit a 52-week low of $65.01, down 14.7% over the past year and underperforming both the banking industry and peers Columbia Banking System and Zions. Its third-quarter 2026 earnings missed estimates, and rising expenses, persistent credit quality pressure, weak mortgage banking revenue, and heavy exposure to Hawaii's economy weigh on the stock. Still, improving net interest income, fee income growth, strong liquidity, and capital returns support its long-term prospects. BOH trades at a premium forward P/E of 10.1X versus the industry's 9.4X, and the stock carries a Zacks Rank #3 (Hold). Existing investors may keep their positions, while prospective investors may wait for a better entry point.",
     "keywords": [
-      "share repurchase",
-      "dividend declaration",
-      "common stock",
-      "preferred stock",
-      "capital allocation",
+      "Bank of Hawaii",
+      "BOH",
+      "52-week low",
+      "regional banks",
+      "net interest income",
+      "fee income",
+      "credit quality",
+      "mortgage banking",
+      "geographic concentration",
+      "expense growth",
+      "valuation",
+      "P/E ratio",
+      "Zacks Rank",
+      "Hawaii real estate",
       "shareholder returns"
     ],
     "insights": [
       {
+        "ticker": "BOH",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The stock hit a 52-week low, fell 14.7% over the past year, and underperformed the industry and peers. A third-quarter earnings miss, rising expenses, rising non-performing assets, a 4.4% decline in mortgage banking income, and 91% loan concentration in Hawaii weigh on outlook. The article also says the stock looks expensive versus the industry and advises prospective investors to wait, though improving net interest income and fee growth offset some concerns."
+      },
+      {
+        "ticker": "BOHpA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The stock hit a 52-week low, fell 14.7% over the past year, and underperformed the industry and peers. A third-quarter earnings miss, rising expenses, rising non-performing assets, a 4.4% decline in mortgage banking income, and 91% loan concentration in Hawaii weigh on outlook. The article also says the stock looks expensive versus the industry and advises prospective investors to wait, though improving net interest income and fee growth offset some concerns."
+      },
+      {
+        "ticker": "BOHpB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The stock hit a 52-week low, fell 14.7% over the past year, and underperformed the industry and peers. A third-quarter earnings miss, rising expenses, rising non-performing assets, a 4.4% decline in mortgage banking income, and 91% loan concentration in Hawaii weigh on outlook. The article also says the stock looks expensive versus the industry and advises prospective investors to wait, though improving net interest income and fee growth offset some concerns."
+      },
+      {
+        "ticker": "COLB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares declined 4.0% over the same period, a smaller drop than BOH's, and the article offers no company-specific news. It trades at a lower P/E of 8.6X, but the article does not assess its fundamentals in detail."
+      },
+      {
         "ticker": "ZION",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The announcement of a $75 million share repurchase program and consistent dividend payments demonstrates management confidence in the company's financial position and commitment to returning capital to shareholders, which are typically viewed as positive signals for investors."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares fell 2.3% over the past year, outperforming BOH, and the company is cited only as a peer. It trades at a forward P/E of 9.0X, below BOH's, but the article provides no further company-specific analysis."
       },
       {
         "ticker": "ZIONP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The announcement of a $75 million share repurchase program and consistent dividend payments demonstrates management confidence in the company's financial position and commitment to returning capital to shareholders, which are typically viewed as positive signals for investors."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares fell 2.3% over the past year, outperforming BOH, and the company is cited only as a peer. It trades at a forward P/E of 9.0X, below BOH's, but the article provides no further company-specific analysis."
       }
     ]
   },
   {
-    "id": "31d1e5f883b53fb5d8d1e1449fcccccb8706d714bccc2747a27cb72002c0f6b3",
+    "id": "cfab3caae6a234b0c4ddc7cd2b8d75593f6790198d50fde8121389d87672bc96",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "ROSEN, A RESPECTED AND LEADING FIRM, Encourages Zions Bancorporation, N.A. Investors to Inquire About Securities Class Action Investigation \u2013 ZION, ZIONP",
-    "author": "Rosen Law Firm",
-    "published_utc": "2025-12-09T22:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/12/09/3202837/673/en/ROSEN-A-RESPECTED-AND-LEADING-FIRM-Encourages-Zions-Bancorporation-N-A-Investors-to-Inquire-About-Securities-Class-Action-Investigation-ZION-ZIONP.html",
+    "title": "United Fidelity's Collapse Puts Regional Bank's CRE Loans in Focus",
+    "author": "Na",
+    "published_utc": "2026-11-30T14:20:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3037375/united-fidelity-s-collapse-puts-regional-bank-s-cre-loans-in-focus?cid=CS-ZC-FT-analyst_blog|industry_focus-3037375",
     "tickers": [
+      "VLY",
+      "VLYPN",
+      "VLYPO",
+      "VLYPP",
       "ZION",
-      "ZIONP"
+      "ZIONP",
+      "BKU"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/745335af-3a3a-4fb5-84c0-fdedc9adf092",
-    "description": "Rosen Law Firm is investigating potential securities claims against Zions Bancorporation after the company announced a $50 million charge-off due to loan irregularities, which caused its stock to drop 13.14%.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/34/40658.jpg",
+    "description": "The seizure of United Fidelity Bank by U.S. regulators marks the largest bank failure since April 2024, reigniting concerns about commercial real estate (CRE) exposure in regional banks. With 89% of United Fidelity's portfolio concentrated in multi-family real estate and $362.5 million in charge-offs, regional lenders like Valley National Bancorp, Zions Bancorporation, and BankUnited face heightened scrutiny over their substantial CRE exposure amid persistent refinancing challenges and elevated borrowing costs.",
     "keywords": [
-      "securities",
-      "class action",
-      "loan irregularities",
-      "charge-off"
+      "bank failure",
+      "commercial real estate",
+      "regional banks",
+      "multi-family lending",
+      "credit quality",
+      "CRE exposure",
+      "refinancing challenges"
     ],
     "insights": [
       {
+        "ticker": "VLY",
+        "sentiment": "negative",
+        "sentiment_reasoning": "57.7% of total loans are in CRE with 29.5% in multifamily properties, exposing the bank to elevated refinancing risks and borrowing cost pressures highlighted by United Fidelity's collapse."
+      },
+      {
+        "ticker": "VLYPN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "57.7% of total loans are in CRE with 29.5% in multifamily properties, exposing the bank to elevated refinancing risks and borrowing cost pressures highlighted by United Fidelity's collapse."
+      },
+      {
+        "ticker": "VLYPO",
+        "sentiment": "negative",
+        "sentiment_reasoning": "57.7% of total loans are in CRE with 29.5% in multifamily properties, exposing the bank to elevated refinancing risks and borrowing cost pressures highlighted by United Fidelity's collapse."
+      },
+      {
+        "ticker": "VLYPP",
+        "sentiment": "negative",
+        "sentiment_reasoning": "57.7% of total loans are in CRE with 29.5% in multifamily properties, exposing the bank to elevated refinancing risks and borrowing cost pressures highlighted by United Fidelity's collapse."
+      },
+      {
         "ticker": "ZION",
         "sentiment": "negative",
-        "sentiment_reasoning": "Announced a significant $50 million charge-off due to loan misrepresentations and contractual defaults, which led to a substantial stock price decline of 13.14%"
+        "sentiment_reasoning": "37.6% of total loans are in CRE with 17.6% in multifamily properties, creating vulnerability to the same credit quality deterioration and refinancing challenges that contributed to United Fidelity's failure."
       },
       {
         "ticker": "ZIONP",
         "sentiment": "negative",
-        "sentiment_reasoning": "Announced a significant $50 million charge-off due to loan misrepresentations and contractual defaults, which led to a substantial stock price decline of 13.14%"
+        "sentiment_reasoning": "37.6% of total loans are in CRE with 17.6% in multifamily properties, creating vulnerability to the same credit quality deterioration and refinancing challenges that contributed to United Fidelity's failure."
+      },
+      {
+        "ticker": "BKU",
+        "sentiment": "negative",
+        "sentiment_reasoning": "38.6% of total loans are in CRE with 13.7% in multifamily properties, positioning the bank to face investor scrutiny and potential earnings pressure from elevated CRE risks and weakening credit conditions."
+      }
+    ]
+  },
+  {
+    "id": "c83f6edd0762585de3521933d374445a12d79a5df361942eb005480484f7bfbe",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Here's Why Zions (ZION) is a Strong Value Stock",
+    "author": "Na",
+    "published_utc": "2026-11-27T13:40:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3036508/here-s-why-zions-zion-is-a-strong-value-stock?cid=CS-ZC-FT-fundamental_analysis|zacks_education_value_score-3036508",
+    "tickers": [
+      "ZION",
+      "ZIONP"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default310.jpg",
+    "description": "Zions Bancorporation (ZION), a diversified financial services firm with over 400 branches across 11 western states, receives a #3 (Hold) rating on the Zacks Rank but maintains a VGM Score of A and Value Style Score of A. Seven analysts revised earnings estimates upward in the last 60 days, with the consensus estimate increasing to $7.75 per share. The stock features an attractive forward P/E ratio of 8.08, making it noteworthy for value investors despite its Hold rating.",
+    "keywords": [
+      "Zions Bancorporation",
+      "financial services",
+      "stock rating",
+      "value investing",
+      "earnings estimates",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "ZION",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Despite a Hold (#3) rating, ZION demonstrates positive fundamentals with a VGM Score of A, Value Style Score of A, attractive forward P/E of 8.08, seven upward earnings revisions in 60 days, and a consensus estimate increase of $0.16 to $7.75 per share. The +10% average earnings surprise further supports a positive outlook for value-focused investors."
+      },
+      {
+        "ticker": "ZIONP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Despite a Hold (#3) rating, ZION demonstrates positive fundamentals with a VGM Score of A, Value Style Score of A, attractive forward P/E of 8.08, seven upward earnings revisions in 60 days, and a consensus estimate increase of $0.16 to $7.75 per share. The +10% average earnings surprise further supports a positive outlook for value-focused investors."
+      }
+    ]
+  },
+  {
+    "id": "5361b91b62f9383c545901bdf89032926581f846e4a38dab4abee2bb70b56f01",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Why Is Zions (ZION) Down 0.7% Since Last Earnings Report?",
+    "author": "Na",
+    "published_utc": "2026-11-18T15:30:06Z",
+    "article_url": "https://www.zacks.com/stock/news/3031944/why-is-zions-zion-down-0-7-since-last-earnings-report?cid=CS-ZC-FT-realtime_blog-3031944",
+    "tickers": [
+      "ZION",
+      "ZIONP"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default336.jpg",
+    "description": "Zions Bancorporation reported Q3 2026 earnings of $1.78 per share, beating the consensus estimate of $1.64, with net income up 18.6% year-over-year. The bank benefited from higher net interest income, improved credit quality, and growth in fee income. However, the company faced headwinds from increased operating expenses and net interest margin contraction. Management revised 2026 operating leverage guidance downward to 40-50 bps from 100-150 bps due to the Basis Investment Group acquisition. The stock carries a Zacks Rank #3 (Hold) rating with an aggregate VGM Score of A.",
+    "keywords": [
+      "earnings beat",
+      "net interest income",
+      "credit quality improvement",
+      "operating expenses",
+      "net interest margin contraction",
+      "capital ratios",
+      "loan growth outlook",
+      "operating leverage revision"
+    ],
+    "insights": [
+      {
+        "ticker": "ZION",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While Zions delivered an earnings beat with strong year-over-year growth in net income (18.6%) and improved credit quality, the company faced offsetting headwinds including NIM contraction, rising operating expenses, and a significant downward revision of operating leverage guidance (from 100-150 bps to 40-50 bps). The Zacks Rank #3 (Hold) rating and in-line return expectation reflect these mixed signals, suggesting the positive earnings surprise is balanced by operational challenges and guidance concerns."
+      },
+      {
+        "ticker": "ZIONP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While Zions delivered an earnings beat with strong year-over-year growth in net income (18.6%) and improved credit quality, the company faced offsetting headwinds including NIM contraction, rising operating expenses, and a significant downward revision of operating leverage guidance (from 100-150 bps to 40-50 bps). The Zacks Rank #3 (Hold) rating and in-line return expectation reflect these mixed signals, suggesting the positive earnings surprise is balanced by operational challenges and guidance concerns."
       }
     ]
   }

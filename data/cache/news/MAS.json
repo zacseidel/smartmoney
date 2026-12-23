@@ -1,240 +1,227 @@
 [
   {
-    "id": "83248a64edc9dd85204d0774bed472cefaaba7e2ca6ecc203704d84e27060c19",
+    "id": "3052876ae98c5281494fc36256867089c536ec9d4ab06135b4fbc6dc0e0d0c9f",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "5 Companies Betting Big on Themselves Through Massive Buybacks",
-    "author": "Thomas Hughes",
-    "published_utc": "2026-06-16T10:45:00Z",
-    "article_url": "https://www.investing.com/analysis/5-companies-betting-big-on-themselves-through-massive-buybacks-200682229",
+    "title": "United Rentals Climbs 17% in 6 Months: Should You Buy the Stock?",
+    "author": "Na",
+    "published_utc": "2026-11-19T15:21:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3032609/united-rentals-climbs-17-in-6-months-should-you-buy-the-stock?cid=CS-ZC-FT-analyst_blog|rank_focused-3032609",
     "tickers": [
-      "NVDA",
-      "C",
-      "CpN",
-      "CpR",
-      "CRWD",
-      "ROK",
+      "URI",
+      "AGX",
+      "J",
       "MAS"
     ],
-    "amp_url": "https://m.investing.com/analysis/5-companies-betting-big-on-themselves-through-massive-buybacks-200682229?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Five major companies are executing aggressive share buyback programs, signaling financial health and confidence in future cash flows. NVIDIA increased its buyback authorization by $80 billion, Citigroup announced a $30 billion buyback representing 13.7% of shares, CrowdStrike added $500 million to its authorization, Rockwell Automation increased buybacks by $1 billion, and Masco accelerated a $300 million repurchase agreement. These moves are supported by strong cash flows and analyst optimism.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b5/169567.webp",
+    "description": "United Rentals (URI) surged 17.4% over six months, driven by record rental revenues of $4.316 billion (up 17.8%) and specialty rental growth of 34.7%. The company benefits from broad-based demand across infrastructure, power, and industrial markets, with strong free cash flow of $1.421 billion and $1.496 billion returned to shareholders. However, the stock trades at a premium valuation with a forward P/E of 18.21, leaving limited room for execution disappointments amid economic uncertainty.",
     "keywords": [
-      "share buybacks",
-      "capital returns",
-      "share count reduction",
-      "cash flow",
-      "financial health",
-      "investor confidence"
+      "equipment rental",
+      "infrastructure demand",
+      "specialty rentals",
+      "free cash flow",
+      "shareholder returns",
+      "acquisitions",
+      "fleet utilization",
+      "valuation premium"
     ],
     "insights": [
       {
-        "ticker": "NVDA",
+        "ticker": "URI",
         "sentiment": "positive",
-        "sentiment_reasoning": "Increased buyback authorization by $80 billion to over $120 billion total, combined with substantial dividend increase (24X), robust cash flow, and aggressive reinvestment in future technology. Strong AI dominance and profitability support the expansion."
+        "sentiment_reasoning": "Strong Q3 earnings beat (12.4% above consensus), record rental revenues, 34.7% specialty rental growth, robust free cash flow generation, and raised 2026 guidance support positive outlook. Zacks Rank #1 (Strong Buy) rating reflects confidence in diversified end-market exposure and operational strength."
       },
       {
-        "ticker": "C",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Announced massive $30 billion buyback representing 13.7% of shares, with fortress-quality balance sheet, strong Tier 1 credit ratios, and healthy business segments. Analysts rate as Moderate Buy with 75% buy-side bias and are lifting price targets."
+        "ticker": "AGX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a peer with power-led revenue growth, but noted as having potential lumpiness due to reliance on individual contract wins and easing backlog, making it less stable than URI's diversified model."
       },
       {
-        "ticker": "CpN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Announced massive $30 billion buyback representing 13.7% of shares, with fortress-quality balance sheet, strong Tier 1 credit ratios, and healthy business segments. Analysts rate as Moderate Buy with 75% buy-side bias and are lifting price targets."
+        "ticker": "J",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Positioned as a peer with stronger formal backlog visibility and record order book across data centers, semiconductors, and energy sectors, but lacks the equipment rental scale advantage that URI possesses."
       },
-      {
-        "ticker": "CpR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Announced massive $30 billion buyback representing 13.7% of shares, with fortress-quality balance sheet, strong Tier 1 credit ratios, and healthy business segments. Analysts rate as Moderate Buy with 75% buy-side bias and are lifting price targets."
-      },
-      {
-        "ticker": "CRWD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added $500 million to buyback authorization with approximately $1.5 billion remaining. Record cash flow and strong free cash flow support the move. Results accelerating with positive guidance, and analysts lifting price targets toward all-time highs."
-      },
-      {
-        "ticker": "ROK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Increased buyback authorization by $1 billion with approximately 2% share count reduction achieved. Well-positioned for AI in industrial automation. Analysts lifting price targets in Q2, and institutions own 75% of shares buying at $2.5-to-$1 pace."
-      },
-      {
-        "ticker": "MAS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Accelerated existing repurchase authorization with $300 million accelerated repurchase agreement (2% of market cap). Management confidence in growth and cash flow despite cautious macroeconomic guidance. Institutions own 90% of shares buying at nearly $2-to-$1 pace."
-      }
-    ]
-  },
-  {
-    "id": "2440c255d66e57c12860e0127e1d7bb3de3904a026c2cde3583c9476bf89df28",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "Profit From Water With These Dividend Stocks",
-    "author": "Sure Dividend",
-    "published_utc": "2026-05-06T20:21:00Z",
-    "article_url": "https://www.investing.com/analysis/profit-from-water-with-these-dividend-stocks-200679827",
-    "tickers": [
-      "MAS",
-      "PNR",
-      "ROP"
-    ],
-    "amp_url": "https://m.investing.com/analysis/profit-from-water-with-these-dividend-stocks-200679827?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "The article highlights three water-related dividend stocks as investment opportunities due to the essential nature of water as a commodity. Masco Corporation raised its dividend 3.2% with 13 consecutive years of increases but faced revenue declines and margin compression. Pentair plc, a pure-play water solutions company, beat earnings estimates with 5% revenue growth and forecasts 10% long-term EPS growth. Roper Technologies reported 10% revenue growth and 8% EPS growth with a 10.3% dividend increase and 33 consecutive years of dividend hikes.",
-    "keywords": [
-      "water stocks",
-      "dividend stocks",
-      "dividend yield",
-      "water solutions",
-      "essential commodities",
-      "long-term growth"
-    ],
-    "insights": [
       {
         "ticker": "MAS",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mixed results with positive dividend growth (3.2% increase, 13-year streak) and strong shareholder returns ($832M returned), but offset by declining revenue (-2.2%), lower EPS ($0.82 vs $0.89), margin compression, and full-year EPS decline ($3.96 vs $4.10)."
-      },
-      {
-        "ticker": "PNR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong performance with 5% revenue growth beating estimates, 9% YoY EPS growth beating consensus, and management guidance of 10% long-term EPS growth driven by organic growth and acquisitions. Positive momentum in water technology and infrastructure markets."
-      },
-      {
-        "ticker": "ROP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Solid results with 10% revenue growth and 8% EPS growth, 10.3% dividend increase, and impressive 33-year dividend increase streak. Active capital deployment with $500M share repurchases and $3.3B in strategic acquisitions demonstrates strong financial health and growth strategy."
+        "sentiment_reasoning": "Mentioned as a peer less directly tied to infrastructure projects, relying on consumer-facing products and repair-and-remodel demand, which faces near-term headwinds despite margin improvements."
       }
     ]
   },
   {
-    "id": "b78e5c9c1ddc3262e4fff2cf0a7099b0bc642da12ffccf3971eeca0c848c67fe",
+    "id": "e565dccac06186619989011e560cf0923cc6cf9d79c7697f5a4c3068b01faf74",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Here's How Masco Shocked the Market This Week",
-    "author": "Lee Samaha",
-    "published_utc": "2026-04-24T12:16:47Z",
-    "article_url": "https://www.fool.com/investing/2026/04/24/heres-how-masco-shocked-the-market-this-week/?source=iedfolrf0000001",
+    "title": "Why Masco (MAS) is a Top Momentum Stock for the Long-Term",
+    "author": "Na",
+    "published_utc": "2026-11-19T13:50:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3032469/why-masco-mas-is-a-top-momentum-stock-for-the-long-term?cid=CS-ZC-FT-fundamental_analysis|zacks_education_momentum_score-3032469",
     "tickers": [
       "MAS"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F867135%2Fchild-washing-hands-at-sink-1200x899-8313029.jpg&w=1200&op=resize",
-    "description": "Masco (MAS) shares surged 13.2% after reporting strong Q1 2026 earnings with 4% sales growth and improved operating margins to 16.9%, driven by price increases and cost control. Despite challenging macroeconomic conditions and a weak housing market, the company benefits from its focus on repair-and-remodel markets (84% of plumbing, 100% of paint sales) and insulation from online competition. Management expects low single-digit sales growth and maintains full-year EPS guidance of $4.10-$4.30, with the stock trading at approximately 18x forward earnings.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default59.jpg",
+    "description": "Masco Corporation (MAS), a home improvement and building products manufacturer, is highlighted as a stock to watch with a #3 (Hold) Zacks Rank and a B VGM Score. The stock has gained 13.1% over the past four weeks, with nine analysts revising earnings estimates upward in the last 60 days. The Zacks Consensus Estimate increased $0.20 to $4.72 per share, and the company boasts an average earnings surprise of +16.8%.",
     "keywords": [
-      "housing products",
-      "earnings growth",
-      "price increases",
-      "repair-and-remodel market",
-      "operating margins",
-      "cost control",
-      "macroeconomic headwinds"
+      "Masco Corporation",
+      "home improvement",
+      "building products",
+      "momentum investing",
+      "earnings estimates",
+      "Zacks Rank",
+      "Style Scores"
     ],
     "insights": [
       {
         "ticker": "MAS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong Q1 2026 earnings beat expectations with 4% sales growth and margin expansion to 16.9% despite difficult market conditions. The company demonstrated pricing power and cost discipline. Stock gained 13.2% on the news. However, sentiment is tempered by management's acknowledgment of higher-than-expected costs in 2026 and guidance for only low single-digit sales growth, suggesting challenges ahead."
+        "sentiment_reasoning": "MAS demonstrates positive momentum with a 13.1% gain over four weeks, upward earnings estimate revisions from nine analysts, and a B VGM Score indicating attractive value, growth, and momentum characteristics. The company's +16.8% average earnings surprise further supports a positive outlook."
       }
     ]
   },
   {
-    "id": "8257a6e895893a52dc6ff497277eba4390981a20174b2a325b7a87bd45898e5e",
+    "id": "a54add812cc10fc97960fb14ded26b3cfe15a9aad1460f05df23e090229c7627",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Titan Aviation Leasing Acquires Two Airbus A330-300P2F Freighters on Lease to mas",
-    "author": "Globe Newswire",
-    "published_utc": "2025-09-25T13:12:48Z",
-    "article_url": "https://www.benzinga.com/pressreleases/25/09/g47864206/titan-aviation-leasing-acquires-two-airbus-a330-300p2f-freighters-on-lease-to-mas",
+    "title": "Bear of the Day: Installed Building Products (IBP)",
+    "author": "Na",
+    "published_utc": "2026-11-12T08:00:00Z",
+    "article_url": "https://www.zacks.com/commentary/3028219/bear-of-the-day-installed-building-products-ibp?cid=CS-ZC-FT-bear_of_the_day-3028219",
     "tickers": [
+      "IBP",
+      "OC",
       "MAS",
-      "EADSY"
+      "CRH"
     ],
-    "image_url": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-    "description": "Titan Aviation Leasing, a joint venture between Titan Aviation Holdings and Bain Capital, acquired two Airbus A330-300P2F freighter aircraft on long-term lease to mas, a Mexican cargo carrier, expanding their freighter portfolio.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default10.jpg",
+    "description": "Installed Building Products (IBP) has received a Zacks Rank #5 (Strong Sell) rating as elevated mortgage rates and weak housing demand pressure its profitability. The company missed Q3 earnings expectations with a 13% year-over-year EPS decline, while FY26 and FY27 EPS estimates have fallen significantly. Despite trading at a 20X forward earnings multiple above its industry average of 16X, IBP's valuation premium combined with deteriorating fundamentals suggests further downside risk.",
     "keywords": [
-      "aviation leasing",
-      "freighter aircraft",
-      "cargo",
-      "Airbus",
-      "investment"
+      "housing market slowdown",
+      "mortgage rates",
+      "earnings decline",
+      "margin contraction",
+      "valuation premium",
+      "residential construction",
+      "building products"
     ],
     "insights": [
       {
-        "ticker": "MAS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Scaling widebody cargo operations, acquiring new aircraft to support growth"
+        "ticker": "IBP",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Company received Zacks Rank #5 (Strong Sell), missed Q3 earnings estimates, reported 13% YoY EPS decline, contracted gross margins, and faces downward EPS revisions for FY26 and FY27. Stock has fallen 20% YTD with valuation premium to industry peers making it difficult to justify given deteriorating outlook."
       },
       {
-        "ticker": "EADSY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Successfully completed aircraft transaction, strengthened relationships with leasing and cargo partners"
+        "ticker": "OC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a peer company in the building products industry for valuation comparison purposes only, with no specific performance data or analysis provided."
+      },
+      {
+        "ticker": "MAS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a peer company in the building products industry for valuation comparison purposes only, with no specific performance data or analysis provided."
+      },
+      {
+        "ticker": "CRH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a peer company in the building products industry for valuation comparison purposes only, with no specific performance data or analysis provided."
       }
     ]
   },
   {
-    "id": "4604d4355944f66d4d96d7419e23eef95a8d7130806a0a8856a67afccf38186a",
+    "id": "6130e1da04c6134052be1eb80e0d790c211b953522f246f881be1b6e1212c858",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Tariffs Could Shake Building Industry: Homebuilders, Plumbing, Flooring Face Rising Costs",
-    "author": "Vandana Singh",
-    "published_utc": "2025-04-01T17:59:57Z",
-    "article_url": "https://www.benzinga.com/analyst-ratings/analyst-color/25/04/44592073/tariffs-could-shake-building-industry-homebuilders-plumbing-flooring-face-rising-co",
+    "title": "Fluor Gears Up to Report Q3 Earnings: Key Factors to Watch",
+    "author": "Na",
+    "published_utc": "2026-11-04T16:13:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3023283/fluor-gears-up-to-report-q3-earnings-key-factors-to-watch?cid=CS-ZC-FT-analyst_blog|earnings_preview-3023283",
     "tickers": [
-      "FBIN",
+      "FLR",
       "MAS",
-      "WHR",
-      "MHK"
+      "FIX",
+      "URI"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2025/04/01/Row-Of-High-Density-Homes-In-California.jpeg?width=1200&height=800&fit=crop",
-    "description": "Tariffs imposed by the Trump administration could significantly impact the building industry, with homebuilders, plumbing, and flooring companies facing rising costs. Lumber prices have increased 12% this year, squeezing homebuilders' margins, while tariffs on Chinese imports are a headwind for companies like Masco and Fortune Brands.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/41/253.jpg",
+    "description": "Fluor Corporation is set to report Q3 2026 results on November 6 with EPS expected to rise 25% to 85 cents. Urban Solutions is expected to benefit from strong mining, copper, and life sciences projects, while Energy Solutions may see lower profitability as favorable closeout gains normalize. The company carries a Zacks Rank #2 with 0% Earnings ESP, suggesting no conclusive earnings beat prediction.",
     "keywords": [
-      "tariffs",
-      "building industry",
-      "homebuilders",
-      "plumbing",
-      "flooring",
-      "lumber prices"
+      "Fluor Corporation",
+      "Q3 2026 earnings",
+      "Urban Solutions",
+      "Energy Solutions",
+      "Mission Solutions",
+      "mining projects",
+      "copper demand",
+      "LNG Canada",
+      "earnings forecast"
     ],
     "insights": [
       {
-        "ticker": "FBIN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company is facing a headwind from China tariffs, with 50-60% of its material costs coming from outside the U.S., including less than 25% from China."
+        "ticker": "FLR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While EPS is expected to grow 25% YoY and Urban Solutions shows strong momentum from mining and life sciences projects, the company faces headwinds from normalizing Energy Solutions closeout gains and legacy project risks. The 0% Earnings ESP and Zacks Rank #2 suggest mixed predictability for earnings beat, warranting a neutral stance."
       },
       {
         "ticker": "MAS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The latest 10% tariff on Chinese imports could cost the company $45 million annually before any cost-cutting measures."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Reported Q3 2026 earnings beat consensus by 17.8% with strong operational performance. Management raised full-year 2026 guidance, citing pricing actions, cost-saving initiatives, and lower tariff costs, demonstrating positive momentum."
       },
       {
-        "ticker": "WHR",
+        "ticker": "FIX",
         "sentiment": "positive",
-        "sentiment_reasoning": "The company has less exposure to tariffs compared to its peers, making it a potential beneficiary."
+        "sentiment_reasoning": "Delivered impressive Q3 2026 results with earnings and revenues beating consensus and growing sharply YoY. Strong backlog of $17.81 billion, robust technology project demand, and strategic acquisitions support positive outlook through 2027."
       },
       {
-        "ticker": "MHK",
+        "ticker": "URI",
         "sentiment": "positive",
-        "sentiment_reasoning": "The company would benefit from tariffs on Europe (ceramics) and Vietnam (luxury vinyl tile), but face headwinds from tariffs on Mexico."
+        "sentiment_reasoning": "Q3 2026 results beat consensus with strong rental demand and improved fleet productivity. Management raised revenue and EBITDA guidance significantly, citing customer confidence and large-project momentum."
+      }
+    ]
+  },
+  {
+    "id": "bc1bb03726ef2027863306ac3a339c086edbc9105914cc65476dc8c805a9ed01",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Masco (MAS) Is Up 6.09% in One Week: What You Should Know",
+    "author": "Na",
+    "published_utc": "2026-11-04T16:00:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3023265/masco-mas-is-up-6-09-in-one-week-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|yseop_template_10-3023265",
+    "tickers": [
+      "MAS"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default81.jpg",
+    "description": "Masco Corporation, a maker of Behr paint and Delta faucets, has earned a Zacks Momentum Style Score of A and a #2 (Buy) rating. The company demonstrates strong momentum with shares up 6.09% weekly and 30.44% annually, outperforming the S&P 500. Recent earnings estimate revisions have been positive, with 7 upward revisions in the past two months boosting the full-year consensus estimate from $4.52 to $4.67.",
+    "keywords": [
+      "momentum investing",
+      "earnings estimate revisions",
+      "Zacks Rank",
+      "building products",
+      "price momentum",
+      "stock performance"
+    ],
+    "insights": [
+      {
+        "ticker": "MAS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Masco demonstrates strong positive momentum with a Zacks Momentum Style Score of A and Buy rating (#2). The stock significantly outperforms its industry and the S&P 500 on multiple timeframes (weekly: +6.09% vs industry +3.35%; yearly: +30.44% vs S&P 500 +11.59%). Recent earnings estimate revisions are positive with 7 upward revisions and no downward revisions in the past two months, supporting the bullish outlook."
       }
     ]
   }

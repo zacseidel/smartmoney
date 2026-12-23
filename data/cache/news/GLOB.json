@@ -1,250 +1,203 @@
 [
   {
-    "id": "aeddbde78720aa448abd13e184cc712be9e1218004a24d7f9295a75c75760cc0",
+    "id": "c69f1f816a4f0e75afa377fc530e3ec8e507eecfc2ffcec9c4b7507d4210ee44",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Nasdaq 100 Rallies, Oil Sinks To $75 On Iran Peace Deal: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-18T16:33:55Z",
-    "article_url": "https://www.benzinga.com/markets/market-summary/26/06/53283834/nasdaq-100-rallied-intel-apple-deal-oil-sinks-on-iran-peace-deal?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Company News for Nov 23, 2026",
+    "author": "Na",
+    "published_utc": "2026-11-23T07:42:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3033528/company-news-for-nov-23-2026?cid=CS-ZC-FT-corporate_summary-3033528",
     "tickers": [
-      "INTC",
-      "AAPL",
-      "AMD",
-      "AVGO",
-      "MRVL",
-      "ALAB",
-      "SNDK",
-      "ACN",
-      "CTSH",
+      "MOG.A",
+      "MOG.B",
       "GLOB",
-      "EPAM",
-      "G",
-      "QQQ",
-      "SMH"
+      "GAP",
+      "INTU"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/18/Oil-Derricks-Silhouette--Double-Exposure.jpeg",
-    "description": "U.S. stocks rebounded Thursday with the Nasdaq 100 leading gains on a semiconductor rally fueled by an Intel-Apple chip manufacturing partnership. Oil prices tumbled 2.2% to $75/barrel following a U.S.-Iran peace deal and Strait of Hormuz reopening. The S&P 500 rose 1.2% while the Russell 2000 fell 0.7% amid mixed market performance.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/9e/1321.jpg",
+    "description": "Several companies reported earnings results with mixed outcomes. Moog Inc., Globant S.A., and The Gap Inc. all beat analyst expectations and saw stock price increases of 2%, 4.1%, and 11.4% respectively. However, Intuit Inc. experienced a significant 12.8% stock decline after reducing its fiscal 2027 revenue guidance due to slowdown at its Credit Karma platform.",
     "keywords": [
-      "Iran peace deal",
-      "oil prices",
-      "semiconductor rally",
-      "Intel-Apple partnership",
-      "Nasdaq 100",
-      "tech stocks",
-      "consulting sector decline"
+      "earnings",
+      "guidance",
+      "stock performance",
+      "analyst estimates",
+      "revenue"
     ],
     "insights": [
       {
-        "ticker": "INTC",
+        "ticker": "MOG.A",
         "sentiment": "positive",
-        "sentiment_reasoning": "Surged 9.8% following announcement of Apple partnership to design and build chips in America, extending its strong 400%+ run since 2025 government investment"
+        "sentiment_reasoning": "Company beat consensus earnings estimate ($3.37 vs $2.70 expected) and stock rose 2%"
       },
       {
-        "ticker": "AAPL",
+        "ticker": "MOG.B",
         "sentiment": "positive",
-        "sentiment_reasoning": "Benefited from semiconductor sector rally and positive sentiment from Intel partnership announcement, though modest 0.49% gain reflects broader tech strength"
+        "sentiment_reasoning": "Company beat consensus earnings estimate ($3.37 vs $2.70 expected) and stock rose 2%"
       },
       {
-        "ticker": "AMD",
+        "ticker": "GLOB",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rose 3.9% in sympathy with Intel's surge and broader semiconductor sector strength"
+        "sentiment_reasoning": "Company exceeded earnings expectations by $0.01 per share and stock climbed 4.1%"
+      },
+      {
+        "ticker": "GAP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company beat consensus estimate ($0.82 vs $0.76 expected) with significant 11.4% stock jump"
+      },
+      {
+        "ticker": "INTU",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Company reduced fiscal 2027 revenue guidance due to Credit Karma platform slowdown, causing 12.8% stock decline"
+      }
+    ]
+  },
+  {
+    "id": "fd14701d105487c4a6889161c486d2a0a6fc08356c24516b9b4fea16bc12983d",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Why Globant Stock Flew Higher on a Lousy Friday for the Market",
+    "author": "Eric Volkman",
+    "published_utc": "2026-11-20T22:48:53Z",
+    "article_url": "https://www.fool.com/investing/2026/11/20/why-globant-stock-flew-higher-on-a-lousy-friday-for-the-market/?source=iedfolrf0000001",
+    "tickers": [
+      "GLOB"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4339580a57b0bf953218c8dd9af0a4f31e9da978-2560x1707.jpg&w=1200&op=resize",
+    "description": "Globant stock rose 4.13% on Friday despite a broader market decline, driven by strong Q3 earnings and growing adoption of its AI Pods subscription service, which doubled its annualized run rate. While revenue and net income slightly missed or met expectations, investors were encouraged by the company's AI-focused product strategy and shift toward outcome-based delivery models.",
+    "keywords": [
+      "Globant",
+      "Q3 earnings",
+      "AI Pods",
+      "artificial intelligence",
+      "software development",
+      "digital transformation",
+      "subscription service",
+      "market decline"
+    ],
+    "insights": [
+      {
+        "ticker": "GLOB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Stock gained 4.13% despite market downturn; Q3 earnings met/beat expectations; AI Pods subscription service doubled annualized run rate showing strong market adoption; company successfully pivoting to AI-driven solutions with high margins, positioning it as a potential growth driver in the software sector."
+      }
+    ]
+  },
+  {
+    "id": "19c54637f1d059c6d3c661e56daa7df3bedd4db4ed71e29f44d4f5857e3ee2fb",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Globant (GLOB) Q3 Earnings and Revenues Top Estimates",
+    "author": "Na",
+    "published_utc": "2026-11-19T21:30:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3032824/globant-glob-q3-earnings-and-revenues-top-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3032824",
+    "tickers": [
+      "GLOB",
+      "AVGO"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default317.jpg",
+    "description": "Globant reported Q3 2026 earnings of $1.48 per share, slightly beating consensus estimates of $1.47, with revenues of $611.14 million. However, the company has underperformed the S&P 500 by 34.8% year-to-date and carries a Zacks Rank #4 (Sell) rating due to unfavorable estimate revisions. Broadcom is expected to report strong results on December 9, with anticipated earnings of $3.82 per share (+95.9% YoY) and revenues of $34.86 billion (+93.5% YoY).",
+    "keywords": [
+      "earnings report",
+      "earnings surprise",
+      "estimate revisions",
+      "Zacks Rank",
+      "technology sector",
+      "stock performance"
+    ],
+    "insights": [
+      {
+        "ticker": "GLOB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "While Globant marginally beat EPS estimates (+0.68% surprise), the company faces significant headwinds including 34.8% year-to-date underperformance versus the S&P 500, unfavorable estimate revision trends, and a Zacks Rank #4 (Sell) rating indicating expected near-term underperformance."
       },
       {
         "ticker": "AVGO",
         "sentiment": "positive",
-        "sentiment_reasoning": "Gained 4.24% as semiconductor peers rallied on Intel-Apple deal and AI-silicon momentum"
-      },
-      {
-        "ticker": "MRVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 12.1% riding the AI-silicon rally and semiconductor sector strength"
-      },
-      {
-        "ticker": "ALAB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added 11.5% benefiting from AI-silicon rally and semiconductor sector momentum"
-      },
-      {
-        "ticker": "SNDK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 11.0% on strength in memory pricing within the semiconductor sector"
-      },
-      {
-        "ticker": "ACN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Plunged 17.4% after cutting fiscal-year revenue-growth guidance due to cautious enterprise spending and slowdown in U.S. federal business"
-      },
-      {
-        "ticker": "CTSH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 10.4% on Accenture's negative guidance read-across affecting the entire digital-consulting cohort"
-      },
-      {
-        "ticker": "GLOB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 9.9% due to Accenture's cautious outlook impacting the consulting sector"
-      },
-      {
-        "ticker": "EPAM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Lost 9.8% as consulting sector repriced following Accenture's revenue guidance cut"
-      },
-      {
-        "ticker": "G",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 8.7% on Accenture's negative read-across to the IT services and consulting industry"
-      },
-      {
-        "ticker": "QQQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 1.5% (2.17% shown in data) as Nasdaq 100 outperformed on semiconductor rally and tech sector strength"
-      },
-      {
-        "ticker": "SMH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 5.4% pacing all industries on Intel-Apple deal and broader semiconductor sector momentum"
+        "sentiment_reasoning": "Broadcom is expected to deliver strong earnings growth of +95.9% YoY and revenue growth of +93.5% YoY in its upcoming Q4 2026 report. The consensus EPS estimate has remained stable over the last 30 days, suggesting confidence in the outlook."
       }
     ]
   },
   {
-    "id": "71bafca6dac08411aad05bfc7508cbfd7b11eb7441bab21c17c5ea622e1116ec",
+    "id": "4fc3ca0bb956e2e0e84cc6b768bf06147da40ad63732d3c06845254209853c27",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Bronstein, Gewirtz & Grossman LLC Urges Globant S.A. Investors to Act: Class Action Filed Alleging Investor Harm",
-    "author": "Bronstein, Gewirtz & Grossman Llc",
-    "published_utc": "2026-06-16T16:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/16/3312863/9788/en/Bronstein-Gewirtz-Grossman-LLC-Urges-Globant-S-A-Investors-to-Act-Class-Action-Filed-Alleging-Investor-Harm.html",
+    "title": "Nebius Group (NBIS) Surpasses Q3 Earnings and Revenue Estimates",
+    "author": "Na",
+    "published_utc": "2026-11-12T12:30:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3028411/nebius-group-nbis-surpasses-q3-earnings-and-revenue-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3028411",
+    "tickers": [
+      "NBIS",
+      "GLOB"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default62.jpg",
+    "description": "Nebius Group reported quarterly earnings of $0.3 per share, significantly beating the consensus estimate of a loss of $0.61 per share, with a 149.18% earnings surprise. The AI-centric cloud platform company posted revenues of $980.8 million, surpassing estimates by 6.98% and showing substantial year-over-year growth from $146.1 million. The stock has gained 84.8% year-to-date and holds a Zacks Rank #2 (Buy) rating. Globant, another software services company, is expected to report results on November 19 with anticipated earnings of $1.47 per share, down 3.9% year-over-year.",
+    "keywords": [
+      "earnings surprise",
+      "AI cloud platform",
+      "revenue growth",
+      "earnings estimates",
+      "stock performance",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "NBIS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company significantly beat earnings expectations with a 149.18% surprise, posted strong revenue growth (6.7x year-over-year increase), has outperformed the S&P 500 by 73.5% year-to-date, and received a Zacks Rank #2 (Buy) rating with favorable estimate revision trends."
+      },
+      {
+        "ticker": "GLOB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Company has not yet reported results; consensus expectations show a slight year-over-year earnings decline of 3.9% and flat revenue performance, with minimal estimate revisions (0.3% lower over 30 days), suggesting modest near-term outlook."
+      }
+    ]
+  },
+  {
+    "id": "ae0774d3a730b10802925a030312ec13c39ad576cbb37c2c958f4216a241e518",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Why Globant Stock Wilted by 5% on Wednesday",
+    "author": "Eric Volkman",
+    "published_utc": "2026-11-12T00:50:54Z",
+    "article_url": "https://www.fool.com/investing/2026/11/11/why-globant-stock-wilted-by-5-on-wednesday/?source=iedfolrf0000001",
     "tickers": [
       "GLOB"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/1a031130-a9cc-48ff-b281-d1e47c9a91a5",
-    "description": "A class action lawsuit has been filed against Globant S.A. alleging that the company made materially false and misleading statements regarding its Latin American operations. The complaint claims Globant's Latin American pivot was unsuccessful, with declining demand and client defections, while the company froze employee wages in Mexico and Argentina, contradicting claims of being a market leader and employer of choice.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd73f5cd40cf44295f4cd332e5242dbc7ae786259-2121x1414.jpg&w=1200&op=resize",
+    "description": "Globant stock declined 5% after Guggenheim analyst Jonathan Lee downgraded the company from buy to neutral, citing concerns about weakness in the Middle East business and potential revenue loss from a major video game sector client. However, Lee remained positive on the company's new AI pods subscription service launched in mid-2025.",
     "keywords": [
-      "class action lawsuit",
-      "securities fraud",
-      "Globant S.A.",
-      "Latin American operations",
-      "investor harm",
-      "misleading statements",
-      "employee wage freeze"
+      "analyst downgrade",
+      "digital transformation",
+      "artificial intelligence",
+      "AI pods",
+      "geographic weakness",
+      "client concentration risk"
     ],
     "insights": [
       {
         "ticker": "GLOB",
         "sentiment": "negative",
-        "sentiment_reasoning": "The company is accused of making materially false and misleading statements about its Latin American business operations, including failed strategic pivots, declining demand, client defections, and undisclosed employee wage freezes that contradicted public claims about market leadership and employment practices."
-      }
-    ]
-  },
-  {
-    "id": "d8f3e7d6120fd208726490119340eeae02d8f9e8b18309350e1e4de1bddedcb5",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "GLOB EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Globant S.A. (GLOB) Investors of Securities Class Action Lawsuit Deadline on June 23, 2026",
-    "author": "Faruqi & Faruqi, Llp",
-    "published_utc": "2026-06-13T12:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/13/3311385/683/en/GLOB-EQUITY-ACTION-REMINDER-Faruqi-Faruqi-LLP-Reminds-Globant-S-A-GLOB-Investors-of-Securities-Class-Action-Lawsuit-Deadline-on-June-23-2026.html",
-    "tickers": [
-      "GLOB"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/7f60c456-51b6-4096-a862-d5d3beda6cc5",
-    "description": "A securities class action lawsuit has been filed against Globant S.A. for allegedly making false and misleading statements about its Latin American operations. The company disclosed significant failures on August 14, 2025, announcing a 2% headcount reduction (1,000 employees) and a $47.6 million restructuring charge, causing the stock to drop from $78.12 to $66.46 per share in a single day. Investors who purchased GLOB stock between February 15, 2024 and August 14, 2025 may be eligible to participate in the class action, with a June 23, 2026 deadline to seek lead plaintiff appointment.",
-    "keywords": [
-      "securities fraud",
-      "class action lawsuit",
-      "Latin American operations",
-      "restructuring charge",
-      "stock price decline",
-      "investor losses",
-      "lead plaintiff"
-    ],
-    "insights": [
-      {
-        "ticker": "GLOB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company is facing a federal securities class action lawsuit for allegedly concealing the true state of its Latin American business operations. The disclosure of significant operational failures resulted in a sharp stock price decline of approximately 15% in a single day, and investors suffered substantial losses due to the alleged misrepresentations."
-      }
-    ]
-  },
-  {
-    "id": "e9908c57a6ade24dc5f09640de0a558d4387e064ecca758a46a49f3f588cf748",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Globant S.A. (GLOB) Shareholders Who Lost Money Have Opportunity to Lead Securities Fraud Lawsuit",
-    "author": "Glancy Prongay Wolke & Rotter Llp",
-    "published_utc": "2026-06-12T19:50:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/06/n53178719/globant-s-a-glob-shareholders-who-lost-money-have-opportunity-to-lead-securities-fraud-lawsuit?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "GLOB"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/imagecache/bz2_opengraph_meta_image_400x300/sites/all/themes/bz2/images/bz-icon.png",
-    "description": "A securities fraud class action lawsuit has been filed against Globant S.A., alleging that the company failed to disclose decreasing demand in Latin America, wage freezes in Argentina and Mexico, and client project cancellations between February 2024 and August 2025. Investors who suffered losses can participate as lead plaintiffs by June 23, 2026.",
-    "keywords": [
-      "securities fraud",
-      "class action lawsuit",
-      "Globant",
-      "Latin America",
-      "misleading statements",
-      "investor losses",
-      "wage freeze",
-      "client cancellations"
-    ],
-    "insights": [
-      {
-        "ticker": "GLOB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company faces serious allegations of securities fraud involving material misrepresentations about its business operations, undisclosed operational challenges in Latin America, and client project cancellations. These allegations, if substantiated, represent significant legal and reputational risks that negatively impact shareholder value."
-      }
-    ]
-  },
-  {
-    "id": "4553e27769905e48fc83c79fc8f114d505731bc1c83a79c08cc33b45c7c9fed7",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Bronstein, Gewirtz & Grossman LLC Urges Globant S.A. Investors to Act: Class Action Filed Alleging Investor Harm",
-    "author": "Bronstein, Gewirtz & Grossman Llc",
-    "published_utc": "2026-06-12T16:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/12/3311188/9788/en/Bronstein-Gewirtz-Grossman-LLC-Urges-Globant-S-A-Investors-to-Act-Class-Action-Filed-Alleging-Investor-Harm.html",
-    "tickers": [
-      "GLOB"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/1a031130-a9cc-48ff-b281-d1e47c9a91a5",
-    "description": "A class action lawsuit has been filed against Globant S.A. alleging that the company made materially false and misleading statements regarding its Latin American operations. The complaint claims Globant's Latin American pivot was unsuccessful, with declining demand and client defections, while the company froze employee wages in Mexico and Argentina, contradicting claims of being a market leader and employer of choice.",
-    "keywords": [
-      "class action lawsuit",
-      "securities fraud",
-      "Globant S.A.",
-      "Latin American operations",
-      "investor harm",
-      "misleading statements",
-      "employee wage freeze"
-    ],
-    "insights": [
-      {
-        "ticker": "GLOB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The company is accused of making materially false and misleading statements about its Latin American business, including failed strategic pivots, declining demand, client defections, and undisclosed employee wage freezes that contradicted public claims about market leadership and employment practices."
+        "sentiment_reasoning": "Stock declined 5% following a downgrade from buy to neutral by Guggenheim analyst. Concerns include softness in Middle East business, potential loss of a major video game sector client, and need to prove robust growth with new AI pods service. However, some positive sentiment exists around AI initiatives."
       }
     ]
   }

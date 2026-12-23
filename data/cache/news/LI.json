@@ -1,510 +1,260 @@
 [
   {
-    "id": "1fc7968a917819f1c91e2cc347ba4d56c3621fa32f392fa939505eee4f4ab89e",
+    "id": "d54d1894075086dda95057e58d03fde3f74b3b793c878f9a7ed5cabd2ec05447",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Consumer Tech News (May 25-29): Dell, IBM, CrowdStrike, Meta Lead Big Tech AI Push",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-05-31T13:53:24Z",
-    "article_url": "https://www.benzinga.com/markets/tech/26/05/52894213/consumer-tech-news-may-25-29-dell-ibm-crowdstrike-meta-lead-big-tech-ai-push?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "The Zacks Analyst Blog Highlights Tesla, J&J XPeng and Li Auto",
+    "author": "Na",
+    "published_utc": "2026-12-23T07:26:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3049433/the-zacks-analyst-blog-highlights-tesla-j-j-xpeng-and-li-auto?cid=CS-ZC-FT-press_releases-3049433",
     "tickers": [
-      "DELL",
-      "IBM",
-      "CRWD",
-      "META",
-      "ADSK",
-      "CRM",
-      "MDB",
-      "INTC",
-      "NVDA",
-      "CRWV",
-      "OKTA",
-      "HPQ",
-      "SNPS",
-      "MRVL",
-      "PATH",
-      "WB",
-      "LI",
+      "TSLA",
       "XPEV",
-      "PLAB",
-      "S",
-      "TSLA",
-      "SPCE",
-      "RKLB",
-      "GM",
-      "HOOD",
-      "KC",
-      "INFY",
-      "NBIS",
-      "SMCI",
-      "TSM",
-      "QCOM"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/31/Tech-Bubble-Risk-And-Economic-Technology.jpeg",
-    "description": "Major tech companies drove AI innovation this week with strong earnings and strategic initiatives. Dell reported record Q1 revenue of $43.84B, significantly beating estimates, while IBM and Red Hat launched a $5B open-source security initiative. Meta expanded into paid subscriptions across its platforms, and CrowdStrike expanded its cybersecurity initiatives. Anthropic surpassed OpenAI as the world's most valuable startup at $965B valuation. Japanese banks gained access to OpenAI's GPT-5.5 model for cybersecurity defense.",
-    "keywords": [
-      "AI infrastructure",
-      "earnings beat",
-      "cybersecurity",
-      "cloud computing",
-      "AI monetization",
-      "semiconductor demand",
-      "startup valuation"
-    ],
-    "insights": [
-      {
-        "ticker": "DELL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reported Q1 revenue of $43.84B, significantly exceeding analyst estimates of $35.45B, with adjusted EPS of $4.86 vs. expected $2.94. Secured a $9.7B Pentagon contract for Microsoft software licensing management."
-      },
-      {
-        "ticker": "IBM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched Project Lightwell, a $5B initiative to secure open-source software against AI-driven cyber threats, demonstrating strategic investment in emerging security needs."
-      },
-      {
-        "ticker": "CRWD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Expanding Project QuiltWorks initiative with major cyber insurance industry players, strengthening market position in cybersecurity solutions."
-      },
-      {
-        "ticker": "META",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Introducing paid subscriptions across Instagram, Facebook, WhatsApp, and Meta AI to unlock new AI-driven revenue streams and deepen monetization."
-      },
-      {
-        "ticker": "ADSK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reported Q1 earnings of $2.99 per share beating consensus of $2.84, and revenue of $1.93B exceeding estimates of $1.89B."
-      },
-      {
-        "ticker": "CRM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 revenue of $11.13B beat consensus of $11.05B, with adjusted EPS of $3.88 significantly exceeding estimates of $3.12."
-      },
-      {
-        "ticker": "MDB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 revenue of $687.62M beat estimates of $667.82M, with adjusted EPS of $1.32 exceeding consensus of $1.18."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched new Arc G-series processors for Windows handheld gaming PCs, expanding product portfolio in competitive gaming market."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "CEO announced plans to spend approximately $150B annually in Taiwan, demonstrating strong commitment to AI infrastructure expansion."
-      },
-      {
-        "ticker": "CRWV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched unified agentic AI capabilities for developing reliable AI agents, positioning itself in growing AI infrastructure market."
-      },
-      {
-        "ticker": "OKTA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 earnings of 91 cents per share beat consensus of 85 cents, with revenue of $765M exceeding Street estimate of $751.88M."
-      },
-      {
-        "ticker": "HPQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 earnings of 86 cents beat consensus of 71 cents, with revenue of $14.41B exceeding estimate of $14.04B."
-      },
-      {
-        "ticker": "SNPS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 earnings of $3.35 per share beat estimate of $3.15, with revenue of $2.28B exceeding consensus of $2.25B."
-      },
-      {
-        "ticker": "MRVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 results narrowly topped estimates with earnings of 80 cents vs. consensus of 79 cents, and issued upbeat long-term growth projections tied to AI infrastructure demand."
-      },
-      {
-        "ticker": "PATH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Q1 earnings of 15 cents missed Street estimate of 16 cents, though revenue of $418.38M beat consensus of $397.81M."
-      },
-      {
-        "ticker": "WB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 revenue of $421.3M exceeded analyst consensus estimate of $417.9M."
-      },
-      {
-        "ticker": "LI",
-        "sentiment": "mixed",
-        "sentiment_reasoning": "Q1 revenue of $3.33B exceeded consensus of $3.14B, but adjusted net loss of 30 cents per ADS missed profit expectations of 7 cents."
-      },
-      {
-        "ticker": "XPEV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Q1 revenue of $1.89B declined 17.6% year-over-year and fell significantly below analyst consensus estimate of $3.13B."
-      },
-      {
-        "ticker": "PLAB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Non-GAAP net income of 42 cents per diluted share missed estimated 54 cents per share."
-      },
-      {
-        "ticker": "S",
-        "sentiment": "mixed",
-        "sentiment_reasoning": "Q1 adjusted earnings of 4 cents beat Street estimate of 2 cents, but revenue of $276.66M fell short of $277.31M consensus."
-      },
-      {
-        "ticker": "TSLA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reclaimed top spot in global BEV market during Q1 2026 according to Counterpoint Research, despite modest overall industry growth."
-      },
-      {
-        "ticker": "SPCE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Federal court granted preliminary approval of settlement resolving two longstanding shareholder derivative lawsuits."
-      },
-      {
-        "ticker": "RKLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Successfully passed System Requirements Review for Space Development Agency's Tracking Layer Tranche 3 constellation contract worth approximately $816M."
-      },
-      {
-        "ticker": "GM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Defense unit will supply battery-electric propulsion for new lunar terrain vehicle as part of NASA's Moonbase goals."
-      },
-      {
-        "ticker": "HOOD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched new AI-powered finance tools enabling autonomous agents to trade stocks and make purchases on behalf of users."
-      },
-      {
-        "ticker": "KC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 fiscal 2026 revenue rose year-over-year and topped analyst estimates as demand for AI-related cloud services accelerated."
-      },
-      {
-        "ticker": "INFY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Announced lineup of new AI-powered digital experiences for tennis fans in partnership with Roland-Garros, expanding AI applications."
-      },
-      {
-        "ticker": "NBIS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Shares rising in extended trading after Situational Awareness reported a 5.6% stake in the neocloud company."
-      },
-      {
-        "ticker": "SMCI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Collaborating with Taiwanese authorities to prevent illicit diversion of server technology, addressing supply chain security concerns."
-      },
-      {
-        "ticker": "TSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Senior VP indicated rising electricity demand from AI is making energy efficiency a central priority for future chip development, positioning for AI growth."
-      },
-      {
-        "ticker": "QCOM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reached deal to supply TikTok parent ByteDance with ASICs for AI data centers, expanding AI infrastructure business."
-      }
-    ]
-  },
-  {
-    "id": "da49af43cbcc2c863592bc824c0e5c326baa96525b20791905fdcf802b0b4030",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "Why Tesla Robotaxi Dreams Can\u2019t Rescue Today\u2019s Weak Fundamentals",
-    "author": "Gurufocus",
-    "published_utc": "2026-05-28T12:36:00Z",
-    "article_url": "https://www.investing.com/analysis/why-tesla-robotaxi-dreams-cant-rescue-todays-weak-fundamentals-200681092",
-    "tickers": [
-      "TSLA",
-      "F",
-      "FpB",
-      "FpC",
-      "FpD",
-      "GM",
-      "BIDU",
-      "NIO",
-      "LI",
-      "XPEV",
-      "BYDDY"
-    ],
-    "amp_url": "https://m.investing.com/analysis/why-tesla-robotaxi-dreams-cant-rescue-todays-weak-fundamentals-200681092?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Tesla's valuation of $1.3 trillion is heavily dependent on unproven robotaxi and AI technologies, with roughly $1.25 trillion assigned to businesses that don't yet exist. The company faces near-term headwinds including stagnant vehicle deliveries, compressed margins (17-18%), declining regulatory credit revenue, and intensifying competition from legacy automakers and Chinese EV makers. Without successful autonomy deployment, Tesla would be valued as a mature automaker worth $50-100 billion, representing a 90%+ downside from current levels.",
-    "keywords": [
-      "Tesla valuation",
-      "robotaxi",
-      "autonomous vehicles",
-      "EV competition",
-      "margins compression",
-      "Full Self-Driving",
-      "regulatory credits",
-      "intrinsic value"
-    ],
-    "insights": [
-      {
-        "ticker": "TSLA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Current valuation of $1.3 trillion is not supported by fundamentals. Vehicle deliveries are stagnant, automotive margins have compressed to 17-18%, operating margins dropped to 4-5%, and regulatory credit revenue is declining. The company is heavily dependent on unproven robotaxi technology that faces significant technical, regulatory, and competitive hurdles. Without autonomy success, the stock could face a 90%+ drawdown."
-      },
-      {
-        "ticker": "F",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a legacy automaker that has become more competitive in the EV space with vehicles like the Mustang Mach-E. No specific negative or positive sentiment expressed; presented as a competitive threat to Tesla."
-      },
-      {
-        "ticker": "FpB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a legacy automaker that has become more competitive in the EV space with vehicles like the Mustang Mach-E. No specific negative or positive sentiment expressed; presented as a competitive threat to Tesla."
-      },
-      {
-        "ticker": "FpC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a legacy automaker that has become more competitive in the EV space with vehicles like the Mustang Mach-E. No specific negative or positive sentiment expressed; presented as a competitive threat to Tesla."
-      },
-      {
-        "ticker": "FpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a legacy automaker that has become more competitive in the EV space with vehicles like the Mustang Mach-E. No specific negative or positive sentiment expressed; presented as a competitive threat to Tesla."
-      },
-      {
-        "ticker": "GM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a legacy automaker offering competitive EV alternatives like the Chevrolet Equinox EV. Presented as competitive but without specific performance commentary."
-      },
-      {
-        "ticker": "BIDU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Mentioned as a Chinese player scaling robotaxi operations, demonstrating competitive progress in autonomous vehicle deployment."
-      },
-      {
-        "ticker": "NIO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a Chinese EV competitor expanding aggressively, presenting competitive pressure to Tesla without specific performance details."
-      },
-      {
-        "ticker": "LI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a Chinese EV competitor continuing aggressive expansion, representing competitive headwinds for Tesla."
-      },
-      {
-        "ticker": "XPEV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a Chinese EV competitor expanding aggressively in the market, creating competitive pressure."
-      },
-      {
-        "ticker": "BYDDY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Noted as having surpassed Tesla in global EV volume at points, delivering significantly higher total EV units when plug-in hybrids are included, demonstrating strong competitive positioning."
-      }
-    ]
-  },
-  {
-    "id": "2133dd0da568182022bee9b51a431331a4847fa6db0c25f1bfc12307c0c0adb2",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "NIO, Intuit, And Reddit Are Among Top 10 Large-Cap Losers Last Week (May 18-May 22): Are The Others In Your Portfolio?",
-    "author": "Nabaparna Bhattacharya",
-    "published_utc": "2026-05-24T13:26:09Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52763687/nio-intuit-and-reddit-are-among-top-10-large-cap-losers-last-week-may-18-may-22-are-the-others-i?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "INTU",
-      "NIO",
-      "RDDT",
-      "PS",
-      "VRT",
-      "THC",
-      "BJ",
-      "LI",
-      "STRL",
-      "MSTR",
-      "STRC",
-      "STRD",
-      "STRF",
-      "STRK"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/24/Shanghai-china-november-13th-2021-Large-.jpeg",
-    "description": "Large-cap stocks in software, electric vehicles, data centers, and healthcare faced significant pressure last week due to weak guidance, regulatory concerns, rising bond yields, and competitive risks. Technology and China-linked companies led the declines, with ten major stocks experiencing notable losses ranging from 4.96% to 18.28%.",
-    "keywords": [
-      "large-cap losers",
-      "stock market decline",
-      "technology stocks",
-      "electric vehicles",
-      "data centers",
-      "regulatory concerns",
-      "bond yields",
-      "China-linked stocks"
-    ],
-    "insights": [
-      {
-        "ticker": "INTU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 18.28% after reporting Q3 results with Q4 and 2026 EPS guidance below estimates, plus 17% workforce reduction"
-      },
-      {
-        "ticker": "NIO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Decreased 12.58% following Q1 results and regulatory pressure from China Securities Regulatory Commission on cross-border trading"
-      },
-      {
-        "ticker": "RDDT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 10.87% following reports of Facebook launching a competing app"
-      },
-      {
-        "ticker": "PS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Decreased 13.9% last week"
-      },
-      {
-        "ticker": "VRT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 11.57% as data center-related companies faced headwinds from rising bond yields affecting debt funding"
-      },
-      {
-        "ticker": "THC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 12.46% last week amid healthcare sector pressure"
-      },
-      {
-        "ticker": "BJ",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Decreased 11.37% following first-quarter financial results reporting"
-      },
-      {
-        "ticker": "LI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 5.49% as China-linked stocks faced regulatory and competitive pressures"
-      },
-      {
-        "ticker": "STRL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slipped 7.98% as data center companies faced challenges from rising bond yields impacting funding for major projects"
-      },
-      {
-        "ticker": "MSTR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      },
-      {
-        "ticker": "STRC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      },
-      {
-        "ticker": "STRD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      },
-      {
-        "ticker": "STRF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      },
-      {
-        "ticker": "STRK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped 4.96% despite TD Cowen raising price target, indicating broader market weakness"
-      }
-    ]
-  },
-  {
-    "id": "7b0efebf617fd58f48600439393ad3b8b92d92c258e91409b4dc53d59188a79f",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Stock Market Today, May 21: Nio Stock Pared Early Gains After Revenue Surges and Adjusted Profit Returns",
-    "author": "Howard Smith",
-    "published_utc": "2026-05-21T21:06:29Z",
-    "article_url": "https://www.fool.com/coverage/stock-market-today/2026/05/21/stock-market-today-may-21-nio-stock-pared-early-gains-after-revenue-surges-and-adjusted-profit-returns/?source=iedfolrf0000001",
-    "tickers": [
-      "NIO",
-      "TSLA",
       "LI"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F92689007d48a7203bf004166ebdb7fbc353a61ab-300x180.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Nio stock initially surged on Q1 2026 results showing doubled revenue, improved margins, and return to adjusted profitability, but gains were pared as investors focused on the company's $45 million operating loss. The Chinese EV maker guided for significantly higher Q2 deliveries (110,000-115,000 vs. 83,500 in Q1), but consistent profitability remains key to sustained stock momentum.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/75/107.jpg",
+    "description": "Zacks Equity Research says the EV industry faces a tougher 2027 due to intensifying price competition, weaker government incentives, and battery and chip cost pressures, so profitability matters more than delivery volumes. It highlights Tesla, XPeng and Li Auto, each rated Zacks Rank #3 (Hold). Tesla shows improving deliveries, automotive margins and a $45.4 billion cash position; XPeng shows rising deliveries, strong international growth and improving vehicle margins; Li Auto shows expanding models, improving gross and vehicle margins and positive free cash flow, though its Q4 delivery guidance implies modest growth.",
     "keywords": [
-      "Nio",
+      "EV industry",
       "electric vehicles",
-      "Q1 2026 earnings",
-      "revenue growth",
-      "profitability",
-      "EV deliveries",
-      "stock volatility"
+      "Zacks Rank",
+      "price competition",
+      "vehicle deliveries",
+      "automotive gross margin",
+      "free cash flow",
+      "international expansion",
+      "2027 outlook",
+      "Tesla",
+      "XPeng",
+      "Li Auto"
     ],
     "insights": [
       {
-        "ticker": "NIO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mixed signals: strong revenue growth and adjusted profitability are positive, but ongoing operating losses ($45M) and investor uncertainty about achieving consistent profitability temper enthusiasm. Stock pared early gains despite positive earnings, indicating cautious investor sentiment."
+        "ticker": "TSLA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Deliveries exceeded 480,000 units for two consecutive quarters, the order backlog is the highest in four years, automotive margin improved to 18.5%, free cash flow recovered to $1.53 billion, and it holds $45.4 billion in cash and short-term investments. Consensus estimates imply 13% sales and 26% EPS growth for 2027, though the stock is rated Zacks Rank #3 (Hold)."
       },
       {
-        "ticker": "TSLA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as an industry peer with minimal movement (+0.14%), serving as a benchmark for EV sector performance without specific positive or negative catalysts in this article."
+        "ticker": "XPEV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Q3 deliveries rose 2% year over year and 15% sequentially, November set a monthly record, Q4 guidance implies 45-50% growth, overseas revenue rose 62.2% in the first half, vehicle margin reached 13.1%, and operating cash flow was positive. Consensus implies 21% top-line and 52% bottom-line growth for 2027, though the stock is rated Zacks Rank #3 (Hold)."
       },
       {
         "ticker": "LI",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a competing EV manufacturer with modest gains (+0.12%), indicating stable but unremarkable market performance alongside broader EV sector assessment."
+        "sentiment_reasoning": "Margins and free cash flow have recovered and the product lineup and international expansion are growing, but Q3 deliveries rose only 7.2%, Q4 guidance implies just 0.7-5.3% growth, and the stock is rated Zacks Rank #3 (Hold). Consensus implies 13% sales and 124% EPS growth for 2027."
       }
     ]
   },
   {
-    "id": "9143c0e1c612735876f3ab43a34d5c69f78e2db66017ef59f650973ff195de9a",
+    "id": "b6b2576567adc8de420998d6b0a87f347686caec2e657f258a8a02c5d4833b79",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "3 EV Stocks for 2027 as Competition Puts Profit Growth to a Fresh Test",
+    "author": "Na",
+    "published_utc": "2026-12-22T15:30:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3049150/3-ev-stocks-for-2027-as-competition-puts-profit-growth-to-a-fresh-test?cid=CS-ZC-FT-analyst_blog|investment_ideas-3049150",
+    "tickers": [
+      "TSLA",
+      "XPEV",
+      "LI"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/07/2897.jpg",
+    "description": "Tesla, XPeng and Li Auto enter 2027 with improving margins and solid cash reserves, though intensifying EV price competition, fading government incentives and battery and chip costs pressure profitability. Tesla delivered 486,532 vehicles in Q3 2026 with its highest order backlog in four years, automotive gross margin rose to 18.5%, and it held $45.4 billion in cash and short-term investments. XPeng delivered 118,390 vehicles in Q3, guides to 169,000-174,000 for Q4, and reported vehicle margin of 13.1% alongside growing overseas sales. Li Auto delivered 99,964 vehicles in Q3, expects 110,000-115,000 in Q4, and saw gross margin recover to 16.7% with positive free cash flow. All three carry a Zacks Rank #3 (Hold).",
+    "keywords": [
+      "EV industry",
+      "Tesla",
+      "XPeng",
+      "Li Auto",
+      "vehicle deliveries",
+      "automotive gross margin",
+      "vehicle margin",
+      "free cash flow",
+      "price competition",
+      "2027 outlook",
+      "international expansion",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "TSLA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Improving vehicle demand, a strong order backlog, rising automotive margins, expanding capacity and a $45.4 billion cash position support growth, and the Zacks consensus implies 13% sales and 26% EPS growth for 2027. The Zacks Rank #3 (Hold) tempers the outlook."
+      },
+      {
+        "ticker": "XPEV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Rising deliveries, a stronger product lineup, expanding overseas sales with higher export margins, improving vehicle margin of 13.1% and positive operating cash flow support growth, with consensus implying 21% revenue and 52% EPS growth for 2027. The Zacks Rank #3 (Hold) keeps the view cautious."
+      },
+      {
+        "ticker": "LI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Product launches, in-house chip and battery technology, international expansion and recovering margins with positive free cash flow are encouraging, but Q4 delivery growth guidance of only 0.7-5.3% and the Zacks Rank #3 (Hold) suggest a balanced outlook despite consensus EPS growth of 124% for 2027."
+      }
+    ]
+  },
+  {
+    "id": "dfeeb78717d514d37b1ee2e3148d5158a349ce878a862889e1c563ba7f77a49e",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Arteris \u6280\u672f\u83b7\u7406\u60f3\u6c7d\u8f66\u91c7\u7528\uff0c\u8d4b\u80fd\u667a\u80fd\u6c7d\u8f66",
-    "author": "Arteris, Inc.",
-    "published_utc": "2026-05-20T00:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/20/3298100/0/zh-hans/Arteris-%E6%8A%80%E6%9C%AF%E8%8E%B7%E7%90%86%E6%83%B3%E6%B1%BD%E8%BD%A6%E9%87%87%E7%94%A8-%E8%B5%8B%E8%83%BD%E6%99%BA%E8%83%BD%E6%B1%BD%E8%BD%A6.html",
+    "title": "2026 Automotive AI Large Model Technology Research Report | Multi-Agent Systems and Edge AI Efficiency Unlock Scalable Vehicle Intelligence Opportunities",
+    "author": "Globe Newswire",
+    "published_utc": "2026-12-21T17:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/21/3425476/28124/en/2026-automotive-ai-large-model-technology-research-report-multi-agent-systems-and-edge-ai-efficiency-unlock-scalable-vehicle-intelligence-opportunities.html",
     "tickers": [
-      "AIP",
+      "XIACF",
+      "BYDDY",
+      "GELHY",
       "LI"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/f8be4404-a9d1-42a3-95a3-56b29bf790b8",
-    "description": "Arteris, Inc. announced that its system IP technology has been adopted by Li Auto, a leading Chinese NEV manufacturer, for intelligent vehicles. Arteris' FlexNoC 5 NoC interconnect IP and Magillem SoC integration software are being used in Li Auto's proprietary Mach M100 autonomous driving SoC, which powers the new L9 Livis flagship SUV with 25.6 quadrillion operations per second (TOPS) of computing power.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "A 2026 research report on automotive AI large models finds the industry shifting from parameter-scale competition toward scenario-specific optimization, engineering efficiency and system-wide performance. It outlines three paths to reduce computational overhead (model, reasoning framework, and operator/compiler optimization), highlights MoE and attention variants such as Xiaomi's Hybrid SWA and MoE routing designs from Xiaomi, BYD and Geely, and notes growing interest in non-autoregressive models. It also describes multi-agent 'hub + expert' architectures, including FAW's agent-based engine ECU and Li Auto's StreamingClaw proactive in-vehicle agent, with competitive advantage expected to depend on how well OEMs integrate models, agents, hardware and services.",
     "keywords": [
-      "semiconductor IP",
-      "autonomous driving",
-      "SoC design",
-      "AI computing",
-      "electric vehicles",
-      "NoC interconnect",
-      "data movement optimization"
+      "automotive AI",
+      "large models",
+      "multi-agent systems",
+      "edge AI",
+      "MoE",
+      "KV cache",
+      "quantization",
+      "non-autoregressive models",
+      "in-vehicle agents",
+      "functional safety",
+      "intelligent cockpit",
+      "autonomous driving"
     ],
     "insights": [
       {
-        "ticker": "AIP",
+        "ticker": "XIACF",
         "sentiment": "positive",
-        "sentiment_reasoning": "Arteris secured a major design win with Li Auto, a leading Chinese EV manufacturer, for its core IP technology in a flagship autonomous driving SoC. This represents significant market validation, revenue opportunity, and expansion into the high-growth Chinese EV market. The partnership demonstrates the critical importance of Arteris' data movement optimization technology in next-generation AI-enabled vehicles."
+        "sentiment_reasoning": "Xiaomi's MiMo V2.5 series reportedly cuts KVCache storage to about 1/7 and improves end-to-end Prefill performance by roughly 40%, and its CoME and ZipVoice-Dialog architectures are cited as leading examples of efficient automotive AI."
+      },
+      {
+        "ticker": "BYDDY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "BYD's EMoE architecture with an independent scenario router is highlighted as a differentiated routing strategy that accelerates model convergence."
+      },
+      {
+        "ticker": "GELHY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Geely's task and modality aware routing using a Top 1 strategy is described as a valid approach, but the article offers no performance results to judge its impact."
       },
       {
         "ticker": "LI",
         "sentiment": "positive",
-        "sentiment_reasoning": "Li Auto successfully developed an advanced proprietary autonomous driving SoC (Mach M100) with industry-leading performance (25.6 TOPS) by partnering with Arteris. This demonstrates the company's strong R&D capabilities and commitment to self-sufficiency in critical semiconductor technology, supporting its competitive positioning in the intelligent vehicle market."
+        "sentiment_reasoning": "Li Auto's StreamingClaw and TrajHF are showcased as advanced proactive agent and NAR planning technologies enabling continuous perception and in-vehicle services."
+      }
+    ]
+  },
+  {
+    "id": "8f8bbc9bee59d42ff90564a3c111da41ded1a349722737303a5907930dbc9d34",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "NIO's November Sales Provide a Test of Its Q4 Delivery Outlook",
+    "author": "Na",
+    "published_utc": "2026-12-03T12:54:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3039158/nio-s-november-sales-provide-a-test-of-its-q4-delivery-outlook?cid=CS-ZC-FT-analyst_blog|quick_take-3039158",
+    "tickers": [
+      "NIO",
+      "XPEV",
+      "LI"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/0e/2587.jpg",
+    "description": "NIO delivered 34,323 vehicles in November, up 32.7% year to date at 368,870, though down 5.4% year over year. To meet its 101,000-104,000 Q4 guidance, it needs 32,431-35,431 deliveries in December, which implies a 16.7-19.1% year-over-year decline. Rivals XPeng (record 60,041 November deliveries) and Li Auto (45,250 deliveries, up 36.4% year over year) posted stronger growth.",
+    "keywords": [
+      "NIO",
+      "electric vehicles",
+      "December deliveries",
+      "Q4 guidance",
+      "ONVO",
+      "FIREFLY",
+      "XPeng",
+      "Li Auto",
+      "China EV market",
+      "year-over-year decline",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "NIO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Year-to-date deliveries are up 32.7% and new models hit cumulative milestones, but November deliveries fell 5.4% year over year, the Q4 guidance implies a 16.7-19.1% decline, and the stock has lost 49.7% in a year. Meeting guidance looks feasible at recent run rates, so the outlook is mixed."
+      },
+      {
+        "ticker": "XPEV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "XPeng delivered a record 60,041 vehicles in November, up 63% year over year, marking its second consecutive monthly record and fourth straight month of sequential growth. Overseas deliveries also hit a monthly record, signaling strong momentum."
+      },
+      {
+        "ticker": "LI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Li Auto delivered 45,250 vehicles in November, up 36.4% year over year and 55.9% sequentially. The new Li MEGA and Li i6 posted strong deliveries, and planned expansion into Asia-Pacific supports growth prospects."
+      }
+    ]
+  },
+  {
+    "id": "4b03720bc633a36f5d18a33ff5d29ef326b310a54da66ad6316eb7b7802874f9",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "NIO Q3 Earnings Beat, Q4 View Muted: Is the Stock a Buy Below $3?",
+    "author": "Na",
+    "published_utc": "2026-12-02T11:32:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3038350/nio-q3-earnings-beat-q4-view-muted-is-the-stock-a-buy-below-3?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3038350",
+    "tickers": [
+      "NIO",
+      "LI",
+      "XPEV"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3b/649.jpg",
+    "description": "NIO Inc. reported a third-quarter 2026 adjusted loss of 1 cent, narrower than expected, with revenues of $5.06 billion up 65% year over year and the company turning non-GAAP profitable. However, the stock fell over 7% after management guided to fourth-quarter deliveries down 16.7-19.1% and revenues down 11.7-15.1%. Deliveries fell year over year in November, and vehicle margins slipped to 17.2% amid rising memory-chip and raw-material costs. Long-term initiatives such as next-generation vehicles, battery-swap expansion, and product strength in the high-end segment offer promise, but the article suggests existing investors hold while new buyers wait for clearer signs of recovery.",
+    "keywords": [
+      "NIO",
+      "electric vehicles",
+      "third-quarter earnings",
+      "fourth-quarter outlook",
+      "deliveries",
+      "vehicle margins",
+      "battery swapping",
+      "Li Auto",
+      "XPeng",
+      "China EV market",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "NIO",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Although Q3 revenue rose 65% and the company turned non-GAAP profitable, the weak Q4 guidance calling for deliveries and revenue declines, falling monthly deliveries, shrinking vehicle margins, and a more than 30% three-month share decline outweigh the positives, leading the article to advise new buyers to wait."
+      },
+      {
+        "ticker": "LI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Li Auto delivered 45,250 vehicles in November, up 36% year over year, and gained 0.5% over three months, contrasting favorably with NIO's declines."
+      },
+      {
+        "ticker": "XPEV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "XPeng exceeded 60,000 deliveries in November for the first time, setting a record for the second straight month, though its shares lost 21% over three months."
       }
     ]
   }

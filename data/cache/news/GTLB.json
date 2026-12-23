@@ -1,290 +1,209 @@
 [
   {
-    "id": "ac850b750ea8b2b08b64bcb5e16f67d49490638d2765fb6d6e60cf1e39f983a4",
+    "id": "4d5d10dd159f53857512231c0bc0799d0dae2565c54fb666d69548ce0a1c703b",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Syncfusion Launches BoldCreate, a Zero-Backlog Engineering Platform That Takes Work from Spec to Tested Pull Request",
+    "author": "Na",
+    "published_utc": "2026-12-08T17:41:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html",
+    "tickers": [
+      "GTLB"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/f3850a8d-19b2-4c5d-9931-98962da36a68",
+    "description": "Syncfusion has released BoldCreate, an AI development platform whose specialized agents (Planner, Designer, Developer, Reviewer, and Security) take a plain-language task from specification through tested pull requests in existing codebases. Each pull request includes test results, review and security notes, and task cost, and engineers decide what to merge. Teams keep control of task traces, the models they use, and their AI budgets, and the platform supports GitHub, GitLab, and Gitea repositories plus open-source models, Claude, and GPT. Syncfusion cites an early adopter, BoldSign, which reported about 60% more monthly feature output.",
+    "keywords": [
+      "BoldCreate",
+      "AI development platform",
+      "AI agents",
+      "software engineering",
+      "pull requests",
+      "code review",
+      "agent orchestration",
+      "model routing",
+      "AI spending controls",
+      "audit logs",
+      "GitHub",
+      "GitLab",
+      "Gitea",
+      "Claude",
+      "GPT"
+    ],
+    "insights": [
+      {
+        "ticker": "GTLB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "GitLab is named only as a supported repository host for BoldCreate. The article makes no claims about its performance, finances, or market position, so the mention carries no clear positive or negative signal."
+      }
+    ]
+  },
+  {
+    "id": "f64712ebc84a0ed4eede8b9fa35217e6a1729c1aec17279146efdb49b0559729",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "GitLab vs. Oracle: Which Technology Stock Is a Better Buy in 2026?",
-    "author": "Pamela Kock",
-    "published_utc": "2026-06-19T02:27:47Z",
-    "article_url": "https://www.fool.com/coverage/better-buy/2026/06/18/gitlab-vs-oracle-which-technology-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
-    "tickers": [
-      "GTLB",
-      "ORCL",
-      "ORCLpD",
-      "MSFT",
-      "TEAM"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F232304ef0caa6d6d9809b270afde92b613c990f1-1200x800.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The article compares GitLab and Oracle as investment options in 2026. GitLab offers rapid revenue growth (25.8% YoY) in DevSecOps with a strong balance sheet but remains unprofitable and faces intense competition. Oracle provides established profitability (25.4% net margin) and dominates enterprise cloud/AI infrastructure with major federal contracts, despite higher debt levels. The author recommends Oracle for its superior combination of scale, profitability, and predictable returns from committed customers.",
-    "keywords": [
-      "DevSecOps",
-      "cloud infrastructure",
-      "AI spending",
-      "enterprise software",
-      "digital transformation",
-      "free cash flow",
-      "profitability",
-      "revenue growth"
-    ],
-    "insights": [
-      {
-        "ticker": "GTLB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Strong revenue growth (25.8%) and positive free cash flow ($222M) are offset by continued net losses, high stock-based compensation (92.3% of operating cash flow), and intense competition from Microsoft and Atlassian. Growth potential is acknowledged but tempered by profitability concerns."
-      },
-      {
-        "ticker": "ORCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recommended as the better buy due to robust financial performance (17.4% revenue growth, 25.4% net margin, $17.1B net income), major federal contracts, established customer base with committed future revenue, and strong position in AI infrastructure. Negative free cash flow is justified by infrastructure investments with predictable returns."
-      },
-      {
-        "ticker": "ORCLpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recommended as the better buy due to robust financial performance (17.4% revenue growth, 25.4% net margin, $17.1B net income), major federal contracts, established customer base with committed future revenue, and strong position in AI infrastructure. Negative free cash flow is justified by infrastructure investments with predictable returns."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a significant competitive threat to GitLab in the software development market, indicating it has substantial resources to challenge GitLab's position."
-      },
-      {
-        "ticker": "TEAM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as a major competitor to GitLab with significant resources in the software development space, representing competitive risk to GitLab's market position."
-      }
-    ]
-  },
-  {
-    "id": "c3170a3554822ca91f797792672f3f67d50b0eddf8679e0d90f3648806881019",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Is Beaten-Down GitLab Stock a Buy as Revenue Growth Remains Strong?",
-    "author": "Geoffrey Seiler",
-    "published_utc": "2026-06-06T18:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/06/is-beaten-down-gitlab-a-buy-as-revenue-growth/?source=iedfolrf0000001",
+    "title": "GitLab: 3 Key Takeaways for Long-Term Investors",
+    "author": "The Motley Fool Team",
+    "published_utc": "2026-12-03T03:15:40Z",
+    "article_url": "https://www.fool.com/earnings/takeaways/2026/12/02/gitlab-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
     "tickers": [
       "GTLB"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F873013%2Fgtlb.png&w=1200&op=resize",
-    "description": "GitLab stock has declined about a third in value over the past year despite delivering solid fiscal Q1 results with 23% year-over-year revenue growth to $264.2 million, exceeding guidance. The DevSecOps company is seeing strong enterprise customer growth and new revenue streams from its Duo Agentic Platform, while raising full-year fiscal 2027 guidance. However, the company is cutting 14% of its workforce and exiting 22 countries. The analyst views the stock as undervalued at a 4.1 price-to-sales multiple and recommends buying at current levels.",
-    "keywords": [
-      "DevSecOps",
-      "revenue growth",
-      "enterprise customers",
-      "AI platform",
-      "workforce reduction",
-      "valuation",
-      "guidance raise"
-    ],
-    "insights": [
-      {
-        "ticker": "GTLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Despite stock underperformance, GitLab demonstrated strong fundamentals with 23% revenue growth, 30% new logo growth, 117% dollar-based net retention, and raised full-year guidance. The company is expanding enterprise customer base and generating new revenue from AI-powered products. The analyst considers it undervalued at current price-to-sales multiple of 4.1, making it an attractive buying opportunity despite near-term organizational challenges."
-      }
-    ]
-  },
-  {
-    "id": "78a50065f8b2976e8d5b8721e90a163044c89dce69a145488c893b123b2237c3",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "GitLab\u2019s Price Recovery Gains Traction\u2014Time to Get On Board?",
-    "author": "Thomas Hughes",
-    "published_utc": "2026-06-04T17:40:00Z",
-    "article_url": "https://www.investing.com/analysis/gitlabs-price-recovery-gains-tractiontime-to-get-on-board-200681541",
-    "tickers": [
-      "GTLB"
-    ],
-    "amp_url": "https://m.investing.com/analysis/gitlabs-price-recovery-gains-tractiontime-to-get-on-board-200681541?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "GitLab reported solid Q1 earnings with revenue of $265 million (up 23% YoY) and raised full-year guidance despite a tepid Q2 forecast. The company's Act 2 turnaround strategy, focused on AI-empowered orchestration through its DuoAgent platform, is gaining traction. Analysts increased price targets following the earnings release, with institutional investors accumulating shares. The stock faces headwinds from potential AI-driven headcount reductions in the developer market but benefits from a shift toward consumption-based billing.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F818b8645c55663feb2d47d694fc72f9142ecc2c8-1280x720.jpg&w=1200&op=resize",
+    "description": "GitLab reported fiscal Q3 2027 revenue of $293.6 million, up 20.2% year over year, driven by AI-assisted software development. Merge requests on its cloud platform nearly doubled, and the paid consumption run rate passed $160 million after its new Flex purchasing model. However, rising SaaS mix (now 35% of revenue) and higher-cost GitLab Dedicated offerings are pressuring gross margins, and management is investing in sales capacity and infrastructure efficiency.",
     "keywords": [
       "GitLab",
-      "Q1 earnings",
-      "Act 2 turnaround",
-      "DuoAgent platform",
-      "AI orchestration",
-      "price recovery",
-      "analyst upgrades",
-      "free cash flow",
-      "net retention rate",
-      "usage-based billing"
+      "SaaS",
+      "consumption run rate",
+      "merge requests",
+      "AI-assisted development",
+      "gross margins",
+      "Flex",
+      "GitLab Dedicated",
+      "earnings call",
+      "enterprise software"
     ],
     "insights": [
       {
         "ticker": "GTLB",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong Q1 results with 23% revenue growth beating expectations by 360 bps, 117% net retention rate, 200 bps margin expansion, and free cash flow improvement of 250%. Full-year guidance suggests acceleration in back half. Multiple analyst price target increases and institutional accumulation support a bullish outlook. Act 2 transformation and DuoAgent platform represent significant growth drivers despite near-term restructuring costs."
+        "sentiment_reasoning": "Revenue grew 20.2% year over year, first-order new customer logos rose 132%, paid consumption run rate nearly quadrupled quarter over quarter to over $160 million, and merge request growth accelerated to nearly 100%. These strong growth signals outweigh the margin pressure from rising SaaS mix and higher cost-to-serve for GitLab Dedicated."
       }
     ]
   },
   {
-    "id": "305e429b960cfe1653f8a04ec52901f5ae504321bf5fbc640cb04d9cb5a2a6d2",
+    "id": "c84ea922c1022852e91dc3658d1511dc0b8d8196eea60987435a2b9c73cdad63",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "GitLab Stock Rallies After Q1 Earnings \u2014 Here's Why",
-    "author": "Erica Kollmann",
-    "published_utc": "2026-06-02T20:44:17Z",
-    "article_url": "https://www.benzinga.com/markets/earnings/26/06/52957760/gitlab-stock-rallies-after-q1-earnings-heres-why?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "GitLab Stock Has Been on Fire. The Company Just Threw Gas on the Flames.",
+    "author": "Danny Vena, Cpa",
+    "published_utc": "2026-12-02T00:23:14Z",
+    "article_url": "https://www.fool.com/investing/2026/12/01/gitlab-stock-has-been-on-fire-the-company-just-threw-gas-on-the-flames/?source=iedfolrf0000001",
     "tickers": [
       "GTLB"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/02/Gitlab_0.jpeg",
-    "description": "GitLab (NASDAQ: GTLB) beat Q1 earnings expectations with EPS of 23 cents versus 21 cents estimate and revenue of $264.16 million versus $254.56 million estimate. The company raised fiscal 2027 guidance for both EPS (79-82 cents) and revenue ($1.112-1.118 billion). GitLab stock rallied 6.98% to $34.04 in after-hours trading. However, the company announced a 14% workforce reduction (350 employees) and will exit 22 countries to reduce geographic footprint by 37%.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdd197ec182c609fd4c222434b74198338e382b56-1280x853.png&w=1200&op=resize",
+    "description": "GitLab beat Wall Street expectations in its fiscal 2027 third quarter, with revenue up 20% year over year to $293.6 million versus the $282.8 million consensus, and adjusted EPS of $0.26 versus $0.20 expected. Gross bookings hit a record above $100 million, net ARR accelerated to 56% growth, and new customer First Orders rose 132%. GitLab Flex commitments reached $135 million from over 1,800 customers, net revenue retention rose to 107%, and the company raised its Q4 guidance to roughly $313 million in revenue. After falling 48% earlier in 2026 amid AI-driven 'SaaSpocalypse' fears, the stock has rebounded about 145% from its April lows and jumped as much as 30% after hours, though it trades at about 46 times next year's expected earnings.",
     "keywords": [
-      "Q1 earnings",
-      "earnings beat",
-      "guidance raise",
-      "workforce reduction",
+      "GitLab",
+      "GTLB",
+      "DevSecOps",
+      "beat and raise",
+      "SaaSpocalypse",
       "AI agents",
-      "GitLab Duo Agent Platform",
-      "software lifecycle platform"
+      "enterprise software",
+      "net revenue retention",
+      "GitLab Flex",
+      "annual recurring revenue",
+      "guidance",
+      "software stocks"
     ],
     "insights": [
       {
         "ticker": "GTLB",
         "sentiment": "positive",
-        "sentiment_reasoning": "GitLab beat both EPS and revenue estimates, raised full-year guidance for both metrics, and stock rallied 6.98% in after-hours trading. The company is benefiting from AI/agentic era tailwinds and showing accelerating platform activity. While restructuring involves layoffs and geographic exit, the strong earnings beat and guidance raise indicate positive business momentum."
+        "sentiment_reasoning": "GitLab beat revenue and EPS consensus estimates, reported record gross bookings, accelerating ARR growth, strong new customer acquisition, rising net revenue retention, and raised Q4 guidance. Management attributes growth to AI-driven demand for governed software development, though the stock's high valuation of about 46 times next year's earnings tempers the outlook somewhat."
       }
     ]
   },
   {
-    "id": "fad3536dd1bce3524d5aecae32c7929fdcea6701a748f32adf24c3ffc5bac13d",
+    "id": "7de749ed0b155a3c4d6ac8fb3642d0f8b8a98e1894dfe5b7c9c033e229d275df",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Earnings Volatility Watch: 10 Stocks Set For Big Moves This Week, From Nuclear Power To Whiskey Maker",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-01T19:15:07Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/06/52921486/earnings-volatility-watch-implied-moves-week-june-2026?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "GitLab Inc. (GTLB) Q3 Earnings and Revenues Beat Estimates",
+    "author": "Na",
+    "published_utc": "2026-12-01T21:25:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3038248/gitlab-inc-gtlb-q3-earnings-and-revenues-beat-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3038248",
     "tickers": [
-      "CRDO",
-      "GWRE",
       "GTLB",
-      "AGX",
-      "RBRK",
-      "XE",
-      "HPE",
-      "HPEpC",
-      "PL",
-      "NTSK",
-      "AVGO",
-      "CRWD",
-      "DELL",
-      "AMZN",
-      "BF.A",
-      "BF.B"
+      "SAIL"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/01/Crypto-Trader-Investor-Broker-Using-Smar.jpeg",
-    "description": "Options markets are pricing significant implied moves between 15.92% and 21.71% across 10 stocks reporting this week, spanning AI infrastructure suppliers, nuclear power, cybersecurity, and consumer staples. The largest moves are expected for Netskope (21.71%), Brown-Forman (20.51%), and Planet Labs (18.95%), with major mega-cap companies like Broadcom, CrowdStrike, and Palo Alto Networks also reporting amid continued AI infrastructure demand.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default4.jpg",
+    "description": "GitLab Inc. reported quarterly earnings of $0.24 per share, beating the Zacks Consensus Estimate of $0.20 and marking a 20% surprise, with revenue of $293.61 million topping estimates by 4.09%. The company has beat EPS and revenue estimates in each of the last four quarters. Its Zacks Rank is #3 (Hold), implying in-line market performance, and the shares have risen about 23.2% year to date versus the S&P 500's 7.3% gain. The article also notes SailPoint (SAIL) reports soon, with expected EPS of $0.08 and revenue of $328.83 million, up 16.6% year over year.",
     "keywords": [
-      "earnings volatility",
-      "implied moves",
-      "AI infrastructure",
-      "nuclear power",
-      "cybersecurity",
-      "options pricing",
-      "earnings reports"
+      "GitLab",
+      "GTLB",
+      "earnings surprise",
+      "Zacks Rank",
+      "earnings estimates",
+      "Internet - Software",
+      "SailPoint",
+      "SAIL",
+      "revenue beat",
+      "quarterly earnings"
     ],
     "insights": [
       {
-        "ticker": "CRDO",
+        "ticker": "GTLB",
         "sentiment": "positive",
-        "sentiment_reasoning": "High-speed connectivity products ramping in AI server racks with revenue more than doubled year-over-year; stock up 61% YTD as a clear winner in the connectivity trade"
+        "sentiment_reasoning": "GitLab beat EPS consensus ($0.24 vs. $0.20) and revenue estimates by 4.09%, has beaten estimates four straight quarters, and shares are up 23.2% YTD, outperforming the S&P 500. However, the Zacks Rank #3 (Hold) signals expected in-line market performance and estimate revisions were mixed, tempering the outlook."
       },
       {
-        "ticker": "GWRE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cloud transition maturing with 23% revenue growth; crossed $1 billion in annual recurring revenue, though stock down 15% YTD presents recovery potential"
+        "ticker": "SAIL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "SailPoint's expected EPS of $0.08 is flat year over year and the consensus has been unchanged for 30 days, while expected revenue growth of 16.6% is solid. Results are not yet reported, so the outlook is mixed and largely neutral."
+      }
+    ]
+  },
+  {
+    "id": "4beda58379866dd104c624d3be9de301b0f098d5c37d8c387d012cec93c753f6",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "After Black October, OffSec Turns PHPH2Shell and Other New Vulnerabilities Into Hands-On Labs",
+    "author": "Offsec Press Release",
+    "published_utc": "2026-11-17T23:55:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/11/17/3405328/0/en/after-black-october-offsec-turns-phph2shell-and-other-new-vulnerabilities-into-hands-on-labs.html",
+    "tickers": [
+      "AMZN",
+      "GTLB",
+      "CRWD"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/c1f4035e-9a7e-45d7-851e-6ab178fe4d53",
+    "description": "OffSec released over 80 hands-on cybersecurity labs in October, including 14 built on real CVEs from 2026, following the 'Black October' disclosure wave. The labs address critical vulnerabilities like PHP2Shell that affected government and university websites across Europe. The company emphasizes that AI has significantly reduced the time needed to turn patches into working exploits, requiring defenders to rapidly understand and respond to threats.",
+    "keywords": [
+      "cybersecurity training",
+      "CVE labs",
+      "PHP2Shell vulnerability",
+      "AI-driven exploits",
+      "Black October",
+      "penetration testing",
+      "OSCP certification",
+      "threat defense"
+    ],
+    "insights": [
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Amazon is mentioned only as having spotted an exploitation attempt on PHP2Shell four days before public disclosure, demonstrating security monitoring capabilities but without broader business implications discussed."
       },
       {
         "ticker": "GTLB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "19% YoY revenue growth but at center of contested AI debate about agentic coding tools; stock down 10% YTD with uncertain enterprise adoption of Duo Agent Platform"
-      },
-      {
-        "ticker": "AGX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Power-plant builder benefiting from AI data center demand with 60%+ net income growth; $2.9 billion backlog and up 109% YTD, though shares already trade above most analyst targets"
-      },
-      {
-        "ticker": "RBRK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Data-security company scaling with 40%+ revenue growth and rallied 45% in six weeks; cybersecurity sentiment recovered though limited room for soft guidance"
-      },
-      {
-        "ticker": "XE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "First earnings as public company with no comparables; backed by Amazon's 5GW SMR commitment but trading 20% below IPO debut, making valuation template uncertain"
-      },
-      {
-        "ticker": "HPE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Sharp revenue acceleration from Juniper acquisition and AI-server demand surge; up 91% YTD but question remains whether lower-margin server business can convert demand into profit growth"
-      },
-      {
-        "ticker": "HPEpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Sharp revenue acceleration from Juniper acquisition and AI-server demand surge; up 91% YTD but question remains whether lower-margin server business can convert demand into profit growth"
-      },
-      {
-        "ticker": "PL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Satellite-imagery company with 26% revenue growth and macro tailwinds from geopolitical demand; up 140% YTD and 1000%+ over past year, making guidance high-stakes"
-      },
-      {
-        "ticker": "NTSK",
         "sentiment": "negative",
-        "sentiment_reasoning": "Cloud-security company with largest implied move (21.71%) but stock down 25% YTD from 52-week high; beaten-down recent IPO where guidance will determine next leg"
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Chipmaker benefiting from AI infrastructure buildout; mentioned as main mega-cap reporting this week amid continued strong AI demand"
+        "sentiment_reasoning": "GitLab had to patch a maximum-severity vulnerability that allowed unauthenticated code execution on its servers, indicating a significant security flaw in its platform during the critical disclosure period."
       },
       {
         "ticker": "CRWD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cybersecurity giant reporting amid strong sector sentiment; mentioned as main mega-cap company benefiting from increased security spending"
-      },
-      {
-        "ticker": "DELL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Had best day ever last week on blowout server demand; up 10.3% recently, carrying HPE and SMCI higher with strong AI-server momentum"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Backing X-Energy with 5GW small-modular-reactor commitment by 2039, demonstrating strategic investment in AI infrastructure power solutions"
-      },
-      {
-        "ticker": "BF.A",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Premium spirits maker facing soft demand and multi-year de-stocking cycle; stock flat YTD near 52-week lows, with earnings expected to show continued weakness"
-      },
-      {
-        "ticker": "BF.B",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Premium spirits maker facing soft demand and multi-year de-stocking cycle; stock flat YTD near 52-week lows, with earnings expected to show continued weakness"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "CrowdStrike is mentioned as reporting on threat actors using AI agents, providing threat intelligence but without direct impact to the company's operations or reputation discussed."
       }
     ]
   }

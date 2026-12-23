@@ -1,196 +1,320 @@
 [
   {
-    "id": "4c90b827a009eac344dd6bf70b77804db0909b1a58323c22460901b88762ebf2",
+    "id": "720dd9f831e81cf7cab87645fefa4fde12b6d7f4811cae0ee79574cfb27ba8da",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Sempra Declares Common Dividend",
-    "author": "Prnewswire",
-    "published_utc": "2026-05-13T16:57:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/05/n52535093/sempra-declares-common-dividend?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Top Stock Reports for Pfizer, The TJX Companies & UBS",
+    "author": "Mark Vickery",
+    "published_utc": "2026-12-10T20:08:00Z",
+    "article_url": "https://www.zacks.com/commentary/3043657/top-stock-reports-for-pfizer-the-tjx-companies-ubs?cid=CS-ZC-FT-research_daily-3043657",
+    "tickers": [
+      "PFE",
+      "TJX",
+      "UBS",
+      "UNTC",
+      "UG",
+      "SRE",
+      "SREA",
+      "UI",
+      "NTAP",
+      "ENTG",
+      "RGA",
+      "RZC",
+      "RVTY",
+      "AIT",
+      "CBRL",
+      "FIGR",
+      "SKYW",
+      "SW",
+      "WHR",
+      "WHRpA"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/83/2141.jpg",
+    "description": "Zacks Research Daily highlights new research on 16 stocks. Pfizer faces a 2026-2030 patent cliff but is diversifying and expects growth from 2029. TJX's off-price model and improved fiscal 2027 outlook are offset by cost pressures and competition. UBS benefits from net interest income growth and a strong capital position but faces litigation and integration costs. Microcap Unit Corp. has a strong cash position but falling production and margin pressure. Microcap United-Guardian gains from Renacidin formulary additions and cosmetics orders, though it depends on a single distributor and manufacturer. Other featured stocks include Sempra, Ubiquiti, NetApp, Entegris, Reinsurance Group, Revvity, Applied Industrial, AM, Cracker Barrel, Figure Technology, SkyWest, Smurfit Westrock and Whirlpool.",
+    "keywords": [
+      "Zacks Research Daily",
+      "Pfizer",
+      "TJX Companies",
+      "UBS",
+      "Unit Corp",
+      "United-Guardian",
+      "microcap stocks",
+      "patent cliff",
+      "off-price retail",
+      "Credit Suisse integration",
+      "Renacidin",
+      "fuel costs",
+      "stock research"
+    ],
+    "insights": [
+      {
+        "ticker": "PFE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Faces a significant patent cliff from 2026-2030 and minimal 2026 sales growth guidance, but is diversifying through launches, acquisitions, and pipeline rebuilding, with a return to growth expected from 2029."
+      },
+      {
+        "ticker": "TJX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Resilient off-price model, improved fiscal 2027 sales and earnings outlook, strong cash generation, and accelerated store expansion outweigh elevated freight, fuel, and payroll costs and shares underperforming the industry."
+      },
+      {
+        "ticker": "UBS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Earnings beat estimates in all four trailing quarters, growing net interest income, strong capital position, and on track for $13.7 billion in cost savings, though litigation risks, integration costs, and high debt-to-equity weigh on it."
+      },
+      {
+        "ticker": "UNTC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong cash reserves, no borrowings, and oil swaps provide cushion, but falling production, higher unit costs, weaker price forecasts, and dividends exceeding operating cash flow create offsetting concerns."
+      },
+      {
+        "ticker": "UG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Outperformed its industry over the past year, with Renacidin formulary wins, rising cosmetics orders, and cash generation, though reliance on one distributor, a single manufacturer, and Medicare rebate pressure temper the outlook."
+      },
+      {
+        "ticker": "SRE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Benefits from growing global LNG demand, a $65B infrastructure plan through 2030, and expanding renewable assets supporting long-term growth."
+      },
+      {
+        "ticker": "SREA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Benefits from growing global LNG demand, a $65B infrastructure plan through 2030, and expanding renewable assets supporting long-term growth."
+      },
+      {
+        "ticker": "UI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Rising demand for networking and UniFi products is expected to drive top-line growth, with strong cash flow growth as a tailwind."
+      },
+      {
+        "ticker": "NTAP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "AI-driven storage demand pushed all-flash revenues up 44.5% to a record $1.48 billion and Public Cloud revenues up 19.3% in the fiscal second quarter."
+      },
+      {
+        "ticker": "ENTG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong demand from advanced logic, memory, and packaging is driving higher content for its filtration, CMP, and advanced materials products."
+      },
+      {
+        "ticker": "RGA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong underwriting, diversification, and pension risk transfer demand support it, while foreign currency exposure and regulatory changes pose risks."
+      },
+      {
+        "ticker": "RZC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong underwriting, diversification, and pension risk transfer demand support it, while foreign currency exposure and regulatory changes pose risks."
+      },
+      {
+        "ticker": "RVTY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Life Sciences recovery, steady Diagnostics demand, and margin gains support growth, but China divestiture uncertainty and uneven earnings warrant caution."
+      },
+      {
+        "ticker": "AIT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Demand for technical MRO services drives its Service Center Based Distribution segment, but high costs remain a concern."
+      },
+      {
+        "ticker": "CBRL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Menu enhancements, positive guest traffic, favorable sales mix, growing Rewards membership, and stronger retail sales bode well."
+      },
+      {
+        "ticker": "FIGR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Marketplace expansion, partner adoption, automated lending, and blockchain innovation are driving operating leverage, funding access, and efficiency."
+      },
+      {
+        "ticker": "SKYW",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Elevated fuel costs are denting its bottom line, and maintenance bottlenecks and fleet transitions may constrain aircraft availability."
+      },
+      {
+        "ticker": "SW",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Escalating freight costs, subdued corrugated volumes, and weak cash generation put further pressure on its margins."
+      },
+      {
+        "ticker": "WHR",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Margin pressure, soft appliance demand, and tariff-driven cost pressure could constrain its 2026 recovery despite pricing and cost reduction efforts."
+      },
+      {
+        "ticker": "WHRpA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Margin pressure, soft appliance demand, and tariff-driven cost pressure could constrain its 2026 recovery despite pricing and cost reduction efforts."
+      }
+    ]
+  },
+  {
+    "id": "9e70e7a7a2b516a51abb43b86ff3d296282a848a8d37fef194725130d7560d9b",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Why Sempra (SRE) is a Top Value Stock for the Long-Term",
+    "author": "Na",
+    "published_utc": "2026-12-03T13:40:05Z",
+    "article_url": "https://www.zacks.com/stock/news/3039291/why-sempra-sre-is-a-top-value-stock-for-the-long-term?cid=CS-ZC-FT-fundamental_analysis|zacks_education_value_score-3039291",
     "tickers": [
       "SRE",
       "SREA"
     ],
-    "image_url": "https://cdn.benzinga.com/files/imagecache/bz2_opengraph_meta_image_400x300/sites/all/themes/bz2/images/bz-icon.png",
-    "description": "Sempra's board of directors has declared a quarterly dividend of $0.6575 per share on common stock, payable July 15, 2026, to shareholders of record as of June 25, 2026.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default6.jpg",
+    "description": "Sempra, a southern California-based energy services holding company involved in electricity and natural gas sales, distribution, storage, and transportation, is highlighted as a stock to watch. It is rated #3 (Hold) on the Zacks Rank with a VGM Score of B and a Value Style Score of B, supported by a forward P/E of 15.58. Seven analysts raised fiscal 2026 earnings estimates in the last 60 days, lifting the Zacks Consensus Estimate by $0.05 to $5.17 per share, and the company has an average earnings surprise of +11.2%. The article concludes SRE should be on investors' short list.",
     "keywords": [
-      "dividend",
-      "quarterly",
-      "common stock",
-      "shareholder returns",
-      "utility company"
+      "Sempra",
+      "SRE",
+      "Zacks Rank",
+      "Style Scores",
+      "VGM Score",
+      "Value Score",
+      "earnings estimates",
+      "energy infrastructure",
+      "Mexico",
+      "stock screening"
     ],
     "insights": [
       {
         "ticker": "SRE",
         "sentiment": "positive",
-        "sentiment_reasoning": "The declaration of a quarterly dividend demonstrates the company's financial health and commitment to returning value to shareholders. Dividend declarations are typically viewed positively as they indicate stable cash flows and management confidence in the company's future performance."
+        "sentiment_reasoning": "The article cites a Zacks #3 (Hold) rank with solid B-grade VGM and Value scores, attractive valuation (forward P/E of 15.58), upward revisions to fiscal 2026 earnings estimates from seven analysts, rising consensus estimates, and a +11.2% average earnings surprise, and concludes it should be on investors' short list."
       },
       {
         "ticker": "SREA",
         "sentiment": "positive",
-        "sentiment_reasoning": "The declaration of a quarterly dividend demonstrates the company's financial health and commitment to returning value to shareholders. Dividend declarations are typically viewed positively as they indicate stable cash flows and management confidence in the company's future performance."
+        "sentiment_reasoning": "The article cites a Zacks #3 (Hold) rank with solid B-grade VGM and Value scores, attractive valuation (forward P/E of 15.58), upward revisions to fiscal 2026 earnings estimates from seven analysts, rising consensus estimates, and a +11.2% average earnings surprise, and concludes it should be on investors' short list."
       }
     ]
   },
   {
-    "id": "713193a14ac66a198193d0d602b7a26b0d8b0f08cf6ef4edfb9edf574de4f02a",
+    "id": "751602d5b94068e2b435c832b53af384215e9f075e78ded169c2c2a919a7d2cf",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "SoCalGas Urges Shareholders to Vote FOR Retirement of All Outstanding Shares of Preferred Stock at a Premium",
-    "author": "Prnewswire",
-    "published_utc": "2026-05-12T20:15:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/05/n52506632/socalgas-urges-shareholders-to-vote-for-retirement-of-all-outstanding-shares-of-preferred-stock-at?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Time Is Running Out: Union Station Homeless Services Needs 627 More Turkeys to Reach 1,100 Goal",
+    "author": "Tian Martinez",
+    "published_utc": "2026-11-12T18:37:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/11/12/3402090/0/en/time-is-running-out-union-station-homeless-services-needs-627-more-turkeys-to-reach-1-100-goal.html",
     "tickers": [
       "SRE",
       "SREA"
     ],
-    "image_url": "https://cdn.benzinga.com/files/imagecache/bz2_opengraph_meta_image_400x300/sites/all/themes/bz2/images/bz-icon.png",
-    "description": "Southern California Gas Company (SoCalGas), a subsidiary of Sempra, announced a Special Meeting of Shareholders scheduled for July 13, 2026, to seek approval for retiring all outstanding preferred stock shares at $31.00 per share in cash\u2014representing a 20% premium over recent market prices and par value. The company aims to simplify its capital structure and modernize its business while delivering immediate value to shareholders.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/edf1879e-8dae-454a-b176-c3798a259720",
+    "description": "Union Station Homeless Services is seeking community donations of 627 frozen turkeys for its annual Dinner in the Park event to serve 6,000 Thanksgiving meals. The turkey drive runs November 16-17, 2026 at their Pasadena location. The organization aims to address food insecurity in the San Gabriel Valley, where it provided over 700,000 meals last year.",
     "keywords": [
-      "preferred stock retirement",
-      "shareholder meeting",
-      "capital structure simplification",
-      "cash payment premium",
+      "Thanksgiving",
+      "food donation",
+      "food insecurity",
+      "community service",
+      "turkey drive",
+      "Dinner in the Park",
+      "San Gabriel Valley",
+      "homeless services"
+    ],
+    "insights": [
+      {
+        "ticker": "SRE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Listed as a corporate sponsor contributing to community food security initiatives, demonstrating corporate social responsibility."
+      },
+      {
+        "ticker": "SREA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Listed as a corporate sponsor contributing to community food security initiatives, demonstrating corporate social responsibility."
+      }
+    ]
+  },
+  {
+    "id": "9f4256a22653c7d41360961a4a48384852713ad7d1b2ba5d0bf933ac0480017f",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Is the Options Market Predicting a Spike in Sempra Stock?",
+    "author": "Na",
+    "published_utc": "2026-11-12T12:44:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3028438/is-the-options-market-predicting-a-spike-in-sempra-stock?cid=CS-ZC-FT-tale_of_the_tape|options-3028438",
+    "tickers": [
+      "SRE",
+      "SREA"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b1/53707.jpg",
+    "description": "Sempra (SRE) is attracting investor attention due to high implied volatility in its November 2026 $50 call options, suggesting traders expect significant price movement. However, the company maintains a Zacks Rank #3 (Hold) rating with analyst estimates recently revised downward from $1.28 to $1.25 per share for the current quarter. The elevated implied volatility may indicate traders are positioning to sell premium and profit from potential decay rather than directional movement.",
+    "keywords": [
+      "implied volatility",
+      "options trading",
+      "Sempra",
+      "analyst estimates",
+      "Zacks Rank",
+      "premium selling",
+      "alternative energy"
+    ],
+    "insights": [
+      {
+        "ticker": "SRE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While options market activity suggests significant expected volatility, the fundamental picture remains weak with downward analyst estimate revisions and a Hold rating. The high implied volatility appears to be a trading opportunity for premium sellers rather than a bullish signal for the stock itself."
+      },
+      {
+        "ticker": "SREA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "While options market activity suggests significant expected volatility, the fundamental picture remains weak with downward analyst estimate revisions and a Hold rating. The high implied volatility appears to be a trading opportunity for premium sellers rather than a bullish signal for the stock itself."
+      }
+    ]
+  },
+  {
+    "id": "f521632e84eec0c6132b735981e392b50d655b57d85aaca1f890322364e37359",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Sempra (SRE) Reports Q3 Earnings: What Key Metrics Have to Say",
+    "author": "Na",
+    "published_utc": "2026-11-06T21:00:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3025931/sempra-sre-reports-q3-earnings-what-key-metrics-have-to-say?cid=CS-ZC-FT-fundamental_analysis|nfm-3025931",
+    "tickers": [
+      "SRE",
+      "SREA"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default60.jpg",
+    "description": "Sempra (SRE) reported $3.19 billion in revenue for Q3 2026, missing the consensus estimate of $3.35 billion by 4.64%, but delivered a strong EPS surprise of 16.67% with earnings of $1.40 versus expected $1.20. The company's infrastructure segment underperformed estimates significantly, while its utility divisions showed mixed results. The stock has a Zacks Rank #3 (Hold) rating.",
+    "keywords": [
+      "Sempra",
+      "Q3 2026 earnings",
+      "revenue miss",
+      "EPS beat",
       "utility company",
-      "gas distribution"
+      "SoCalGas",
+      "SDG&E",
+      "Oncor Holdings"
     ],
     "insights": [
       {
         "ticker": "SRE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "As the parent company of SoCalGas, Sempra benefits from the subsidiary's capital structure simplification and modernization initiatives, which enhance operational efficiency and shareholder value creation."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mixed earnings report with a significant revenue miss (-4.64%) offset by a strong EPS beat (+16.67%). Infrastructure segment declined 14.6% year-over-year, but utility divisions showed resilience. Hold rating and flat recent performance (-0.3% over past month) suggest balanced outlook with no clear directional catalyst."
       },
       {
         "ticker": "SREA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "As the parent company of SoCalGas, Sempra benefits from the subsidiary's capital structure simplification and modernization initiatives, which enhance operational efficiency and shareholder value creation."
-      }
-    ]
-  },
-  {
-    "id": "c4962c457e6b3b8317fd8b414161af4d6da4243782115883b8c4d08d2fc98746",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "New Report Shows Natural Gas Infrastructure Helps Keep Energy Costs More Affordable for California Households",
-    "author": "Southern California Gas Company (Via Prnewswire)",
-    "published_utc": "2026-04-23T12:55:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/04/n51996616/new-report-shows-natural-gas-infrastructure-helps-keep-energy-costs-more-affordable-for-california?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "SRE",
-      "SREA"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/imagecache/bz2_opengraph_meta_image_400x300/sites/all/themes/bz2/images/bz-icon.png",
-    "description": "Southern California Gas Company released a report showing that natural gas infrastructure has helped keep residential energy costs affordable for California households. The report highlights that SoCalGas's inflation-adjusted residential rates declined approximately 25% between 2000 and 2023. During Winter Storm Fern in January 2026, underground storage supplied nearly 60% of system demand, potentially avoiding $120 million in energy costs. The company emphasizes that natural gas infrastructure provides system flexibility and supports renewable energy integration.",
-    "keywords": [
-      "natural gas infrastructure",
-      "energy affordability",
-      "California households",
-      "underground storage",
-      "price volatility",
-      "renewable energy integration",
-      "system reliability",
-      "Winter Storm Fern"
-    ],
-    "insights": [
-      {
-        "ticker": "SRE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "As the parent company of SoCalGas, Sempra benefits from the positive narrative about natural gas infrastructure's role in energy affordability and system reliability, which supports the value proposition of its energy infrastructure business."
-      },
-      {
-        "ticker": "SREA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "As the parent company of SoCalGas, Sempra benefits from the positive narrative about natural gas infrastructure's role in energy affordability and system reliability, which supports the value proposition of its energy infrastructure business."
-      }
-    ]
-  },
-  {
-    "id": "f69f1efefaf49c4ecc390c1c817e88042b28513c2c209965934d6fb850b38694",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Sempra - SRE",
-    "author": "Pomerantz Llp",
-    "published_utc": "2026-04-14T21:27:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/14/3274032/1087/en/INVESTOR-ALERT-Pomerantz-Law-Firm-Investigates-Claims-On-Behalf-of-Investors-of-Sempra-SRE.html",
-    "tickers": [
-      "SRE",
-      "SREA"
-    ],
-    "image_url": "https://www.globenewswire.com/news-release/2026/04/14/3274032/1087/en/INVESTOR-ALERT-Pomerantz-Law-Firm-Investigates-Claims-On-Behalf-of-Investors-of-Sempra-SRE.html",
-    "description": "Pomerantz LLP is investigating Sempra for potential securities fraud following the company's disappointing February 2025 earnings report. Sempra missed revenue estimates by $970 million and cut 2025 earnings guidance by $0.50 per share, citing higher expenses and lower consumption due to mild weather. The stock fell 18.97% on the news.",
-    "keywords": [
-      "securities fraud",
-      "class action",
-      "earnings miss",
-      "guidance cut",
-      "stock decline",
-      "investor investigation"
-    ],
-    "insights": [
-      {
-        "ticker": "SRE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company reported significant revenue miss ($970M below consensus), reduced 2025 earnings guidance by 10%, and experienced an 18.97% stock price decline. Additionally, the company is under investigation for potential securities fraud and unlawful business practices."
-      },
-      {
-        "ticker": "SREA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company reported significant revenue miss ($970M below consensus), reduced 2025 earnings guidance by 10%, and experienced an 18.97% stock price decline. Additionally, the company is under investigation for potential securities fraud and unlawful business practices."
-      }
-    ]
-  },
-  {
-    "id": "cd043e3dfbea741ae576402ec26d229cb41afaac3e403cc4a97564b8ae2fc612",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Sempra - SRE",
-    "author": "Pomerantz Llp",
-    "published_utc": "2026-04-07T21:41:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/07/3269737/1087/en/INVESTOR-ALERT-Pomerantz-Law-Firm-Investigates-Claims-On-Behalf-of-Investors-of-Sempra-SRE.html",
-    "tickers": [
-      "SRE",
-      "SREA"
-    ],
-    "image_url": "https://www.globenewswire.com/news-release/2026/04/07/3269737/1087/en/INVESTOR-ALERT-Pomerantz-Law-Firm-Investigates-Claims-On-Behalf-of-Investors-of-Sempra-SRE.html",
-    "description": "Pomerantz LLP is investigating Sempra for potential securities fraud following the company's disappointing February 2025 earnings report. Sempra missed revenue estimates by $970 million and cut 2025 earnings guidance by $0.50 per share, citing higher expenses and lower consumption due to mild weather. The stock fell 18.97% on the news.",
-    "keywords": [
-      "securities fraud",
-      "earnings miss",
-      "guidance cut",
-      "class action investigation",
-      "stock decline"
-    ],
-    "insights": [
-      {
-        "ticker": "SRE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company reported significant revenue miss ($970M below consensus), reduced 2025 earnings guidance by 10%, and experienced an 18.97% stock price decline. Additionally, the company is under investigation for potential securities fraud and unlawful business practices."
-      },
-      {
-        "ticker": "SREA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Company reported significant revenue miss ($970M below consensus), reduced 2025 earnings guidance by 10%, and experienced an 18.97% stock price decline. Additionally, the company is under investigation for potential securities fraud and unlawful business practices."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mixed earnings report with a significant revenue miss (-4.64%) offset by a strong EPS beat (+16.67%). Infrastructure segment declined 14.6% year-over-year, but utility divisions showed resilience. Hold rating and flat recent performance (-0.3% over past month) suggest balanced outlook with no clear directional catalyst."
       }
     ]
   }

@@ -1,370 +1,272 @@
 [
   {
-    "id": "52573568ecdb147262abea42b4a1e6c87d842929f53ac905d9d08470b0798cf1",
+    "id": "80514ad26f67bfb2d1f6999023c7388cbdecefa7e1b5cef84fbf9336ca5d538b",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "IBM Thinks Your Data Is Too Stubborn to Move (and AI Agrees)",
-    "author": "Anders Bylund",
-    "published_utc": "2026-06-11T11:19:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/11/ibm-thinks-your-data-is-too-stubborn-to-move-and-a/?source=iedfolrf0000001",
+    "title": "Seagate vs. Netlist: Which Data Storage Stock is the Smarter Buy Now?",
+    "author": "Na",
+    "published_utc": "2026-12-22T11:28:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048672/seagate-vs-netlist-which-data-storage-stock-is-the-smarter-buy-now?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3048672",
     "tickers": [
-      "IBM",
-      "AMZN",
-      "MSFT",
-      "GOOG",
-      "GOOGL",
-      "GOOGM",
-      "GOOGN",
-      "ORCL",
-      "ORCLpD",
-      "CRWD",
-      "STX"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F873796%2Fyellow-cloud-with-several-ethernet-network-cables-attached.jpg&w=1200&op=resize",
-    "description": "IBM is positioning itself to capitalize on 'data gravity'\u2014the tendency of enterprise data to remain stationary once settled. Rather than moving workloads to public clouds, enterprises are increasingly bringing AI capabilities to on-premises data centers due to egress fees, latency, security concerns, and regulatory issues. IBM's hybrid cloud model, featuring Power servers and Z mainframes, targets this shift, while competitors like Oracle, CrowdStrike, and Seagate are also recognizing this trend.",
-    "keywords": [
-      "data gravity",
-      "hybrid cloud",
-      "AI infrastructure",
-      "on-premises data centers",
-      "cloud costs",
-      "enterprise IT strategy"
-    ],
-    "insights": [
-      {
-        "ticker": "IBM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "IBM is well-positioned to benefit from the data gravity trend with its Power servers and Z mainframes designed for on-premises AI deployment. The article highlights IBM's infrastructure business as built around this premise, offering competitive advantages like 'six nines of resilience' and superior power efficiency."
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While AWS remains a dominant cloud provider with scale and momentum, the article suggests the cloud-first strategy is losing appeal as enterprises recognize data gravity challenges. Amazon's position is not directly threatened but faces headwinds from the shift back to on-premises infrastructure."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Similar to Amazon, Microsoft Azure is a major cloud player but faces the same industry shift toward hybrid and on-premises solutions. The article notes that hyperscalers will continue growing but acknowledges the cloud-first model was never right for every workload."
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Google Cloud, like other hyperscalers, maintains scale and momentum but is subject to the same data gravity trends reducing cloud migration appeal. No specific competitive disadvantage is mentioned."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Google Cloud, like other hyperscalers, maintains scale and momentum but is subject to the same data gravity trends reducing cloud migration appeal. No specific competitive disadvantage is mentioned."
-      },
-      {
-        "ticker": "GOOGM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Google Cloud, like other hyperscalers, maintains scale and momentum but is subject to the same data gravity trends reducing cloud migration appeal. No specific competitive disadvantage is mentioned."
-      },
-      {
-        "ticker": "GOOGN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Google Cloud, like other hyperscalers, maintains scale and momentum but is subject to the same data gravity trends reducing cloud migration appeal. No specific competitive disadvantage is mentioned."
-      },
-      {
-        "ticker": "ORCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Oracle is positioned as a 'data vault' provider optimizing for enterprises with mission-critical data already in Oracle systems. This aligns well with the data gravity trend, making it a beneficiary of enterprises keeping data on-premises."
-      },
-      {
-        "ticker": "ORCLpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Oracle is positioned as a 'data vault' provider optimizing for enterprises with mission-critical data already in Oracle systems. This aligns well with the data gravity trend, making it a beneficiary of enterprises keeping data on-premises."
-      },
-      {
-        "ticker": "CRWD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "CrowdStrike's Falcon security system creates data gravity by making data immediately actionable for threat detection and response, positioning the company to benefit from enterprises maintaining on-premises infrastructure."
-      },
-      {
-        "ticker": "STX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Seagate benefits from data gravity as large datasets attract smaller collections to the same storage system. The company's emphasis on storage planning for large-scale data sets aligns with the trend of keeping data on-premises."
-      }
-    ]
-  },
-  {
-    "id": "37a012b8ef21ceb2955df996e1eb3f0c5025480870000313cfcbd9f3b9b5c9e9",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Micron Rallies, Nasdaq 100 Rebounds As Trump Calls For Immediate Iran-Israel Ceasefire",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-08T13:34:57Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/06/53057000/micron-rallies-nasdaq-100-rebounds-as-trump-calls-for-immediate-iran-israel-ceasefire?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "MU",
-      "INTC",
-      "GLW",
-      "SMCI",
-      "SNDK",
       "STX",
-      "QQQ"
+      "NLST"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/08/Trump-Makes-Stunning-Confession-About-Re.jpeg",
-    "description": "U.S. stocks staged a sharp premarket rebound Monday as chip stocks bounced back from Friday's selloff following Trump's push for an Iran-Israel ceasefire. Iran announced an end to military operations against Israel, easing geopolitical tensions. Micron Technology led the semiconductor recovery, jumping over 8% in premarket trading, while Nasdaq 100 futures rose more than 2%, clawing back part of Friday's 4.8% decline.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/bb/198753.webp",
+    "description": "The article compares Seagate Technology (STX), a high-capacity HDD maker benefiting from AI, cloud and data center demand, HAMR technology, strong cash flow, rising margins and improving estimate revisions, against Netlist (NLST), a memory subsystem company whose earnings depend heavily on licensing payments from Samsung and Micron, faces ongoing patent litigation, rising operating expenses, shareholder dilution and falling earnings estimates. Seagate trades at a higher forward P/S ratio (6.02) than Netlist (2.16). Zacks ranks STX #2 (Buy) and NLST #5 (Strong Sell), leading the author to favor STX and suggest investors avoid NLST for now.",
     "keywords": [
-      "Iran-Israel ceasefire",
-      "semiconductor stocks",
-      "market rebound",
-      "geopolitical tensions",
-      "chip stocks",
-      "Nasdaq 100",
-      "premarket trading"
-    ],
-    "insights": [
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock jumped over 8% in premarket trading, best-performing S&P 500 constituent, recovering from Friday's 13% collapse as geopolitical tensions eased and semiconductor sector rebounded."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 13% as part of broad semiconductor recovery following de-escalation of Iran-Israel conflict and market rebound from Friday's tech selloff."
-      },
-      {
-        "ticker": "GLW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Soared 9% as part of semiconductor and tech-related sector recovery driven by reduced geopolitical risk and market stabilization."
-      },
-      {
-        "ticker": "SMCI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 6% as semiconductor stocks broadly recovered following ceasefire announcement and reduced market uncertainty."
-      },
-      {
-        "ticker": "SNDK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added approximately 5% as part of semiconductor sector recovery following geopolitical de-escalation and market rebound."
-      },
-      {
-        "ticker": "STX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added approximately 5% as part of tech sector recovery following reduced geopolitical tensions and market stabilization."
-      },
-      {
-        "ticker": "QQQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Nasdaq 100 futures rallied over 2%, recovering from Friday's 4.8% plunge as chip stocks bounced and geopolitical tensions eased."
-      }
-    ]
-  },
-  {
-    "id": "8393fb1d844e304a71aa69835a45903e2f0b4d9891d8b80af8eea6214f86990a",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Micron Just Entered the Trillion-Dollar Club. Is It Too Late to Buy the Stock?",
-    "author": "Adria Cimino",
-    "published_utc": "2026-05-31T09:05:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/31/micron-just-entered-the-trillion-dollar-club-is-it/?source=iedfolrf0000001",
-    "tickers": [
-      "MU",
-      "NVDA",
-      "MSFT",
-      "AMZN",
-      "STX"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F872148%2Fgettyimages-968838136.jpg&w=1200&op=resize",
-    "description": "Micron Technology has reached a $1 trillion market valuation, joining an exclusive club of tech giants. The company is experiencing startup-like growth driven by AI demand for memory products (DRAM, NAND, HBM). With revenue surging nearly 200% to over $23 billion and strong forward guidance, analysts view the stock as a compelling buy despite recent gains, citing reasonable valuation and significant growth potential from emerging agentic AI applications.",
-    "keywords": [
-      "artificial intelligence",
-      "memory chips",
-      "trillion-dollar valuation",
-      "DRAM",
-      "NAND",
-      "HBM",
-      "agentic AI",
-      "revenue growth",
-      "market cap"
-    ],
-    "insights": [
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong AI-driven revenue growth (nearly 200% surge), record-setting financial metrics, supply-constrained demand environment, and positioned to benefit from emerging agentic AI wave. Valuation considered reasonable despite recent gains."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a comparison point for market cap leadership but not the focus of analysis. No specific sentiment drivers discussed in the article."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced only as a member of the trillion-dollar club without specific analysis or sentiment drivers."
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced only as a member of the trillion-dollar club without specific analysis or sentiment drivers."
-      },
-      {
-        "ticker": "STX",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitor in the memory space, but article notes sufficient market room for multiple players if AI growth unfolds as expected."
-      }
-    ]
-  },
-  {
-    "id": "a9fad7eee5ddf378eebe0ea4d1ee2a001f1307b109aa63049a43e92e10d131e5",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Famed Investor Stanley Druckenmiller Sold Every Share of Alphabet. He Just Bought 5 AI Hardware Stocks Instead.",
-    "author": "Daniel Sparks",
-    "published_utc": "2026-05-28T21:06:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/28/famed-investor-stanley-druckenmiller-sold-every-sh/?source=iedfolrf0000001",
-    "tickers": [
-      "GOOG",
-      "GOOGL",
-      "AMZN",
-      "SNDK",
-      "MU",
-      "STX",
-      "AVGO",
-      "ARM",
-      "NVDA"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F872059%2Fai-stocks-to-buy-right-now.jpg&w=1200&op=resize",
-    "description": "Legendary investor Stanley Druckenmiller's family office completely exited its Alphabet position and significantly reduced Amazon holdings in Q1 2026, instead deploying capital into five AI hardware stocks focused on memory, storage, and custom silicon (Sandisk, Micron, Seagate, Broadcom, and Arm). While these hardware stocks have surged dramatically since the quarter ended, the article cautions that they are cyclical businesses already trading at elevated valuations, whereas Alphabet continues to demonstrate strong fundamentals with 22% revenue growth and accelerating cloud business.",
-    "keywords": [
+      "Seagate",
+      "Netlist",
+      "HAMR",
+      "data storage",
+      "HDD",
+      "memory subsystems",
       "AI infrastructure",
-      "hardware stocks",
-      "memory and storage",
-      "custom silicon",
-      "portfolio rotation",
-      "cyclical stocks",
-      "AI spending trends"
+      "data centers",
+      "licensing revenue",
+      "patent litigation",
+      "Zacks Rank",
+      "forward P/S ratio",
+      "estimate revisions",
+      "Mozaic"
     ],
     "insights": [
       {
-        "ticker": "GOOG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Strong business fundamentals with 22% revenue growth, 11 consecutive quarters of double-digit growth, and 63% cloud revenue acceleration. However, Druckenmiller completely exited the position, suggesting he views valuations as less attractive despite reasonable forward P/E of 27."
+        "ticker": "STX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose 61% year over year, non-GAAP EPS jumped 194%, gross margin reached 57.8%, and free cash flow hit $1.5 billion. Long-term customer agreements, HAMR ramp, rising fiscal 2027 and 2028 estimates, debt reduction, and a higher dividend support the outlook, though risks such as competition, HDD oversupply, execution delays and hyperscaler concentration temper it."
       },
       {
-        "ticker": "GOOGL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Strong business fundamentals with 22% revenue growth, 11 consecutive quarters of double-digit growth, and 63% cloud revenue acceleration. However, Druckenmiller completely exited the position, suggesting he views valuations as less attractive despite reasonable forward P/E of 27."
-      },
-      {
-        "ticker": "AMZN",
+        "ticker": "NLST",
         "sentiment": "negative",
-        "sentiment_reasoning": "Druckenmiller cut the bulk of his Amazon common stock position, indicating reduced conviction in the company relative to AI hardware opportunities."
-      },
-      {
-        "ticker": "SNDK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "New position established by Druckenmiller; revenue more than tripled with data center business up 233% quarter-over-quarter. However, stock already up several thousand percent over the past year, raising valuation concerns."
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "New position established; quarterly revenue nearly tripled with management guiding for 200%+ current-quarter growth. Stock up 850% over past year, but forward P/E appears cheap at single digits, though this may reflect cyclical peak."
-      },
-      {
-        "ticker": "STX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "New position established; 44% revenue growth last quarter with record margins and highest-capacity drives nearly spoken for through 2027. Stock up 600% over past year but shows strong demand lock-in."
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "New position established; AI revenue jumped 106% year-over-year to $8.4 billion with strong growth guided ahead, benefiting from custom accelerator demand as alternatives to Nvidia."
-      },
-      {
-        "ticker": "ARM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "New position established in custom silicon space supporting AI infrastructure buildout. However, sentiment is tempered by concerns about cyclicality and already significant stock appreciation."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as context; Druckenmiller exited Nvidia in late 2024 and later called it a mistake, illustrating his tendency to exit winners early. Not directly addressed in current portfolio moves."
+        "sentiment_reasoning": "Earnings depend heavily on licensing payments subject to adjustments and ongoing patent disputes, operating expenses surged largely from legal fees, shares outstanding rose about 23%, and the Zacks consensus earnings estimate was revised sharply downward. Zacks Rank #5 (Strong Sell) and the author's advice to avoid the stock reinforce a negative view, despite strong product revenue growth and improved gross margin."
       }
     ]
   },
   {
-    "id": "1b1c6cef50fa85fbd8e90c12e033f1bbffc8fb8cd3db416ca38e03d307983e88",
+    "id": "37a5d2255ca8bd66ed8ab2f9744bc1b4097db857229eb9972d9f63342ae36ec9",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "NetApp Lifts FY27 Revenue View by $950M: Can Growth Accelerate?",
+    "author": "Na",
+    "published_utc": "2026-12-17T12:45:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3046865/netapp-lifts-fy27-revenue-view-by-950m-can-growth-accelerate?cid=CS-ZC-FT-analyst_blog|quick_take-3046865",
+    "tickers": [
+      "NTAP",
+      "STX",
+      "HPE",
+      "HPEpC"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/7f/211.jpg",
+    "description": "NetApp (NTAP) raised its full-year fiscal 2027 revenue guidance to $8.93-$9.18 billion after record second-quarter revenue of $2.30 billion, up 35% year over year, driven by AI infrastructure investment, all-flash array growth of 45%, and about 450 AI and data lake modernization deals. Management expects third-quarter revenue of about $2.33 billion and sees new products like Novus and Keystone Sovereign opening larger opportunities in fiscal 2028. NTAP trades at a high price/book multiple versus its industry and holds a Zacks Rank #1 (Strong Buy). Competitors Seagate (STX) and HPE also benefit from AI-driven demand, though each faces execution and competitive risks.",
+    "keywords": [
+      "NetApp",
+      "NTAP",
+      "fiscal 2027 guidance",
+      "AI infrastructure",
+      "all-flash array",
+      "data modernization",
+      "storage",
+      "Novus",
+      "Keystone Sovereign",
+      "Seagate",
+      "Hewlett Packard Enterprise",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "NTAP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Record quarterly revenue, a raised full-year guidance midpoint of $9.05 billion (31% growth), strong all-flash and AI-related deal growth, and upward revised earnings estimates support a positive view, though its high price/book ratio of 20.99 versus the industry's 6.35 adds valuation risk."
+      },
+      {
+        "ticker": "STX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong demand, firm pricing, long-term supply agreements, improving margins, and expected 70% year-over-year revenue growth are favorable, tempered by HAMR transition risks, dependence on large cloud customers, and competition."
+      },
+      {
+        "ticker": "HPE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Rising AI infrastructure demand, a completed Juniper integration, record orders and backlog, and a raised fiscal 2027 revenue growth outlook of 27-35% indicate strong momentum."
+      },
+      {
+        "ticker": "HPEpC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Rising AI infrastructure demand, a completed Juniper integration, record orders and backlog, and a raised fiscal 2027 revenue growth outlook of 27-35% indicate strong momentum."
+      }
+    ]
+  },
+  {
+    "id": "23622c1ebe67cd4bbc8a6699408bbd58436be7cae4ddc4aa87108e0eb2a0a041",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "This ETF Is Seeing a Surge of Inflows Right Now: Is It Too Late to Buy In?",
-    "author": "Dave Kovaleski",
-    "published_utc": "2026-05-27T08:19:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/27/dram-etf-seeing-surge-inflows-too-late-buy/?source=iedfolrf0000001",
+    "title": "Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage",
+    "author": "Harsh Chauhan",
+    "published_utc": "2026-12-16T20:15:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/16/not-micron-not-sandisk-this-artificial-intelligence-ai-stock-will-surge-120-in-2027-thanks-to-a-major-shortage/?source=iedfolrf0000001",
     "tickers": [
-      "DRAM",
-      "MU",
-      "WDC",
       "STX",
-      "SNDK",
-      "KXIAY"
+      "MU",
+      "SNDK"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F870514%2Fgettyimages-1421473044.jpg&w=1200&op=resize",
-    "description": "The Roundhill Memory ETF (DRAM) has surged 90% in seven weeks since its April launch, accumulating $10 billion in assets by tapping into strong demand for memory chips driven by AI infrastructure needs. However, the article warns investors of significant risks including narrow sector focus, extreme concentration in three holdings (74% of portfolio), and use of derivatives for leverage amplification. While the memory supercycle presents growth opportunities, the ETF's volatility and lack of diversification make it suitable only as a small allocation within a well-diversified portfolio.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23f9522cc0a652c3c47f40aed124e9012e89bc95-2141x1400.jpg&w=1200&op=resize",
+    "description": "Seagate has sold out its hard disk drive capacity for 2027 because AI data centers need huge amounts of storage, and customers are willing to pay higher prices. Its revenue rose 61% year over year in fiscal Q1 2027, and adjusted EPS nearly tripled to $7.68. Analysts expect EPS to reach $40.24 in fiscal 2027. The author argues that Seagate's forward P/E of 14, versus the tech sector's 28, could push the stock about 120% higher within a year. The article also says the memory shortage is likely to persist, supporting Micron and Sandisk.",
     "keywords": [
-      "memory chip ETF",
+      "Seagate",
+      "hard disk drives",
+      "AI data centers",
+      "storage shortage",
+      "pricing power",
+      "EPS growth",
+      "valuation",
+      "memory shortage",
       "DRAM",
-      "AI infrastructure",
-      "semiconductor stocks",
-      "portfolio concentration",
-      "derivatives risk",
-      "memory supercycle"
+      "NAND flash",
+      "Micron",
+      "Sandisk"
     ],
     "insights": [
       {
-        "ticker": "DRAM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While the ETF shows impressive short-term returns (90% in 7 weeks) and benefits from genuine AI-driven demand, the article emphasizes significant structural risks including extreme portfolio concentration (74% in top 3 holdings), narrow sector focus, and use of leveraging derivatives. The author advises caution and recommends only small allocations, indicating the opportunity comes with substantial caveats."
+        "ticker": "STX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The stock is sold out for 2027, pricing power is strong, revenue and EPS are growing rapidly, analysts expect EPS to rise sharply, and the valuation looks cheap relative to the tech sector."
       },
       {
         "ticker": "MU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Micron is highlighted as a memory stock supercycle beneficiary with triple-digit year-to-date returns (+19.54% in the article period). It is a major holding in the DRAM ETF and positioned to benefit from AI-driven demand for memory and storage infrastructure."
+        "sentiment_reasoning": "The article says the memory shortage will persist into 2027 and could raise prices, which may turn around Micron's stock trajectory, though Micron is mentioned mainly as a comparison point."
+      },
+      {
+        "ticker": "SNDK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article says the memory shortage is unlikely to ease and could lead to higher prices next year, which may reverse Sandisk's stock performance."
+      }
+    ]
+  },
+  {
+    "id": "04afebcf13cd22459974a27b967cedb71419a6032579a8ab63595877775bb675",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Seagate Stock Plunges 52% in 6 Months: How Should Investors Play Now?",
+    "author": "Na",
+    "published_utc": "2026-12-16T14:29:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3046261/seagate-stock-plunges-52-in-6-months-how-should-investors-play-now?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3046261",
+    "tickers": [
+      "STX",
+      "WDC",
+      "MU",
+      "QMCO"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default240.jpg",
+    "description": "Seagate (STX) shares have fallen 52.1% over six months, underperforming the S&P 500 and its industry, despite strong fiscal first-quarter results: revenue up 61% to $4.23 billion, non-GAAP EPS of $7.68, nearly $1.5 billion in free cash flow, and data center demand driving growth. The company has cut debt sharply, targets returning 75% of free cash flow, and is ramping HAMR-based Mozaic 4 drives. Risks include competition from Western Digital and others, HAMR execution and yield challenges, customer concentration, and sustainability of AI spending. With estimate revisions trending up but a forward P/E of 10.48 versus an industry average of 7.46, the article assigns a Zacks Rank #3 (Hold) and advises cautious holding.",
+    "keywords": [
+      "Seagate",
+      "STX",
+      "HAMR",
+      "Mozaic",
+      "hard disk drives",
+      "data center",
+      "AI infrastructure",
+      "free cash flow",
+      "debt reduction",
+      "valuation",
+      "Zacks Rank",
+      "competition"
+    ],
+    "insights": [
+      {
+        "ticker": "STX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong revenue growth, margins, free cash flow, and debt reduction support the long-term outlook, and estimates are rising. However, the 52.1% share decline, elevated forward P/E relative to the industry, HAMR execution risks, customer concentration, and competition offset these strengths, leading to a Zacks Hold rating."
       },
       {
         "ticker": "WDC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares have slipped 56% over six months, and the company is cited as a fierce competitor expanding HDD production and technology, which could pressure pricing and margins across the industry. Its forward P/E of 10.03 is also noted."
+      },
+      {
+        "ticker": "MU",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares have fallen 28.7% over six months, and it is named as an SSD competitor. Its forward P/E of 4.01 is the lowest among the peers mentioned, but the article does not present it as a clear positive."
+      },
+      {
+        "ticker": "QMCO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shares are up 2.4% over six months, a modest gain versus peers, while the article only mentions it as a data-storage competitor with a forward P/E of 16.7, without strong endorsement or criticism."
+      }
+    ]
+  },
+  {
+    "id": "ff00959961bd0df5fff766616c65d98deba1bc2d39f8ec84b2b5f77b53655385",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
+    "author": "Na",
+    "published_utc": "2026-12-15T15:25:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3045736/western-digital-shares-plummet-55-in-6-months-time-to-buy?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3045736",
+    "tickers": [
+      "WDC",
+      "STX",
+      "MU",
+      "SNDK"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/bb/198753.webp",
+    "description": "Western Digital (WDC) has fallen 55.4% over six months, roughly in line with its storage industry peers but worse than the broader market. Despite the sell-off, the article highlights strong AI-driven demand for high-capacity HDDs, upward earnings estimate revisions (FY2027 up 21.6%, FY2028 up 18.4%), robust cash flow growth, and long-term hyperscaler agreements. Risks include heavy reliance on hyperscale customers (88% of quarterly revenue), HAMR and ePMR technology transition execution, rising DRAM and NAND costs, and a forward P/E of 9.76x that is above the industry average of 4.8x. The article rates WDC Zacks Rank #2 (Buy) and suggests gradual accumulation during weakness.",
+    "keywords": [
+      "Western Digital",
+      "WDC",
+      "HDD",
+      "AI storage demand",
+      "hyperscalers",
+      "HAMR",
+      "ePMR",
+      "UltraSMR",
+      "TrackFlex",
+      "earnings estimates",
+      "free cash flow",
+      "valuation",
+      "Zacks Rank",
+      "data storage"
+    ],
+    "insights": [
+      {
+        "ticker": "WDC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a red-hot memory stock with strong year-to-date returns (+8.34%), benefiting from the memory supercycle driven by AI infrastructure buildout and data-intensive applications."
+        "sentiment_reasoning": "The article cites strong AI- and cloud-driven HDD demand, sharply upward FY2027 and FY2028 earnings estimate revisions, robust operating and free cash flow growth, shareholder returns, and a Zacks Rank #2 (Buy). Key risks include customer concentration, technology transition challenges, and a valuation above the industry average, which temper the overall view."
       },
       {
         "ticker": "STX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a memory and storage juggernaught with positive year-to-date returns (+4.01%), positioned to benefit from sustained demand growth in the AI-driven memory supercycle."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a HDD competitor that has fallen 50.6% over six months, with a forward P/E of 10.47X. The article provides no explicit rating, so the sentiment is treated as neutral."
+      },
+      {
+        "ticker": "MU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named as a competing storage player that has declined 30.4% over six months, with a forward P/E of 4.08X. No explicit rating is given, so the sentiment is neutral."
       },
       {
         "ticker": "SNDK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Highlighted as a red-hot memory stock with triple-digit year-to-date returns (+7.30%), benefiting from the secular shift toward data-intensive applications and AI infrastructure demand."
-      },
-      {
-        "ticker": "KXIAY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Japanese memory chip manufacturer included in the DRAM ETF portfolio, positioned to benefit from the memory supercycle and AI infrastructure buildout."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Described as WDC's flash spinoff and competitor that has plummeted 65.7% over six months, with a forward P/E of 2.7X. No explicit rating is given, so the sentiment is neutral."
       }
     ]
   }

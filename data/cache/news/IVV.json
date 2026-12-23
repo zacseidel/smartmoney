@@ -1,268 +1,576 @@
 [
   {
-    "id": "ce66d83b708701271513166945d775f2349794131d252af95cf5e9a83b03d35c",
+    "id": "815a9a5a9bfb85a0d93248ac024fa1e275ca120e2553a5c6420641bf4c2798b4",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "VOO vs. IVV: Which Popular S&P 500 ETF Is the Better Buy for Investors?",
-    "author": "Sara Appino",
-    "published_utc": "2026-06-17T23:02:38Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/06/17/voo-vs-ivv-which-popular-s-and-p-500-etf-is-the-better-buy-for-investors/?source=iedfolrf0000001",
+    "title": "Is State Street SPDR MSCI USA StrategicFactors ETF (QUS) a Strong ETF Right Now?",
+    "author": "Na",
+    "published_utc": "2026-12-22T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3048632/is-state-street-spdr-msci-usa-strategicfactors-etf-qus-a-strong-etf-right-now?cid=CS-ZC-FT-smart_beta_etf-3048632",
     "tickers": [
-      "VOO",
-      "IVV",
+      "QUS",
       "AAPL",
       "MSFT",
-      "NVDA"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7669db1dbfa6e097df450be5b22faf5d854bd54d-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Vanguard S&P 500 ETF (VOO) and iShares Core S&P 500 ETF (IVV) are virtually identical S&P 500 tracking funds with the same 0.03% expense ratio, 1.10% dividend yield, and performance metrics. The primary differences are their issuers and assets under management, with VOO holding $1.7 trillion compared to IVV's $802 billion. For most investors, the choice should be based on which fund is commission-free at their existing brokerage rather than fundamental strategy differences.",
-    "keywords": [
-      "S&P 500 ETF",
-      "index funds",
-      "expense ratio",
-      "dividend yield",
-      "long-term investing",
-      "asset allocation"
-    ],
-    "insights": [
-      {
-        "ticker": "VOO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Presented as a highly efficient, low-cost S&P 500 tracking fund with $1.7 trillion in AUM, strong liquidity, and identical performance to its competitor. Recommended as an excellent choice for long-term investors."
-      },
-      {
-        "ticker": "IVV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Described as equally excellent to VOO with identical expense ratios, dividend yields, and performance metrics. Recommended as a viable alternative for investors whose brokerages offer it commission-free."
-      },
-      {
-        "ticker": "AAPL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding in both ETFs (6.69-7.05% allocation) but no specific sentiment is expressed; included only as a portfolio component."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding in both ETFs (4.54-5.15% allocation) but no specific sentiment is expressed; included only as a portfolio component."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as the largest holding in both ETFs (7.81-7.90% allocation) but no specific sentiment is expressed; included only as a portfolio component."
-      }
-    ]
-  },
-  {
-    "id": "fcc5d531d459be04e3e9f7121169c5b2622a5bf0db3e431836df2e7674b84851",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "The Danger of Diversifying Without Really Diversifying",
-    "author": "Dana George",
-    "published_utc": "2026-06-13T18:23:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/13/danger-of-diversifying-without-really-diversifying/?source=iedfolrf0000001",
-    "tickers": [
-      "VOO",
-      "IVV",
-      "AAPL",
-      "MSFT",
-      "NVDA"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F874101%2Fetf.jpg&w=1200&op=resize",
-    "description": "Investors may create a false sense of diversification by purchasing multiple ETFs that track the same indexes and hold overlapping stocks. This strategy can concentrate risk rather than spread it, increase costs, and create unnecessary portfolio complexity. The article recommends checking ETF holdings for overlap before investing to ensure true diversification.",
-    "keywords": [
-      "ETF diversification",
-      "overlapping holdings",
-      "portfolio risk",
-      "index tracking",
-      "S&P 500",
-      "investment strategy"
-    ],
-    "insights": [
-      {
-        "ticker": "VOO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Used as an example of an ETF with overlapping holdings with similar funds; neither praised nor criticized, but highlighted as part of the diversification problem"
-      },
-      {
-        "ticker": "IVV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Used as a comparison example to VOO, demonstrating how two different S&P 500 ETFs hold nearly identical stocks; presented as part of the cautionary example"
-      },
-      {
-        "ticker": "AAPL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding common across multiple ETFs; used as an example of concentration risk rather than as a company-specific commentary"
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding common across multiple ETFs; used as an example of concentration risk rather than as a company-specific commentary"
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding common across multiple ETFs; used as an example of concentration risk rather than as a company-specific commentary"
-      }
-    ]
-  },
-  {
-    "id": "7b7625b72035f454d9aa98ff9ff7fb94d80f450b58c12b5d6b7fadf3e49e6a07",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "The S&P 500 Is Up 8% So Far This Year. Here's What History Suggests Investors Do Right Now.",
-    "author": "David Dierking",
-    "published_utc": "2026-06-11T16:23:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/11/sp-500-up-this-year-history-says-happens-next/?source=iedfolrf0000001",
-    "tickers": [
-      "VOO",
-      "IVV"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F873499%2Fgettyimages-1508977729.jpg&w=1200&op=resize",
-    "description": "Historical data shows that when the S&P 500 gains more than 5% by June 1st, it has a 93% success rate of posting positive returns in the second half, with a median gain of 12.7%. Despite a sharp June 5th decline, the article suggests this represents a buying opportunity rather than a warning, recommending investors maintain index exposure through the summer.",
-    "keywords": [
-      "S&P 500",
-      "market performance",
-      "first-half gains",
-      "second-half outlook",
-      "historical analysis",
-      "buy-the-dip",
-      "index funds"
-    ],
-    "insights": [
-      {
-        "ticker": "VOO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recommended as a vehicle for maintaining S&P 500 index exposure through the summer, with historical data supporting continued gains in the second half of strong-start years."
-      },
-      {
-        "ticker": "IVV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recommended alongside VOO as an alternative index fund for investors to maintain exposure during the expected strong second-half performance based on historical patterns."
-      }
-    ]
-  },
-  {
-    "id": "c12303400965270e907c556d7374164e234b777bc658de73dfcf6eed2e7d7333",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Vanguard and iShares S&P 500 ETFs Compared: Is There Really a Difference?",
-    "author": "Brendan Coffey",
-    "published_utc": "2026-06-10T15:35:57Z",
-    "article_url": "https://www.fool.com/coverage/etfs/2026/06/10/vanguard-and-ishares-s-and-p-500-etfs-compared-is-there-really-a-difference/?source=iedfolrf0000001",
-    "tickers": [
-      "VOO",
-      "IVV",
       "NVDA",
+      "IVV",
+      "VOO"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default28.jpg",
+    "description": "This report profiles the State Street SPDR MSCI USA StrategicFactors ETF (QUS), a smart beta fund launched in 2015 that tracks the MSCI USA Factor Mix A-Series Capped Index and targets the Large Cap Blend segment. The fund has about $1.55 billion in assets and charges a 0.15% expense ratio, with a 1.34% trailing dividend yield. Its largest sector is Information Technology (26.8%), and its top holdings include Apple, Microsoft, and Nvidia. QUS gained about 12.09% year to date and 12.23% over one year, with a beta of 0.81 and a three-year standard deviation of 12.01%, which the article rates as medium risk. The article also compares QUS with the lower-cost, market-cap-weighted S&P 500 ETFs IVV and VOO.",
+    "keywords": [
+      "smart beta",
+      "ETF",
+      "QUS",
+      "State Street",
+      "large cap blend",
+      "MSCI USA Factor Mix",
+      "expense ratio",
+      "sector exposure",
+      "beta",
+      "market cap weighted",
+      "S&P 500"
+    ],
+    "insights": [
+      {
+        "ticker": "QUS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article calls QUS a reasonable option for seeking to outperform the Large Cap Blend segment, cites a low 0.15% expense ratio and strong recent returns, and describes it as one of the larger funds in its category. It notes medium risk and does not present major concerns."
+      },
+      {
+        "ticker": "AAPL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Apple is mentioned only as the largest single holding, at about 3.08% of fund assets, with no company-specific performance commentary."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is listed as a top holding without any evaluative statement about the company."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Nvidia is listed as a top holding without any evaluative statement about the company."
+      },
+      {
+        "ticker": "IVV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "IVV is presented as an alternative tracking the S&P 500, with its asset size and 0.03% expense ratio stated factually and no strong endorsement or criticism."
+      },
+      {
+        "ticker": "VOO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "VOO is presented as an alternative tracking the S&P 500, with its asset size and low expense ratio stated factually and no strong endorsement or criticism."
+      }
+    ]
+  },
+  {
+    "id": "a59c5b84afee6f0026a08b5fb2754daf32cae0569c48463fad5e5380c7bccda1",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Should John Hancock Multifactor Large Cap ETF (JHML) Be on Your Investing Radar?",
+    "author": "Na",
+    "published_utc": "2026-12-17T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3046783/should-john-hancock-multifactor-large-cap-etf-jhml-be-on-your-investing-radar?cid=CS-ZC-FT-style_box_etf-3046783",
+    "tickers": [
+      "JHML",
       "AAPL",
+      "MSFT",
+      "AMZN",
+      "IVV",
+      "VOO"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default19.jpg",
+    "description": "The article profiles the John Hancock Multifactor Large Cap ETF (JHML), a passively managed fund tracking the Large Cap Blend segment with about $1.11 billion in assets and a 0.29% expense ratio, in line with peers. Its largest sector is Information Technology (about 25.5%), its top holdings include Apple, Microsoft and Amazon, and it holds roughly 777 stocks. It has gained about 5.82% year to date, and its beta of 0.96 and three-year standard deviation of 14.53% suggest medium risk. Zacks gives it a Hold rank (3), and the article calls it a reasonable option for Large Cap Blend exposure, with IVV and VOO cited as similar alternatives.",
+    "keywords": [
+      "JHML",
+      "Large Cap Blend",
+      "ETF",
+      "passive management",
+      "expense ratio",
+      "Information Technology sector",
+      "beta",
+      "standard deviation",
+      "Zacks ETF Rank",
+      "IVV",
+      "VOO"
+    ],
+    "insights": [
+      {
+        "ticker": "JHML",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article calls JHML a reasonable option with fees on par with peers and a Zacks Hold rank, but it also notes modest yield and medium risk without a strong endorsement."
+      },
+      {
+        "ticker": "AAPL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Apple is mentioned only as the largest holding at about 4.73% of assets, with no performance commentary."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is listed as a top holding with no performance or outlook commentary."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Amazon is listed as a top holding with no performance or outlook commentary."
+      },
+      {
+        "ticker": "IVV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "IVV is presented as a similar alternative with a 0.03% expense ratio and $778.33 billion in assets, without a clear recommendation."
+      },
+      {
+        "ticker": "VOO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "VOO is presented as a similar alternative with a 0.03% expense ratio and $1,008.62 billion in assets, without a clear recommendation."
+      }
+    ]
+  },
+  {
+    "id": "6d9a1d4c27a10c5b0528f1843770fa721178ae5142562d76b94df62aebb32a10",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "S&P 500 to Rise More Than 10% in 2027? ETFs in Focus",
+    "author": "Na",
+    "published_utc": "2026-12-16T13:40:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3046254/s-p-500-to-rise-more-than-10-in-2027-etfs-in-focus?cid=CS-ZC-FT-etf_news_and_commentary-3046254",
+    "tickers": [
+      "DB",
+      "DGP",
+      "DGZ",
+      "DZZ",
+      "BAC",
+      "BACpB",
+      "BACpE",
+      "BACpK",
+      "BACpL",
+      "BACpM",
+      "BACpN",
+      "BACpO",
+      "BACpP",
+      "BACpQ",
+      "BACpS",
+      "BMLpG",
+      "BMLpH",
+      "BMLpJ",
+      "BMLpL",
+      "MERpK",
+      "AMJB",
+      "JPM",
+      "JPMpC",
+      "JPMpD",
+      "JPMpJ",
+      "JPMpK",
+      "JPMpL",
+      "JPMpM",
+      "VYLD",
+      "MS",
+      "MSpA",
+      "MSpE",
+      "MSpF",
+      "MSpI",
+      "MSpK",
+      "MSpL",
+      "MSpO",
+      "MSpP",
+      "MSpQ",
+      "NVDA",
+      "MU",
+      "SPY",
+      "VOO",
+      "IVV",
+      "SPYM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/e4/61050.jpg",
+    "description": "Major investment banks forecast the S&P 500 to rise in 2027, with targets ranging from 7,700 (JPMorgan, cut from 8,200) to 9,000 (Deutsche Bank), on AI-driven earnings and productivity gains. Strong projected earnings growth (30.3% in 2026 and 19.3% in 2027) supports the outlook, but risks include Fed rate hikes, uncertain AI returns, rising IPO issuance, slowing buybacks, and dependence on NVIDIA and Micron for earnings growth. S&P 500 ETFs such as SPY, VOO, IVV and SPYM offer a convenient way to gain exposure to potential upside.",
+    "keywords": [
+      "S&P 500",
+      "2027 forecast",
+      "AI investment",
+      "earnings growth",
+      "productivity",
+      "Federal Reserve",
+      "interest rates",
+      "NVIDIA",
+      "Micron",
+      "market concentration",
+      "recession risk",
+      "S&P 500 ETFs",
+      "midterm elections",
+      "market correction"
+    ],
+    "insights": [
+      {
+        "ticker": "DB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expects AI-driven earnings and productivity gains to lift the S&P 500 to 9,000 by 2027, the most bullish target cited."
+      },
+      {
+        "ticker": "DGP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expects AI-driven earnings and productivity gains to lift the S&P 500 to 9,000 by 2027, the most bullish target cited."
+      },
+      {
+        "ticker": "DGZ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expects AI-driven earnings and productivity gains to lift the S&P 500 to 9,000 by 2027, the most bullish target cited."
+      },
+      {
+        "ticker": "DZZ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expects AI-driven earnings and productivity gains to lift the S&P 500 to 9,000 by 2027, the most bullish target cited."
+      },
+      {
+        "ticker": "BAC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpQ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BACpS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BMLpG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BMLpH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BMLpJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "BMLpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "MERpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Projects the S&P 500 at 7,800 in 2027 (base case) with a bull case of 8,500 and bear case of 6,600, while flagging rising IPO issuance, slowing buybacks and uncertain AI returns as risks."
+      },
+      {
+        "ticker": "AMJB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cut its year-end 2027 S&P 500 target from 8,200 to 7,700, still implying upside, though it is more cautious. Its strategist also sees the Democrats' midterm win as potentially beneficial by curbing excessive AI spending."
+      },
+      {
+        "ticker": "JPM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cut its year-end 2027 S&P 500 target from 8,200 to 7,700, still implying upside, though it is more cautious. Its strategist also sees the Democrats' midterm win as potentially beneficial by curbing excessive AI spending."
+      },
+      {
+        "ticker": "JPMpC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cut its year-end 2027 S&P 500 target from 8,200 to 7,700, still implying upside, though it is more cautious. Its strategist also sees the Democrats' midterm win as potentially beneficial by curbing excessive AI spending."
+      },
+      {
+        "ticker": "JPMpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cut its year-end 2027 S&P 500 target from 8,200 to 7,700, still implying upside, though it is more cautious. Its strategist also sees the Democrats' midterm win as potentially beneficial by curbing excessive AI spending."
+      },
+      {
+        "ticker": "JPMpJ",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cut its year-end 2027 S&P 500 target from 8,200 to 7,700, still implying upside, though it is more cautious. Its strategist also sees the Democrats' midterm win as potentially beneficial by curbing excessive AI spending."
+      },
+      {
+        "ticker": "JPMpK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cut its year-end 2027 S&P 500 target from 8,200 to 7,700, still implying upside, though it is more cautious. Its strategist also sees the Democrats' midterm win as potentially beneficial by curbing excessive AI spending."
+      },
+      {
+        "ticker": "JPMpL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cut its year-end 2027 S&P 500 target from 8,200 to 7,700, still implying upside, though it is more cautious. Its strategist also sees the Democrats' midterm win as potentially beneficial by curbing excessive AI spending."
+      },
+      {
+        "ticker": "JPMpM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cut its year-end 2027 S&P 500 target from 8,200 to 7,700, still implying upside, though it is more cautious. Its strategist also sees the Democrats' midterm win as potentially beneficial by curbing excessive AI spending."
+      },
+      {
+        "ticker": "VYLD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cut its year-end 2027 S&P 500 target from 8,200 to 7,700, still implying upside, though it is more cautious. Its strategist also sees the Democrats' midterm win as potentially beneficial by curbing excessive AI spending."
+      },
+      {
+        "ticker": "MS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "MSpA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "MSpE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "MSpF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "MSpI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "MSpK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "MSpL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "MSpO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "MSpP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "MSpQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Believes the recent market correction is nearing its end, signaling a likely rebound."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Management-related issues are weighing on its stock, and its heavy expected contribution to S&P 500 earnings growth creates concentration risk."
+      },
+      {
+        "ticker": "MU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expected, along with NVIDIA, to contribute nearly half of S&P 500 earnings growth in 2027, reflecting strong projected earnings."
+      },
+      {
+        "ticker": "SPY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Offers a convenient way to capture the broader S&P 500 upside if base-case forecasts materialize."
+      },
+      {
+        "ticker": "VOO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Offers a convenient way to capture the broader S&P 500 upside if base-case forecasts materialize."
+      },
+      {
+        "ticker": "IVV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Offers a convenient way to capture the broader S&P 500 upside if base-case forecasts materialize."
+      },
+      {
+        "ticker": "SPYM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Offers a convenient way to capture the broader S&P 500 upside if base-case forecasts materialize."
+      }
+    ]
+  },
+  {
+    "id": "389df8b93672f73a256fca43c7c415737a7e1d837697602168812a7c9b1898da",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Should Northern Trust US Quality Large Cap ETF (QLC) Be on Your Investing Radar?",
+    "author": "Na",
+    "published_utc": "2026-12-16T10:20:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3046140/should-northern-trust-us-quality-large-cap-etf-qlc-be-on-your-investing-radar?cid=CS-ZC-FT-style_box_etf-3046140",
+    "tickers": [
+      "QLC",
+      "IVV",
+      "VOO",
+      "AAPL",
+      "NVDA",
       "MSFT"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4db1f9dc6b521047b90577456a50b49560e87c49-1401x1251.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Vanguard S&P 500 ETF (VOO) and iShares Core S&P 500 ETF (IVV) are nearly identical S&P 500 tracking funds with matching 0.03% expense ratios and virtually identical performance. VOO has a larger asset base at $1.7 trillion, while IVV offers a longer track record and slightly higher dividend yield. Both are excellent low-cost options for long-term investors seeking broad market exposure.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default20.jpg",
+    "description": "The Northern Trust US Quality Large Cap ETF (QLC), launched in 2015 and sponsored by Northern Trust ETFs, is a passively managed fund tracking the Large Cap Blend segment with over $1.03 billion in assets. It charges a 0.25% expense ratio, yields 1.08%, and is heavily weighted toward Information Technology (about 31.8%), with Apple, Nvidia, and Microsoft among its largest holdings. QLC returned about 0.41% over the past year and carries a beta of 1.00, a Zacks Rank of 3 (Hold), and medium risk. The article presents it as a sufficient option for large cap blend exposure, with the S&P 500 trackers IVV and VOO cited as alternatives with lower or similar expense ratios.",
     "keywords": [
-      "S&P 500 ETF",
-      "index tracking",
+      "QLC",
+      "Northern Trust US Quality Large Cap ETF",
+      "Large Cap Blend",
+      "passively managed ETF",
       "expense ratio",
-      "dividend yield",
-      "asset under management",
-      "technology sector",
-      "portfolio comparison"
+      "Information Technology sector",
+      "top holdings",
+      "beta",
+      "Zacks ETF Rank",
+      "S&P 500 ETFs"
     ],
     "insights": [
       {
-        "ticker": "VOO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Praised for its significantly larger asset base ($1.7 trillion), identical low expense ratio (0.03%), strong performance tracking the S&P 500, and suitability as a core holding for long-term investors."
+        "ticker": "QLC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The fund has a Zacks Rank of 3 (Hold), a modest 0.41% one-year return, a 0.25% expense ratio in line with peers, and medium risk with a beta of 1.00. The article calls it a sufficient option, which supports a balanced view."
       },
       {
         "ticker": "IVV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Highlighted as an excellent alternative with identical expense ratio (0.03%), longer track record since 2000, slightly higher dividend yield ($8.06 per share), and virtually identical performance to VOO."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "IVV is mentioned as an alternative tracking a similar index, with a very low 0.03% expense ratio and $787.27 billion in assets. The article does not assess its performance, so the view is neutral."
       },
       {
-        "ticker": "NVDA",
+        "ticker": "VOO",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top holding in both ETFs (7.84-7.88% allocation), reflecting its significant weight in the S&P 500 due to market capitalization, but no independent sentiment expressed."
+        "sentiment_reasoning": "VOO is cited as a similar-index alternative with a 0.03% expense ratio and $1,001.54 billion in assets. The article offers no performance judgment, so the view is neutral."
       },
       {
         "ticker": "AAPL",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a major holding in both funds (6.44-7.04% allocation), demonstrating its importance in the index, but no specific sentiment commentary provided."
+        "sentiment_reasoning": "Apple is noted as QLC's largest holding at about 6.42% of assets. The article gives no company-specific performance or outlook, so the mention is neutral."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Nvidia is listed among the fund's top holdings with no company-specific commentary, so the mention is neutral."
       },
       {
         "ticker": "MSFT",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as a significant top holding (4.89-5.14% allocation) in both ETFs, reflecting its market-cap weighting, but no independent evaluation offered."
+        "sentiment_reasoning": "Microsoft is listed among the fund's top holdings with no company-specific commentary, so the mention is neutral."
       }
     ]
   },
   {
-    "id": "a7bb8b0be62eb81bd064d8dbf21231d42cae47fd26c8d4237c09ce741f93a6bd",
+    "id": "e1b2cc641cf9ad01650d1d39fa053ed8eca5adb36db7ef2ea4d6b03fe1bee4e0",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Here's the One Thing New Fed Chair Kevin Warsh Could Do That Would Actually Crash the Stock Market",
-    "author": "Keith Speights",
-    "published_utc": "2026-05-24T07:05:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/24/heres-the-one-thing-kevin-warsh-could-do-that-woul/?source=iedfolrf0000001",
+    "title": "Should First Trust Dow 30 Equal Weight ETF (EDOW) Be on Your Investing Radar?",
+    "author": "Na",
+    "published_utc": "2026-12-16T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3046149/should-first-trust-dow-30-equal-weight-etf-edow-be-on-your-investing-radar?cid=CS-ZC-FT-style_box_etf-3046149",
     "tickers": [
-      "VFH",
-      "VOO",
+      "EDOW",
+      "WMT",
+      "DIS",
+      "AMGN",
       "IVV",
-      "XLE"
+      "VOO"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F871002%2Fman-with-hands-behind-head-stock-charts-down.jpg&w=1200&op=resize",
-    "description": "Kevin Warsh has taken over as Federal Reserve Chair from Jerome Powell. While several of his potential actions (less communication, changing inflation metrics, rate hikes, balance sheet reduction) could be problematic for stocks, the one thing that would likely cause a market crash is undermining the Fed's political independence. The article uses Turkey's central bank as a cautionary example of how political pressure on monetary policy can devastate markets. However, Warsh has committed to maintaining the Fed's independence, suggesting a crash is unlikely.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default29.jpg",
+    "description": "The article profiles the First Trust Dow 30 Equal Weight ETF (EDOW), a passively managed fund tracking the Large Cap Blend segment of the US market. It has about $306 million in assets and a 0.5% expense ratio, in line with peers. Its largest sector is Information Technology (about 18.3%), and its top holdings include Walmart, Disney, and Amgen, with the top 10 making up about 38.61% of assets. The ETF rose about 6.55% year to date and about 5.71% over one year, with a beta of 0.82. Its Zacks rank is 3 (Hold). The article also cites the lower-cost iShares Core S&P 500 ETF (IVV) and Vanguard 500 Index Fund ETF Shares (VOO) as similar alternatives.",
     "keywords": [
-      "Federal Reserve",
-      "Kevin Warsh",
-      "Jerome Powell",
-      "monetary policy",
-      "political independence",
-      "interest rates",
-      "inflation",
-      "stock market crash",
-      "quantitative tightening",
-      "central bank independence"
+      "ETF",
+      "Large Cap Blend",
+      "EDOW",
+      "equal weight",
+      "passive investing",
+      "expense ratio",
+      "Dow Jones Industrial Average",
+      "style box",
+      "sector exposure",
+      "top holdings"
     ],
     "insights": [
       {
-        "ticker": "VFH",
+        "ticker": "EDOW",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a financial sector ETF option in related articles; no direct sentiment expressed in main article content"
+        "sentiment_reasoning": "The article calls EDOW a sufficient option for Large Cap Blend exposure and gives it a Zacks Hold rank, but it also notes its costs are average, its holdings are more concentrated than peers, and its returns are modest."
       },
       {
-        "ticker": "VOO",
+        "ticker": "WMT",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned in related articles as S&P 500 ETF option; no direct sentiment in main article"
+        "sentiment_reasoning": "Walmart is cited only as the largest holding at about 4.12% of total assets, with no performance commentary."
+      },
+      {
+        "ticker": "DIS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Disney is mentioned only as a top holding, with no separate analysis of the company."
+      },
+      {
+        "ticker": "AMGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Amgen is mentioned only as one of the top three holdings, with no separate analysis of the company."
       },
       {
         "ticker": "IVV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned in related articles as S&P 500 ETF option; no direct sentiment in main article"
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article presents IVV as a strong alternative, citing its large asset base of about $787 billion and a low 0.03% expense ratio."
       },
       {
-        "ticker": "XLE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned in related articles; no direct sentiment in main article"
+        "ticker": "VOO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article presents VOO as a strong alternative, citing its very large asset base of about $1,001 billion and a low 0.03% expense ratio."
       }
     ]
   }

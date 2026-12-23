@@ -1,364 +1,241 @@
 [
   {
-    "id": "aeddbde78720aa448abd13e184cc712be9e1218004a24d7f9295a75c75760cc0",
+    "id": "ff1609b8564fb591940bbbf3f43f11c77ed3d7855d3df3411346fcd51c203f56",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Nasdaq 100 Rallies, Oil Sinks To $75 On Iran Peace Deal: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-18T16:33:55Z",
-    "article_url": "https://www.benzinga.com/markets/market-summary/26/06/53283834/nasdaq-100-rallied-intel-apple-deal-oil-sinks-on-iran-peace-deal?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Why MaxLinear Stock Surged 22.3% This Week",
+    "author": "Scott Levine",
+    "published_utc": "2026-12-20T18:40:16Z",
+    "article_url": "https://www.fool.com/coverage/market-movers/2026/12/20/why-maxlinear-stock-surged-22-3-this-week/?source=iedfolrf0000001",
     "tickers": [
-      "INTC",
-      "AAPL",
-      "AMD",
-      "AVGO",
-      "MRVL",
+      "MXL",
       "ALAB",
-      "SNDK",
-      "ACN",
-      "CTSH",
-      "GLOB",
-      "EPAM",
-      "G",
-      "QQQ",
-      "SMH"
+      "LSCC",
+      "PI"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/18/Oil-Derricks-Silhouette--Double-Exposure.jpeg",
-    "description": "U.S. stocks rebounded Thursday with the Nasdaq 100 leading gains on a semiconductor rally fueled by an Intel-Apple chip manufacturing partnership. Oil prices tumbled 2.2% to $75/barrel following a U.S.-Iran peace deal and Strait of Hormuz reopening. The S&P 500 rose 1.2% while the Russell 2000 fell 0.7% amid mixed market performance.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1752f93642e8c1f2bae62685dffcf50e12c01d06-2560x1709.jpg&w=1200&op=resize",
+    "description": "MaxLinear (MXL) stock jumped 22.3% in the week ended December 18, 2026, after management raised its 2026 optical revenue forecast to about $260 million from $100 million and projected data center and infrastructure sales would double in 2027. The stock remains down 58.4% from its 52-week high of $128.30. Its trailing price-to-sales ratio of 7.4 is below peers, though the article notes its larger exposure to lower-margin broadband markets explains part of the gap. Investors will watch the January 27, 2027 earnings report to see whether wafer and substrate supply constraints can support the expanded optical volume.",
     "keywords": [
-      "Iran peace deal",
-      "oil prices",
-      "semiconductor rally",
-      "Intel-Apple partnership",
-      "Nasdaq 100",
-      "tech stocks",
-      "consulting sector decline"
+      "MaxLinear",
+      "MXL",
+      "optical chips",
+      "data center",
+      "800G",
+      "1.6T",
+      "optical interconnect",
+      "revenue guidance",
+      "price-to-sales",
+      "semiconductors",
+      "supply constraints",
+      "AI stocks"
     ],
     "insights": [
       {
-        "ticker": "INTC",
+        "ticker": "MXL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Surged 9.8% following announcement of Apple partnership to design and build chips in America, extending its strong 400%+ run since 2025 government investment"
-      },
-      {
-        "ticker": "AAPL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Benefited from semiconductor sector rally and positive sentiment from Intel partnership announcement, though modest 0.49% gain reflects broader tech strength"
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 3.9% in sympathy with Intel's surge and broader semiconductor sector strength"
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 4.24% as semiconductor peers rallied on Intel-Apple deal and AI-silicon momentum"
-      },
-      {
-        "ticker": "MRVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 12.1% riding the AI-silicon rally and semiconductor sector strength"
+        "sentiment_reasoning": "The raised 2026 optical revenue forecast, expected doubling of data center sales in 2027, and a 22.3% weekly gain signal strong demand momentum. The low trailing P/S of 7.4 adds appeal, though supply constraints and reliance on lower-margin broadband revenue add risk."
       },
       {
         "ticker": "ALAB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added 11.5% benefiting from AI-silicon rally and semiconductor sector momentum"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a peer with a higher trailing P/S of 27.9. The article gives no direct news about its performance, so the comparison alone does not imply a clear positive or negative view."
       },
       {
-        "ticker": "SNDK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 11.0% on strength in memory pricing within the semiconductor sector"
+        "ticker": "LSCC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a peer with a trailing P/S of 31.5. No company-specific news is discussed, so the reference is purely comparative."
       },
       {
-        "ticker": "ACN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Plunged 17.4% after cutting fiscal-year revenue-growth guidance due to cautious enterprise spending and slowdown in U.S. federal business"
-      },
-      {
-        "ticker": "CTSH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 10.4% on Accenture's negative guidance read-across affecting the entire digital-consulting cohort"
-      },
-      {
-        "ticker": "GLOB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 9.9% due to Accenture's cautious outlook impacting the consulting sector"
-      },
-      {
-        "ticker": "EPAM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Lost 9.8% as consulting sector repriced following Accenture's revenue guidance cut"
-      },
-      {
-        "ticker": "G",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 8.7% on Accenture's negative read-across to the IT services and consulting industry"
-      },
-      {
-        "ticker": "QQQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 1.5% (2.17% shown in data) as Nasdaq 100 outperformed on semiconductor rally and tech sector strength"
-      },
-      {
-        "ticker": "SMH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 5.4% pacing all industries on Intel-Apple deal and broader semiconductor sector momentum"
+        "ticker": "PI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a peer with a trailing P/S of 16.3. No company-specific news is discussed, so the reference is purely comparative."
       }
     ]
   },
   {
-    "id": "eb4e9fa440524c44099b3b65076d4f54d921401f011d73bfe7e4fd011f91fe88",
+    "id": "f69fe5d5c178add6a8df153be2ecd7d2c3b1147b27a0415e6d5cae8aaedd8871",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Astera Labs Stock Is Under Pressure: What's Happening Today?",
-    "author": "Evette Mitkov",
-    "published_utc": "2026-06-16T19:11:13Z",
-    "article_url": "https://www.benzinga.com/trading-ideas/movers/26/06/53235540/astera-labs-stock-is-under-pressure-whats-happening-today?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Why Astera Labs Stock Soared This Week",
+    "author": "Scott Levine",
+    "published_utc": "2026-12-18T14:16:14Z",
+    "article_url": "https://www.fool.com/coverage/market-movers/2026/12/18/why-astera-labs-stock-soared-this-week/?source=iedfolrf0000001",
     "tickers": [
-      "ALAB"
+      "ALAB",
+      "MRVL",
+      "LSCC",
+      "NVDA"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/16/Astera-Labs.jpeg",
-    "description": "Astera Labs (ALAB) shares declined 5.13% on Tuesday, pulling back after a strong Monday rally driven by U.S.-Iran peace agreement news that boosted semiconductor stocks. Despite the pullback, the stock remains in a strong uptrend with technical indicators showing overbought conditions (RSI at 70.35), suggesting potential for further consolidation or short-term volatility.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fef765de5a2d6a3fb2c04ea2a4907fcc62dee47fb-1301x867.jpg&w=1200&op=resize",
+    "description": "Astera Labs (ALAB) shares rose 27.1% in the week ended December 17, closing at $237.81, outpacing the S&P 500's 1.8% gain. The rally followed Piper Sandler's overweight initiation, RBC Capital Markets' reiterated outperform rating with a $400 price target, and reports that Anthropic is negotiating a $17 billion loan to buy Nvidia processors, which lifted connectivity suppliers. The stock remains about 52% below its 52-week high of $499.48. Its trailing P/E of 82 is a premium valuation, and a single customer generated 53% of third-quarter 2026 revenue, so the author advises that the stock suits only high-risk-tolerant investors and suggests an AI ETF holding Astera Labs as a more conservative option. Next earnings are due February 9, 2027.",
     "keywords": [
       "Astera Labs",
-      "semiconductor stocks",
-      "U.S.-Iran agreement",
-      "oil prices",
-      "Treasury yields",
-      "technical analysis",
-      "overbought conditions",
-      "profit-taking"
+      "ALAB",
+      "AI hardware",
+      "connectivity chips",
+      "analyst upgrade",
+      "Piper Sandler",
+      "RBC Capital Markets",
+      "Anthropic",
+      "Nvidia",
+      "customer concentration",
+      "valuation",
+      "data center demand",
+      "stock rally"
     ],
     "insights": [
       {
         "ticker": "ALAB",
         "sentiment": "neutral",
-        "sentiment_reasoning": "While the stock experienced a 5.13% pullback on Tuesday, the article emphasizes the stock's strong underlying uptrend (trading 12.7% above 20-day MA, 50% above 50-day MA, with a golden cross formation). The pullback is characterized as normal profit-taking after an exceptional run (4x gain over 12 months) and overbought technical conditions (RSI 70.35), rather than a fundamental deterioration. The sentiment is neutral as the article presents both the pullback and the constructive longer-term structure."
-      }
-    ]
-  },
-  {
-    "id": "76b37dfed108b0d0b064070a2c56c5812973c0e1a05f16a903a4fe178e66e00f",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "Insiders Sell Top Tech Plays: Should Investors Buy, Sell, or Hold?",
-    "author": "Thomas Hughes",
-    "published_utc": "2026-06-16T15:21:00Z",
-    "article_url": "https://www.investing.com/analysis/insiders-sell-top-tech-plays-should-investors-buy-sell-or-hold-200682260",
-    "tickers": [
-      "SMR",
-      "ALAB",
-      "DELL",
-      "NVDA"
-    ],
-    "amp_url": "https://m.investing.com/analysis/insiders-sell-top-tech-plays-should-investors-buy-sell-or-hold-200682260?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Heavy insider selling across tech stocks raises questions about whether it signals a warning or routine profit-taking. Analysis of NuScale Power, Astera Labs, and Dell shows that while insiders are selling, institutional buying, bullish analyst sentiment, and strong business catalysts suggest these stocks may still have upside potential despite the insider activity.",
-    "keywords": [
-      "insider selling",
-      "tech stocks",
-      "institutional buying",
-      "profit-taking",
-      "AI data centers",
-      "nuclear power",
-      "analyst sentiment"
-    ],
-    "insights": [
-      {
-        "ticker": "SMR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Despite heavy insider selling in Q1-Q2, institutional ownership is nearly 80% with strong quarterly buying. Bullish long-term outlook as small modular reactor play with Federal support, Trump administration backing for space-based nuclear power by 2028, and TVA power purchase agreement catalyst. Consensus price target indicates ~50% upside."
+        "sentiment_reasoning": "The stock surged 27.1% on analyst coverage and AI demand, and revenue grew 154% year over year. However, the article flags a steep valuation (P/E of 82), heavy customer concentration (one customer at 53% of revenue), and advises caution for risk-tolerant investors only, balancing the bullish momentum against these risks."
       },
       {
-        "ticker": "ALAB",
+        "ticker": "MRVL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Aggressive insider selling offset by 300% annual gains and tripled stock price since April 2026, indicating profit-taking. Institutional buying at 3-to-1 pace driven by critical AI data center connectivity products. Strong catalysts include new product launches and inference boom, though stock is 40% above consensus target and may face near-term correction."
+        "sentiment_reasoning": "Mentioned as a peer whose shares moved higher alongside Astera Labs on the Anthropic-Nvidia financing news, reflecting positive sector sentiment."
       },
       {
-        "ticker": "DELL",
+        "ticker": "LSCC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Insider selling limited to Silver Lake Partners taking profits from 2026 rally. Institutions (excluding Silver Lake) own 70%+ and accumulated shares over multiple quarters. Strong business fundamentals with AI-optimized servers in high demand. Analyst price target of $700 suggests 70% upside. Fiscal Q2 2027 results expected in September with forecasted 50%+ revenue growth."
+        "sentiment_reasoning": "Cited as a connectivity supplier that rose with Astera Labs on the same sector-wide news, indicating positive sentiment."
       },
       {
         "ticker": "NVDA",
         "sentiment": "positive",
-        "sentiment_reasoning": "Mentioned as key catalyst for Dell and broader AI infrastructure demand. Upcoming results expected to show continued sequential and year-over-year acceleration tied to AI GPU demand, providing impetus for related tech stocks."
+        "sentiment_reasoning": "Reports that Anthropic is negotiating a $17 billion loan to purchase Nvidia processors signaled strong demand for its chips, which drove the positive sentiment across connectivity suppliers."
       }
     ]
   },
   {
-    "id": "97a3eb536fc53b032ac112b5aa29b71c9e4b2ccf446e052556cffd1386f8ed23",
+    "id": "5e283a9995d02cbd062ae3e7897a6a2663b455bfde703ffd9725e02a19eaa9c8",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Nasdaq-100 Index\u00ae June 2026 Quarterly Changes",
-    "author": "Nasdaq",
-    "published_utc": "2026-06-12T00:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/12/3310860/6948/en/Nasdaq-100-Index-June-2026-Quarterly-Changes.html",
+    "title": "What Makes Astera Labs, Inc. (ALAB) a New Buy Stock",
+    "author": "Na",
+    "published_utc": "2026-12-17T16:00:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3047266/what-makes-astera-labs-inc-alab-a-new-buy-stock?cid=CS-ZC-FT-fundamental_analysis|yseop_template_12_zacks_rank_upgrade-3047266",
     "tickers": [
-      "ALAB",
-      "CRWV",
-      "NBIS",
-      "RKLB",
-      "TER",
-      "CHTR",
-      "CTSH",
-      "INSM",
-      "VRSK",
-      "ZS"
+      "ALAB"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/a00d1214-f7e8-4665-89e0-dcfda84f5fc8",
-    "description": "Nasdaq announced the results of its June 2026 quarterly rebalance of the Nasdaq-100 Index, effective June 22, 2026. Five companies were added to the index: Astera Labs, CoreWeave, Nebius Group, Rocket Lab, and Teradyne. Five companies were removed: Charter Communications, Cognizant Technology Solutions, Insmed, Verisk Analytics, and Zscaler.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default42.jpg",
+    "description": "Astera Labs, Inc. (ALAB) has been upgraded to Zacks Rank #2 (Buy), reflecting an upward trend in earnings estimates. The Zacks Consensus Estimate for the company's fiscal year ending December 2026 has risen 10.8% over the past three months, though expected EPS of $4.38 is unchanged from the prior year. The article argues that rising earnings estimate revisions are strongly correlated with near-term stock price movements, as institutional investors use earnings estimates to value shares. Placement in the top 20% of Zacks-covered stocks suggests the stock might move higher in the near term.",
     "keywords": [
-      "Nasdaq-100 Index rebalance",
-      "index composition change",
-      "June 2026",
-      "index additions",
-      "index removals"
+      "Astera Labs",
+      "ALAB",
+      "Zacks Rank",
+      "earnings estimates",
+      "earnings revisions",
+      "Zacks Consensus Estimate",
+      "stock upgrade",
+      "Buy rating",
+      "EPS",
+      "institutional investors"
     ],
     "insights": [
       {
         "ticker": "ALAB",
         "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "CRWV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "NBIS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "RKLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "TER",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added to the Nasdaq-100 Index, indicating recognition as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "CHTR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "CTSH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "INSM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "VRSK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
-      },
-      {
-        "ticker": "ZS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Removed from the Nasdaq-100 Index, indicating it no longer qualifies as one of the largest Nasdaq-listed non-financial companies"
+        "sentiment_reasoning": "The stock was upgraded to Zacks Rank #2 (Buy) due to a 10.8% rise in the Zacks Consensus Estimate over three months and analysts steadily raising estimates, placing it in the top 20% of Zacks-covered stocks for estimate revisions."
       }
     ]
   },
   {
-    "id": "48983eb8aa56a688fc297e583dcd5fa2d2e206b362faf34bcf04d6650e6c3596",
+    "id": "a55d8b4de6384c6271e2885816cd2678fb10a0965e967927a751e88ffd7b9d22",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Looking Beyond Semiconductors? These 8 Tech Stocks Offer Up to 60% Upside",
-    "author": "David Wagner",
-    "published_utc": "2026-06-09T14:06:00Z",
-    "article_url": "https://www.investing.com/analysis/looking-beyond-semiconductors-these-8-tech-stocks-offer-up-to-60-upside-200681783",
+    "title": "Credo vs. Astera Labs: Which AI Connectivity Stock Has More Upside?",
+    "author": "Na",
+    "published_utc": "2026-12-17T14:31:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047134/credo-vs-astera-labs-which-ai-connectivity-stock-has-more-upside?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3047134",
     "tickers": [
-      "INTC",
-      "MU",
-      "MRVL",
-      "KLAC",
-      "AMAT",
-      "ALAB",
-      "FUTU",
-      "LDOS"
+      "CRDO",
+      "ALAB"
     ],
-    "amp_url": "https://m.investing.com/analysis/looking-beyond-semiconductors-these-8-tech-stocks-offer-up-to-60-upside-200681783?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "US semiconductor stocks rebounded strongly on Monday after a sharp selloff, with Intel, Micron, and Marvell among the biggest gainers. However, despite the recovery, these semiconductor stocks remain significantly overvalued according to Fair Value estimates. The article highlights alternative large-cap tech stocks trading at meaningful discounts (35.5%-60.5%) with strong growth prospects, including Futu Holdings and Leidos Holdings, which offer more attractive valuations than the crowded semiconductor sector.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/75/2558.jpg",
+    "description": "Credo Technology (CRDO) and Astera Labs (ALAB) are both benefiting from surging demand for AI data center connectivity. Credo posted 101.5% year-over-year revenue growth to $540.2 million, with management projecting over 85% full-year growth and a more than tenfold rise in optical revenue, but it faces heavy customer concentration (one customer ~50% of revenue) and near-term gross margin pressure from ZeroFlap optics. Astera Labs reported 154% year-over-year revenue growth to $584.9 million, driven by Scorpio fabric switches, with Q4 guidance of $730-$750 million, strong cash reserves, and a broadening product portfolio, though it also faces customer concentration and rising R&D costs. CRDO is down 35.6% year to date versus ALAB's 24.7% gain, and CRDO trades at a lower forward price/sales multiple (11.19x vs. 29.68x). The article concludes ALAB appears better positioned at present, supported by its product portfolio and a Zacks Rank #2 (Buy) versus CRDO's Zacks Rank #5 (Strong Sell).",
     "keywords": [
-      "semiconductor stocks",
-      "tech valuations",
-      "market rebound",
-      "undervalued stocks",
-      "AI-driven rally",
-      "tech sector",
-      "stock analysis"
+      "AI connectivity",
+      "Credo Technology",
+      "Astera Labs",
+      "AEC",
+      "optical connectivity",
+      "ZeroFlap optics",
+      "Scorpio fabric switches",
+      "customer concentration",
+      "gross margin",
+      "AI data centers",
+      "Zacks Rank",
+      "price/sales"
     ],
     "insights": [
       {
-        "ticker": "INTC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Despite Monday's 11.2% rebound, Intel carries 44.5% downside potential according to Fair Value estimates, indicating significant overvaluation despite AI inference optimism."
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "While rebounding 9.9% on Monday, Micron shows 25.8% downside potential based on Fair Value estimates, suggesting overvaluation in the semiconductor sector."
-      },
-      {
-        "ticker": "MRVL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Despite 9.6% gains and S&P 500 inclusion support, Marvell carries 38% downside potential according to Fair Value estimates, indicating overvaluation."
-      },
-      {
-        "ticker": "KLAC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Rebounded 9.3% but shows 36.6% downside potential based on Fair Value estimates, reflecting overvaluation in the semiconductor equipment sector."
-      },
-      {
-        "ticker": "AMAT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Gained 8.6% on Monday but carries 34.2% downside potential according to Fair Value estimates, indicating overvaluation despite sector rebound."
+        "ticker": "CRDO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong revenue growth (101.5% YoY), an expanding optical business, and raised expectations are offset by heavy reliance on a few large customers, near-term gross margin pressure from ZeroFlap optics, a 35.6% year-to-date decline, and a Zacks Rank #5 (Strong Sell)."
       },
       {
         "ticker": "ALAB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Rose 9.2% but shows 41.3% downside potential based on Fair Value estimates, suggesting significant overvaluation relative to fundamentals."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue surged 154% YoY with strong Q4 guidance, Scorpio became a $1B+ product family, cash reserves are strong at $1.38 billion, estimates were revised upward 9.8%, and it holds a Zacks Rank #2 (Buy); risks include customer concentration, rising investment costs, and a richer valuation."
+      }
+    ]
+  },
+  {
+    "id": "f13271ec341c4b8807779688c206b9f9d100738b0d8c96407662eb271b8115b4",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Is Astera Labs, Inc. (ALAB) Outperforming Other Computer and Technology Stocks This Year?",
+    "author": "Na",
+    "published_utc": "2026-12-17T13:40:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3047000/is-astera-labs-inc-alab-outperforming-other-computer-and-technology-stocks-this-year?cid=CS-ZC-FT-fundamental_analysis|yseop_template_1-3047000",
+    "tickers": [
+      "ALAB",
+      "AEIS"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default6.jpg",
+    "description": "Astera Labs (ALAB) has gained about 24.7% year to date, well ahead of the Computer and Technology sector's average loss of about 1.8%. It holds a Zacks Rank #2 (Buy), and its full-year earnings consensus has risen 10.8% over the past quarter. Advanced Energy Industries (AEIS) is up 4.7% year to date, with its current-year EPS consensus up 15% over three months and a Zacks Rank #1 (Strong Buy). The article notes both stocks are outperforming their sectors and industries, though it is largely a Zacks-driven performance summary with promotional content about its Top 10 stock picks omitted.",
+    "keywords": [
+      "Astera Labs",
+      "ALAB",
+      "Advanced Energy Industries",
+      "AEIS",
+      "Computer and Technology sector",
+      "Zacks Rank",
+      "year-to-date performance",
+      "earnings estimates",
+      "semiconductor equipment",
+      "Internet - Software"
+    ],
+    "insights": [
+      {
+        "ticker": "ALAB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The stock is up about 24.7% year to date, far outperforming the sector's -1.8% average and its industry's -2.1% return. It carries a Zacks Rank #2 (Buy) and full-year earnings consensus rose 10.8% in the past quarter, signaling improving analyst sentiment."
       },
       {
-        "ticker": "FUTU",
+        "ticker": "AEIS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Trades at attractive valuation with trailing P/E of 10.5 well below historical average, 24.7% YoY revenue growth, and 35.5%-60.5% upside potential based on Fair Value and analyst targets."
-      },
-      {
-        "ticker": "LDOS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Down 30% in 2026 despite steady fundamentals, 4% YoY revenue growth, 5% EPS growth, raised full-year outlook, and offers 35.5%-60.5% upside potential with meaningful valuation discount."
+        "sentiment_reasoning": "The stock is up 4.7% year to date and outperforms the sector. Its current-year EPS consensus rose 15% over three months and it holds a Zacks Rank #1 (Strong Buy), indicating strong earnings momentum."
       }
     ]
   }

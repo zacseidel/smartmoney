@@ -1,453 +1,300 @@
 [
   {
-    "id": "20779b227387ab027868e9e66913250724c71b6f263ee0ad692276d86a447b4f",
+    "id": "5cab416f2464f853c29d115b5b3ce46cc6cab097b96fe1945b1e1e37d110f3be",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Anthropic Mythos Expansion Opens a New AI Cybersecurity Market",
-    "author": "Opeyemi Babalola",
-    "published_utc": "2026-06-02T15:36:00Z",
-    "article_url": "https://www.investing.com/analysis/anthropic-mythos-expansion-opens-a-new-ai-cybersecurity-market-200681377",
+    "title": "The Zacks Analyst Blog Highlights Okta, CrowdStrike, SentinelOne and Zscaler",
+    "author": "Zacks Equity Research",
+    "published_utc": "2026-12-22T08:31:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048611/the-zacks-analyst-blog-highlights-okta-crowdstrike-sentinelone-and-zscaler?cid=CS-ZC-FT-press_releases-3048611",
     "tickers": [
-      "AMZN",
-      "GOOG",
-      "GOOGL",
-      "MU",
-      "CRWD",
-      "PANW",
       "OKTA",
+      "CRWD",
+      "S",
       "ZS"
     ],
-    "amp_url": "https://m.investing.com/analysis/anthropic-mythos-expansion-opens-a-new-ai-cybersecurity-market-200681377?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Anthropic expanded Project Glasswing to 150+ organizations across 15+ countries, positioning its Mythos AI capabilities as an enterprise cybersecurity solution ahead of its planned October 2026 IPO. The expansion demonstrates proof of enterprise adoption with 10,000+ vulnerabilities identified, while creating competitive pressure on traditional vulnerability scanning vendors and establishing Anthropic's foothold in critical infrastructure security globally.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/4e/1875.jpg",
+    "description": "Okta shares have surged about 159% over the past year, outpacing the Zacks Computer & Technology sector and peers CrowdStrike, SentinelOne and Zscaler, driven by strong enterprise demand for its identity platforms, larger deals and rising adoption of newer products. However, the company faces slowing expected growth, with fiscal fourth-quarter revenue guidance of 10% to 11% and cRPO growth easing to 12% to 13%, along with margin pressure from higher sales and R&D spending. Okta also trades at a premium valuation (about 10.95x forward price/sales versus a sector median of 6.52x), and carries a large goodwill and intangibles balance. Zacks assigns Okta a Zacks Rank #3 (Hold), suggesting waiting for a better entry point.",
     "keywords": [
-      "Anthropic",
-      "Project Glasswing",
-      "Mythos AI",
-      "cybersecurity",
-      "vulnerability scanning",
-      "IPO",
-      "enterprise security",
-      "critical infrastructure"
+      "Okta",
+      "identity security",
+      "cybersecurity demand",
+      "Zacks Rank",
+      "enterprise demand",
+      "AI agents",
+      "margin pressure",
+      "valuation",
+      "cRPO",
+      "goodwill",
+      "CrowdStrike",
+      "SentinelOne",
+      "Zscaler"
     ],
     "insights": [
       {
-        "ticker": "AMZN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Primary cloud and training partner for Anthropic, positioned to benefit from increased AI infrastructure demand as Anthropic scales enterprise security offerings"
+        "ticker": "OKTA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong enterprise demand, larger deals, and growing newer-product adoption support growth, but slowing revenue and cRPO growth, margin pressure from higher spending, a premium valuation, and a Zacks Rank #3 (Hold) offset these positives, leading to a balanced Hold view."
       },
       {
-        "ticker": "GOOG",
+        "ticker": "CRWD",
         "sentiment": "positive",
-        "sentiment_reasoning": "Holds five-gigawatt TPU compute agreement with Anthropic, benefits from infrastructure partnership as Anthropic expands globally"
+        "sentiment_reasoning": "Shares rose about 117.7% over the past year and the company is cited as benefiting from rising cybersecurity demand and expanding its security footprint, though it trades at a high forward price/sales of 35.74x."
       },
       {
-        "ticker": "GOOGL",
+        "ticker": "S",
         "sentiment": "positive",
-        "sentiment_reasoning": "Holds five-gigawatt TPU compute agreement with Anthropic, benefits from infrastructure partnership as Anthropic expands globally"
+        "sentiment_reasoning": "Shares rose about 126.7% over the past year and the company is expanding in the security space, though the article offers limited company-specific detail."
+      },
+      {
+        "ticker": "ZS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares rose about 26.5% over the past year and the company is expanding in security, benefiting from rising cybersecurity demand, though it trades at a forward price/sales of 11.53x."
+      }
+    ]
+  },
+  {
+    "id": "572d75eddcda334cea1810e73fae2fdae566c42e865745fd7e4941f08caa6a1f",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Airia Extends Its AI Control Plane to Agent Identity",
+    "author": "Na",
+    "published_utc": "2026-12-21T17:59:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/21/3425542/0/en/airia-extends-its-ai-control-plane-to-agent-identity.html",
+    "tickers": [
+      "MSFT",
+      "OKTA"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/0d7715a0-e6ce-4bad-876d-c367ad654035",
+    "description": "Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call is bound to a verified agent identity, and the capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor, and other platforms. Airia verifies agents through identity providers such as Microsoft Entra ID and Okta, signs each agent-to-agent handoff, and can suspend an agent and revoke its delegated authority. The capabilities begin rolling out to all Airia customers today as part of every platform subscription.",
+    "keywords": [
+      "Airia",
+      "AI agents",
+      "agent identity",
+      "AI control plane",
+      "runtime enforcement",
+      "delegation",
+      "AI governance",
+      "identity and access management",
+      "OAuth 2.0 Token Exchange",
+      "Microsoft Entra ID",
+      "Okta",
+      "LangChain",
+      "Microsoft Copilot Studio",
+      "Microsoft Foundry",
+      "AI security"
+    ],
+    "insights": [
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is mentioned only as a supported agent platform (Copilot Studio, Foundry) and as an identity provider (Entra ID) that Airia integrates with. The article contains no financial information or direct impact on Microsoft."
+      },
+      {
+        "ticker": "OKTA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Okta is cited as one of the trusted identity providers Airia works with to verify agents. This is a passing integration mention with no stated financial or business impact."
+      }
+    ]
+  },
+  {
+    "id": "0b292163d0dac681df3bb3dfc0f5700b5bc854ab811cc3158648d96bf1138b64",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Should You Buy, Sell, or Hold OKTA Stock After a 159% Rise in a Year?",
+    "author": "Na",
+    "published_utc": "2026-12-21T16:49:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048526/should-you-buy-sell-or-hold-okta-stock-after-a-159-rise-in-a-year?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3048526",
+    "tickers": [
+      "OKTA",
+      "CRWD",
+      "S",
+      "ZS"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/57/1018.jpg",
+    "description": "Okta (OKTA) shares have risen 158.9% over the past year, outpacing the Zacks Computer & Technology sector and peers CrowdStrike, SentinelOne and Zscaler, driven by strong enterprise demand for its Okta and Auth0 identity platforms, large customer deals, and rising adoption of newer products like Okta Identity Governance. However, the company guides to slower fiscal Q4 revenue growth of 10% to 11% and cRPO growth of 12% to 13%, faces margin pressure from higher sales and R&D spending, and trades at a premium forward price/sales of 10.95X versus the sector median. Zacks Rank #3 (Hold) suggests waiting for a better entry point.",
+    "keywords": [
+      "Okta",
+      "identity security",
+      "Auth0",
+      "enterprise demand",
+      "Okta Identity Governance",
+      "Agent SSO",
+      "cRPO",
+      "non-GAAP operating margin",
+      "premium valuation",
+      "Zacks Rank #3",
+      "goodwill",
+      "fiscal 2027"
+    ],
+    "insights": [
+      {
+        "ticker": "OKTA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong shareholder returns, large deals, and rising newer-product adoption are positives, but slowing cRPO growth, margin pressure from investment, high goodwill exposure, and a premium valuation offset them, leading to a Hold rating."
+      },
+      {
+        "ticker": "CRWD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a peer whose shares rose 117.7% over the past year and which trades at a higher forward price/sales of 35.74X than Okta, with no direct company-specific outlook given."
+      },
+      {
+        "ticker": "S",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a peer whose shares rose 126.7% over the past year and which trades at 8.4X forward price/sales, below Okta, with no direct company-specific outlook given."
+      },
+      {
+        "ticker": "ZS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a peer whose shares rose 26.5% over the past year and which trades at 11.53X forward price/sales, above Okta, with no direct company-specific outlook given."
+      }
+    ]
+  },
+  {
+    "id": "35e0bbdf862005b7586f3788b633cd4719348420cf23e8c345a5c623c464dab9",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Will Okta's AI Agent Strategy Unlock a New Growth Opportunity?",
+    "author": "Na",
+    "published_utc": "2026-12-21T13:53:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048343/will-okta-s-ai-agent-strategy-unlock-a-new-growth-opportunity?cid=CS-ZC-FT-analyst_blog|quick_take-3048343",
+    "tickers": [
+      "OKTA",
+      "SAIL",
+      "PANW"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3f/1138.jpg",
+    "description": "Okta is expanding its identity security platform to manage and secure AI agents through Okta for AI Agents, which helps businesses discover, onboard, protect and govern agents across different environments without tying them to one AI provider. In Q3 fiscal 2027, its AI customer base more than doubled, it won large technology and healthcare deals, and it signed its first AI customer that does not use Okta as its identity provider. Its Agent SSO offering, built on the Cross App Access protocol and free to existing workforce SSO customers, is expected to drive broader adoption and cross-selling. Management sees AI agent security as a potential long-term growth driver, though the opportunity is still early. Competitors SailPoint and Palo Alto Networks are also expanding identity security offerings. Okta shares rose 146.2% over the past year, trade at a lower P/S multiple than the industry, and have a Zacks Rank #3 (Hold), with fiscal 2027 consensus EPS estimates revised upward.",
+    "keywords": [
+      "Okta",
+      "AI agents",
+      "agent identity security",
+      "identity security",
+      "Okta for AI Agents",
+      "Agent SSO",
+      "Cross App Access",
+      "vendor-neutral",
+      "SailPoint",
+      "Palo Alto Networks",
+      "Idira",
+      "CyberArk",
+      "P/S multiple",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "OKTA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "AI customer base more than doubled in Q3 fiscal 2027, large deals were won, a first non-Okta identity provider AI customer was signed, shares rose 146.2% over the past year, the stock trades below the industry P/S multiple, and consensus EPS estimates were revised upward. The article notes the AI opportunity is still early and the Zacks Rank is Hold, which tempers the view."
+      },
+      {
+        "ticker": "SAIL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "AI-driven ARR surpassed $120 million, exceeding its $100 million year-end target, SaaS ARR grew 37% year over year, and customers adopting its AI solutions increased spending by more than 50%, indicating strong demand in a competitive market."
+      },
+      {
+        "ticker": "PANW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its identity security business Idira grew revenues 23% year over year on a pro forma basis, added more than 100 net new customers from its existing base in its strongest cross-selling quarter since the CyberArk acquisition, and is strengthening its market position by combining identity and network/AI security."
+      }
+    ]
+  },
+  {
+    "id": "b0631a0b84ff940b5b7844d97b7420abd2a86ed1138e1ce902d53c67bace5e47",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "6 S&P 500 Stocks That Helped SPY ETF Stay Afloat in 2026",
+    "author": "Na",
+    "published_utc": "2026-12-17T13:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3046882/6-s-p-500-stocks-that-helped-spy-etf-stay-afloat-in-2026?cid=CS-ZC-FT-etf_news_and_commentary-3046882",
+    "tickers": [
+      "MRNA",
+      "OKTA",
+      "PANW",
+      "SNDK",
+      "MU",
+      "DELL",
+      "NVDA",
+      "SPY"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/e4/61050.jpg",
+    "description": "Despite AI-related market turmoil driven by doubts over data-center spending, debt-fueled business models, political backlash, AI safety fears and NVIDIA's management issues, several S&P 500 stocks more than doubled in 2026. Moderna (up 608.5%) led on positive oncology trial results with Merck, while Okta, Palo Alto Networks, Sandisk, Micron and Dell rallied on AI-driven demand for security, memory and infrastructure. Meanwhile, the S&P 500 is nearly flat for the year after giving up gains in a sell-off, and SPY is up about 0.8%, weighed down by heavy exposure to big tech names like NVIDIA, which is down about 37%.",
+    "keywords": [
+      "S&P 500",
+      "AI stocks",
+      "Moderna",
+      "Okta",
+      "Palo Alto Networks",
+      "Sandisk",
+      "Micron Technology",
+      "Dell Technologies",
+      "NVIDIA",
+      "SPY",
+      "data-center spending",
+      "AI infrastructure",
+      "market sell-off",
+      "2026 stock performance"
+    ],
+    "insights": [
+      {
+        "ticker": "MRNA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 608.5% and best S&P 500 performer of 2026, driven by encouraging late-stage melanoma results for its personalized cancer vaccine with Merck, expected 2027 regulatory approval prospects, and an upward revision to 2026 revenue growth outlook."
+      },
+      {
+        "ticker": "OKTA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 146.9% on growing identity security demand, enterprise adoption, AI agent security opportunities, expanding margins, free cash flow, share repurchases and raised annual guidance."
+      },
+      {
+        "ticker": "PANW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 145.1% on AI-powered cybersecurity demand, platformization, large contract wins, strong free cash flow and upward revisions to fiscal 2027 guidance."
+      },
+      {
+        "ticker": "SNDK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Up 139.0% on surging NAND flash and enterprise SSD demand from AI infrastructure, tight supply, rising prices, multiyear agreements, strong cash generation and buybacks."
       },
       {
         "ticker": "MU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Joined Anthropic Series H as strategic infrastructure partner, positioned to supply memory/compute components for expanded AI security deployments"
+        "sentiment_reasoning": "Up 135.6% on strong demand for HBM, DRAM and NAND amid AI infrastructure expansion, HBM4 advancements, multiyear customer agreements and capacity expansion."
       },
-      {
-        "ticker": "CRWD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Integrated with Claude Security API but faces potential disruption from Anthropic's reasoning-based replacement approach to pattern-matching tools; may benefit from differentiation or face displacement risk"
-      },
-      {
-        "ticker": "PANW",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Connected to Claude Compliance API but faces similar competitive threat from Anthropic's AI-driven vulnerability scanning; cybersecurity integrators may see product differentiation benefits or displacement"
-      },
-      {
-        "ticker": "OKTA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Integrated with Claude Security ecosystem but exposed to disruption risk from AI-based security solutions replacing traditional pattern-matching approaches"
-      },
-      {
-        "ticker": "ZS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Pure-play security vendor facing direct disruption threat from Anthropic's Mythos capabilities positioned as replacement for traditional vulnerability scanning tools"
-      }
-    ]
-  },
-  {
-    "id": "3efa4fd2a1bd917ac1e80a5a4fd0aa944dbcaa387b78a0a713341889d3fd389e",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Dell, Snowflake, And Okta Are Among Top 10 Large-Cap Gainers Last Week (May 25-May 29): Are the Others in Your Portfolio?",
-    "author": "Nabaparna Bhattacharya",
-    "published_utc": "2026-05-31T13:53:24Z",
-    "article_url": "https://www.benzinga.com/markets/large-cap/26/05/52894214/dell-snowflake-and-okta-are-among-top-10-large-cap-gainers-last-week-may-25-may-29-are-the-othe?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "DELL",
-      "SNOW",
-      "OKTA",
-      "NTAP",
-      "BBY",
-      "F",
-      "FpB",
-      "FpC",
-      "FpD",
-      "SMCI",
-      "TEAM"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/31/Dell-Technologies-Inc-.jpeg",
-    "description": "Ten large-cap stocks were top performers last week, with Dell Technologies leading at 57% gain after beating Q1 expectations and raising FY27 guidance. Snowflake jumped 52.33% following strong Q1 results and a strategic AWS partnership. Other notable gainers included Okta (36.5%), NetApp (28.8%), Best Buy (27.37%), and Ford (22.64%), all driven by better-than-expected earnings or positive guidance updates.",
-    "keywords": [
-      "large-cap stocks",
-      "earnings",
-      "guidance",
-      "stock gainers",
-      "technology stocks",
-      "AI collaboration"
-    ],
-    "insights": [
       {
         "ticker": "DELL",
         "sentiment": "positive",
-        "sentiment_reasoning": "57% weekly gain driven by better-than-expected Q1 financial results, above-estimate Q2 guidance, and raised FY27 guidance"
-      },
-      {
-        "ticker": "SNOW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "52.33% weekly gain following better-than-expected Q1 results and multi-year strategic collaboration agreement with AWS for enterprise AI"
-      },
-      {
-        "ticker": "OKTA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "36.5% weekly gain after reporting better-than-expected Q1 results, raising FY27 guidance, and receiving price target increases from BTIG and Needham"
-      },
-      {
-        "ticker": "NTAP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "28.8% weekly gain following better-than-expected Q4 results and above-estimate Q1 and FY27 guidance"
-      },
-      {
-        "ticker": "BBY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "27.37% weekly gain after reporting better-than-expected Q1 financial results"
-      },
-      {
-        "ticker": "F",
-        "sentiment": "positive",
-        "sentiment_reasoning": "22.64% weekly gain with Bank of America Securities analyst maintaining Buy rating and raising price target from $17 to $20"
-      },
-      {
-        "ticker": "FpB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "22.64% weekly gain with Bank of America Securities analyst maintaining Buy rating and raising price target from $17 to $20"
-      },
-      {
-        "ticker": "FpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "22.64% weekly gain with Bank of America Securities analyst maintaining Buy rating and raising price target from $17 to $20"
-      },
-      {
-        "ticker": "FpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "22.64% weekly gain with Bank of America Securities analyst maintaining Buy rating and raising price target from $17 to $20"
-      },
-      {
-        "ticker": "SMCI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "35.58% weekly gain following announcement of collaboration with Taiwanese authorities on supply-chain safeguards for AI and data center servers"
-      },
-      {
-        "ticker": "TEAM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "25.55% weekly gain, though specific catalyst not detailed in article"
-      }
-    ]
-  },
-  {
-    "id": "1fc7968a917819f1c91e2cc347ba4d56c3621fa32f392fa939505eee4f4ab89e",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Consumer Tech News (May 25-29): Dell, IBM, CrowdStrike, Meta Lead Big Tech AI Push",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-05-31T13:53:24Z",
-    "article_url": "https://www.benzinga.com/markets/tech/26/05/52894213/consumer-tech-news-may-25-29-dell-ibm-crowdstrike-meta-lead-big-tech-ai-push?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "DELL",
-      "IBM",
-      "CRWD",
-      "META",
-      "ADSK",
-      "CRM",
-      "MDB",
-      "INTC",
-      "NVDA",
-      "CRWV",
-      "OKTA",
-      "HPQ",
-      "SNPS",
-      "MRVL",
-      "PATH",
-      "WB",
-      "LI",
-      "XPEV",
-      "PLAB",
-      "S",
-      "TSLA",
-      "SPCE",
-      "RKLB",
-      "GM",
-      "HOOD",
-      "KC",
-      "INFY",
-      "NBIS",
-      "SMCI",
-      "TSM",
-      "QCOM"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/31/Tech-Bubble-Risk-And-Economic-Technology.jpeg",
-    "description": "Major tech companies drove AI innovation this week with strong earnings and strategic initiatives. Dell reported record Q1 revenue of $43.84B, significantly beating estimates, while IBM and Red Hat launched a $5B open-source security initiative. Meta expanded into paid subscriptions across its platforms, and CrowdStrike expanded its cybersecurity initiatives. Anthropic surpassed OpenAI as the world's most valuable startup at $965B valuation. Japanese banks gained access to OpenAI's GPT-5.5 model for cybersecurity defense.",
-    "keywords": [
-      "AI infrastructure",
-      "earnings beat",
-      "cybersecurity",
-      "cloud computing",
-      "AI monetization",
-      "semiconductor demand",
-      "startup valuation"
-    ],
-    "insights": [
-      {
-        "ticker": "DELL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reported Q1 revenue of $43.84B, significantly exceeding analyst estimates of $35.45B, with adjusted EPS of $4.86 vs. expected $2.94. Secured a $9.7B Pentagon contract for Microsoft software licensing management."
-      },
-      {
-        "ticker": "IBM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched Project Lightwell, a $5B initiative to secure open-source software against AI-driven cyber threats, demonstrating strategic investment in emerging security needs."
-      },
-      {
-        "ticker": "CRWD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Expanding Project QuiltWorks initiative with major cyber insurance industry players, strengthening market position in cybersecurity solutions."
-      },
-      {
-        "ticker": "META",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Introducing paid subscriptions across Instagram, Facebook, WhatsApp, and Meta AI to unlock new AI-driven revenue streams and deepen monetization."
-      },
-      {
-        "ticker": "ADSK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reported Q1 earnings of $2.99 per share beating consensus of $2.84, and revenue of $1.93B exceeding estimates of $1.89B."
-      },
-      {
-        "ticker": "CRM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 revenue of $11.13B beat consensus of $11.05B, with adjusted EPS of $3.88 significantly exceeding estimates of $3.12."
-      },
-      {
-        "ticker": "MDB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 revenue of $687.62M beat estimates of $667.82M, with adjusted EPS of $1.32 exceeding consensus of $1.18."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched new Arc G-series processors for Windows handheld gaming PCs, expanding product portfolio in competitive gaming market."
+        "sentiment_reasoning": "Up 133.4% on AI-optimized server, networking and storage demand, rising profits and cash flows, repeated earnings guidance increases and a $25 billion share repurchase authorization."
       },
       {
         "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "CEO announced plans to spend approximately $150B annually in Taiwan, demonstrating strong commitment to AI infrastructure expansion."
-      },
-      {
-        "ticker": "CRWV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched unified agentic AI capabilities for developing reliable AI agents, positioning itself in growing AI infrastructure market."
-      },
-      {
-        "ticker": "OKTA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 earnings of 91 cents per share beat consensus of 85 cents, with revenue of $765M exceeding Street estimate of $751.88M."
-      },
-      {
-        "ticker": "HPQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 earnings of 86 cents beat consensus of 71 cents, with revenue of $14.41B exceeding estimate of $14.04B."
-      },
-      {
-        "ticker": "SNPS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 earnings of $3.35 per share beat estimate of $3.15, with revenue of $2.28B exceeding consensus of $2.25B."
-      },
-      {
-        "ticker": "MRVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 results narrowly topped estimates with earnings of 80 cents vs. consensus of 79 cents, and issued upbeat long-term growth projections tied to AI infrastructure demand."
-      },
-      {
-        "ticker": "PATH",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Q1 earnings of 15 cents missed Street estimate of 16 cents, though revenue of $418.38M beat consensus of $397.81M."
-      },
-      {
-        "ticker": "WB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 revenue of $421.3M exceeded analyst consensus estimate of $417.9M."
-      },
-      {
-        "ticker": "LI",
-        "sentiment": "mixed",
-        "sentiment_reasoning": "Q1 revenue of $3.33B exceeded consensus of $3.14B, but adjusted net loss of 30 cents per ADS missed profit expectations of 7 cents."
-      },
-      {
-        "ticker": "XPEV",
         "sentiment": "negative",
-        "sentiment_reasoning": "Q1 revenue of $1.89B declined 17.6% year-over-year and fell significantly below analyst consensus estimate of $3.13B."
+        "sentiment_reasoning": "Down about 37% as of Dec. 15, 2026, compounded by management issues amid broader AI investor doubts about returns on data-center spending."
       },
       {
-        "ticker": "PLAB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Non-GAAP net income of 42 cents per diluted share missed estimated 54 cents per share."
-      },
-      {
-        "ticker": "S",
-        "sentiment": "mixed",
-        "sentiment_reasoning": "Q1 adjusted earnings of 4 cents beat Street estimate of 2 cents, but revenue of $276.66M fell short of $277.31M consensus."
-      },
-      {
-        "ticker": "TSLA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reclaimed top spot in global BEV market during Q1 2026 according to Counterpoint Research, despite modest overall industry growth."
-      },
-      {
-        "ticker": "SPCE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Federal court granted preliminary approval of settlement resolving two longstanding shareholder derivative lawsuits."
-      },
-      {
-        "ticker": "RKLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Successfully passed System Requirements Review for Space Development Agency's Tracking Layer Tranche 3 constellation contract worth approximately $816M."
-      },
-      {
-        "ticker": "GM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Defense unit will supply battery-electric propulsion for new lunar terrain vehicle as part of NASA's Moonbase goals."
-      },
-      {
-        "ticker": "HOOD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Launched new AI-powered finance tools enabling autonomous agents to trade stocks and make purchases on behalf of users."
-      },
-      {
-        "ticker": "KC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Q1 fiscal 2026 revenue rose year-over-year and topped analyst estimates as demand for AI-related cloud services accelerated."
-      },
-      {
-        "ticker": "INFY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Announced lineup of new AI-powered digital experiences for tennis fans in partnership with Roland-Garros, expanding AI applications."
-      },
-      {
-        "ticker": "NBIS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Shares rising in extended trading after Situational Awareness reported a 5.6% stake in the neocloud company."
-      },
-      {
-        "ticker": "SMCI",
+        "ticker": "SPY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Collaborating with Taiwanese authorities to prevent illicit diversion of server technology, addressing supply chain security concerns."
-      },
-      {
-        "ticker": "TSM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Senior VP indicated rising electricity demand from AI is making energy efficiency a central priority for future chip development, positioning for AI growth."
-      },
-      {
-        "ticker": "QCOM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reached deal to supply TikTok parent ByteDance with ASICs for AI data centers, expanding AI infrastructure business."
-      }
-    ]
-  },
-  {
-    "id": "2320e9fd80ddcd57f94d21e218381615c42e6f3b0b4e1482335d82f58d2638a3",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Why Okta Stock Surged to a New 52-Week High Today",
-    "author": "Joe Tenebruso",
-    "published_utc": "2026-05-29T22:25:56Z",
-    "article_url": "https://www.fool.com/investing/2026/05/29/why-okta-stock-surged-to-a-new-52-week-high-today/?source=iedfolrf0000001",
-    "tickers": [
-      "OKTA"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F872443%2Fcybersecurity-gettyimages-1386191122.jpg&w=1200&op=resize",
-    "description": "Okta stock surged 30.43% to a new 52-week high after reporting strong Q1 FY2027 earnings with 11% YoY revenue growth to $765 million and beating EPS estimates at $0.91 vs. $0.85 expected. The company generated $271 million in free cash flow and guided for full-year revenue growth of ~10% to $3.2 billion. CEO Todd McKinnon highlighted the company's strategic positioning to secure and govern AI agents as a new workforce, positioning Okta as a critical cybersecurity provider in the agentic AI era.",
-    "keywords": [
-      "identity management",
-      "cybersecurity",
-      "AI agents",
-      "agentic AI",
-      "free cash flow",
-      "earnings beat",
-      "52-week high"
-    ],
-    "insights": [
-      {
-        "ticker": "OKTA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong earnings beat with 11% YoY revenue growth, impressive free cash flow generation ($271M in Q1), positive forward guidance, and strategic positioning in the high-growth agentic AI market. Stock surged 30.43% on the news, reflecting strong investor confidence in the company's growth prospects and competitive moat in AI security."
-      }
-    ]
-  },
-  {
-    "id": "404ca1f97ced78539a328b6115b9f8b59902b8928c232899c8e2b0fe32a7809a",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Okta Shares Climb After Strong Q1 Results, Forward Guidance",
-    "author": "Erica Kollmann",
-    "published_utc": "2026-05-28T21:03:04Z",
-    "article_url": "https://www.benzinga.com/markets/earnings/26/05/52860361/okta-shares-climb-after-strong-q1-results-forward-guidance?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "OKTA"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/28/Strong-Revenue-Outlook.jpeg",
-    "description": "Okta reported Q1 earnings of $0.91 per share, beating the consensus estimate of $0.85, with revenue of $765 million exceeding the Street estimate of $751.88 million. The company raised its fiscal 2027 guidance for adjusted EPS to $3.79-$3.87 and revenue outlook to $3.185-$3.205 billion. The stock climbed 9.59% to $103 in extended trading following the announcement.",
-    "keywords": [
-      "Q1 earnings",
-      "revenue beat",
-      "guidance raise",
-      "AI agents",
-      "identity management",
-      "RPO growth"
-    ],
-    "insights": [
-      {
-        "ticker": "OKTA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Okta exceeded both earnings and revenue estimates, raised full-year guidance above analyst expectations, demonstrated strong RPO growth of 16% year-over-year, and the stock surged 9.59% in after-hours trading. The company is positioning itself well in the emerging AI agents market as an identity provider."
+        "sentiment_reasoning": "Up only about 0.8% year to date as of Dec. 15, 2026, after the S&P 500 gave up most of its October rally; heavy tech exposure (Apple, NVIDIA, Microsoft, Amazon, Alphabet) left it vulnerable to the AI sell-off."
       }
     ]
   }

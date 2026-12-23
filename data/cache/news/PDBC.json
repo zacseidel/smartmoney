@@ -1,5 +1,58 @@
 [
   {
+    "id": "acd25a0baec862f3ada4c02946114246d7dafeccfcc1ddf1a03959a2d29829bf",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "If Inflation Stays Hot, These 5 ETFs Could Be Smart Buys",
+    "author": "Dana George",
+    "published_utc": "2026-11-23T20:45:02Z",
+    "article_url": "https://www.fool.com/investing/2026/11/23/if-inflation-stays-hot-these-5-etfs-could-be-smart-buys/?source=iedfolrf0000001",
+    "tickers": [
+      "SCHP",
+      "VTIP",
+      "PDBC",
+      "XLE"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5bb12f744147ddd1dcebe3f9cb33e1406f1ce561-1280x720.jpg&w=1200&op=resize",
+    "description": "The article identifies five ETFs that may help protect portfolios against inflation: SCHP and VTIP invest in inflation-protected securities, PDBC tracks commodity futures, GLDM provides gold exposure, and XLE focuses on energy stocks. While each offers different inflation-hedging mechanisms, the article cautions that no ETF is a guaranteed inflation shield and investors should consider fees, diversification, and risk tolerance before investing.",
+    "keywords": [
+      "inflation hedge",
+      "ETFs",
+      "TIPS",
+      "commodities",
+      "gold",
+      "energy stocks",
+      "portfolio protection",
+      "purchasing power"
+    ],
+    "insights": [
+      {
+        "ticker": "SCHP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as an inflation hedge that adjusts principal with inflation and pays interest on adjusted principal, helping preserve purchasing power over time."
+      },
+      {
+        "ticker": "VTIP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Presented as a shorter-duration alternative to longer-term TIPS with less sensitivity to interest rate changes during inflationary periods."
+      },
+      {
+        "ticker": "PDBC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recommended for commodity exposure tied to inflation drivers, but cautioned that commodity prices can swing sharply and futures-based funds carry complexities."
+      },
+      {
+        "ticker": "XLE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Suggested as an inflation hedge through energy sector exposure, but cautioned that energy stocks are subject to regulation, costs, demand, and market sentiment that may outweigh fuel price effects."
+      }
+    ]
+  },
+  {
     "id": "d537d86fa28a04c09f9c10a8bcd36af09b0f34d8c3ac363ff3cbc90b3b7f20d7",
     "publisher": {
       "name": "Benzinga",
@@ -166,25 +219,5 @@
         "sentiment_reasoning": "Felix Meng, a Stanford Masters student, is building xTrace, a new model for cryptographically secure RAG-based artificial intelligence, which could be a valuable innovation in the web3 space."
       }
     ]
-  },
-  {
-    "id": "zJ7DMeceSJLtYLBnHIRUtJWKfueb3c70Q2WZDSu-SuY",
-    "publisher": {
-      "name": "Zacks Investment Research",
-      "homepage_url": "https://www.zacks.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
-    },
-    "title": "Is Invesco DB US Dollar Index Bullish ETF (UUP) a Strong ETF Right Now?",
-    "author": "Zacks Equity Research",
-    "published_utc": "2024-06-27T10:20:07Z",
-    "article_url": "https://www.zacks.com/stock/news/2294063/is-invesco-db-us-dollar-index-bullish-etf-uup-a-strong-etf-right-now",
-    "tickers": [
-      "UUP",
-      "PDBC",
-      "FTGC"
-    ],
-    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default43.jpg",
-    "description": "Smart Beta ETF report for UUP"
   }
 ]

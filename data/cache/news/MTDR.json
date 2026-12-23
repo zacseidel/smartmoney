@@ -1,406 +1,227 @@
 [
   {
-    "id": "383c346f40830e6ed5b0e372e71ae0fa59d4e90e1885f85d42edcf1053465d84",
+    "id": "75e4715614559f1360b8f0bda10955a23daf266417f9b59504b47f39b42c9fff",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Iran Declares Strait Of Hormuz Open To All Vessels: Crude Plunges 14%, Airlines And Cruise Stocks Soar",
-    "author": "Piero Cingari",
-    "published_utc": "2026-04-17T13:56:28Z",
-    "article_url": "https://www.benzinga.com/markets/large-cap/26/04/51883816/iran-strait-hormuz-open-araghchi-crude-oil-crash?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "NOG Eyes Long-Term Growth With Strategic Delaware Basin Deals",
+    "author": "N/A",
+    "published_utc": "2026-12-17T14:12:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047102/nog-eyes-long-term-growth-with-strategic-delaware-basin-deals?cid=CS-ZC-FT-analyst_blog|company_news_energy_sector-3047102",
     "tickers": [
-      "UAL",
-      "AAL",
-      "ALK",
-      "LUV",
-      "DAL",
-      "RCL",
-      "CCL",
-      "NCLH",
-      "FTAI",
-      "FTAIM",
-      "FTAIN",
-      "XOM",
-      "COP",
-      "OXY",
-      "OXY.WS",
-      "DVN",
-      "EOG",
-      "FANG",
-      "MTDR",
-      "CHRD",
-      "HAL",
-      "MPC",
-      "VLO",
-      "CF",
-      "LYB",
-      "DOW",
-      "APA",
-      "SPY",
-      "QQQ",
-      "DIA"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/04/17/Aramco-Reroutes-Tankers-From-Hormuz.jpeg?width=1200&height=800&fit=crop",
-    "description": "Iran's Foreign Minister announced the Strait of Hormuz is fully open to all commercial vessels during the ceasefire, causing crude oil to plunge 14% to $81/barrel. Airlines and cruise lines surged as fuel costs declined, while energy and chemical companies fell sharply. The S&P 500 reached record highs with the Nasdaq 100 on its 13th consecutive gaining session.",
-    "keywords": [
-      "Strait of Hormuz",
-      "ceasefire",
-      "crude oil",
-      "airlines",
-      "cruise lines",
-      "fuel prices",
-      "energy stocks",
-      "peace trade"
-    ],
-    "insights": [
-      {
-        "ticker": "UAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Led large-cap gainers with 8.71% advance due to lower jet fuel costs from crude oil decline"
-      },
-      {
-        "ticker": "AAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Advanced 5.75% as airline fuel expenses decrease with lower oil prices"
-      },
-      {
-        "ticker": "ALK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 7.78% benefiting from reduced jet fuel costs"
-      },
-      {
-        "ticker": "LUV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 6.77% as lower fuel prices improve airline profitability"
-      },
-      {
-        "ticker": "DAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added 5.01% due to reduced operating costs from lower jet fuel prices"
-      },
-      {
-        "ticker": "RCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 8.82% as cruise line bunker fuel costs decline"
-      },
-      {
-        "ticker": "CCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 7.65% benefiting from lower bunker fuel expenses"
-      },
-      {
-        "ticker": "NCLH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Advanced 8.06% as reduced fuel costs improve cruise line margins"
-      },
-      {
-        "ticker": "FTAI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 7.51% as aviation industry benefits from lower fuel prices"
-      },
-      {
-        "ticker": "FTAIM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 7.51% as aviation industry benefits from lower fuel prices"
-      },
-      {
-        "ticker": "FTAIN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 7.51% as aviation industry benefits from lower fuel prices"
-      },
-      {
-        "ticker": "XOM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Lost 4.95% due to 14% crude oil price decline reducing energy company revenues"
-      },
-      {
-        "ticker": "COP",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 5.43% as lower oil prices negatively impact energy producer profitability"
-      },
-      {
-        "ticker": "OXY",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 6.05% due to crude oil price collapse"
-      },
-      {
-        "ticker": "OXY.WS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 6.05% due to crude oil price collapse"
-      },
-      {
-        "ticker": "DVN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Lost 5.52% as oil price decline reduces energy company earnings"
-      },
-      {
-        "ticker": "EOG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 6.46% due to lower crude oil prices impacting exploration and production"
-      },
-      {
-        "ticker": "FANG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 5.75% as crude oil decline reduces energy producer revenues"
-      },
-      {
-        "ticker": "MTDR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Lost 8.58% due to significant crude oil price decline"
-      },
-      {
-        "ticker": "CHRD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 7.49% as lower oil prices negatively impact energy company profitability"
-      },
-      {
-        "ticker": "HAL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 4.74% as reduced oil prices lower energy sector activity and demand for services"
-      },
-      {
-        "ticker": "MPC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 4.63% due to crude oil price decline affecting refining margins"
-      },
-      {
-        "ticker": "VLO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 7.10% as lower crude oil prices impact refining profitability"
-      },
-      {
-        "ticker": "CF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 10.7% as chemical and fertilizer companies are negatively impacted by energy price decline"
-      },
-      {
-        "ticker": "LYB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Shed 8.95% as chemical company profitability declines with lower energy costs"
-      },
-      {
-        "ticker": "DOW",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 10.5% as chemical company earnings are negatively affected by energy price decline"
-      },
-      {
-        "ticker": "APA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 9.09% due to significant crude oil price decline impacting energy producer"
-      },
-      {
-        "ticker": "SPY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 0.72% to record highs as airline and cruise gains offset energy sector losses"
-      },
-      {
-        "ticker": "QQQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Advanced 0.77% on its 13th consecutive gaining session"
-      },
-      {
-        "ticker": "DIA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 1.13% as broad market benefits from peace trade"
-      }
-    ]
-  },
-  {
-    "id": "7d1efd941cfb9d1c82fa9dc6ea50b3e014f9fe41987073a4acbc27d886c3f841",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "3 Undervalued Stocks to Buy in a Rotating Market",
-    "author": "Jesse Cohen",
-    "published_utc": "2026-02-18T17:24:00Z",
-    "article_url": "https://www.investing.com/analysis/3-undervalued-stocks-to-buy-in-a-rotating-market-200675223",
-    "tickers": [
-      "KDP",
-      "COO",
-      "MTDR"
-    ],
-    "amp_url": "https://m.investing.com/analysis/3-undervalued-stocks-to-buy-in-a-rotating-market-200675223?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "As the stock market rotates away from mega-cap tech, three undervalued stocks offer compelling opportunities: Keurig Dr Pepper trades at a discount to beverage peers with attractive dividend yield; Cooper Companies benefits from healthcare sector resilience with strong EPS growth prospects; and Matador Resources capitalizes on the energy sector's 21% YTD surge with robust revenue growth and cash flow metrics.",
-    "keywords": [
-      "market rotation",
-      "undervalued stocks",
-      "value investing",
-      "consumer staples",
-      "healthcare",
-      "energy sector",
-      "dividend yield",
-      "free cash flow"
-    ],
-    "insights": [
-      {
-        "ticker": "KDP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Trading at meaningful discount to peers with strong brand portfolio, consistent execution, attractive dividend yield, and robust free cash flow generation supporting payout growth"
-      },
-      {
-        "ticker": "COO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Operating in resilient healthcare sector with analyst targets of $91-$100, manageable competition, high-single-digit EPS growth, innovation tailwinds in contact lenses and fertility products, and margin expansion potential"
-      },
-      {
-        "ticker": "MTDR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Benefiting from energy sector's 21% YTD surge with analyst targets up to $85, soaring 23.6% revenue growth, robust 4.9% free cash flow yield, and strong 20%+ ROE"
-      }
-    ]
-  },
-  {
-    "id": "e630126770af31886b5f444f047a571075054509cbac17e47180905ea6442635",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "3 Beaten-Down Stocks Ready to Kick Off 2026 on the Front Foot",
-    "author": "Damian Nowiszewski",
-    "published_utc": "2026-01-02T18:32:00Z",
-    "article_url": "https://www.investing.com/analysis/3-beatendown-stocks-ready-to-kick-off-2026-on-the-front-foot-200672601",
-    "tickers": [
-      "FLOC",
-      "ELV",
-      "MTDR"
-    ],
-    "amp_url": "https://m.investing.com/analysis/3-beatendown-stocks-ready-to-kick-off-2026-on-the-front-foot-200672601?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "As US stocks start 2026 with positive momentum and the S&P 500 near record highs above 6,900 points, three previously underperforming stocks show signs of recovery. Flowco Holdings is forming a rounding pattern with potential upside to $26, Elevance Health is testing key resistance at $360 with a path to $450, and Matador Resources shows strong fundamentals with a 50% fair value gap and potential recovery above $53.",
-    "keywords": [
-      "stock recovery",
-      "beaten-down stocks",
-      "2026 outlook",
-      "S&P 500",
-      "technical analysis",
-      "energy sector",
-      "healthcare stocks"
-    ],
-    "insights": [
-      {
-        "ticker": "FLOC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock recovering from prolonged downtrend with gradual rounding pattern suggesting rising buyer interest. Steadily rising profits with sharp Q3 2025 increase. Potential upside to $26 fair value if breaks above $20 resistance."
-      },
-      {
-        "ticker": "ELV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rebounded from long-term lows and testing key resistance at $360. Potential for further gains toward $450 if resistance breaks, closing 11% of gap to fair value estimate."
-      },
-      {
-        "ticker": "MTDR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong fundamentals with 50% fair value gap and strong financial condition score. Selling pressure failed to push below annual low of $36, positive sign for recovery. Stable earnings and potential uptrend signal above $53."
-      }
-    ]
-  },
-  {
-    "id": "53075a3644339b5fbcd69850b8c4805258dad04f81eb7593005a83b147a7e11c",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "6 Energy Stocks Lighting Up The Value Leaderboard",
-    "author": "Dylan Berman",
-    "published_utc": "2025-10-16T15:14:04Z",
-    "article_url": "https://www.benzinga.com/trading-ideas/long-ideas/25/10/48253611/6-energy-stocks-lighting-up-the-value-leaderboard",
-    "tickers": [
-      "CHRD",
-      "MTDR",
-      "NOV",
-      "REPX",
-      "RNGR"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2025/10/16/Oil-RigScreenshot-2025-06-18-at-9-07-50A.png?width=1200&height=800&fit=crop",
-    "description": "Six energy stocks have entered the top 10% of Benzinga's value rankings, highlighting potential investment opportunities in the oil and gas sector based on valuation metrics.",
-    "keywords": [
-      "energy stocks",
-      "value ranking",
-      "oil",
-      "natural gas",
-      "investment"
-    ],
-    "insights": [
-      {
-        "ticker": "CHRD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Received mixed analyst ratings with a Buy rating and price target adjustment, stock slightly down"
-      },
-      {
-        "ticker": "MTDR",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Maintained Buy rating with minor price target reduction, expected positive Q3 earnings"
-      },
-      {
-        "ticker": "NOV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Upcoming Q3 earnings with moderate earnings expectations, stock slightly down"
-      },
-      {
-        "ticker": "REPX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reinstated with Buy rating and price target, indicating analyst confidence"
-      },
-      {
-        "ticker": "RNGR",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Upcoming Q3 earnings with modest earnings forecast, stock marginally up"
-      }
-    ]
-  },
-  {
-    "id": "ed63570d9a8916898d20a68d0216145076f3cb8765a88b944018ed7cc44b5bed",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "3 Mid-Cap Energy Firms Analysts See Moving Up to the Big Leagues",
-    "author": "Nathan Reiff",
-    "published_utc": "2025-09-12T16:34:00Z",
-    "article_url": "https://www.investing.com/analysis/3-midcap-energy-firms-analysts-see-moving-up-to-the-big-leagues-200666836",
-    "tickers": [
+      "NOG",
       "CRGY",
       "MTDR",
-      "NOG"
+      "PR"
     ],
-    "amp_url": "https://m.investing.com/analysis/3-midcap-energy-firms-analysts-see-moving-up-to-the-big-leagues-200666836?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Analysts highlight three mid-cap energy companies with potential for significant growth amid geopolitical conflicts, renewable energy advances, and strategic operational approaches in the energy sector.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/48/2218.jpg",
+    "description": "Northern Oil and Gas (NOG) agreed to sell non-operated interests in Reeves and Ward counties, Texas, for about $406 million and buy non-operated interests in Lea and Eddy counties, New Mexico, for $194 million. The deals are expected to generate about $212 million in net cash proceeds and let NOG use a Section 1031 like-kind exchange to defer some taxes. The company expects zero borrowings under its credit facility afterward. The transactions reduce 2027 production by about 3,250 Boe/d and operating cash flow by $40-$45 million, but they aim to improve asset quality, capital efficiency and balance sheet strength. The New Mexico acquisition is expected to add about 5,000 Boe/d in 2027, and the Texas assets generated an estimated 29% all-in internal rate of return during NOG's ownership.",
     "keywords": [
-      "energy sector",
-      "mid-cap firms",
-      "Permian Basin",
-      "oil and gas",
-      "exploration"
+      "Northern Oil and Gas",
+      "Delaware Basin",
+      "divestiture",
+      "acquisition",
+      "Reeves County",
+      "Ward County",
+      "Lea County",
+      "Eddy County",
+      "Section 1031 exchange",
+      "net cash proceeds",
+      "production decline",
+      "portfolio optimization",
+      "non-operated interests",
+      "Boe/d",
+      "reserve-based lending facility"
     ],
     "insights": [
-      {
-        "ticker": "CRGY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Beat EPS estimates, record production, strong free cash flow, low short interest, and 94% predicted upside with 10/14 analysts rating as a Buy"
-      },
-      {
-        "ticker": "MTDR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "31% YOY production growth, record free cash flow, expanded midstream operations, 14/16 analysts rating as a Buy with 43% upside potential"
-      },
       {
         "ticker": "NOG",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong earnings beat, 26% YOY revenue growth, $126 million free cash flow, expanded operational base, 6/11 analysts rating as a Buy with 49% potential upside"
+        "sentiment_reasoning": "The article presents the deals as a strategic step to improve asset quality, capital productivity and financial flexibility, with $212 million in net proceeds, a planned zero borrowing balance and a tax-deferral structure. The near-term drop in production and operating cash flow is a drawback, but the article frames it as a trade-off for higher-quality, lower-breakeven assets."
+      },
+      {
+        "ticker": "CRGY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Crescent is described as substantially operating the Texas assets being divested, which the article ties to a potential role in the transaction. Zacks currently rates it Zacks Rank #2 (Buy), which supports a positive view."
+      },
+      {
+        "ticker": "MTDR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Matador is named as an operator of properties representing nearly 90% of the acquired New Mexico asset value. It is not a direct party to the deals, and its Zacks Rank #3 (Hold) supports a neutral view."
+      },
+      {
+        "ticker": "PR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Permian Resources is named as an operator of properties in the acquired New Mexico assets. Zacks currently rates it Zacks Rank #2 (Buy), and the article describes its focus on high-return Delaware Basin assets, supporting a positive view."
+      }
+    ]
+  },
+  {
+    "id": "962bc58d3b4475455ce682e5582bbbe7a0318333f48cee636296fa96bbb6ae23",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Matador (MTDR) Up 0.2% Since Last Earnings Report: Can It Continue?",
+    "author": "Na",
+    "published_utc": "2026-12-03T15:30:16Z",
+    "article_url": "https://www.zacks.com/stock/news/3039533/matador-mtdr-up-0-2-since-last-earnings-report-can-it-continue?cid=CS-ZC-FT-realtime_blog-3039533",
+    "tickers": [
+      "MTDR",
+      "AR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default151.jpg",
+    "description": "Matador Resources reported third-quarter 2026 adjusted EPS of $2.08, beating the Zacks Consensus Estimate of $1.81, with oil and gas revenues up 51% year over year to $1.22 billion on record oil production of 132,019 Bbl/d and higher realized prices. Midstream volumes grew strongly, debt reduction is underway, the dividend was raised 17%, proved reserves rose 16%, and full-year production guidance was raised, though operating costs ran above the expected range. Matador shares rose about 0.2% over the past month, outperforming the S&P 500, and estimates have trended upward. Matador holds a Zacks Rank #3 (Hold). Antero Resources, a peer, gained 3.2% over the past month, reported revenue up 28.7% year over year, and carries a Zacks Rank #3 (Hold).",
+    "keywords": [
+      "Matador Resources",
+      "MTDR",
+      "Q3 2026 earnings",
+      "oil production",
+      "natural gas",
+      "midstream",
+      "San Mateo",
+      "dividend",
+      "proved reserves",
+      "production guidance",
+      "Zacks Rank",
+      "Antero Resources",
+      "Delaware Basin",
+      "earnings estimates"
+    ],
+    "insights": [
+      {
+        "ticker": "MTDR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Adjusted EPS beat consensus by 14.9%, revenue beat by 26.4%, oil production hit a record and exceeded guidance, realized prices rose sharply, reserves grew 16%, dividend was raised 17%, debt reduction is underway, and production guidance was raised. Offsetting factors include higher-than-expected operating costs and net income down 2.4% year over year, and the Zacks Rank #3 (Hold) signals only an in-line expected return."
+      },
+      {
+        "ticker": "AR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose 28.7% year over year to $1.56 billion, EPS jumped from $0.15 to $0.83, and the stock gained 3.2% over the past month. Expected current-quarter EPS growth is strong and the VGM Score is A, though the Zacks Rank #3 (Hold) suggests a neutral outlook."
+      }
+    ]
+  },
+  {
+    "id": "7a9b1179d3b5b3307977ebefec64d68ce4b199eaf75c025ec92b62b8ce3a84a2",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Will EOG's Janus Plant Expansion Strengthen Delaware Basin Margins?",
+    "author": "Na",
+    "published_utc": "2026-11-16T15:17:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3030456/will-eog-s-janus-plant-expansion-strengthen-delaware-basin-margins?cid=CS-ZC-FT-analyst_blog|quick_take-3030456",
+    "tickers": [
+      "EOG",
+      "DVN",
+      "MTDR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b5/163437.webp",
+    "description": "EOG Resources is doubling its Janus natural gas processing plant capacity to 600 MMcfd with a $300 million investment, expecting over 30% returns. Devon Energy and Matador Resources are also expanding their Permian Basin infrastructure to improve natural gas realizations and reduce operating costs. EOG shares have outperformed the industry with a 44.6% gain over the past year and trade at a lower valuation than peers.",
+    "keywords": [
+      "natural gas processing",
+      "infrastructure expansion",
+      "Delaware Basin",
+      "Permian Basin",
+      "capital investment",
+      "operational efficiency",
+      "netback improvements"
+    ],
+    "insights": [
+      {
+        "ticker": "EOG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company is executing a major $300 million expansion with expected returns exceeding 30%, has achieved strong operational metrics (99%+ plant utilization, 65+ cents/Mcf netback gains), trades at attractive valuation (5.36X EV/EBITDA vs 8.91X industry average), and has outperformed the industry with 44.6% share gains over the past year. Zacks Rank #2 (Buy) rating supports positive outlook."
+      },
+      {
+        "ticker": "DVN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company is strategically investing approximately $500 million in infrastructure to transport Permian natural gas to premium Gulf Coast markets, leveraging its integrated gas gathering and processing capabilities to reduce costs and improve margins. The planned investment demonstrates confidence in long-term profitability."
+      },
+      {
+        "ticker": "MTDR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company is expanding San Mateo midstream infrastructure with a new 300 MMcfd processing plant backed by long-term customer commitments, and benefiting from improved gas transportation access through the Hugh Brinson Pipeline. These developments support higher natural gas liquids realizations and improved economics."
+      }
+    ]
+  },
+  {
+    "id": "6e63de867838fd08741abb2861342d50dfb15f57114d9ae6eb26bbfb30e3b6bb",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Matador (MTDR) Reports Q3 Earnings: What Key Metrics Have to Say",
+    "author": "Na",
+    "published_utc": "2026-11-04T00:00:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3022400/matador-mtdr-reports-q3-earnings-what-key-metrics-have-to-say?cid=CS-ZC-FT-fundamental_analysis|nfm-3022400",
+    "tickers": [
+      "MTDR"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default66.jpg",
+    "description": "Matador Resources (MTDR) reported Q3 2026 revenue of $1.22 billion, up 30.2% year-over-year and beating consensus estimates by 26.38%. EPS of $2.08 exceeded expectations of $1.81 by 14.92%. The company outperformed analyst estimates across key production volumes and pricing metrics, with oil and natural gas revenues up 50.8% year-over-year. The stock has gained 5.2% over the past month and holds a Zacks Rank #2 (Buy) rating.",
+    "keywords": [
+      "earnings beat",
+      "revenue growth",
+      "oil production",
+      "natural gas",
+      "Q3 2026",
+      "EPS surprise",
+      "energy sector"
+    ],
+    "insights": [
+      {
+        "ticker": "MTDR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company significantly exceeded both revenue and EPS expectations, demonstrated strong year-over-year growth of 30.2% in revenue and 50.8% in oil and gas revenues, outperformed analyst estimates across multiple production and pricing metrics, and received a Zacks Rank #2 (Buy) rating with recent positive stock performance."
+      }
+    ]
+  },
+  {
+    "id": "ad0db8711ee0db19da0004f06aa1152ad73d113b9ff76245e59147d9c588e9d6",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Matador Resources (MTDR) Q3 Earnings and Revenues Beat Estimates",
+    "author": "Na",
+    "published_utc": "2026-11-03T21:50:06Z",
+    "article_url": "https://www.zacks.com/stock/news/3022239/matador-resources-mtdr-q3-earnings-and-revenues-beat-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3022239",
+    "tickers": [
+      "MTDR",
+      "HPK"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default120.jpg",
+    "description": "Matador Resources (MTDR) reported Q3 2026 earnings of $2.08 per share, beating consensus estimates of $1.81 by 14.92%, with revenues of $1.22 billion exceeding expectations by 26.38%. The company has outperformed the S&P 500 by 31.4% year-to-date and holds a Zacks Rank #2 (Buy) rating. The Oil and Gas - Exploration and Production - United States industry ranks in the top 11% of Zacks industries.",
+    "keywords": [
+      "earnings surprise",
+      "oil and gas",
+      "exploration and production",
+      "revenue growth",
+      "earnings estimates",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "MTDR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company beat EPS consensus estimates by 14.92% ($2.08 vs $1.81) and revenue estimates by 26.38% ($1.22B vs consensus). Stock has outperformed S&P 500 significantly (31.4% vs 10.2% YTD). Assigned Zacks Rank #2 (Buy) with favorable estimate revision trends. Has beaten consensus EPS estimates in all four recent quarters."
+      },
+      {
+        "ticker": "HPK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Expected to report Q3 2026 earnings on November 9 with consensus EPS estimate of $0.07, representing 133.3% year-over-year growth. Consensus EPS estimate has been revised 340% higher over the last 30 days, indicating strong positive momentum and improving expectations."
       }
     ]
   }

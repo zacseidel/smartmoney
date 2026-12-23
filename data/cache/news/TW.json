@@ -1,324 +1,244 @@
 [
   {
-    "id": "f184b65825e0323c0ff2e8cedb95cb768b57b21f3bfbd859792f3eb755bd0f5f",
+    "id": "fa2756cbca09a180bd54cfc7c23083b72f9d87c8e5d8b2b77358ca47465258ca",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Software's Freefall Continues, Bitcoin Dips To 16-Month Lows: What's Moving Markets Thursday?",
-    "author": "Piero Cingari",
-    "published_utc": "2026-02-05T18:15:04Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/02/50424311/stock-market-news-software-crash-bitcoin-plunges-strategy?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Intercontinental Expands Fixed-Income Business With MarketAxess Buyout",
+    "author": "Na",
+    "published_utc": "2026-12-22T15:07:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3049104/intercontinental-expands-fixed-income-business-with-marketaxess-buyout?cid=CS-ZC-FT-analyst_blog|quick_take-3049104",
     "tickers": [
-      "IGV",
-      "PLTR",
-      "GOOG",
-      "GOOGL",
-      "AMZN",
-      "EL",
-      "QCOM",
-      "KKR",
-      "KKRS",
-      "KKRT",
-      "KKRpD",
-      "UBER",
-      "ARM",
-      "MCK",
-      "RRX",
+      "ICE",
+      "CME",
       "TW"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/02/05/Dollar-Index-Down-Yearly.jpeg?width=1200&height=800&fit=crop",
-    "description": "Software stocks plunged for an eighth consecutive session on Thursday, marking their longest losing streak since May 2021, as investors worry AI could undermine SaaS demand. Bitcoin fell 9% to $66,000, hitting 16-month lows, while commodities suffered broad declines. Major indices traded modestly lower, with notable losers including Est\u00e9e Lauder (down 23% on tariff concerns), Palantir (down 4.4%), and Qualcomm (down 7% on weak guidance). Winners included McKesson (up 15.8%), Regal Rexnord (up 13%), and Uber (up 3%).",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/5e/2442.jpg",
+    "description": "Intercontinental Exchange (ICE) has completed its all-cash, debt-financed acquisition of MarketAxess, expanding its electronic fixed-income trading presence and combining MarketAxess' institutional network with ICE's retail bond marketplace and data offerings. ICE expects about $100 million in annual expense synergies within three years and accretion to adjusted EPS in the first full year, though higher leverage and interest costs are a concern. The Fixed Income and Data Services segment grew revenue 9% to $674 million in Q3 2026, and ICE plans to keep $400 million in quarterly buybacks while reducing gross leverage to three times. The article also notes CME's NEX acquisition and Tradeweb's Yieldbroker deal, and ICE shares are up 9.9% over the past year and trade below the industry P/E.",
     "keywords": [
-      "software stocks",
-      "artificial intelligence",
-      "SaaS",
-      "Bitcoin",
-      "cryptocurrency",
-      "tariffs",
-      "earnings",
-      "market decline"
+      "Intercontinental Exchange",
+      "ICE",
+      "MarketAxess",
+      "fixed-income trading",
+      "acquisition",
+      "cost synergies",
+      "leverage",
+      "share repurchases",
+      "adjusted EPS",
+      "Fixed Income and Data Services",
+      "CME Group",
+      "NEX Group",
+      "Tradeweb",
+      "Yieldbroker",
+      "Zacks Rank"
     ],
     "insights": [
       {
-        "ticker": "IGV",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 1.9% and down roughly 30% from late-October highs; sector experiencing eighth consecutive losing session due to AI concerns impacting SaaS demand"
-      },
-      {
-        "ticker": "PLTR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 4.4% following an 11% slump on Wednesday; described as poster child of AI-driven software rally now facing significant headwinds"
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 3% despite beating earnings estimates due to ballooning capital expenditure concerns affecting shareholder returns"
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 3% despite beating earnings estimates due to ballooning capital expenditure concerns affecting shareholder returns"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 3.4% ahead of fourth-quarter earnings report"
-      },
-      {
-        "ticker": "EL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Plummeted 23%, on track for worst session in 30-year history; despite meeting earnings expectations, company warned tariffs would weigh on fiscal 2026 profitability"
-      },
-      {
-        "ticker": "QCOM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slumped nearly 7% after issuing weaker-than-expected guidance"
-      },
-      {
-        "ticker": "KKR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 5% after posting a double miss on earnings"
-      },
-      {
-        "ticker": "KKRS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 5% after posting a double miss on earnings"
-      },
-      {
-        "ticker": "KKRT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 5% after posting a double miss on earnings"
-      },
-      {
-        "ticker": "KKRpD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 5% after posting a double miss on earnings"
-      },
-      {
-        "ticker": "UBER",
+        "ticker": "ICE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 4% despite earnings miss as investors reacted positively to management commentary on autonomous-vehicle expansion"
+        "sentiment_reasoning": "The acquisition strengthens its fixed-income revenue base, is expected to be accretive to adjusted EPS, and targets $100M in annual synergies, with segment revenue up 9% and shares outperforming the industry. Concerns about higher debt and leverage temper the outlook, and the Zacks Rank of #3 (Hold) signals a neutral stance overall."
       },
       {
-        "ticker": "ARM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 7% on the day"
-      },
-      {
-        "ticker": "MCK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 15.77%, among the top gainers of the day"
-      },
-      {
-        "ticker": "RRX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 12.99%, among the top gainers of the day"
+        "ticker": "CME",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article mentions CME's NEX Group acquisition, which added BrokerTec and expanded its fixed-income and repo presence, but offers no financial performance data or outlook, so the mention is descriptive only."
       },
       {
         "ticker": "TW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Up 10.53%, among the top gainers of the day"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article notes Tradeweb's 2023 Yieldbroker acquisition expanding its Asia-Pacific fixed-income presence, but provides no recent results or forward-looking information, so the mention is neutral."
       }
     ]
   },
   {
-    "id": "c5a3893431ab350e8502e307819f13ffcb0a97b8cac219bd4c4ca95b260fb285",
+    "id": "4470a7cdde31274d3afb5494d1a4447496656a579a7e0d8e2fa36f5fd1b0380b",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "How Electronic Trading Has Made Tradeweb a Lot of Money",
-    "author": "Dan Caplinger",
-    "published_utc": "2026-01-18T17:07:00Z",
-    "article_url": "https://www.fool.com/investing/2026/01/18/how-electronic-trading-has-made-tradeweb-a-lot-of/?source=iedfolrf0000001",
+    "title": "HOOD's Equity Volumes Jump 73% in November: Will Q4 Revenues Gain?",
+    "author": "Na",
+    "published_utc": "2026-12-14T13:53:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3045125/hood-s-equity-volumes-jump-73-in-november-will-q4-revenues-gain?cid=CS-ZC-FT-analyst_blog|company_news_finance_sector-3045125",
     "tickers": [
-      "TW"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F851768%2Felectronic-markets-2-getty.jpg&w=1200&op=resize",
-    "description": "Tradeweb Markets has become a highly profitable fintech company by serving institutional investors in electronic trading. The company has achieved impressive financial growth with revenue rising at 16% annually since 2016 and accelerating to 21% in 2025, while improving operational efficiency with EBITDA margins expanding from 38.7% to 54.2%. Despite strong fundamentals including $1 billion in free cash flow and a solid balance sheet, the stock has declined nearly 20% over the past year.",
-    "keywords": [
-      "electronic trading",
-      "fintech",
-      "institutional investors",
-      "revenue growth",
-      "operational efficiency",
-      "capital allocation",
-      "stock buybacks"
-    ],
-    "insights": [
-      {
-        "ticker": "TW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company demonstrates exceptional financial performance with 16% average annual revenue growth (2016-2024), accelerating to 21% in 2025. Net income increased nearly sixfold, EBITDA margins expanded significantly to 54.2%, and the company generates substantial free cash flow ($1 billion in past 12 months). Strong balance sheet with $1.9 billion in cash supports shareholder returns through dividends and buybacks. The article highlights Tradeweb's dominant position in institutional electronic trading markets and efficient business model."
-      }
-    ]
-  },
-  {
-    "id": "c2e237468ca8bc19eec44a7e88f8dcd020964e176a08a329fdc9b01941cc19d2",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "You've Never Heard of This Fintech Stock -- But You Will",
-    "author": "Dan Caplinger",
-    "published_utc": "2026-01-17T17:03:00Z",
-    "article_url": "https://www.fool.com/investing/2026/01/17/youve-never-heard-of-this-fintech-stock-but-you-wi/?source=iedfolrf0000001",
-    "tickers": [
+      "HOOD",
       "TW",
-      "SCHW",
-      "SCHWpD",
-      "SCHWpJ",
       "IBKR"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F851758%2Felectronic-trading-getty.jpg&w=1200&op=resize",
-    "description": "Tradeweb Markets (TW) is a little-known fintech company that operates electronic marketplaces for institutional investors, handling $2.5 trillion in daily trades across fixed income, equities, and money markets. With over 3,000 clients including 90% of top 100 global asset managers and 80% of the 25 largest insurance companies, Tradeweb has become essential infrastructure for financial markets worldwide.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/1c/7999.jpg",
+    "description": "Robinhood (HOOD) reported November 2026 equity notional volume of $348 billion, up 73% year over year, with daily equity trades up 31% and options contracts up 40%, supporting Q4 transaction revenues. However, crypto volume fell 48% year over year and securities-lending revenue dropped 38%, which could offset gains. The Zacks Consensus expects Q4 2026 sales of $1.53 billion (up 19.2%). HOOD shares are down 40.3% quarter to date, far worse than the industry's 11.2% decline. Peers Tradeweb and Interactive Brokers also posted strong November activity, with Tradeweb's ADV up 29.5% and Interactive Brokers' net client accounts up 35%.",
     "keywords": [
-      "fintech",
-      "electronic trading",
-      "institutional investors",
-      "fixed income",
-      "market infrastructure",
-      "liquidity",
-      "financial markets"
+      "Robinhood",
+      "equity trading volume",
+      "November 2026",
+      "crypto volume decline",
+      "securities lending",
+      "Q4 revenue",
+      "transaction-based revenue",
+      "event contracts",
+      "options trading",
+      "Zacks Consensus Estimate",
+      "Tradeweb",
+      "Interactive Brokers",
+      "active trading"
     ],
     "insights": [
       {
+        "ticker": "HOOD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong November equity, options, and event contract growth and projected sales growth are offset by sharp crypto volume declines, falling securities-lending revenue, and a 40.3% quarter-to-date share price drop; the Zacks Rank is #3 (Hold)."
+      },
+      {
         "ticker": "TW",
         "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights Tradeweb's dominant market position, extensive client base (90% of top 100 asset managers, 80% of largest insurers, 45,000+ financial advisors, 90+ central banks), strong liquidity ($2.5 trillion daily trades), high gross margins (87.32%), and essential role in global financial markets. The company is positioned as a growth opportunity for the Voyager Portfolio."
-      },
-      {
-        "ticker": "SCHW",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a household name example of publicly traded brokerage firms serving retail investors, used for comparison to show Tradeweb's different market focus on institutional clients. No performance analysis or investment recommendation provided."
-      },
-      {
-        "ticker": "SCHWpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a household name example of publicly traded brokerage firms serving retail investors, used for comparison to show Tradeweb's different market focus on institutional clients. No performance analysis or investment recommendation provided."
-      },
-      {
-        "ticker": "SCHWpJ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a household name example of publicly traded brokerage firms serving retail investors, used for comparison to show Tradeweb's different market focus on institutional clients. No performance analysis or investment recommendation provided."
+        "sentiment_reasoning": "Reported record November activity, with total volume of $76 trillion, ADV up 29.5%, and strong growth across rates derivatives, credit, and ETFs, highlighting growing client engagement."
       },
       {
         "ticker": "IBKR",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a household name example of publicly traded brokerage firms serving retail investors, used for comparison to show Tradeweb's different market focus on institutional clients. No performance analysis or investment recommendation provided."
-      }
-    ]
-  },
-  {
-    "id": "0c0a20a8fde796e5aac2b6896ccff8f1ee2aed91c752c102e4c3b1f10bdc3221",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Tradeweb (TW) Q2 EPS Jumps 24%",
-    "author": "Jesterai",
-    "published_utc": "2025-07-31T22:00:15Z",
-    "article_url": "https://www.fool.com/data-news/2025/07/31/tradeweb-tw-q2-eps-jumps-24/?source=iedfolrf0000001",
-    "tickers": [
-      "TW"
-    ],
-    "image_url": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-    "description": "Tradeweb Markets reported strong Q2 2025 earnings with 26.7% revenue growth, beating EPS estimates and showing increased trading activity across multiple market segments, including rates, credit, equities, and money markets.",
-    "keywords": [
-      "electronic trading",
-      "financial markets",
-      "earnings report",
-      "market data",
-      "trading platforms"
-    ],
-    "insights": [
-      {
-        "ticker": "TW",
         "sentiment": "positive",
-        "sentiment_reasoning": "Demonstrated robust financial performance with revenue growth, margin expansion, dividend increase, and strategic technological investments across multiple trading segments"
+        "sentiment_reasoning": "Daily average revenue trades rose 21%, net client accounts grew 35% to 5.83 million, and client equity and margin balances increased, which are expected to support commission and interest revenues."
       }
     ]
   },
   {
-    "id": "e8b8d17ccf0088fa9b1d7ba570724503f320bd4f16f7b2670af7618cc5af1c46",
+    "id": "d1b1f936196e3e5604886d51f2491ff36ad59d848f68a846d6d97f7fab7361ac",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Tradeweb, Nasdaq, Virtu, ICE, BGC Group, Cboe Set To Benefit From IPO Comeback: Analyst",
-    "author": "Anusuya Lahiri",
-    "published_utc": "2025-04-02T19:02:38Z",
-    "article_url": "https://www.benzinga.com/25/04/44613775/tradeweb-nasdaq-virtu-ice-bgc-group-cboe-set-to-benefit-from-ipo-comeback-and-market-volatility-analyst-says",
+    "title": "Should You Invest in the State Street SPDR S&P Capital Markets ETF (KCE)?",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-30T10:20:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3036989/should-you-invest-in-the-state-street-spdr-s-p-capital-markets-etf-kce?cid=CS-ZC-FT-sector_etf-3036989",
     "tickers": [
+      "KCE",
+      "IAI",
+      "DFIN",
       "TW",
-      "NDAQ",
-      "VIRT",
-      "ICE",
-      "BGC",
-      "CBOE",
-      "MKTX",
-      "CME"
+      "CBOE"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2025/04/02/Ipo-Text-On-A-Wooden-Block-On-Graph-Back.jpeg?width=1200&height=800&fit=crop",
-    "description": "Analyst sees strong upside for Tradeweb Markets, Nasdaq, and BGC Group due to growing electronic fixed-income trading, pent-up demand for IPOs, and political uncertainty. However, some stocks like MarketAxess and CME Group may face near-term headwinds.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default128.jpg",
+    "description": "The State Street SPDR S&P Capital Markets ETF (KCE) offers passively managed exposure to the Financials - Brokers/Capital Markets sector with a low 0.35% expense ratio and 1.76% dividend yield. The ETF has gained 3.11% year-to-date and 7.22% over the past year, but carries higher risk with a beta of 1.22 and 21.72% standard deviation. It received a Zacks ETF Rank of 3 (Hold), making it a reasonable but not exceptional choice for sector exposure.",
     "keywords": [
-      "IPO",
-      "electronic trading",
-      "fixed-income",
-      "political uncertainty",
-      "trading volumes"
+      "ETF",
+      "Capital Markets",
+      "Financials sector",
+      "passive management",
+      "dividend yield",
+      "expense ratio"
     ],
     "insights": [
       {
-        "ticker": "TW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Analyst sees strong upside for Tradeweb Markets from growing electronic fixed-income trading amid political uncertainty."
-      },
-      {
-        "ticker": "NDAQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Nasdaq is poised to rebound in the second half of 2025 with pent-up demand for IPOs and strong trading volumes."
-      },
-      {
-        "ticker": "VIRT",
+        "ticker": "KCE",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Virtu Financial has lagged the group, but should see solid results across its organic initiatives."
+        "sentiment_reasoning": "The ETF received a Hold rating (Zacks Rank 3) with mixed characteristics: positive factors include low expense ratio (0.35%), reasonable year-to-date performance (3.11%), and good diversification with 68 holdings; negative factors include high volatility (beta 1.22, 21.72% standard deviation) and the sector's bottom 38% ranking among Zacks sectors."
       },
       {
-        "ticker": "ICE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Intercontinental Exchange will likely experience near-term cyclical headwinds in its mortgage and listing business."
+        "ticker": "IAI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Presented as an alternative option with similar characteristics to KCE, featuring a comparable expense ratio (0.37%) and larger asset base ($1.21 billion), but no performance data or rating provided to differentiate it."
       },
       {
-        "ticker": "BGC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Analyst expects BGC Group to launch Treasury futures and see their share of the interest rate futures market continue accelerating."
+        "ticker": "DFIN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as the largest holding in KCE at 2.21% of assets, but no performance analysis or sentiment indicators provided in the article."
+      },
+      {
+        "ticker": "TW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Identified as a top holding in KCE, but no specific performance data or analysis provided."
       },
       {
         "ticker": "CBOE",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Cboe Global Markets could see a sequentially adverse product mix shift, given a lower contribution from SPX and muni bonds."
+        "sentiment_reasoning": "Listed among top holdings in KCE, but no specific performance data or analysis provided."
+      }
+    ]
+  },
+  {
+    "id": "7ad66a082a1044abe889bc747a44f738aee739468023000d7368935a95d3e875",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Robinhood vs. Tradeweb: Which Fintech Stock is a Smarter Buy?",
+    "author": "Na",
+    "published_utc": "2026-11-13T12:15:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3029281/robinhood-vs-tradeweb-which-fintech-stock-is-a-smarter-buy?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3029281",
+    "tickers": [
+      "HOOD",
+      "TW"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b6/2622.jpg",
+    "description": "Robinhood and Tradeweb, both fintech trading platforms, present different investment profiles. Robinhood offers higher long-term growth potential with expanding customer assets and Gold subscriptions but faces headwinds from crypto revenue decline and uneven earnings. Tradeweb demonstrates more consistent earnings growth driven by institutional trading activity, though it trades at a higher valuation. Both stocks carry a Zacks Rank #3 (Hold) rating.",
+    "keywords": [
+      "fintech",
+      "electronic trading",
+      "retail investing",
+      "institutional trading",
+      "cryptocurrency",
+      "earnings growth",
+      "customer acquisition",
+      "trading volumes"
+    ],
+    "insights": [
+      {
+        "ticker": "HOOD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mixed Q3 results with 12% revenue growth but 14% net income decline. Strong customer metrics (7% funded customer growth, 19% asset growth) and 34% Gold subscriber growth offer long-term potential, but crypto revenue plunge of 55% and regulatory uncertainties create near-term headwinds. Lower valuation (7.94X P/TB) is attractive, but uneven earnings trajectory and 28.1% year-to-date stock decline reflect investor concerns."
       },
       {
-        "ticker": "MKTX",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Analyst does not expect MarketAxess Holdings to post higher market share gains than Tradeweb Markets."
+        "ticker": "TW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong Q3 performance with 14.9% revenue growth, 22.4% average daily volume increase, and 17.2% adjusted EPS growth. Consistent earnings growth trajectory (16.4% in 2026, 15.1% in 2027) and 22.4% year-to-date stock gain demonstrate investor confidence. Institutional market focus provides stable revenue base, though higher valuation (8.89X P/TB) and acquisition integration risks warrant some caution."
+      }
+    ]
+  },
+  {
+    "id": "041acfe05d79d71e43ccc9274ca311ee4e327f331bb841c1d3e75cc6b56eef36",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "NMR or TW: Which Is the Better Value Stock Right Now?",
+    "author": "Na",
+    "published_utc": "2026-11-02T15:40:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3020810/nmr-or-tw-which-is-the-better-value-stock-right-now?cid=CS-ZC-FT-fundamental_analysis|yseop_template_3-3020810",
+    "tickers": [
+      "NMR",
+      "TW"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default11.jpg",
+    "description": "A comparison of two Financial - Investment Bank sector stocks reveals that Nomura Holdings (NMR) presents a better value opportunity than Tradeweb Markets (TW). NMR has a superior Zacks Rank of #2 (Buy) versus TW's #3 (Hold), along with more attractive valuation metrics including a forward P/E of 9.38 compared to TW's 30.37, and a Value grade of A versus TW's F.",
+    "keywords": [
+      "value investing",
+      "stock comparison",
+      "valuation metrics",
+      "P/E ratio",
+      "Zacks Rank",
+      "financial sector"
+    ],
+    "insights": [
+      {
+        "ticker": "NMR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "NMR demonstrates superior value characteristics with a Zacks Rank #2 (Buy), lower forward P/E ratio of 9.38, lower PEG ratio of 1.03, lower P/B ratio of 1.11, and a Value grade of A, indicating stronger earnings estimate revisions and more attractive valuation metrics for value investors."
       },
       {
-        "ticker": "CME",
+        "ticker": "TW",
         "sentiment": "negative",
-        "sentiment_reasoning": "CME Group may face near-term cyclical headwinds."
+        "sentiment_reasoning": "TW shows weaker value metrics with a Zacks Rank #3 (Hold), higher forward P/E ratio of 30.37, higher PEG ratio of 1.89, higher P/B ratio of 3.91, and a Value grade of F, making it less attractive for value investors compared to its peer."
       }
     ]
   }

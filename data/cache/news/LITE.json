@@ -1,314 +1,372 @@
 [
   {
-    "id": "f0dbcb216bcadae82a27124809349e4c7be52b827e2e3e0fa4eb08e51242bff0",
+    "id": "e4e686dfeae2819806af894d8653c48086079d7ed5abdf54ad2bd3a2fb925a96",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Nasdaq 100 Tumbles Over 3%, Marvell Crashes 12%: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-06-09T17:26:33Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/06/53097400/nasdaq-100-craters-marvell-sinks-ai-rally-at-risk-markets-tuesday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Halper Sadeh LLC is Investigating Whether BILL, SHLS, RSSS, LITE are Obtaining Fair Deals for their Shareholders",
+    "author": "Na",
+    "published_utc": "2026-12-20T20:48:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/20/3424831/0/en/halper-sadeh-llc-is-investigating-whether-bill-shls-rsss-lite-are-obtaining-fair-deals-for-their-shareholders.html",
     "tickers": [
-      "IWM",
-      "COHR",
-      "MRVL",
-      "LITE",
-      "SMCI",
-      "SJM",
-      "DKNG",
-      "NUVL"
+      "BILL",
+      "SHLS",
+      "RSSS",
+      "LITE"
     ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/06/09/Wall-Street-sign--market-down.jpeg",
-    "description": "U.S. stocks declined sharply on Tuesday as investors rotated out of high-flying chip and AI stocks. The Nasdaq 100 fell 3.3%, the S&P 500 dropped 1.6%, and the Russell 2000 fell 1.3%. Oil prices collapsed 6% following a halt in Israel-Iran strikes. Markets are now pricing in a potential Fed rate hike by October rather than cuts, pressuring richly valued tech stocks. Semiconductor and optical companies led losses, while defensive and financial sectors provided some cushion.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/54cbaf70-16fe-4ac1-8956-c2d21ff8ae45",
+    "description": "Halper Sadeh LLC, an investor rights law firm, is investigating whether the proposed sales of BILL Holdings, Shoals Technologies, Research Solutions, and Lumentum Holdings are fair to shareholders. The firm says the deals may violate federal securities laws or breach fiduciary duties, and that insiders may gain substantial benefits or deal terms may limit competing offers. BILL is being sold to TPG for $63.25 per share, Shoals to Array Technologies for 1.6931 Array shares per share, Research Solutions to KnowledgeWorks Global for $3.25 per share in cash, and Lumentum to Marvell Technology for 4.500 Marvell shares per share, with Lumentum holders owning about 33% of the combined company. Shareholders are invited to contact the firm about their rights, on a contingent fee basis.",
     "keywords": [
-      "stock market decline",
-      "technology selloff",
-      "semiconductor weakness",
-      "AI stocks",
-      "Federal Reserve",
-      "rate hike expectations",
-      "oil prices",
-      "profit-taking"
+      "Halper Sadeh LLC",
+      "shareholder investigation",
+      "fair deal",
+      "merger",
+      "acquisition",
+      "fiduciary duty",
+      "securities fraud",
+      "BILL Holdings",
+      "Shoals Technologies",
+      "Research Solutions",
+      "Lumentum Holdings",
+      "TPG",
+      "Array Technologies",
+      "KnowledgeWorks Global",
+      "Marvell Technology"
     ],
     "insights": [
       {
-        "ticker": "IWM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 1.3% after an early advance, experiencing downward pressure alongside broader market decline"
+        "ticker": "BILL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article only reports that Halper Sadeh is investigating the $63.25 per share sale to TPG for possible securities violations or fiduciary breaches. No wrongdoing has been established, so the sentiment is neutral."
       },
       {
-        "ticker": "COHR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Crashed 15.2% as part of profit-taking in AI-optical and data center infrastructure names"
+        "ticker": "SHLS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article reports an inquiry into whether the sale to Array Technologies at 1.6931 Array shares per Shoals share is fair. The inquiry is unproven, so the sentiment is neutral."
       },
       {
-        "ticker": "MRVL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 12.1% due to profit-taking after enormous year-to-date gains in semiconductor sector"
+        "ticker": "RSSS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article reports an investigation into the $3.25 per share cash sale to KnowledgeWorks Global. It presents allegations only, not findings, so the sentiment is neutral."
       },
       {
         "ticker": "LITE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 11.8% alongside other semiconductor and optical companies experiencing broad selloff"
-      },
-      {
-        "ticker": "SMCI",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 11.8% as part of profit-taking in data center infrastructure stocks"
-      },
-      {
-        "ticker": "SJM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 11.2% after beating earnings expectations with $2.77 EPS vs $2.66 consensus"
-      },
-      {
-        "ticker": "DKNG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 7.9% on expansion into prediction markets and UBS price-target hike to $49"
-      },
-      {
-        "ticker": "NUVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Soared after GSK agreed to acquire the company for $10.6 billion or $124 per share in cash"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article reports an investigation into the sale to Marvell Technology for 4.500 Marvell shares per Lumentum share, noting Lumentum holders will own about 33% of the combined company. The concerns are unverified, so the sentiment is neutral."
       }
     ]
   },
   {
-    "id": "9d0feb4bebd71737bf4d63d5f9a8095fd2cddb90b582ac9f0974f905790e9ae8",
+    "id": "6f82f2d6f719a833653d82ae8a546fde01676d4f03e3c2e6c0e690d78c538cd9",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Prediction: This Will Be the Next Supercycle After AI Memory. 1 Stock to Buy Now Before It Surges Another 100%.",
-    "author": "Micah Zimmerman",
-    "published_utc": "2026-06-05T21:29:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/05/predict-next-supercycle-ai-memory-buy-stock/?source=iedfolrf0000001",
+    "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Accelerant Holdings (NYSE: ARX)",
+    "author": "Juan Monteverde",
+    "published_utc": "2026-12-20T17:13:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/20/3424825/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-accelerant-holdings-nyse-arx.html",
     "tickers": [
-      "LITE",
-      "NVDA"
+      "ARX",
+      "BRZE",
+      "SHLS",
+      "RSSS",
+      "BILL",
+      "LITE"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F872389%2Fgettyimages-2188818713.jpg&w=1200&op=resize",
-    "description": "Silicon photonics is emerging as the next critical bottleneck in AI infrastructure after high-bandwidth memory. Lumentum Holdings, backed by Nvidia's $2 billion investment and a multibillion-dollar purchase commitment, is positioned to lead this market. The company's new North Carolina manufacturing facility for optical devices is expected to ramp production by mid-2028, potentially driving another 100% stock surge despite already gaining 1,110% over the past year.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/24626dc5-f31d-44f3-bc2e-52e339e1a9d1",
+    "description": "A law firm announced an investigation into Accelerant Holdings (NYSE: ARX) over its proposed sale to Thoma Bravo, under which shareholders would receive $20.25 in cash per share. The firm is asking whether the deal is fair and soliciting shareholders. The release also announces a similar investigation of Braze, Inc. (NASDAQ: BRZE) and a continued review of a merger involving SHLS, RSSS, BILL and LITE. No deal details are given for those last two matters.",
     "keywords": [
-      "silicon photonics",
-      "AI infrastructure",
-      "optical interconnect",
-      "high-bandwidth memory",
-      "supply chain",
-      "indium phosphide",
-      "AI transceivers"
+      "Accelerant Holdings",
+      "ARX",
+      "Thoma Bravo",
+      "shareholder investigation",
+      "merger",
+      "cash acquisition",
+      "$20.25 per share",
+      "Braze",
+      "BRZE",
+      "SHLS",
+      "RSSS",
+      "BILL",
+      "LITE",
+      "class action"
     ],
     "insights": [
       {
-        "ticker": "LITE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strategic $2 billion investment from Nvidia, multibillion-dollar purchase commitment, new manufacturing facility in North Carolina, positioned at the center of optical networking build-out for AI, and significant growth potential as silicon photonics market expands from $3.6B (2026) to $15.7B (2033)."
+        "ticker": "ARX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The company is the subject of a proposed $20.25 per share cash sale to Thoma Bravo. The article is a law firm solicitation that only says it is investigating whether the deal is fair. It gives no evidence of wrongdoing or of the deal's merits, so the sentiment is neutral."
       },
       {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Making strategic investments in supply chain infrastructure for critical AI components, demonstrating confidence in optical interconnect technology as essential to future AI scaling, and securing long-term supplier relationships ahead of demand surge."
+        "ticker": "BRZE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Braze is named only in the headline of a separate law firm investigation announcement. The article gives no details about the matter, so there is no basis for a positive or negative view."
+      },
+      {
+        "ticker": "SHLS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "SHLS is named in a merger that a law firm is reviewing. The article gives no details about the transaction or any concerns, so the sentiment is neutral."
+      },
+      {
+        "ticker": "RSSS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "RSSS is named in a merger that a law firm is reviewing. The article gives no details about the transaction or any concerns, so the sentiment is neutral."
+      },
+      {
+        "ticker": "BILL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "BILL is named in a merger that a law firm is reviewing. The article gives no details about the transaction or any concerns, so the sentiment is neutral."
+      },
+      {
+        "ticker": "LITE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "LITE is named in a merger that a law firm is reviewing. The article gives no details about the transaction or any concerns, so the sentiment is neutral."
       }
     ]
   },
   {
-    "id": "bd057cb156fb71e0c8d1a7e6bf0b0026c9dcbdfd27572642e76094f1386cffab",
+    "id": "a2c5e18d0bd14a5ea51a429abe7642ae2dcabc63d400e0b8a4f62a94fd1263fd",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "The Hidden Nvidia Trade Nobody on Wall Street Is Talking About",
-    "author": "Harsh Chauhan",
-    "published_utc": "2026-06-05T18:23:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/05/the-hidden-nvidia-trade-nobody-on-wall-street-is-t/?source=iedfolrf0000001",
+    "title": "ACT NOW - The M&A Class Action Firm Continues to Investigate the Merger \u2013 SHLS, RSSS, BILL and LITE - IS IT A FAIR DEAL FOR YOU?",
+    "author": "Juan Monteverde, Esq.",
+    "published_utc": "2026-12-20T00:19:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/20/3424801/0/en/act-now-the-m-a-class-action-firm-continues-to-investigate-the-merger-shls-rsss-bill-and-lite-is-it-a-fair-deal-for-you.html",
     "tickers": [
-      "NVDA",
-      "COHR",
+      "SHLS",
+      "ARRY",
+      "RSSS",
+      "BILL",
+      "TPG",
+      "CPAY",
       "LITE",
       "MRVL"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F871873%2Fnvidia-headquarters-outside-with-black-nvidia-sign-with-nvidia-logo.jpg&w=1200&op=resize",
-    "description": "Nvidia is making strategic investments in AI infrastructure companies including Lumentum, Coherent, and Marvell Technology to secure supply chains and expand its AI hardware ecosystem. These investments in optical networking and custom AI processors position Nvidia to maintain dominance in the AI semiconductor space while potentially generating profitable returns.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/24626dc5-f31d-44f3-bc2e-52e339e1a9d1",
+    "description": "Monteverde & Associates PC is investigating whether the proposed deals for four companies are fair to shareholders. Shoals Technologies shareholders would receive 1.6931 Array Technologies shares per share. Research Solutions shareholders would receive $3.25 in cash per share from KnowledgeWorks Global. BILL Holdings shareholders would receive $63.25 in cash per share in a sale to affiliates of TPG and Corpay. Lumentum shareholders would receive 4.500 Marvell shares per share. The firm is soliciting shareholders for potential claims, and the article does not make any determination on deal fairness.",
     "keywords": [
-      "Nvidia",
-      "AI infrastructure",
-      "optical networking",
-      "strategic investments",
-      "AI chips",
-      "supply chain control",
-      "custom processors"
+      "merger investigation",
+      "shareholder rights",
+      "Shoals Technologies",
+      "Array Technologies",
+      "Research Solutions",
+      "KnowledgeWorks Global",
+      "BILL Holdings",
+      "TPG",
+      "Corpay",
+      "Lumentum",
+      "Marvell Technology",
+      "deal fairness",
+      "securities class action",
+      "share exchange",
+      "cash acquisition"
     ],
     "insights": [
       {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Article highlights Nvidia's strategic investments to control AI infrastructure supply chain, strong growth trajectory, undervalued PEG ratio of 0.69, and dominant position in AI semiconductor market with future growth potential."
+        "ticker": "SHLS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shareholders are to receive 1.6931 Array shares per Shoals share under the proposed merger. The article only says the deal is under investigation for fairness and does not assess its value or outcome, so the sentiment is neutral."
       },
       {
-        "ticker": "COHR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Received $2 billion investment from Nvidia, manufactures critical optical networking components with strong demand, 444% stock gains over past year, and McKinsey estimates 40-60% supply shortage through 2027 supporting price increases."
+        "ticker": "ARRY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Array is the acquirer in the proposed merger with Shoals. The article gives no information on its financial performance or the deal's effect on its business, so the sentiment is neutral."
+      },
+      {
+        "ticker": "RSSS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The company is being sold to KnowledgeWorks Global for $3.25 in cash per share. The article says the deal's fairness is under review without reaching a conclusion, so the sentiment is neutral."
+      },
+      {
+        "ticker": "BILL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "BILL shareholders are to receive $63.25 in cash per share in a sale to affiliates of TPG and Corpay. The article only notes that the fairness of the deal is being investigated, so the sentiment is neutral."
+      },
+      {
+        "ticker": "TPG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "TPG is one of the buyers in the proposed acquisition of BILL Holdings. The article provides no information on its performance or motives, so the sentiment is neutral."
+      },
+      {
+        "ticker": "CPAY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Corpay is a buyer, alongside TPG, in the proposed acquisition of BILL Holdings. The article gives no performance data, so the sentiment is neutral."
       },
       {
         "ticker": "LITE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Received $2 billion investment from Nvidia, produces essential optical networking and photonics components, over 1,100% stock gains in past year, and plans new fabrication facility to increase capacity following Nvidia's investment."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Lumentum shareholders are to receive 4.500 Marvell shares per Lumentum share in the proposed sale. The article only states that the deal is under fairness review, so the sentiment is neutral."
       },
       {
         "ticker": "MRVL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Received $2 billion Nvidia investment, designs custom AI processors with strong demand, raised full-year guidance with 40% revenue increase expected, 45% growth projected next fiscal year, and CEO Jensen Huang suggested potential for $1 trillion valuation."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Marvell is the acquirer of Lumentum in the proposed transaction. The article offers no information on its performance or the deal's impact, so the sentiment is neutral."
       }
     ]
   },
   {
-    "id": "638ed2d7f1065df9a4784ad537e862055fdbaa00639a983559dd5a449f18111e",
+    "id": "4013243d6df7c4cc68bda52da6cc2bcf73b49360ceda6952ee836145e271f3b7",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Nvidia Sends a Message With RTX Spark\u2014This Is What It Says",
-    "author": "Thomas Hughes",
-    "published_utc": "2026-06-05T12:11:00Z",
-    "article_url": "https://www.investing.com/analysis/nvidia-sends-a-message-with-rtx-sparkthis-is-what-it-says-200681599",
+    "title": "The Top Stocks to Double Up on for 2027",
+    "author": "Geoffrey Seiler",
+    "published_utc": "2026-12-19T15:50:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/19/the-top-stocks-to-double-up-on-for-2027-amd-mrvl/?source=iedfolrf0000001",
     "tickers": [
-      "NVDA",
-      "INTC",
       "AMD",
       "MRVL",
       "LITE",
-      "COHR",
-      "GLW"
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "NET",
+      "AMZN",
+      "MSFT",
+      "META",
+      "METAM"
     ],
-    "amp_url": "https://m.investing.com/analysis/nvidia-sends-a-message-with-rtx-sparkthis-is-what-it-says-200681599?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Nvidia unveiled the RTX Spark, a superchip combining Blackwell RTX graphics, Arm CPU cores, and an NPU for personal computers, marking the company's entry into the PC market. The chip delivers petaflop AI computing power and unified memory for local AI applications. Analysts view this as part of Nvidia's broader strategy to dominate AI across all layers\u2014data centers, edge, PCs, and IoT\u2014with strong revenue growth expected and price targets reaching $500 within 12 months.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F921b7b3d464cb345a2dd449fef6247475b7013b3-4739x2666.jpg&w=1200&op=resize",
+    "description": "The article recommends doubling down on Advanced Micro Devices (AMD) and Marvell Technology (MRVL) heading into 2027. AMD, up over 90% this year, is pitched as a leader in the growing server CPU market for agentic AI, with GPU deals with OpenAI, Meta, and Anthropic and early moves into physical AI and robotics, trading at a 23x forward P/E. Marvell, up over 75% this year, is positioned in custom AI chips and optical networking, with its pending Lumentum acquisition expected to create an optical powerhouse and projected revenue of $115 billion by 2031, trading at a 17.5x forward P/E. The author sees both as reasonably valued growth stocks.",
     "keywords": [
-      "RTX Spark",
-      "AI computing",
-      "PC market",
-      "superchip",
-      "semiconductor supercycle",
-      "petaflop",
-      "edge computing",
-      "IoT"
+      "AMD",
+      "Marvell Technology",
+      "server CPU",
+      "agentic AI",
+      "custom AI chips",
+      "optical networking",
+      "GPU",
+      "Lumentum acquisition",
+      "forward P/E",
+      "semiconductors",
+      "physical AI",
+      "2027 stock picks"
     ],
     "insights": [
       {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Nvidia is expanding into the lucrative PC market with RTX Spark, commanding AI across all computing layers. Strong revenue outlook, robust cash flow, analyst consensus Buy rating with 94% buy-side bias, and price targets up to $500 indicate significant growth potential."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Intel faces direct competition from Nvidia's RTX Spark entry into the PC market, where Intel and AMD currently command 100% of the market. This disruption threatens Intel's market share in personal computing."
-      },
-      {
         "ticker": "AMD",
-        "sentiment": "negative",
-        "sentiment_reasoning": "AMD, like Intel, faces competitive pressure from Nvidia's RTX Spark chip entering the PC market, potentially disrupting their current market dominance in personal computing."
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article cites a large server CPU opportunity projected at $220 billion by 2030, a major win as the processor in Alphabet's TPU architecture, big GPU deals with OpenAI, Meta, and Anthropic, and a reasonable 23x forward P/E, all of which support a 'double up' recommendation."
       },
       {
         "ticker": "MRVL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Nvidia has invested in Marvell Technology with a silicon-photonics collaboration, positioning Marvell as a beneficiary of Nvidia's strategy to solve data-movement bottlenecks and advance optical technology."
+        "sentiment_reasoning": "The author highlights strong projected growth in custom AI chips (expected to more than triple to over $12 billion in fiscal 2029), a leading position in optical networking, a pending Lumentum deal, and a forward P/E of 17.5x, supporting a 'double up' call."
       },
       {
         "ticker": "LITE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Lumentum benefits from Nvidia's photonics bets as part of the company's strategy to address data-movement challenges and advance optical technology infrastructure."
+        "sentiment_reasoning": "The pending acquisition by Marvell is described as creating an optical powerhouse with high-powered lasers that support the market's shift from copper to optical networks."
       },
       {
-        "ticker": "COHR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Coherent is positioned to benefit from Nvidia's photonics investments aimed at solving data-movement bottlenecks and advancing optical technology solutions."
+        "ticker": "GOOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is mentioned as a customer relationship: AMD won a processor role in its TPU architecture over its in-house CPU, and Marvell has a custom chip deal tied to its TPU ecosystem. The article does not give a direct view on Alphabet stock."
       },
       {
-        "ticker": "GLW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Corning benefits from Nvidia's photonics strategy and optical technology bets designed to address infrastructure challenges in the AI computing ecosystem."
+        "ticker": "GOOGL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is mentioned as a customer relationship: AMD won a processor role in its TPU architecture over its in-house CPU, and Marvell has a custom chip deal tied to its TPU ecosystem. The article does not give a direct view on Alphabet stock."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is mentioned as a customer relationship: AMD won a processor role in its TPU architecture over its in-house CPU, and Marvell has a custom chip deal tied to its TPU ecosystem. The article does not give a direct view on Alphabet stock."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is mentioned as a customer relationship: AMD won a processor role in its TPU architecture over its in-house CPU, and Marvell has a custom chip deal tied to its TPU ecosystem. The article does not give a direct view on Alphabet stock."
+      },
+      {
+        "ticker": "NET",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cloudflare is cited as the reported counterparty in an $8.6 billion AMD CPU deal, a fact reported without a stated opinion on the company itself."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Amazon is mentioned as a customer of Marvell's custom chip IP for its Trainium chips, without a direct assessment of Amazon's stock."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is noted as a partner that Marvell helped develop its Maia AI accelerator, with no direct judgment on Microsoft's stock."
+      },
+      {
+        "ticker": "META",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Meta is cited as one of the GPU deal partners with AMD worth over $100 billion, a relationship mentioned without an opinion on Meta's shares."
+      },
+      {
+        "ticker": "METAM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Meta is cited as one of the GPU deal partners with AMD worth over $100 billion, a relationship mentioned without an opinion on Meta's shares."
       }
     ]
   },
   {
-    "id": "be1d0c05361d9ec5bc3ae5a890eac1684a49bd0cc0eaadaec5380d66a86511bb",
+    "id": "7711a90097ac524d56e0df24dda783224e1649eb4eb72e36deb4f28e321f7986",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Meta\u2019s AI Monetization Model Sets the Standard for Hyperscaler Capex",
-    "author": "Opeyemi Babalola",
-    "published_utc": "2026-06-03T09:17:00Z",
-    "article_url": "https://www.investing.com/analysis/metas-ai-monetization-model-sets-the-standard-for-hyperscaler-capex-200681424",
+    "title": "AI Datacenter Demand Powers Coherent's Record Revenue Growth",
+    "author": "Na",
+    "published_utc": "2026-12-18T16:27:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048051/ai-datacenter-demand-powers-coherent-s-record-revenue-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3048051",
     "tickers": [
-      "META",
-      "GOOG",
-      "GOOGL",
-      "AVGO",
-      "CLS",
+      "COHR",
       "LITE",
-      "NVDA"
+      "FN"
     ],
-    "amp_url": "https://m.investing.com/analysis/metas-ai-monetization-model-sets-the-standard-for-hyperscaler-capex-200681424?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Meta's AI-driven ad ranking delivers four times the revenue impact of increased ad load, with Q4 2025 ad revenue up 24% YoY. The company's incremental return on invested capital for AI investments exceeds 20%, validating aggressive capex expansion to $125-145B in 2026. Google's $80B additional AI investment announcement benefits TPU supply chain partners including Broadcom, Celestica, and Lumentum. The broader hyperscaler cohort is projected to spend over $600B on infrastructure in 2026, with 75% targeting AI specifically.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/a9/209.jpg",
+    "description": "Coherent Corp. (COHR) reported record fiscal Q1 2027 revenue of $2.37 billion, up 50% year over year, driven by a 79% surge in datacenter and communications revenue to $1.95 billion as AI infrastructure fuels demand for optical connectivity. Industrial revenue fell 14.8% largely due to divestitures. Management expects scale-across and datacenter interconnect revenue to roughly double by end of calendar 2027, and a roughly $20 billion, five-year PhotonLink agreement is expected to ramp in early 2028. Q2 guidance is $2.55-$2.75 billion. Peers Lumentum (LITE) and Fabrinet (FN) also posted strong growth. COHR carries a Zacks Rank #1 (Strong Buy), though its valuation is above the industry average and elevated capex and AI dependence are noted risks.",
     "keywords": [
-      "AI monetization",
-      "capital expenditure",
-      "hyperscalers",
+      "Coherent Corp",
+      "COHR",
+      "optical connectivity",
       "AI infrastructure",
-      "return on invested capital",
-      "TPU supply chain",
-      "data center",
-      "AI advertising"
+      "datacenter",
+      "PhotonLink",
+      "fiscal Q1 2027",
+      "revenue growth",
+      "Lumentum",
+      "Fabrinet",
+      "Zacks Rank",
+      "transceivers"
     ],
     "insights": [
       {
-        "ticker": "META",
+        "ticker": "COHR",
         "sentiment": "positive",
-        "sentiment_reasoning": "Demonstrated strong AI monetization with 24% YoY ad revenue growth, 4x revenue impact from AI-driven ad ranking, and incremental ROIC above 20%. Significantly increased capex guidance to $125-145B for 2026, validating confidence in AI deployment returns."
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Announced additional $80B AI investment with capex budget projected at $175-185B for 2026. Google Cloud operating income surged 85% with margins expanding to 23.7%, demonstrating ability to self-fund infrastructure build and compete on both consumer and enterprise sides."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Announced additional $80B AI investment with capex budget projected at $175-185B for 2026. Google Cloud operating income surged 85% with margins expanding to 23.7%, demonstrating ability to self-fund infrastructure build and compete on both consumer and enterprise sides."
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "AI semiconductor revenue reached $8.4B in Q1 FY2026 (up 106% YoY) with guidance of $10.7B for Q2. Secured long-term TPU supply agreement with Google through 2031, with TPU-related shipments accounting for ~78% of ASIC revenue."
-      },
-      {
-        "ticker": "CLS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Handles system-level board and rack assembly for Google's AI server deployments. Benefits directly from Google's escalating capex commitment and TPU supply chain expansion."
+        "sentiment_reasoning": "Record revenue up 50% year over year, datacenter and communications revenue up 79%, strong guidance for Q2 and pro forma growth above 60%, a large long-term PhotonLink agreement, and a Zacks Rank #1 with rising estimates. Offsetting concerns are a premium valuation, elevated capital spending, and dependence on AI infrastructure spending."
       },
       {
         "ticker": "LITE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Supplies optical transceivers and components for Google's datacenter-scale cluster systems. Positioned to benefit from increased infrastructure spending as hyperscalers expand AI data center capacity."
+        "sentiment_reasoning": "First-quarter fiscal 2027 revenue surged 136.5% year over year to $1.26 billion, with guidance of $1.575-$1.625 billion for the next quarter and growing demand for optical circuit switches."
       },
       {
-        "ticker": "NVDA",
+        "ticker": "FN",
         "sentiment": "positive",
-        "sentiment_reasoning": "CEO Jensen Huang validated Meta's AI deployment efficiency and endorsed the broader capex cycle. Noted that agentic AI compute requirements have risen 1,000% compared to generative AI, suggesting sustained demand for infrastructure investment."
+        "sentiment_reasoning": "Record first-quarter fiscal 2027 revenue of $1.47 billion, up 51% year over year, with second-quarter guidance of $1.6-$1.65 billion and favorable positioning in optical manufacturing for AI infrastructure."
       }
     ]
   }

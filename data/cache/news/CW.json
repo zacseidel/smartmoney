@@ -1,322 +1,345 @@
 [
   {
-    "id": "eaf9a23273c948fae1e2420c945d2e3ffbafc7fc81f6420b4754bb320d9a45ae",
+    "id": "95a5190dd9a3a815c9c07d8b8c40e1862035db2e37f230f05b6401881c61ce51",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Forget Tech: These 3 Funds Yield 11% and They\u2019re Just Getting Started",
-    "author": "Brett Owens",
-    "published_utc": "2026-05-12T12:32:00Z",
-    "article_url": "https://www.investing.com/analysis/forget-tech-these-3-funds-yield-11-and-theyre-just-getting-started-200680131",
+    "title": "Airborne Situational Awareness Systems Market Forecast to Grow from $6.49 Billion (2026) to $8.51 Billion by 2030, Profiling Boeing, Lockheed Martin, Northrop Grumman & 18 Other Key Players",
+    "author": "Na",
+    "published_utc": "2026-12-23T14:57:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/23/3426868/28124/en/airborne-situational-awareness-systems-market-forecast-to-grow-from-6-49-billion-2026-to-8-51-billion-by-2030-profiling-boeing-lockheed-martin-northrop-grumman-18-other-key-players.html",
     "tickers": [
-      "TXN",
-      "MA",
+      "LMT",
+      "BA",
+      "BApA",
+      "NOC",
+      "RTX",
+      "EADSY",
+      "GD",
+      "LHX",
+      "ESLT",
+      "TDY",
+      "HON",
       "CW",
-      "DE",
-      "ET",
-      "ETpI",
-      "OKE",
-      "MTZ",
-      "AGX",
-      "CEG",
-      "GEV"
+      "BAESY",
+      "FINMY",
+      "SAABY",
+      "HAGHY"
     ],
-    "amp_url": "https://m.investing.com/analysis/forget-tech-these-3-funds-yield-11-and-theyre-just-getting-started-200680131?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "As tech stocks dominate market gains, contrarian investors can capitalize on discounted closed-end funds offering yields up to 11.8%. Three funds\u2014Gabelli Equity Trust (GAB), DoubleLine Income Solutions Fund (DSL), and NXG Nextgen Infrastructure Income Fund (NXG)\u2014provide diversified exposure to stocks, bonds, and infrastructure while trading at significant discounts to net asset value.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "A ResearchAndMarkets.com report projects the global airborne situational awareness systems market to grow from $6.04 billion in 2025 to $6.49 billion in 2026 (7.4% annual growth) and reach $8.51 billion by 2030 (7.0% CAGR). Growth is driven by rising defense spending, demand for multi-sensor data fusion, AI-enabled surveillance, and unmanned aircraft deployments. North America led the market in 2025, while Asia-Pacific is expected to grow fastest. The article cites Lockheed Martin's July 2025 AI-powered synthetic aperture radar demonstration and India's partnership to develop an airborne surveillance aircraft with AI Engineering Services Limited and Adani Defence & Aerospace.",
     "keywords": [
-      "closed-end funds",
-      "dividend yield",
-      "tech underperformance",
-      "value investing",
-      "infrastructure",
-      "high-yield bonds",
-      "market breadth"
+      "airborne situational awareness",
+      "market forecast",
+      "defense spending",
+      "sensor fusion",
+      "AI-enabled surveillance",
+      "unmanned aerial vehicles",
+      "threat detection",
+      "synthetic aperture radar",
+      "North America",
+      "Asia-Pacific",
+      "military expenditure",
+      "ISR"
     ],
     "insights": [
       {
-        "ticker": "TXN",
+        "ticker": "LMT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article highlights Lockheed Martin's July 2025 demonstration of an AI-powered synthetic aperture radar with automatic target recognition, a technology that supports faster decisions, all-weather surveillance, and collaborative combat aircraft, reflecting innovation strength in a growing market."
+      },
+      {
+        "ticker": "BA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Boeing is listed as a key profiled player in a market forecast to grow at a 7.0% CAGR, with rising defense budgets and modernization supporting demand, though the article gives no Boeing-specific developments."
+      },
+      {
+        "ticker": "BApA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Boeing is listed as a key profiled player in a market forecast to grow at a 7.0% CAGR, with rising defense budgets and modernization supporting demand, though the article gives no Boeing-specific developments."
+      },
+      {
+        "ticker": "NOC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Northrop Grumman is named as a key profiled player in an expanding market driven by defense spending and ISR modernization, though the article provides no company-specific developments."
+      },
+      {
+        "ticker": "RTX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "RTX is listed among featured companies in a market projected to grow substantially through 2030 on defense and surveillance demand, with no company-specific news in the article."
+      },
+      {
+        "ticker": "EADSY",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as GAB holding; represents minimal tech exposure in fund portfolio"
+        "sentiment_reasoning": "Airbus is listed as a featured company without specific developments in the article, so the sentiment is neutral."
+      },
+      {
+        "ticker": "GD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "General Dynamics is listed as a featured company with no company-specific information in the article."
+      },
+      {
+        "ticker": "LHX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "L3Harris is listed as a featured company with no company-specific information in the article."
+      },
+      {
+        "ticker": "ESLT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Elbit Systems is listed as a featured company with no company-specific information in the article."
+      },
+      {
+        "ticker": "TDY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Teledyne is listed as a featured company with no company-specific information in the article."
+      },
+      {
+        "ticker": "HON",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Honeywell is listed as a featured company with no company-specific information in the article."
+      },
+      {
+        "ticker": "CW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Curtiss-Wright is listed as a featured company with no company-specific information in the article."
+      },
+      {
+        "ticker": "BAESY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "BAE Systems is listed as a featured company with no company-specific information in the article."
+      },
+      {
+        "ticker": "FINMY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Leonardo is listed as a featured company with no company-specific information in the article."
+      },
+      {
+        "ticker": "SAABY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Saab is listed as a featured company with no company-specific information in the article."
+      },
+      {
+        "ticker": "HAGHY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "HENSOLDT is listed as a featured company with no company-specific information in the article."
+      }
+    ]
+  },
+  {
+    "id": "605767dfcb650bc9a07163be2f5f478cdf4a09847db0383ee3285c9e6dc6792e",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Why Is TransDigm (TDG) Up 2.7% Since Last Earnings Report?",
+    "author": "Na",
+    "published_utc": "2026-12-10T15:30:06Z",
+    "article_url": "https://www.zacks.com/stock/news/3044072/why-is-transdigm-tdg-up-2-7-since-last-earnings-report?cid=CS-ZC-FT-realtime_blog-3044072",
+    "tickers": [
+      "TDG",
+      "CW"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default247.jpg",
+    "description": "TransDigm Group reported fourth-quarter fiscal 2026 adjusted EPS of $12.44, beating the Zacks Consensus Estimate by 2.4%, and sales rose 23% year over year to $2.99 billion, with organic growth of 14%. Gross and EBITDA margins contracted, and net interest expense climbed 27.6% amid higher debt. The company completed the $1.07 billion Prince & Izant acquisition, issued $3 billion of senior secured notes, repurchased about $1.8 billion of 2028 notes, and returned $943 million to shareholders. Fiscal 2027 guidance calls for net sales of $11.95-$12.15 billion and adjusted EPS of $47.09-$47.94, though the Zacks consensus sits above the EPS guidance. Estimates have trended downward, and TDG holds a Zacks Rank #3 (Hold). Peer Curtiss-Wright, also rated Zacks Rank #2 (Buy), was flat over the past month with EPS up 15.8% year over year expected.",
+    "keywords": [
+      "TransDigm Group",
+      "TDG",
+      "Zacks Rank",
+      "earnings",
+      "aerospace and defense",
+      "fiscal 2027 outlook",
+      "Prince & Izant acquisition",
+      "senior secured notes",
+      "share repurchase",
+      "estimate revisions",
+      "Curtiss-Wright",
+      "margin pressure"
+    ],
+    "insights": [
+      {
+        "ticker": "TDG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Q4 adjusted EPS and sales beat consensus and fiscal 2027 sales guidance exceeds consensus, but margins contracted, interest and tax expenses rose, GAAP net income declined, consensus EPS for fiscal 2027 is above company guidance, estimates are trending downward, and the Zacks Rank is #3 (Hold) with an expected in-line return."
+      },
+      {
+        "ticker": "CW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue grew 9.6% year over year and EPS rose from $3.40 to $3.94, with current-quarter EPS expected to rise 15.8%. It holds a Zacks Rank #2 (Buy), though its stock gained only 0.3% over the past month and consensus slipped 0.3%."
+      }
+    ]
+  },
+  {
+    "id": "56f062bc268f3f36730db860d66fcf1361240fcda4a55ec91b8b5c9c7e9bee9a",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "NuScale Loses Romania Project: Can Its U.S. Growth Drive a Recovery?",
+    "author": "Na",
+    "published_utc": "2026-12-10T14:56:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3044031/nuscale-loses-romania-project-can-its-u-s-growth-drive-a-recovery?cid=CS-ZC-FT-analyst_blog|company_news_energy_sector-3044031",
+    "tickers": [
+      "SMR",
+      "CW",
+      "NXE"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/0c/195.jpg",
+    "description": "NuScale Power (SMR) shares fell about 4.7% after Romania's Nuclearelectrica discontinued its plan for a six-module, roughly 462 MW plant in Doicesti, citing missed deadlines on risk allocation and contractual commitments. Management's refusal to accept unfavorable terms is viewed as financial discipline. Prospects remain supported by a potential 6 GW U.S. program with TVA through exclusive partner ENTRA1 Energy, NRC-approved 50 MW and 77 MW designs, manufacturing progress with Doosan Enerbility, and $1.86 billion in cash with no debt at the end of Q3 2026. Key risks include ongoing cash burn and the lack of firm reactor orders. SMR holds a Zacks Rank #2 (Buy), and the article also highlights Curtiss-Wright and NexGen Energy as other Zacks Rank #2 nuclear-related picks.",
+    "keywords": [
+      "NuScale Power",
+      "small modular reactors",
+      "Nuclearelectrica",
+      "Romania",
+      "Doicesti",
+      "ENTRA1 Energy",
+      "Tennessee Valley Authority",
+      "nuclear energy",
+      "NRC approval",
+      "Doosan Enerbility",
+      "Zacks Rank",
+      "liquidity",
+      "AI data centers"
+    ],
+    "insights": [
+      {
+        "ticker": "SMR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The loss of the Romanian project and the 4.7% share decline are negatives, but the article points to strong U.S. deployment potential, NRC-approved designs, manufacturing progress, a debt-free balance sheet with $1.86 billion in liquidity, and a Zacks Rank #2 (Buy). Ongoing cash burn and no firm reactor orders offset these positives, leaving a balanced view."
+      },
+      {
+        "ticker": "CW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article cites a Zacks Rank #2 (Buy) and a Zacks Consensus Estimate indicating 17.4% year-over-year earnings growth for 2026."
+      },
+      {
+        "ticker": "NXE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article cites a Zacks Rank #2 (Buy) and a Zacks Consensus Estimate indicating 45.8% year-over-year earnings growth for 2026, tied to rising nuclear energy demand."
+      }
+    ]
+  },
+  {
+    "id": "5ece4c13684929c19efad1a213ccb52e380037513be5de2b9a368926d1b04df5",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell",
+    "author": "Mark Vickery",
+    "published_utc": "2026-12-03T21:26:00Z",
+    "article_url": "https://www.zacks.com/commentary/3039244/top-analyst-reports-for-eli-lilly-mastercard-marvell?cid=CS-ZC-FT-research_daily-3039244",
+    "tickers": [
+      "LLY",
+      "MA",
+      "MRVL",
+      "OVLY",
+      "SPRU",
+      "VG",
+      "CAH",
+      "CW"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/c7/282.jpg",
+    "description": "Zacks Research Daily highlights new research on 16 major stocks, including Eli Lilly, Mastercard, Marvell Technology, and microcaps Oak Valley Bancorp and Spruce Power. Eli Lilly is viewed positively on strong GLP-1 demand and pipeline progress, though pricing pressure and GLP-1 competition are headwinds. Mastercard gets a Neutral rating due to its scalable network and growth in electronic payments, offset by rebate pressures, merchant litigation, and a premium valuation. Marvell is viewed positively on AI infrastructure demand, tempered by customer concentration, margin pressure, and the Lumentum acquisition. Oak Valley is viewed positively on loan growth and a low-cost deposit base, with concerns about commercial real estate exposure and rising expenses. Spruce Power is viewed negatively given going-concern doubt, heavy debt, and weak credit revenues. Other noted stocks include Venture Global, Cardinal Health, and Curtiss-Wright.",
+    "keywords": [
+      "Zacks Research Daily",
+      "equity research",
+      "Eli Lilly",
+      "GLP-1",
+      "Mastercard",
+      "Marvell Technology",
+      "AI infrastructure",
+      "Oak Valley Bancorp",
+      "Spruce Power",
+      "microcap stocks",
+      "going concern",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "LLY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry over the past year (+39.8% vs. +29.9%). Strong demand for Mounjaro and Zepbound, a promising obesity pill, pipeline progress, and M&A diversification support growth, though pricing pressure and GLP-1 competition are headwinds."
       },
       {
         "ticker": "MA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "GAB holding in financial sector; part of diversified non-tech portfolio"
+        "sentiment_reasoning": "Shares outperformed the industry (+24.7% vs. +11.2%) and the company benefits from electronic payment growth and a scalable network, but rising rebates, merchant litigation, alternative payment rails, and a premium valuation balance the outlook. The analyst assigns a Neutral recommendation."
+      },
+      {
+        "ticker": "MRVL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+57% vs. -3.9%) on accelerating AI infrastructure demand, record data center revenue, and expected fiscal 2028 revenue near $22 billion. Customer concentration, gross margin pressure, the Lumentum acquisition, and export controls temper the view."
+      },
+      {
+        "ticker": "OVLY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+18.3% vs. +2.4%) on loan growth, improving yields, resilient margins, and a low-cost deposit base, with a balanced valuation. Rising operating expenses, commercial real estate concentration, and declining deposits are risks."
+      },
+      {
+        "ticker": "SPRU",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares underperformed sharply (-78.8% vs. +12.8%). Substantial doubt about going-concern status persists, with heavy interest costs, shrinking unrestricted cash, weak credit and servicing revenues, and a near-term debt maturity, despite recent positive operating cash flow."
+      },
+      {
+        "ticker": "VG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The analyst notes rising global LNG demand benefits its Gulf Coast export projects and that its growing contract backlog provides earnings visibility."
+      },
+      {
+        "ticker": "CAH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Specialty demand and home care growth are positives, while weaker medical distribution, petroleum costs, and acquisition expenses weigh on the profit outlook."
       },
       {
         "ticker": "CW",
         "sentiment": "neutral",
-        "sentiment_reasoning": "GAB holding in manufacturing sector; aircraft parts maker providing diversification"
-      },
-      {
-        "ticker": "DE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "GAB holding in manufacturing; part of value-focused portfolio"
-      },
-      {
-        "ticker": "ET",
-        "sentiment": "positive",
-        "sentiment_reasoning": "NXG holding; pipeline operator benefiting from AI power demand and infrastructure spending"
-      },
-      {
-        "ticker": "ETpI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "NXG holding; pipeline operator benefiting from AI power demand and infrastructure spending"
-      },
-      {
-        "ticker": "OKE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "NXG holding; pipeline operator positioned for energy infrastructure growth"
-      },
-      {
-        "ticker": "MTZ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "NXG holding; construction firm benefiting from $3.7 trillion infrastructure spending gap"
-      },
-      {
-        "ticker": "AGX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "NXG holding; engineering company positioned for utility and industrial infrastructure projects"
-      },
-      {
-        "ticker": "CEG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "NXG holding; utility benefiting from infrastructure spending and AI power demand"
-      },
-      {
-        "ticker": "GEV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "NXG holding; electrical gear maker positioned for infrastructure and utility growth"
+        "sentiment_reasoning": "Improving air traffic is likely to benefit the company, but labor shortages cause delays and may impact operating results."
       }
     ]
   },
   {
-    "id": "57406bdb16bd8dee577313889fa398a91c961a0a3430ed7bf71797ed309a8cde",
+    "id": "d0545c263e22bbf1f28c9b35c7a3b809d0e5602bf1faf62eb1c22f7892f08283",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "$9.8 Billion in Autonomy Spending Hits the AI-Boosted Defense Supply Chain",
-    "author": "Equity Insider",
-    "published_utc": "2026-02-13T15:52:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/02/13/3238185/0/en/9-8-Billion-in-Autonomy-Spending-Hits-the-AI-Boosted-Defense-Supply-Chain.html",
+    "title": "Does Curtiss-Wright (CW) Have the Potential to Rally 30.17% as Wall Street Analysts Expect?",
+    "author": "Na",
+    "published_utc": "2026-12-03T13:55:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3039386/does-curtiss-wright-cw-have-the-potential-to-rally-30-17-as-wall-street-analysts-expect?cid=CS-ZC-FT-fundamental_analysis|consensus_price_target-3039386",
     "tickers": [
-      "HWM",
-      "CW",
-      "PSN",
-      "HII",
-      "VWAV",
-      "VWAVW"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/fa80d6c4-97b0-465a-b7f0-f79df6f8bc19",
-    "description": "Congress approved an $839 billion defense spending bill for fiscal 2026, allocating $9.8 billion toward autonomous and unmanned systems development. The global AI in defense and aerospace market is projected to grow from $4.2 billion in 2026 to $42.8 billion by 2036 at a 26.4% CAGR. Major defense contractors including Howmet Aerospace, Curtiss-Wright, Parsons, and HII secured significant contracts and partnerships to support military modernization and AI integration initiatives.",
-    "keywords": [
-      "defense spending",
-      "autonomous systems",
-      "AI in defense",
-      "military modernization",
-      "aerospace contracts",
-      "unmanned systems",
-      "defense budget"
-    ],
-    "insights": [
-      {
-        "ticker": "HWM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Reported record Q4 2025 results with 15% YoY revenue growth, 20% defense aerospace growth, and 40% EPS growth. FY 2026 guidance projects 10% revenue growth to $9.0-9.2 billion with strong free cash flow generation."
-      },
-      {
-        "ticker": "CW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Selected by Boeing for C-17 Globemaster III modernization program with estimated lifetime contract value exceeding $400 million, reinforcing its role in aerospace modernization."
-      },
-      {
-        "ticker": "PSN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Awarded $125 million five-year task order contract with U.S. Army for high-performance computing and AI/ML research, continuing a 20+ year partnership with DEVCOM ARL."
-      },
-      {
-        "ticker": "HII",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Partnering with Path Robotics to integrate physical AI into naval shipbuilding, addressing labor shortages and advancing manufacturing capabilities for defense production."
-      },
-      {
-        "ticker": "VWAV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Company advancing drone cleaning solutions and RF-based pedestrian detection technology with defense applications, but limited concrete contract awards or financial results reported in this article."
-      },
-      {
-        "ticker": "VWAVW",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Company advancing drone cleaning solutions and RF-based pedestrian detection technology with defense applications, but limited concrete contract awards or financial results reported in this article."
-      }
-    ]
-  },
-  {
-    "id": "81224583027b9b18056b7d22f2945faf96decb5bbc4cbf86fe11c180a4131a2d",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Marine Sensors Market to Reach $1.9 Billion by 2028, Growing at 6.5% CAGR: Exploring the Depths of Growth",
-    "author": "Marketsandmarkets",
-    "published_utc": "2025-08-12T00:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/08/12/3131380/0/en/Marine-Sensors-Market-to-Reach-1-9-Billion-by-2028-Growing-at-6-5-CAGR-Exploring-the-Depths-of-Growth.html",
-    "tickers": [
-      "HON",
-      "ETN",
-      "TEL",
-      "GRMN",
       "CW"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/afcc5182-4ae0-43a8-a965-4351d590b7ed",
-    "description": "The marine sensors market is projected to grow from $1.4 billion in 2023 to $1.9 billion by 2028, driven by increasing demand for underwater vehicles and maritime transportation technologies, with Asia Pacific expected to lead market growth.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default147.jpg",
+    "description": "Curtiss-Wright (CW) closed at $479.29 after a 6% gain over four weeks. Ten analysts' short-term price targets average $623.90, implying about 30% upside, with a range from $472 to $870 and a standard deviation of $139.51. The article cautions that price targets are often inflated and unreliable on their own. It points to supportive signals: analysts raised current-year EPS estimates (up 1.2% in a month with no negative revisions), and CW holds a Zacks Rank #2 (Buy). The article concludes that the direction of implied price movement is a useful guide, even if the exact target is not.",
     "keywords": [
-      "marine sensors",
-      "underwater vehicles",
-      "maritime technology",
-      "AI integration",
-      "IoT"
-    ],
-    "insights": [
-      {
-        "ticker": "HON",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Mentioned as a major key player in the marine sensors industry with potential growth opportunities"
-      },
-      {
-        "ticker": "ETN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Secured agreement with U.S. Department of Defense for producing specialized sensors, indicating strong market positioning"
-      },
-      {
-        "ticker": "TEL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a key player without specific recent developments mentioned"
-      },
-      {
-        "ticker": "GRMN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed as a key player without specific recent developments mentioned"
-      },
-      {
-        "ticker": "CW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Secured contracts exceeding $250 million for U.S. Navy programs, indicating strong market performance"
-      }
-    ]
-  },
-  {
-    "id": "0879dc4df3ee315b7e50848c177b9c57aac106f9dfb93c836b9531b369e39e22",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Aircraft Switches Market is Forecasted to Reach US$1.61 Billion in 2034, Says Stratview Research",
-    "author": "Stratview Research",
-    "published_utc": "2025-07-22T16:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/07/22/3119703/0/en/Aircraft-Switches-Market-is-Forecasted-to-Reach-US-1-61-Billion-in-2034-Says-Stratview-Research.html",
-    "tickers": [
-      "SAFRY",
-      "HON",
-      "CW"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/0b13b3bb-ce12-4d7e-b698-1d1a9fe7f607",
-    "description": "The global aircraft switches market is expected to grow from $1.11 billion in 2024 to $1.61 billion by 2034, with a 3.5% CAGR. Commercial aircraft and linefit installations will drive market expansion, with North America currently dominating the market.",
-    "keywords": [
-      "aircraft switches",
-      "aviation technology",
-      "market forecast",
-      "aerospace components"
-    ],
-    "insights": [
-      {
-        "ticker": "SAFRY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a top market player in a growing aircraft switches market with strong future potential"
-      },
-      {
-        "ticker": "HON",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed among top market players in a market driven by advanced avionics and electric aircraft systems"
-      },
-      {
-        "ticker": "CW",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a top market player without specific growth indicators"
-      }
-    ]
-  },
-  {
-    "id": "3a3b6c3c492d71b08e9434426e307d47c06b44419e6b40dd445d6a44a2d11fba",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Flight Data Monitoring Market Outlook 2025-2034 | Stricter Regulations Propel Growth Toward USD 15.5 Billion",
-    "author": "Researchandmarkets.Com",
-    "published_utc": "2025-06-20T10:57:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/06/20/3102630/28124/en/Flight-Data-Monitoring-Market-Outlook-2025-2034-Stricter-Regulations-Propel-Growth-Toward-USD-15-5-Billion.html",
-    "tickers": [
-      "HON",
-      "LHX",
-      "TDY",
+      "Curtiss-Wright",
       "CW",
-      "SAFRY",
-      "FINMY"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
-    "description": "The Flight Data Monitoring (FDM) market is projected to grow from $7.7 billion in 2025 to $15.5 billion by 2034, driven by advancements in AI, cloud solutions, and a focus on safety and efficiency due to rising air traffic. Key players are investing in predictive maintenance and mobile FDM solutions, and the market is further propelled by growing demand for data security and sustainability.",
-    "keywords": [
-      "flight data monitoring",
-      "aviation safety",
-      "predictive maintenance",
-      "cloud solutions",
-      "data security",
-      "sustainability"
+      "price target",
+      "consensus estimate",
+      "analyst upside",
+      "EPS estimate revisions",
+      "Zacks Rank",
+      "standard deviation",
+      "earnings estimates",
+      "stock rally"
     ],
     "insights": [
       {
-        "ticker": "HON",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article mentions that key players are investing in predictive maintenance and mobile FDM solutions, which suggests Honeywell International Inc. is well-positioned to benefit from the growth in the FDM market."
-      },
-      {
-        "ticker": "LHX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article mentions that key players are investing in predictive maintenance and mobile FDM solutions, which implies L3 Harris Technology Inc. is well-positioned to capitalize on the market opportunities."
-      },
-      {
-        "ticker": "TDY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article mentions that key players are investing in predictive maintenance and mobile FDM solutions, which implies Teledyne Technologies Incorporated is well-positioned to capitalize on the market opportunities."
-      },
-      {
         "ticker": "CW",
         "sentiment": "positive",
-        "sentiment_reasoning": "The article indicates that key players are investing in predictive maintenance and mobile FDM solutions, which suggests Curtiss-Wright Corporation is likely to benefit from the growth in the FDM market."
-      },
-      {
-        "ticker": "SAFRY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article indicates that key players are investing in predictive maintenance and mobile FDM solutions, which suggests Safran SA is likely to be a beneficiary of the market growth."
-      },
-      {
-        "ticker": "FINMY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article suggests that key players are investing in predictive maintenance and mobile FDM solutions, which indicates Leonardo S.p.A. is likely to benefit from the growth in the FDM market."
+        "sentiment_reasoning": "The mean analyst price target of $623.90 implies about 30% upside from $479.29, and five current-year EPS estimates were revised higher with no negative revisions. CW holds a Zacks Rank #2 (Buy). The article tempers this with warnings that price targets are often inflated and unreliable, so the rating reflects the positive earnings-revision trend and upside direction rather than the exact target."
       }
     ]
   }

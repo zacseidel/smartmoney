@@ -1,279 +1,349 @@
 [
   {
-    "id": "eac40857bd6f2d3f29d07be0addb4c08096167802c44f6e556f2e11a20955202",
+    "id": "077b307530985d1e249f2c67722cc5edd15a0db587201c855e8745f6e858eabd",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Stock Market Today, Sept. 24: BlackBerry Lifts Fiscal 2027 Guidance on Record QNX Revenue",
-    "author": "Josh Kohn-Lindquist",
-    "published_utc": "2026-09-24T21:07:12Z",
-    "article_url": "https://www.fool.com/coverage/stock-market-today/2026/09/24/stock-market-today-sept-24-blackberry-lifts-fiscal-2027-guidance-on-record-qnx-revenue/?source=iedfolrf0000001",
+    "title": "Post-Quantum Cryptography Gains Urgency: 3 Stocks Poised to Benefit",
+    "author": "Na",
+    "published_utc": "2026-12-22T19:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3049320/post-quantum-cryptography-gains-urgency-3-stocks-poised-to-benefit?cid=CS-ZC-FT-analyst_blog|investment_ideas-3049320",
     "tickers": [
-      "BB",
+      "NET",
       "PANW",
-      "CRWD"
+      "IBM"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77da40e1441423dea3c02d00c83ecbebd96a733e-1401x1250.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "BlackBerry (BB) surged 4.18% after beating Q2 earnings expectations with 26% revenue growth and 81% adjusted EBITDA growth, while lifting full-year fiscal 2027 guidance. The company's QNX unit achieved 27% sales growth and is expanding beyond automotive into autonomous vehicles, robotics, and AI applications. However, the analyst notes caution at the current 46x forward earnings valuation.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3f/1138.jpg",
+    "description": "The article argues that quantum computing threats, particularly 'Harvest Now, Decrypt Later' attacks, are driving urgent adoption of post-quantum cryptography (PQC). It cites NSA advisories, NIST's NISTIR 8547 migration roadmap with federal deadlines of 2030 for key establishment and 2031 for digital signatures, and a Gartner prediction that organizations not starting PQC pilots by 2027 could face at least 200% higher migration costs. Three companies are highlighted for their PQC initiatives: Cloudflare, which accelerated its post-quantum security timeline to 2027 and already sees 73% of browser connections using PQC; Palo Alto Networks, whose Cortex platform offers PQC readiness tools with support arriving in early 2027; and IBM, whose Quantum Safe portfolio helps enterprises discover and migrate cryptographic assets. Each company carries a Zacks Rank #3 (Hold).",
     "keywords": [
-      "BlackBerry",
-      "QNX",
-      "Q2 earnings",
-      "guidance raise",
-      "automotive software",
+      "post-quantum cryptography",
+      "quantum computing",
+      "Harvest Now Decrypt Later",
       "cybersecurity",
-      "embedded systems",
-      "autonomous vehicles",
-      "robotics"
+      "NIST",
+      "NSA",
+      "migration roadmap",
+      "encryption",
+      "Zero Trust",
+      "quantum-safe"
     ],
     "insights": [
       {
-        "ticker": "BB",
+        "ticker": "NET",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong Q2 earnings beat with 26% revenue and 81% EBITDA growth, raised full-year guidance, record QNX revenue with 27% growth, and expansion into high-growth markets like autonomous vehicles and robotics. However, valuation at 46x forward earnings is noted as a concern."
+        "sentiment_reasoning": "Cloudflare accelerated its full post-quantum security timeline to 2027, already has 73% of browser connections using PQC, and has a roadmap covering certificates, authentication, and encryption. Its network security and Zero Trust offerings are well positioned for rising demand, though the article notes a Zacks Rank #3 (Hold) and a 25% long-term earnings growth estimate."
       },
       {
         "ticker": "PANW",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Closed down 0.86% as a sector rival in cybersecurity and embedded software. Mentioned as a comparable company but no specific news or performance drivers discussed."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its Cortex platform offers PQC readiness tools for identifying vulnerable cryptographic keys, with Cortex XDR and Broker VM support planned for early 2027, which could strengthen demand for its broader security platform. The Zacks Rank #3 (Hold) and 15.4% long-term growth estimate temper the outlook."
       },
       {
-        "ticker": "CRWD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Closed down 1.07% as a sector rival in cybersecurity. Recent AI-security updates and guidance kept the group in focus, but no specific positive or negative catalysts mentioned for this company."
+        "ticker": "IBM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "IBM's Quantum Safe portfolio helps enterprises discover cryptographic assets and plan migrations, and it plans post-quantum key exchange in 2027 along with consulting support for complex programs. The Zacks Rank #3 (Hold) and lower 8.2% long-term growth estimate limit enthusiasm."
       }
     ]
   },
   {
-    "id": "0cd74aee6af10ee3a29c80ab0079a489701a8947be50fdcfcd0001345f4c202d",
+    "id": "985c3f22c3d37c54d4dd7053d9e15933e34216c1cc7765ef1b0b1f1999245dec",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Mplify Announces Winners of the 2026 NaaS Excellence Awards",
-    "author": "Not Specified",
-    "published_utc": "2026-09-24T17:49:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/09/24/3368671/0/en/mplify-announces-winners-of-the-2026-naas-excellence-awards.html",
+    "title": "Stock Market News for Dec 22, 2026",
+    "author": "Na",
+    "published_utc": "2026-12-22T10:57:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048655/stock-market-news-for-dec-22-2026?cid=CS-ZC-FT-market_news-3048655",
     "tickers": [
-      "LUMN",
-      "EQIX",
-      "CCZ",
-      "CMCSA",
+      "AVGO",
+      "PLTR",
       "PANW",
-      "NOK"
+      "FTNT",
+      "XLC",
+      "XLP"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/5bf6eb4c-aba7-46fa-9bc5-8fb5c0378797",
-    "description": "Mplify announced the winners of its 2026 NaaS Excellence Awards, recognizing organizations advancing Network-as-a-Service, automation, and AI-ready digital infrastructure. Major winners include PCCW Global (NaaS Service Provider of the Year), Lumen Technologies (North America), Equinix (Interconnection Infrastructure Leadership), and Tata Communications (Secure NaaS Leadership). Professional awards honored Ron Insler (RAD), Jeremy Villalobos (Orchest Technologies), Dan Pitt (Palo Alto), and Pascal Menezes (Mplify).",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/55/148598.webp",
+    "description": "Wall Street closed higher on Monday to start a holiday session week, as the AI trade rebounded in late December. The Dow rose 0.5% to 49,799.83, the Nasdaq gained 0.5% to 25,017.28, reclaiming the 25,000 level for the first time since Nov. 13, and the S&P 500 advanced 0.7% to 7,349.16. The VIX fell to 17, its lowest close since Nov. 3. Investors remain wary of possible Fed rate hikes in 2027, with CME FedWatch showing an 85% probability of a January hike, though AI infrastructure demand and hyperscaler capex plans remain strong. Cybersecurity stocks also rebounded on concerns over AI-powered cyberattacks.",
     "keywords": [
-      "Network-as-a-Service",
-      "NaaS",
-      "AI infrastructure",
-      "automation",
-      "interoperability",
-      "Carrier Ethernet",
-      "digital infrastructure",
-      "LSO",
-      "secure connectivity"
+      "Wall Street",
+      "AI trade",
+      "Dow Jones",
+      "Nasdaq",
+      "S&P 500",
+      "VIX",
+      "Federal Reserve",
+      "rate hike",
+      "cybersecurity",
+      "hyperscalers",
+      "agentic AI"
     ],
     "insights": [
       {
-        "ticker": "LUMN",
+        "ticker": "AVGO",
         "sentiment": "positive",
-        "sentiment_reasoning": "Won NaaS for AI Vision (North America), NaaS Ecosystem Collaboration, and NaaS Service Provider of the Year (North America), indicating leadership across multiple categories"
+        "sentiment_reasoning": "Shares gained 2.2% as market confidence in AI stocks grew, supported by strong AI infrastructure demand and hyperscaler capex plans that have not been trimmed."
       },
       {
-        "ticker": "EQIX",
+        "ticker": "PLTR",
         "sentiment": "positive",
-        "sentiment_reasoning": "Won Interconnection Infrastructure Leadership and NaaS Service Innovation (Global), recognizing its critical role in AI-ready infrastructure"
-      },
-      {
-        "ticker": "CCZ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Won Carrier Ethernet Service Innovation (North America) and NaaS for Enterprise Implementation (Hospitality), demonstrating practical implementation success"
-      },
-      {
-        "ticker": "CMCSA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Won Carrier Ethernet Service Innovation (North America) and NaaS for Enterprise Implementation (Hospitality), demonstrating practical implementation success"
+        "sentiment_reasoning": "Shares rose 1.4% amid renewed investor confidence in AI stocks and the broader spread of agentic AI, though the Zacks Rank of #3 (Hold) tempers the outlook."
       },
       {
         "ticker": "PANW",
         "sentiment": "positive",
-        "sentiment_reasoning": "Won Secure NaaS Solution award, recognizing its cybersecurity solutions in the NaaS ecosystem"
+        "sentiment_reasoning": "Shares advanced 1.2% on Dec. 21 as demand for cybersecurity stocks surged following AI-powered cyberattacks on major institutions."
       },
       {
-        "ticker": "NOK",
+        "ticker": "FTNT",
         "sentiment": "positive",
-        "sentiment_reasoning": "Won AI Network Infrastructure Innovation award, validating its technology contributions to AI-driven networking"
+        "sentiment_reasoning": "Shares advanced 2.8% on Dec. 21, reflecting surging demand for cybersecurity solutions amid rising AI-powered cyber threats."
+      },
+      {
+        "ticker": "XLC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The ETF rose 1.1%, outperforming the broader market and signaling positive sector momentum."
+      },
+      {
+        "ticker": "XLP",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The ETF fell 2.1%, the weakest sector move in the session, indicating investor rotation away from defensive consumer staples."
       }
     ]
   },
   {
-    "id": "df63e93d1b1a77adc31721da681bef9a3a783509dc08aadaf8b8910d6d13d674",
+    "id": "7f1675523f7f3eaeedd6fae2df2263febbf56aa61c8f94a54bbdd5fb15ef2ee6",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "CrowdStrike vs. Figma: Which Technology Stock Is a Better Buy in 2026?",
-    "author": "Jake Lerch",
-    "published_utc": "2026-09-24T14:30:01Z",
-    "article_url": "https://www.fool.com/coverage/better-buy/2026/09/24/crowdstrike-vs-figma-which-technology-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
+    "title": "Breakfast News: Top Investments We Missed in 2026",
+    "author": "Tmf Breakfast News",
+    "published_utc": "2026-12-22T10:06:01Z",
+    "article_url": "https://www.fool.com/investing/breakfast-news/2026/12/22/breakfast-news/?source=iedfolrf0000001",
     "tickers": [
-      "CRWD",
-      "FIG",
-      "AMZN",
-      "ADBE",
+      "TDG",
+      "PLNT",
+      "ATZIY",
       "PANW"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F232304ef0caa6d6d9809b270afde92b613c990f1-1200x800.png%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "The article compares two high-growth tech stocks: CrowdStrike, a cloud-native cybersecurity leader with $4.8B revenue and strong free cash flow but trading at a 50.3x P/S ratio, versus Figma, a collaborative design platform with 41% revenue growth but significant losses and a 10.5x P/S ratio. CrowdStrike is recommended for growth-oriented investors due to solid fundamentals, while Figma faces risks from frontier AI models disrupting its core design workflow.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fmisc-assets%2Fbest-investment-we-didnt-make.png&w=1200&op=resize",
+    "description": "Analysts at The Motley Fool revisit four stocks they liked in 2026 but did not recommend to paying subscribers. Aritzia posted 60% U.S. revenue growth, but its cyclical apparel business and rich valuation made the analyst cautious. Palo Alto Networks rose about 150% in 2026 as its investment in AI-driven cybersecurity paid off, and the analyst regrets not recommending it. TransDigm had fallen near a multi-year low before rebounding 15% in three months, and the analyst sees it as a missed chance to buy a compounder at a discount. Planet Fitness was passed on over doubts about its growth, and those doubts proved justified as its membership stayed flat at about 21.5 million.",
     "keywords": [
+      "Breakfast News",
+      "missed investments",
+      "2026 stocks",
+      "Hidden Gems",
+      "Rule Breakers",
+      "Aritzia",
+      "Palo Alto Networks",
+      "TransDigm",
+      "Planet Fitness",
+      "AI",
       "cybersecurity",
-      "cloud-native platform",
-      "collaborative design",
-      "valuation comparison",
-      "AI integration",
-      "enterprise software",
-      "free cash flow",
-      "net losses"
+      "retail",
+      "aerospace",
+      "fitness",
+      "stock recommendations",
+      "hindsight"
     ],
     "insights": [
       {
-        "ticker": "CRWD",
+        "ticker": "TDG",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong revenue growth (21.7%), substantial free cash flow ($1.3B), low debt-to-equity ratio (0.2x), market leadership as second-largest cybersecurity stock, and positioning in AI security infrastructure. Despite July 2024 incident and premium valuation, fundamentals support growth investor appeal."
+        "sentiment_reasoning": "The stock is a long-term compounder, up more than 5,250% since 2006, and rose 15% in three months after an upbeat five-year outlook. The analyst still warns that near-term results could be choppy, but sees the earlier discount as a missed buying opportunity."
       },
       {
-        "ticker": "FIG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Impressive 41% revenue growth and strong current ratio (2.6x), but offset by massive net losses ($1.3B) and negative net margin (-118.4%). Faces existential threat from frontier AI models disrupting core design workflow. Lower valuation (10.5x P/S) reflects uncertainty about monetization model sustainability."
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as critical infrastructure dependency for CrowdStrike's Falcon platform delivery. No direct analysis provided; neutral mention of operational reliance."
-      },
-      {
-        "ticker": "ADBE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as a competitor to Figma in the design software space. No detailed analysis; mentioned as competitive threat."
-      },
-      {
-        "ticker": "PANW",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as the largest cybersecurity stock by market cap ($320B). Mentioned for context only without sentiment analysis."
-      }
-    ]
-  },
-  {
-    "id": "c83bde13f59c0dd29a6156a1ad9446e8b13f1a282d19c3e33c4e74d4bb626e1b",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "This Dividend King Was Removed From the S&P 100. Here's Why It's a Great Buy for Long-Term Investors Anyway.",
-    "author": "Leo Sun",
-    "published_utc": "2026-09-23T19:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/09/23/this-dividend-king-is-getting-removed-from-the-sp/?source=iedfolrf0000001",
-    "tickers": [
-      "CL",
-      "PANW",
-      "ANET",
-      "SNDK",
-      "SPGI"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F887263%2Fgettyimages-1403045742.jpg&w=1200&op=resize",
-    "description": "Colgate-Palmolive was removed from the S&P 100 index due to its $69 billion market cap being eclipsed by faster-growing AI-driven stocks, but the company remains a solid long-term investment. With 63 consecutive years of dividend increases, a 347% total return over 20 years, and expected 17% EPS CAGR through 2028, the stock offers stability and growth potential despite being a slower-growth consumer staples company.",
-    "keywords": [
-      "Dividend King",
-      "S&P 100 removal",
-      "dividend growth",
-      "consumer staples",
-      "long-term investing",
-      "recession-resistant",
-      "pet nutrition",
-      "premiumization"
-    ],
-    "insights": [
-      {
-        "ticker": "CL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Despite S&P 100 removal, the company demonstrates strong fundamentals with 63 years of consecutive dividend increases, healthy earnings growth projections (17% CAGR through 2028), stable recession-resistant business model, and reasonable valuation at 22x forward earnings. Removal was due to relative underperformance versus AI stocks, not business deterioration."
-      },
-      {
-        "ticker": "PANW",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of the higher-growth, AI-driven stocks that replaced Colgate-Palmolive in the S&P 100, indicating strong recent performance, but no specific analysis or recommendation provided in the article."
-      },
-      {
-        "ticker": "ANET",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of the higher-growth, AI-driven stocks that replaced Colgate-Palmolive in the S&P 100, indicating strong recent performance, but no specific analysis or recommendation provided in the article."
-      },
-      {
-        "ticker": "SNDK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of the higher-growth, AI-driven stocks that replaced Colgate-Palmolive in the S&P 100, indicating strong recent performance, but no specific analysis or recommendation provided in the article."
-      },
-      {
-        "ticker": "SPGI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as the entity that conducted the S&P 100 rebalancing, but no investment analysis or sentiment provided."
-      }
-    ]
-  },
-  {
-    "id": "ab2031a93290665b4816ec6f6fab3106b8ac4a0ab584161b200b08d1b2dd40e6",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Where Will SentinelOne (S) Stock Be in 3 Years?",
-    "author": "Leo Sun",
-    "published_utc": "2026-09-22T16:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/09/22/where-will-ai-cybersecurity-stock-be-in-3-years/?source=iedfolrf0000001",
-    "tickers": [
-      "S",
-      "PANW",
-      "CRWD"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F888243%2Fa-digital-padlock-cybersecurity.jpg&w=1200&op=resize",
-    "description": "SentinelOne, an AI-powered cybersecurity company, has seen its stock decline from a 2021 high of $76.30 to around $24, trading below its $35 IPO price. While revenue grew from $93M to $1B over five years, growth has decelerated to an expected 20-21% for fiscal 2027, signaling the end of hypergrowth days. The company faces intense competition from larger players like Palo Alto Networks and CrowdStrike, macro headwinds affecting enterprise spending, and declining net revenue retention among enterprise customers. Analysts project modest 18% revenue CAGR through 2029, with the stock potentially reaching $15.4B market cap (86% gain) within three years if current trends hold, but remaining well below its all-time high.",
-    "keywords": [
-      "cybersecurity",
-      "AI-powered security",
-      "endpoint detection and response",
-      "enterprise customers",
-      "revenue growth deceleration",
-      "competitive pressure",
-      "net revenue retention"
-    ],
-    "insights": [
-      {
-        "ticker": "S",
+        "ticker": "PLNT",
         "sentiment": "negative",
-        "sentiment_reasoning": "Stock trades significantly below IPO price and all-time high; hypergrowth phase has ended with decelerating revenue growth (20-21% expected); facing intense competition from larger cybersecurity firms; declining net revenue retention among enterprise customers (115% to 109%); not expected to achieve profitability within three years; valuation at 6.9x sales is not compelling."
+        "sentiment_reasoning": "Membership stayed flat at about 21.5 million through three 2026 quarters, and same-club growth came from pricing rather than new members. The planned Black Card price hike was shelved, and the AI tools are support features rather than a growth driver, so the analyst does not see it as a growth story yet."
+      },
+      {
+        "ticker": "ATZIY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article cites 60% U.S. revenue growth, strong boutique openings, rising app engagement, and a defensible in-house label model with healthy margins. The analyst's hesitation came from cyclical retail risks and a valuation with little room for error, so the overall view is favorable but cautious."
       },
       {
         "ticker": "PANW",
         "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a larger competitor successfully integrating AI-powered tools into endpoint security platforms, gaining market share from smaller competitors like SentinelOne."
+        "sentiment_reasoning": "The stock was up about 150% in 2026, and the analyst expects AI growth to increase demand for cybersecurity. The U.S. government-backed SI Secure by Design Consortium, with Palo Alto as anchor member, supports the outlook."
+      }
+    ]
+  },
+  {
+    "id": "35e0bbdf862005b7586f3788b633cd4719348420cf23e8c345a5c623c464dab9",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Will Okta's AI Agent Strategy Unlock a New Growth Opportunity?",
+    "author": "Na",
+    "published_utc": "2026-12-21T13:53:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048343/will-okta-s-ai-agent-strategy-unlock-a-new-growth-opportunity?cid=CS-ZC-FT-analyst_blog|quick_take-3048343",
+    "tickers": [
+      "OKTA",
+      "SAIL",
+      "PANW"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3f/1138.jpg",
+    "description": "Okta is expanding its identity security platform to manage and secure AI agents through Okta for AI Agents, which helps businesses discover, onboard, protect and govern agents across different environments without tying them to one AI provider. In Q3 fiscal 2027, its AI customer base more than doubled, it won large technology and healthcare deals, and it signed its first AI customer that does not use Okta as its identity provider. Its Agent SSO offering, built on the Cross App Access protocol and free to existing workforce SSO customers, is expected to drive broader adoption and cross-selling. Management sees AI agent security as a potential long-term growth driver, though the opportunity is still early. Competitors SailPoint and Palo Alto Networks are also expanding identity security offerings. Okta shares rose 146.2% over the past year, trade at a lower P/S multiple than the industry, and have a Zacks Rank #3 (Hold), with fiscal 2027 consensus EPS estimates revised upward.",
+    "keywords": [
+      "Okta",
+      "AI agents",
+      "agent identity security",
+      "identity security",
+      "Okta for AI Agents",
+      "Agent SSO",
+      "Cross App Access",
+      "vendor-neutral",
+      "SailPoint",
+      "Palo Alto Networks",
+      "Idira",
+      "CyberArk",
+      "P/S multiple",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "OKTA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "AI customer base more than doubled in Q3 fiscal 2027, large deals were won, a first non-Okta identity provider AI customer was signed, shares rose 146.2% over the past year, the stock trades below the industry P/S multiple, and consensus EPS estimates were revised upward. The article notes the AI opportunity is still early and the Zacks Rank is Hold, which tempers the view."
       },
       {
-        "ticker": "CRWD",
+        "ticker": "SAIL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a larger competitor successfully integrating AI-powered tools into endpoint security platforms, gaining market share from smaller competitors like SentinelOne."
+        "sentiment_reasoning": "AI-driven ARR surpassed $120 million, exceeding its $100 million year-end target, SaaS ARR grew 37% year over year, and customers adopting its AI solutions increased spending by more than 50%, indicating strong demand in a competitive market."
+      },
+      {
+        "ticker": "PANW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its identity security business Idira grew revenues 23% year over year on a pro forma basis, added more than 100 net new customers from its existing base in its strongest cross-selling quarter since the CyberArk acquisition, and is strengthening its market position by combining identity and network/AI security."
+      }
+    ]
+  },
+  {
+    "id": "7910d4151fc60425e31539c2a3ebcc6d4ce930cfd3f105036a7ef0b0c26de497",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Software ETFs to Buy as SaaSpocalypse Risk Returns Amid Rising Debt",
+    "author": "Na",
+    "published_utc": "2026-12-21T13:03:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048294/software-etfs-to-buy-as-saaspocalypse-risk-returns-amid-rising-debt?cid=CS-ZC-FT-etf_news_and_commentary-3048294",
+    "tickers": [
+      "ORCL",
+      "ORCLpD",
+      "PLTR",
+      "PANW",
+      "BRZE",
+      "GDYN",
+      "META",
+      "METAM",
+      "AMD",
+      "MU",
+      "IGV",
+      "XSW",
+      "IGPT"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/6a/2032.jpg",
+    "description": "U.S. software and services companies face roughly $270 billion in leveraged loans, private credit, and junk bonds maturing through 2030, with over $100 billion due by the end of 2028. Higher refinancing costs, shorter maturities, and AI data center borrowing that crowds out weaker credits have pressured heavily indebted software firms, and 44% of Russell 3000 application software firms could not cover interest from operating profits in the first half of 2026. The sector is dispersing rather than collapsing: large-enterprise demand is resilient, Mizuho projects strong 2026 revenue growth, and software M&A reached $219 billion. The article argues that diversified software ETFs such as IGV, XSW, and IGPT can capture the AI-driven recovery while limiting company-specific credit risk.",
+    "keywords": [
+      "software debt maturity wall",
+      "leveraged loans",
+      "private credit",
+      "junk bonds",
+      "refinancing risk",
+      "SaaSpocalypse",
+      "AI data center borrowing",
+      "hyperscaler debt",
+      "distressed software loans",
+      "interest coverage",
+      "software M&A",
+      "agentic AI",
+      "software ETFs",
+      "IGV",
+      "XSW",
+      "IGPT",
+      "dispersion",
+      "credit risk"
+    ],
+    "insights": [
+      {
+        "ticker": "ORCL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Its legacy software cash flows help fund a large AI infrastructure buildout, but that buildout has drawn credit scrutiny, showing that even large-cap software names are not fully immune to balance-sheet pressure."
+      },
+      {
+        "ticker": "ORCLpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Its legacy software cash flows help fund a large AI infrastructure buildout, but that buildout has drawn credit scrutiny, showing that even large-cap software names are not fully immune to balance-sheet pressure."
+      },
+      {
+        "ticker": "PLTR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding of IGV, with no company-specific financial assessment provided in the article."
+      },
+      {
+        "ticker": "PANW",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding of IGV, with no company-specific financial assessment provided in the article."
+      },
+      {
+        "ticker": "BRZE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding of XSW, with no company-specific financial assessment provided in the article."
+      },
+      {
+        "ticker": "GDYN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding of XSW, with no company-specific financial assessment provided in the article."
+      },
+      {
+        "ticker": "META",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding of IGPT, with no company-specific financial assessment provided in the article."
+      },
+      {
+        "ticker": "METAM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding of IGPT, with no company-specific financial assessment provided in the article."
+      },
+      {
+        "ticker": "AMD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding of IGPT, with no company-specific financial assessment provided in the article."
+      },
+      {
+        "ticker": "MU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a top holding of IGPT, with no company-specific financial assessment provided in the article."
+      },
+      {
+        "ticker": "IGV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its broad holdings of 109 software, cloud, and digital media companies diversify away from debt-laden names, and it rose 9.6% over the past month, supporting the article's view that broad ETFs offer a safer way to play the sector's recovery."
+      },
+      {
+        "ticker": "XSW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its 129 holdings across application software, IT consulting, and systems software spread company-specific credit risk, and it rose 4.2% over the past month with a low 0.35% expense ratio."
+      },
+      {
+        "ticker": "IGPT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its 99 holdings with exposure to future software development offer AI-linked upside, and it rallied 6.2% over the past month, though its 0.57% expense ratio is higher than the other ETFs cited."
       }
     ]
   }

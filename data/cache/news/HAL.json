@@ -1,244 +1,287 @@
 [
   {
-    "id": "4403f811c1e93c1a88aa679ce82a815b61160ea7711be9ea0fc01e9ef6f29306",
+    "id": "2d87f265808fb739394cd3abb25c8cd5767f5a88e51f49a83b29a09bc969a342",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Deep Isolation Nuclear Appoints Drilling Veteran Jon Tedrick to Lead World\u2019s First Full-scale Deep Borehole Disposal Demonstration",
-    "author": "Deep Isolation Nuclear, Inc.",
-    "published_utc": "2026-06-17T10:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/17/3313246/0/en/Deep-Isolation-Nuclear-Appoints-Drilling-Veteran-Jon-Tedrick-to-Lead-World-s-First-Full-scale-Deep-Borehole-Disposal-Demonstration.html",
+    "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+    "author": "Mark Vickery",
+    "published_utc": "2026-12-18T20:15:00Z",
+    "article_url": "https://www.zacks.com/commentary/3047734/top-research-reports-for-tsmc-berkshire-hathaway-astrazeneca?cid=CS-ZC-FT-research_daily-3047734",
     "tickers": [
+      "TSM",
+      "BRK.A",
+      "BRK.B",
+      "AZN",
+      "CSBB",
+      "VASO",
+      "AMAT",
+      "MRVL",
+      "DE",
+      "ROK",
       "HAL",
-      "AMTM"
+      "IT",
+      "LEN",
+      "LEN.B",
+      "OC"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/344d17f4-c753-4e58-8a38-1605dc59ab79",
-    "description": "Deep Isolation Nuclear appointed Jon Tedrick as Technology Demonstration Lead to oversee field execution of its deep borehole disposal demonstration project in Cameron, Texas. The company received up to $20 million in funding from the U.S. Department of Energy's ARPA-E SCALEUP Ready program to support testing and demonstration activities for its nuclear waste disposal technology.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/c3/215.jpg",
+    "description": "Zacks Research Daily highlights new analyst reports on 16 stocks. Taiwan Semiconductor benefits from strong AI chip demand but faces capital, customer concentration and geopolitical risks. Berkshire Hathaway has diversified operations and strong liquidity, offset by rising auto claims, catastrophe exposure and lower rates. AstraZeneca faces generic competition and Chinese procurement pressure despite a promising pipeline. CSB Bancorp shows loan growth and improving margins but has credit quality and expense concerns. Vaso benefits from its GEHC relationship and improved margins but remains dependent on GEHC with persistent losses. Other reports cover Applied Materials and Marvell (positive), Deere, Rockwell, Halliburton and Gartner (mixed), and Lennar and Owens Corning (negative).",
     "keywords": [
-      "nuclear waste disposal",
-      "deep borehole repository",
-      "demonstration project",
-      "ARPA-E funding",
-      "Universal Canister System",
-      "advanced nuclear energy",
-      "radioactive waste management"
+      "Zacks Research Daily",
+      "Taiwan Semiconductor",
+      "Berkshire Hathaway",
+      "AstraZeneca",
+      "CSB Bancorp",
+      "Vaso Corporation",
+      "AI chip demand",
+      "insurance float",
+      "generic competition",
+      "volume-based procurement",
+      "loan growth",
+      "GEHC",
+      "Applied Materials",
+      "Marvell",
+      "Deere",
+      "Lennar",
+      "Owens Corning",
+      "analyst reports"
+    ],
+    "insights": [
+      {
+        "ticker": "TSM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+24.6% vs. +16.4%) and the company benefits from strong AI chip demand, advanced manufacturing and packaging, and a strong ecosystem, though capital needs, customer concentration and geopolitical risks temper the outlook."
+      },
+      {
+        "ticker": "BRK.A",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+14.6% vs. +9.2%) on diversified operations, disciplined underwriting and strong liquidity, though rising auto claims, catastrophe exposure, lower rates and capital allocation uncertainty are concerns."
+      },
+      {
+        "ticker": "BRK.B",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+14.6% vs. +9.2%) on diversified operations, disciplined underwriting and strong liquidity, though rising auto claims, catastrophe exposure, lower rates and capital allocation uncertainty are concerns."
+      },
+      {
+        "ticker": "AZN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares underperformed the industry (+0.5% vs. +9.8%) over six months due to generic competition from patent expirations and Chinese volume-based procurement pressure, partly offset by a diversified portfolio and promising pipeline."
+      },
+      {
+        "ticker": "CSBB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+44.1% vs. -17.7%) on loan growth, improving margins, lower funding costs and fee income, though weakening credit quality, concentration risks and a P/E above industry average temper the view."
+      },
+      {
+        "ticker": "VASO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+49.3% vs. +1.4%) thanks to its long-standing GEHC relationship, improving margins, operating leverage and enhanced liquidity, though GEHC dependence and persistent losses pose risks."
+      },
+      {
+        "ticker": "AMAT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Rising AI infrastructure spending on advanced foundry-logic, DRAM and packaging technologies is boosting demand for its semiconductor equipment."
+      },
+      {
+        "ticker": "MRVL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Solid momentum in electro-optics, custom silicon, storage, interconnect and switching products is driving data center revenues."
+      },
+      {
+        "ticker": "DE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Replacement demand and construction activity help, while weak farm economics and higher costs offset those gains."
+      },
+      {
+        "ticker": "ROK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Automation demand and productivity gains are offset by cost inflation and uneven project demand."
+      },
+      {
+        "ticker": "HAL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "An improving business mix and cost efficiencies support profitability, but sluggish North American activity is a headwind."
+      },
+      {
+        "ticker": "IT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Domain expertise supports its insights, but intense competition from numerous providers remains a concern."
+      },
+      {
+        "ticker": "LEN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "High mortgage rates are lowering deliveries, and high land costs and rising incentives are hurting margins and profitability."
+      },
+      {
+        "ticker": "LEN.B",
+        "sentiment": "negative",
+        "sentiment_reasoning": "High mortgage rates are lowering deliveries, and high land costs and rising incentives are hurting margins and profitability."
+      },
+      {
+        "ticker": "OC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Weak residential demand, distributor destocking, subdued roofing sales, rising costs and margin pressure weigh on results."
+      }
+    ]
+  },
+  {
+    "id": "c9e5e7ab7f6bf5f7e61d681e532972217c4c0c799d2457f3e296b741ba0ab5f3",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Why Halliburton (HAL) Outpaced the Stock Market Today",
+    "author": "Na",
+    "published_utc": "2026-12-16T22:15:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3046732/why-halliburton-hal-outpaced-the-stock-market-today?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3046732",
+    "tickers": [
+      "HAL"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default14.jpg",
+    "description": "Halliburton (HAL) closed at $27.65, up 2.52%, outpacing the S&P 500's 1.17% gain. However, the stock has fallen 15.64% over the past month, worse than the Oils-Energy sector's 11.55% loss and the S&P 500's 8.7% decline. Ahead of its January 26, 2027 earnings report, analysts expect EPS of $0.63 (down 8.7% year over year) and revenue of $5.75 billion (up 1.57%). Full-year consensus calls for EPS of $2.33 (-3.72%) and revenue of $22.56 billion (+1.7%). Consensus EPS estimates were unchanged over the last 30 days, and Halliburton holds a Zacks Rank #3 (Hold). It trades at a forward P/E of 11.57, a discount to its industry's 14.85, with a PEG ratio of 1.56 versus the industry's 1.46. The Oil and Gas - Field Services industry ranks 190 of 250+ industries, in the bottom 24%.",
+    "keywords": [
+      "Halliburton",
+      "HAL",
+      "earnings report",
+      "Zacks Rank",
+      "forward P/E",
+      "PEG ratio",
+      "Oil and Gas Field Services",
+      "Oils-Energy sector",
+      "consensus estimates",
+      "stock performance"
     ],
     "insights": [
       {
         "ticker": "HAL",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Serving as a project partner providing drilling expertise and facilities, but no specific financial or operational impact disclosed."
-      },
-      {
-        "ticker": "AMTM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Included in the project consortium but no specific role or contribution details provided."
+        "sentiment_reasoning": "The stock rose 2.52% in the latest session and trades at a discount to its industry on forward P/E, which are positives. However, it fell 15.64% over the past month, underperforming its sector and the S&P 500, EPS and revenue expectations for the upcoming quarter show year-over-year declines in earnings, estimates are unchanged, and the Zacks Rank is a neutral #3 (Hold), so the overall outlook is mixed."
       }
     ]
   },
   {
-    "id": "ffb571c7395a3002df9917992e87feaccbaeca157a3269a4d124b2bd42c3a3e3",
+    "id": "1b2f05612d13edda4dc2cec6ef98bbe2a1ae00794283acb44f754d26d788bc86",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "SLB\u2019s Tough Quarter Masks a Powerful Long-Term Shift",
-    "author": "Peter Frank",
-    "published_utc": "2026-05-08T14:22:00Z",
-    "article_url": "https://www.investing.com/analysis/slbs-tough-quarter-masks-a-powerful-longterm-shift-200679981",
+    "title": "Halliburton Hits a 52-Week Low: Is It Time to Buy or Hold the Stock?",
+    "author": "Na",
+    "published_utc": "2026-12-15T15:25:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3045734/halliburton-hits-a-52-week-low-is-it-time-to-buy-or-hold-the-stock?cid=CS-ZC-FT-analyst_blog|52week_high/low-3045734",
     "tickers": [
-      "SLB",
-      "NVDA",
       "HAL",
       "BKR"
     ],
-    "amp_url": "https://m.investing.com/analysis/slbs-tough-quarter-masks-a-powerful-longterm-shift-200679981?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Schlumberger (SLB) reported a difficult Q1 2026 with declining organic revenue, compressed margins, and lower earnings due to Middle East disruptions. However, the company's digital business grew 9% YOY to $640M quarterly revenue, expanded its NVIDIA partnership for AI industrialization, and continued shareholder returns with $451M in buybacks. Despite near-term headwinds, SLB's pivot toward high-margin software and subscription-based services positions it as a compelling long-term opportunity for patient investors.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/9b/170330.webp",
+    "description": "Halliburton (HAL) shares fell to a 52-week low near $26.77 amid falling oil prices, expectations of a 2027 supply glut, weak Chinese demand, and a broader sell-off in oilfield services stocks. The article highlights strong international revenue growth, a targeted margin recovery to about 15% in 2027, and an expanded buyback authorization of roughly $5 billion, alongside technology investments. However, North American revenue declined 9%, 2026 consensus EPS implies a 3.7% decline, and estimates have not improved. HAL trades at a forward P/E of 9.68X versus an industry average of 14.24X, but Zacks assigns a Hold (Rank #3), suggesting existing investors keep positions while prospective investors wait for clearer earnings recovery signs.",
     "keywords": [
-      "oilfield services",
-      "digital transformation",
-      "AI partnership",
-      "Middle East tensions",
-      "shareholder returns",
-      "margin compression",
-      "subscription revenue"
-    ],
-    "insights": [
-      {
-        "ticker": "SLB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mixed near-term and long-term outlook. Q1 showed weak organic revenue (-7% YOY excluding ChampionX), compressed margins (-346 bps), and lower earnings. However, digital business growth (9% YOY), NVIDIA partnership expansion, and strategic pivot toward high-margin AI/software services present significant long-term potential. Stock up 40% YTD despite quarterly challenges, with analyst consensus 'Moderate Buy' at $60 target."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Expanded partnership with SLB to industrialize AI for the energy sector, indicating growing enterprise AI adoption and revenue opportunities in the energy vertical."
-      },
-      {
-        "ticker": "HAL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitor that has not yet caught up to SLB's technological sophistication in oilfield services, implying competitive disadvantage in the digital/AI transition."
-      },
-      {
-        "ticker": "BKR",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a competitor that has not yet caught up to SLB's technological sophistication in oilfield services, implying competitive disadvantage in the digital/AI transition."
-      }
-    ]
-  },
-  {
-    "id": "49e3c1c439cb473979aac6e2d6c9a150d2be22cf0a1913f12037bb451d7d84aa",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "What's Going On With Equinor Stock Monday?",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-05-04T11:03:36Z",
-    "article_url": "https://www.benzinga.com/markets/large-cap/26/05/52242688/whats-going-on-with-equinor-stock-monday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "EQNR",
-      "BKR",
+      "Halliburton",
       "HAL",
-      "SLB",
-      "XLE"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/04/Fornebu--Norway---October-14--2022-The-E.jpeg?width=1200&height=800&fit=crop",
-    "description": "Equinor (EQNR) shares rose 2.29% in premarket trading on Monday, supported by strength in the energy sector. The company extended key drilling and well service contracts valued at approximately $1.4 billion to maintain stable production through 2035. The stock is trading near the upper end of its 52-week range with positive technical indicators, though it carries a Hold rating with a $37.00 average price target. Earnings are scheduled for May 6, 2026.",
-    "keywords": [
-      "Equinor",
-      "energy sector",
-      "drilling contracts",
-      "well services",
-      "Norwegian continental shelf",
-      "technical analysis",
-      "premarket trading"
+      "52-week low",
+      "oilfield services",
+      "oil prices",
+      "supply glut",
+      "international growth",
+      "margin recovery",
+      "share buyback",
+      "forward P/E",
+      "Zacks Rank Hold",
+      "North America weakness",
+      "earnings estimates"
     ],
     "insights": [
       {
-        "ticker": "EQNR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock up 2.29% in premarket trading with supportive energy sector backdrop. Company extended major drilling and well service contracts worth $1.4 billion, demonstrating operational stability and commitment to maintaining production targets through 2035. Technical indicators show strong uptrend with positive MACD and golden cross pattern, though analyst consensus remains neutral with Hold rating."
+        "ticker": "HAL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong international growth, margin recovery plans, and a large buyback offset weak North American revenue, declining 2026 EPS estimates with no upward revisions, and oil price pressure. The Zacks Hold rank and advice to wait for earnings recovery signals a balanced view."
       },
       {
         "ticker": "BKR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Awarded drilling and well service contracts by Equinor as part of the $1.4 billion contract extension, providing revenue opportunity and business continuity."
-      },
-      {
-        "ticker": "HAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Awarded drilling and well service contracts by Equinor as part of the $1.4 billion contract extension, providing revenue opportunity and business continuity."
-      },
-      {
-        "ticker": "SLB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Awarded drilling and well service contracts by Equinor as part of the $1.4 billion contract extension, providing revenue opportunity and business continuity."
-      },
-      {
-        "ticker": "XLE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Energy sector up 0.63% on Monday, providing supportive macro backdrop for commodity-sensitive energy stocks like Equinor."
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Shows 7% sequential international revenue growth in its Oilfield Services & Equipment segment, but 2026 earnings are expected to decline 4.2% and the stock trades at a premium 16.19X forward P/E, with shares also declining."
       }
     ]
   },
   {
-    "id": "57ee8955dcf76a0e31233d3e645741e70c23cf3217a62604434bc9af390657cc",
+    "id": "bb5df804061abd2512dd68a8491f9ef82d2446e16e96ab4e110c2e77ed9c2bfa",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Arctic Oil Rush: Greenland Energy Targets 13 Billion Barrels In High-Stakes Basin Play",
-    "author": "Lekha Gupta",
-    "published_utc": "2026-04-30T13:06:37Z",
-    "article_url": "https://www.benzinga.com/markets/small-cap/26/04/52169638/arctic-oil-rush-greenland-energy-targets-13-billion-barrels-in-high-stakes-basin-play?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Halliburton (HAL) Dips More Than Broader Market: What You Should Know",
+    "author": "Na",
+    "published_utc": "2026-12-10T22:15:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3044280/halliburton-hal-dips-more-than-broader-market-what-you-should-know?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3044280",
     "tickers": [
-      "GLND",
-      "GLNDW",
       "HAL"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/04/30/Oil-drilling-in-Jameson-Land--Greenland.png?width=1200&height=800&fit=crop",
-    "description": "Greenland Energy (NASDAQ:GLND) shares rose 1.19% in premarket trading Thursday following the company's announcement of advancing its Arctic exploration strategy. The company is targeting Greenland's Jameson Land Basin with plans to drill two wells in 2026, aiming for up to 70% working interest in a project estimated to hold 13 billion barrels of oil. The initiative is driven by renewed global focus on energy security and reducing reliance on overseas energy supplies.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default177.jpg",
+    "description": "Halliburton (HAL) closed at $30.23, down 3.94% in the latest session, underperforming the S&P 500's 2.91% loss and the Dow's 3.13% drop. The stock has fallen 4.43% over the past month. The company is expected to report quarterly EPS of $0.63, down 8.7% year over year, on revenue of $5.75 billion, up 1.57%. Full-year consensus calls for EPS of $2.33 (-3.72%) and revenue of $22.56 billion (+1.7%). The Zacks Consensus EPS estimate was flat over the past month, and HAL holds a Zacks Rank #3 (Hold). It trades at a forward P/E of 13.51 versus an industry average of 16.71, though its PEG ratio of 1.82 is above the industry's 1.61. The Oil and Gas - Field Services industry ranks in the bottom 16% of Zacks industries.",
     "keywords": [
-      "Arctic exploration",
-      "energy security",
-      "Jameson Land Basin",
-      "oil drilling",
-      "geopolitical tensions",
-      "Greenland hydrocarbon"
+      "Halliburton",
+      "HAL",
+      "Zacks Rank",
+      "earnings estimates",
+      "forward P/E",
+      "PEG ratio",
+      "Oil and Gas - Field Services",
+      "Oils-Energy sector",
+      "stock decline",
+      "drilling services"
     ],
     "insights": [
       {
-        "ticker": "GLND",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company announced a significant Arctic exploration strategy targeting 13 billion barrels of oil with plans for 2026 drilling operations. Stock rose in premarket trading, and the initiative aligns with global energy security priorities. However, the stock is down 74.15% over 12 months and trading 48.5% below its 20-day SMA, indicating underlying long-term challenges despite positive near-term news."
-      },
-      {
-        "ticker": "GLNDW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company announced a significant Arctic exploration strategy targeting 13 billion barrels of oil with plans for 2026 drilling operations. Stock rose in premarket trading, and the initiative aligns with global energy security priorities. However, the stock is down 74.15% over 12 months and trading 48.5% below its 20-day SMA, indicating underlying long-term challenges despite positive near-term news."
-      },
-      {
         "ticker": "HAL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Halliburton is mentioned as a partner providing consulting, drilling, and logistical support for Greenland Energy's exploration campaign. This represents a business opportunity but is not the primary focus of the article, and no specific impact on Halliburton is discussed."
+        "sentiment": "negative",
+        "sentiment_reasoning": "The stock fell 3.94% in one session and 4.43% over the past month, outperforming the broader market decline is not the case. Quarterly and full-year EPS are expected to decline year over year, the consensus EPS estimate was stagnant, the Zacks Rank is a neutral #3, and the industry ranks in the bottom 16%. Valuation looks cheaper than peers on forward P/E, which partly offsets the negatives."
       }
     ]
   },
   {
-    "id": "c3a9f2c4587134cef61a4e6dcd9d54e02c7723ef84191f8e4bb7e92a49278613",
+    "id": "f10c2df458ca765398b64eaf0b23ce35a84e1c37da6f770bd6b27f21539275ee",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "The Pentagon Says It Could Take 6 Months to Clear Mines From the Strait of Hormuz. Here Are 2 Predictions for Oil Stocks Through the End of 2026.",
-    "author": "Matt Dilallo",
-    "published_utc": "2026-04-23T18:05:00Z",
-    "article_url": "https://www.fool.com/investing/2026/04/23/the-pentagon-says-it-could-take-6-months-to-clear/?source=iedfolrf0000001",
+    "title": "Halliburton (HAL) Stock Slides as Market Rises: Facts to Know Before You Trade",
+    "author": "Na",
+    "published_utc": "2026-12-03T22:15:01Z",
+    "article_url": "https://www.zacks.com/stock/news/3039787/halliburton-hal-stock-slides-as-market-rises-facts-to-know-before-you-trade?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v3-3039787",
     "tickers": [
-      "XOM",
-      "HAL",
-      "UBS"
+      "HAL"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F866905%2Fgettyimages-2165087427-1201x809-4460532.jpg&w=1200&op=resize",
-    "description": "The U.S. Navy could take six months to clear sea mines from the Strait of Hormuz, meaning oil prices will likely remain elevated through the end of 2026 even if a peace deal is reached soon. This extended closure will boost oil company profitability and drive increased drilling activity in North America, benefiting both major oil producers and oilfield services companies.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default276.jpg",
+    "description": "Halliburton (HAL) closed at $31.57, down 2.14% and underperforming the S&P 500's 0.06% gain. The stock has fallen 2.24% over the past month, while the Oils-Energy sector lost 6.03%. Analysts expect Q-quarter earnings of $0.63 per share, an 8.7% year-over-year decline, and full-year EPS of $2.33, down 3.72%. Revenue is projected at $5.75 billion for the quarter and $22.56 billion for the year. HAL holds a Zacks Rank #3 (Hold), trades at a forward P/E of 13.85 below its industry average of 16.47, and its industry ranks in the bottom 15% of Zacks industries.",
     "keywords": [
-      "Strait of Hormuz",
-      "sea mines",
-      "oil prices",
-      "Iran ceasefire",
-      "oil stocks",
-      "North American drilling",
-      "Brent crude",
-      "oilfield services"
+      "Halliburton",
+      "HAL",
+      "stock decline",
+      "Zacks Rank",
+      "earnings estimates",
+      "Oil and Gas Field Services",
+      "Oils-Energy sector",
+      "forward P/E",
+      "PEG ratio",
+      "Zacks Industry Rank"
     ],
     "insights": [
       {
-        "ticker": "XOM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Higher oil prices (expected to stay above $90/barrel) will significantly boost earnings. Every $1 increase in Brent oil adds ~$700 million to annual earnings, potentially generating an additional $17.5 billion this year compared to the company's $65/barrel assumption."
-      },
-      {
         "ticker": "HAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "As a leading oilfield services company, Halliburton will benefit from increased drilling activity in North America. The company is already seeing early signs of recovery with customers seeking to complete more wells, which should drive higher revenue and improved margins."
-      },
-      {
-        "ticker": "UBS",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "UBS is mentioned only as a forecaster providing oil price projections (Brent above $90 through end of 2026), not as an investment recommendation. The mention is informational rather than sentiment-driven."
+        "sentiment": "negative",
+        "sentiment_reasoning": "The stock fell 2.14% in the latest session and lost 2.24% over the past month, underperforming the S&P 500. Analysts expect earnings and full-year EPS to decline year over year, the consensus estimate has not changed, the Zacks Rank is a neutral #3, and its industry ranks in the bottom 15%. A valuation discount to the industry partly offsets these concerns."
       }
     ]
   }

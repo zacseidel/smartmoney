@@ -1,219 +1,366 @@
 [
   {
-    "id": "56a67231ab907ec42260989429ea638a5a6693f9cfb030d3053e600deeb8e991",
+    "id": "e2a3c2feca3b9770ac0dadf624fa1e473b37e82b2a42651f76f8086ee2f10db5",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Could Pfizer Ultimately Be the Biggest Winner in the $100 Billion Weight-Loss Market?",
-    "author": "Prosper Junior Bakiny",
-    "published_utc": "2026-07-20T07:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/07/20/could-pfizer-ultimately-be-the-biggest-winner-in-t/?source=iedfolrf0000001",
+    "title": "Viking Therapeutics Just Crashed. Is It a Stock to Avoid or a Buy Before the New Year?",
+    "author": "Adria Cimino",
+    "published_utc": "2026-12-23T10:15:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/23/viking-therapeutics-just-crashed-is-it-a-stock-to-avoid-or-a-buy-before-the-new-year/?source=iedfolrf0000001",
     "tickers": [
+      "VKTX",
+      "ABBV",
       "PFE",
       "LLY",
-      "NVO",
-      "AMGN"
+      "NVO"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F879598%2Fpfizer-logo.png&w=1200&op=resize",
-    "description": "Pfizer is positioning itself as a contender in the rapidly growing $100 billion weight-loss drug market through its acquisition of Metsera and development of promising GLP-1 candidates like MET-097i, which showed strong efficacy with potential monthly dosing. However, the company faces stiff competition from Eli Lilly and Novo Nordisk, who currently lead the market with more advanced triple agonist drugs. While Pfizer may not dominate the space, it is well-positioned to be a significant player, and the company has other growth drivers including oncology pipeline and a high dividend yield of 6.9%.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F312c5cd64dd8c09677cf385b9973ff3595e76951-2120x1414.jpg&w=1200&op=resize",
+    "description": "Viking Therapeutics (VKTX) fell 28% in one session after AbbVie announced a licensing deal with Chinese biotech Guangdong Raynovent instead of acquiring Viking, dashing speculation that AbbVie wanted Viking's weight loss pipeline. Viking's GLP-1 candidate VK2735 is in phase 3 trials for injectable and oral forms, with possible commercialization around 2029, and the company holds about $960 million in cash. The author argues the stock may be undervalued and a buy on the dip for growth investors, while noting it is highly volatile and cautious investors may prefer to wait.",
     "keywords": [
-      "weight-loss drugs",
-      "GLP-1 medicine",
-      "pharmaceutical pipeline",
+      "Viking Therapeutics",
+      "VKTX",
+      "weight loss drugs",
+      "GLP-1",
+      "VK2735",
+      "AbbVie",
+      "Raynovent",
+      "biotech",
+      "phase 3 trials",
+      "takeover speculation",
       "obesity market",
-      "patent cliff",
-      "clinical trials",
-      "dividend stocks"
+      "stock dip"
     ],
     "insights": [
       {
+        "ticker": "VKTX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The author sees strong pipeline progress and about $960 million in cash, and calls the stock possibly undervalued after the drop. However, the stock is highly reactive to trial news and takeover speculation, and clinical risk remains, so the view is mixed rather than clearly bullish."
+      },
+      {
+        "ticker": "ABBV",
+        "sentiment": "negative",
+        "sentiment_reasoning": "AbbVie's licensing deal with Guangdong Raynovent instead of acquiring Viking caused Viking's 28% drop, dashing hopes of a takeover premium for Viking shareholders."
+      },
+      {
         "ticker": "PFE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Pfizer's purchase of Metsera for its weight loss pipeline is cited as a precedent where Viking's stock did not fall, suggesting Viking may have been undervalued, but Pfizer itself is not analyzed."
+      },
+      {
+        "ticker": "LLY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Described as leading the weight loss drug market alongside Novo Nordisk, which creates competitive pressure on Viking without any directional call on the company."
+      },
+      {
+        "ticker": "NVO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Described as leading the weight loss drug market alongside Eli Lilly, with no specific positive or negative assessment in the article."
+      }
+    ]
+  },
+  {
+    "id": "f7aba0b69d605e26940b5d9351b0e9b9989afa6d56b2f2653d4153f673cd1034",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Precision Medicine Market to Reach USD 300 Billion by 2034, Driven by Advances in Genomics and Targeted Therapies, Estimates DelveInsight",
+    "author": "Not Specified",
+    "published_utc": "2026-12-22T18:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/22/3426349/0/en/precision-medicine-market-to-reach-usd-300-billion-by-2034-driven-by-advances-in-genomics-and-targeted-therapies-estimates-delveinsight.html",
+    "tickers": [
+      "ILMN",
+      "GH",
+      "GRAL",
+      "MYGN",
+      "RHHBY",
+      "NUVB",
+      "AZN",
+      "LLY",
+      "TMO",
+      "QGEN",
+      "TEM",
+      "NVS",
+      "PFE",
+      "MRK"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/dbcddd65-71dd-4559-8875-ae89ac4f96db",
+    "description": "The global precision medicine market is projected to grow from USD 110 billion in 2025 to USD 300 billion by 2034, a CAGR of about 11.8%. Growth is driven by the rising burden of cancer and chronic disease, falling sequencing costs, wider use of next-generation sequencing, targeted therapies, companion diagnostics, and AI-based data analysis. Genomics and NGS hold the largest technology share (34%), oncology leads applications (40%), and North America leads regionally (48%), while Asia-Pacific is expected to grow fastest. Recent FDA approvals for companion diagnostics and blood-based cancer tests, plus a new Phase III ctDNA trial, highlight the sector's momentum.",
+    "keywords": [
+      "precision medicine",
+      "genomics",
+      "next-generation sequencing",
+      "targeted therapies",
+      "companion diagnostics",
+      "liquid biopsy",
+      "oncology",
+      "market forecast",
+      "North America",
+      "Asia-Pacific",
+      "AI in healthcare",
+      "pharmacogenomics"
+    ],
+    "insights": [
+      {
+        "ticker": "ILMN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Pfizer has a promising weight-loss pipeline with MET-097i showing strong clinical results and potential monthly dosing advantage. The company also offers an attractive 6.9% dividend yield and has other growth drivers in oncology, making it a solid investment despite competitive pressures."
+        "sentiment_reasoning": "Received expanded FDA approval for its TruSight Oncology Comprehensive test as a companion diagnostic for Eli Lilly's Retevmo, and is named a leading player in a growing NGS and genomics market."
+      },
+      {
+        "ticker": "GH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "FDA approved Guardant360 CDx as a companion diagnostic for AstraZeneca's camizestrant in advanced breast cancer, supporting its liquid biopsy franchise in a growing market."
+      },
+      {
+        "ticker": "GRAL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The FDA approved its Galleri blood test, which detects signals associated with about 100 cancer types from a single sample, a significant regulatory milestone for multi-cancer screening."
+      },
+      {
+        "ticker": "MYGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Launched a global Phase III LIBRA trial with DoMore Diagnostics. This is a promising but early-stage development, with no approval or revenue impact yet reported."
+      },
+      {
+        "ticker": "RHHBY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its Foundation Medicine unit received FDA approval for FoundationOne CDx as a companion diagnostic for Nuvation Bio's IBTROZI, and Roche is named a major player in the market."
+      },
+      {
+        "ticker": "NUVB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its drug IBTROZI (taletrectinib) gained a companion diagnostic approval for ROS1-positive non-small cell lung cancer, which supports its commercial position."
+      },
+      {
+        "ticker": "AZN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its camizestrant received FDA companion diagnostic approval for advanced breast cancer, and AstraZeneca is named a key precision medicine company."
       },
       {
         "ticker": "LLY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Eli Lilly is identified as the current market leader with retatrutide, a next-generation triple agonist drug showing impressive phase 3 results rivaling bariatric surgery outcomes. The author explicitly states this would be their top pick in the weight-loss market."
+        "sentiment_reasoning": "Its Retevmo gained expanded companion diagnostic approval from Illumina's TruSight Oncology Comprehensive test, supporting its targeted oncology product."
       },
       {
-        "ticker": "NVO",
+        "ticker": "TMO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a key company in the precision medicine and genomics markets, with no specific company event described in the article."
+      },
+      {
+        "ticker": "QGEN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named among key precision medicine and NGS companies, with no company-specific news or financial data in the article."
+      },
+      {
+        "ticker": "TEM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a key player in precision medicine and AI, with no company-specific event or financial results reported in the article."
+      },
+      {
+        "ticker": "NVS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named as a key company in the precision medicine market, with no specific news or performance data provided."
+      },
+      {
+        "ticker": "PFE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named as a key company in the precision medicine market, with no specific news or performance data provided."
+      },
+      {
+        "ticker": "MRK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named as a key company in the precision medicine market, with no specific news or performance data provided."
+      }
+    ]
+  },
+  {
+    "id": "eb20a366d1912bf4c2e83cf0160687cea4743263ee418ac2c22b2d55cc4e65bc",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "AbbVie to Strengthen Obesity Pipeline With Raynovent Deal",
+    "author": "Na",
+    "published_utc": "2026-12-22T14:54:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3049081/abbvie-to-strengthen-obesity-pipeline-with-raynovent-deal?cid=CS-ZC-FT-analyst_blog|company_news_medical_sector-3049081",
+    "tickers": [
+      "ABBV",
+      "VKTX",
+      "AZN",
+      "RYTM",
+      "PFE"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/31/1512.jpg",
+    "description": "AbbVie (ABBV) in-licensed exclusive worldwide rights (excluding Greater China) to Guangdong Raynovent's investigational GLP-1/GIP dual agonists, including RAY1225, paying $150 million upfront with up to $2.05 billion in milestones and royalties. RAY1225 showed dose-dependent weight loss of 13-22% at week 52 in Phase III REBUILDING-2 data, and the deal builds on AbbVie's obesity pipeline including ABBV-295. The announcement sent competitor Viking Therapeutics (VKTX) shares down about 27.7%, as it tempered acquisition speculation and raised competition concerns. The article also highlights broader big pharma obesity dealmaking, including AstraZeneca's $10.1 billion Rhythm Pharmaceuticals acquisition and Pfizer's Metsera acquisition. AbbVie's shares are up 29.5% year to date, and it carries a Zacks Rank #3 (Hold).",
+    "keywords": [
+      "AbbVie",
+      "RAY1225",
+      "Raynovent",
+      "GLP-1/GIP",
+      "obesity",
+      "licensing deal",
+      "ABBV-295",
+      "Viking Therapeutics",
+      "VK2735",
+      "AstraZeneca",
+      "Rhythm Pharmaceuticals",
+      "Pfizer",
+      "Metsera",
+      "dealmaking"
+    ],
+    "insights": [
+      {
+        "ticker": "ABBV",
         "sentiment": "positive",
-        "sentiment_reasoning": "Novo Nordisk is a leading competitor with multiple triple agonists in its pipeline and recent encouraging mid-stage results. The company benefits from decades of dominance in the adjacent diabetes market."
+        "sentiment_reasoning": "AbbVie expands its obesity pipeline with a promising Phase III-backed asset, with exclusive rights outside China, and its shares are up 29.5% year to date, outperforming the industry's 19.2% growth. The article's Zacks Rank #3 (Hold) tempers the outlook somewhat."
       },
       {
-        "ticker": "AMGN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Amgen is making progress in the weight-loss market with MariTide, a long-acting therapy in phase 3 studies with potential monthly or less frequent dosing. However, it is presented as one of several competitors without particular advantage highlighted."
-      }
-    ]
-  },
-  {
-    "id": "8cd5832c80220fe83657bf69747f288111e52db3ff09472b1b97bc440d1617b1",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Looking for Cheap Income Stocks? Why Pfizer Belongs on Your Shortlist Right Now",
-    "author": "Reuben Gregg Brewer",
-    "published_utc": "2026-07-19T11:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/07/19/looking-for-cheap-income-stocks-why-pfizer-belongs/?source=iedfolrf0000001",
-    "tickers": [
-      "PFE"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F878958%2F23_09_25-a-broken-piggy-bank-representing-bad-investment-news-_mf-dload.jpg&w=1200&op=resize",
-    "description": "Pfizer's stock has fallen over 50% from late 2021 highs, pushing its dividend yield to a historically high 6.9%. While the company faces normal industry headwinds including upcoming patent expirations and disappointing new drug development, management remains committed to protecting the dividend. The company is taking steps to address challenges, including acquiring a weight-loss drug candidate after dropping its own GLP-1 drug. More aggressive dividend investors may find Pfizer's valuation compelling despite risks.",
-    "keywords": [
-      "dividend yield",
-      "patent expiration",
-      "pharmaceutical",
-      "GLP-1 drug",
-      "income stock",
-      "drug pipeline",
-      "generic competition"
-    ],
-    "insights": [
-      {
-        "ticker": "PFE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The article presents a balanced view of Pfizer. While acknowledging legitimate concerns (patent cliffs, failed GLP-1 drug, high payout ratio above 130%), it argues these are normal industry challenges. The company's strong history, management commitment to dividends, and strategic acquisitions to address pipeline gaps suggest the company can navigate current headwinds. The high dividend yield offers value for aggressive income investors, but risks remain for conservative investors."
-      }
-    ]
-  },
-  {
-    "id": "b22eaad972ff2039483c1b43604956ee0dfad52df2509c35812af7955cc9c416",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Pfizer Paid Out $14.6 Billion in Dividends Over the Last 18 Months. Can It Keep This Up Through the Patent Cliff?",
-    "author": "Reuben Gregg Brewer",
-    "published_utc": "2026-07-18T13:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/07/18/pfizer-paid-out-146-billion-in-dividends-over-the/?source=iedfolrf0000001",
-    "tickers": [
-      "PFE"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F877985%2F23_09_25-a-broken-piggy-bank-representing-bad-investment-news-_mf-dload.jpg&w=1200&op=resize",
-    "description": "Pfizer's attractive 7% dividend yield masks significant risks as the company faces a patent cliff with major drugs losing protection in 2027-2028. With a dividend payout ratio over 130% and limited new drug candidates in the pipeline, investors are concerned about the sustainability of the dividend. However, the company has cash reserves and debt options to maintain payments, and management has prioritized dividend preservation.",
-    "keywords": [
-      "patent cliff",
-      "dividend sustainability",
-      "pharmaceutical R&D",
-      "drug patent expiration",
-      "dividend yield",
-      "cash flow",
-      "generic competition"
-    ],
-    "insights": [
-      {
-        "ticker": "PFE",
+        "ticker": "VKTX",
         "sentiment": "negative",
-        "sentiment_reasoning": "Pfizer faces significant headwinds from upcoming patent expirations of major drugs (Ibrance in 2027, Eliquis and Vyndaqel in 2028) with insufficient new drug candidates to replace them. The dividend payout ratio exceeds 130%, raising sustainability concerns. Recent setback with GLP-1 drug candidate adds to concerns about R&D pipeline effectiveness."
-      }
-    ]
-  },
-  {
-    "id": "bf6800f9da4b291c0e8326885ee8482d3c5ed47cb4acf2da07943c9da106e0d4",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "NCLA Urges Supreme Court to Hear Vaccine Mandate Case that Clearly Misreads Precedent",
-    "author": "New Civil Liberties Alliance",
-    "published_utc": "2026-07-17T18:01:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/07/17/3329247/0/en/NCLA-Urges-Supreme-Court-to-Hear-Vaccine-Mandate-Case-that-Clearly-Misreads-Precedent.html",
-    "tickers": [
-      "PFE"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/9168a208-3e22-402c-94cb-5ea6d9446ff9",
-    "description": "The New Civil Liberties Alliance filed an amicus curiae brief with the U.S. Supreme Court in the Boysen v. PeaceHealth case, arguing that courts have misinterpreted the 1905 Jacobson v. Massachusetts decision to justify broad vaccine mandates. NCLA contends that Jacobson should only permit mandates when vaccines prevent disease transmission to third parties, and that lower courts have failed to protect individuals' liberty interests in refusing unwanted medical treatment.",
-    "keywords": [
-      "vaccine mandate",
-      "Jacobson v. Massachusetts",
-      "civil liberties",
-      "medical freedom",
-      "constitutional law",
-      "Ninth Circuit",
-      "Supreme Court",
-      "COVID-19 vaccine",
-      "PeaceHealth",
-      "State of Oregon"
-    ],
-    "insights": [
-      {
-        "ticker": "PFE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Pfizer-BioNTech is mentioned only as the manufacturer of the vaccine in question; the article's criticism is directed at the mandate policy itself rather than the company's vaccine development or business practices."
-      }
-    ]
-  },
-  {
-    "id": "64c09772deb39b2d0229b4f54f50e076b292046ca861873da213992cc573cc9b",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Bioinformatics Collaboration and Licensing Deals 2019-2026 | Compare Upfronts, Milestones, and Royalties for 1,230+ Deals",
-    "author": "Researchandmarkets.Com",
-    "published_utc": "2026-07-17T09:54:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/07/17/3328969/28124/en/Bioinformatics-Collaboration-and-Licensing-Deals-2019-2026-Compare-Upfronts-Milestones-and-Royalties-for-1-230-Deals.html",
-    "tickers": [
-      "TXG",
-      "ILMN",
-      "RHHBY",
-      "PFE",
-      "AZN"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
-    "description": "ResearchAndMarkets.com released a comprehensive report analyzing 1,230+ bioinformatics collaboration and licensing deals from 2019-2026, providing detailed benchmarking of upfronts, milestones, and royalty structures. The report serves as a reference for understanding how partnerships are structured in data-driven and platform-based transactions across the bioinformatics industry.",
-    "keywords": [
-      "bioinformatics",
-      "licensing deals",
-      "collaboration",
-      "partnerships",
-      "deal structures",
-      "upfronts",
-      "milestones",
-      "royalties",
-      "computational platforms",
-      "data access"
-    ],
-    "insights": [
-      {
-        "ticker": "TXG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Company is listed as featured in the bioinformatics deals report, indicating active participation in partnerships, but no specific deal performance or outcomes are mentioned."
-      },
-      {
-        "ticker": "ILMN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Included in the featured companies list for bioinformatics collaboration, suggesting market presence and partnership activity, but no specific deal details or performance metrics are provided."
-      },
-      {
-        "ticker": "RHHBY",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Listed among featured companies in bioinformatics deals, indicating involvement in the sector, but the article provides no specific information about deal outcomes or strategic implications."
-      },
-      {
-        "ticker": "PFE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a featured company in bioinformatics partnerships, but no specific deal information or performance data is disclosed in the article."
+        "sentiment_reasoning": "Shares fell about 27.7% on the deal day, as the deal eased acquisition speculation and raised competition concerns in the GLP-1/GIP space for its VK2735 candidate."
       },
       {
         "ticker": "AZN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Included in the list of companies featured in bioinformatics collaboration deals, but lacks specific deal details or strategic insights in the article."
+        "sentiment_reasoning": "The company agreed to acquire Rhythm Pharmaceuticals for $10.1 billion, expanding its obesity portfolio; the article presents this as a strategic move without clear implications for AstraZeneca's performance."
+      },
+      {
+        "ticker": "RYTM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The company is being acquired for $10.1 billion in upfront cash, a premium outcome for shareholders subject to approval and closing conditions."
+      },
+      {
+        "ticker": "PFE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Pfizer's acquisition of Metsera added obesity candidates to its portfolio, mentioned as background context without performance assessment."
+      }
+    ]
+  },
+  {
+    "id": "c286492f0a13dfc3720ae515435b09189e562a0551945130f245b5b21ddafe64",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Can Corcept's Lifyorli Create Long-Term Value Beyond Korlym?",
+    "author": "Na",
+    "published_utc": "2026-12-21T13:51:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048339/can-corcept-s-lifyorli-create-long-term-value-beyond-korlym?cid=CS-ZC-FT-analyst_blog|quick_take-3048339",
+    "tickers": [
+      "CORT",
+      "RHHBY",
+      "PFE"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/c4/390.jpg",
+    "description": "Corcept Therapeutics (CORT) is seeking to diversify beyond Korlym, its Cushing's syndrome drug that generated $622.5 million in the first nine months of 2026 (up 11.3% year over year). Its newer drug Lifyorli (relacorilant), approved by the FDA in March 2026 and recently by the European Commission for platinum-resistant ovarian cancer, posted $91.4 million in Q3 2026, up 92% sequentially. Relacorilant is also being studied in other cancers with partners Roche and Pfizer. The FDA extended the review of relacorilant for hypercortisolism by three months, to March 17, 2027. CORT shares are up 129.6% year to date and trade at a premium valuation (P/S of 10.21 vs. 2.64 for the industry), while 2026 and 2027 EPS estimates have risen. Zacks currently rates the stock Hold (#3).",
+    "keywords": [
+      "Corcept Therapeutics",
+      "Korlym",
+      "Lifyorli",
+      "relacorilant",
+      "Cushing's syndrome",
+      "platinum-resistant ovarian cancer",
+      "FDA",
+      "revenue diversification",
+      "hypercortisolism",
+      "EPS estimates",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "CORT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Lifyorli's approvals and rapid sales growth (up 92% sequentially) are expected to reduce dependence on Korlym, Korlym sales are growing, and EPS estimates have risen. However, the stock trades at a premium valuation, Korlym reliance remains a concern, and the hypercortisolism review was delayed, keeping the rating from being more strongly positive."
+      },
+      {
+        "ticker": "RHHBY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Roche's Avastin is being evaluated in the BELLA phase II study alongside relacorilant and nab-paclitaxel. The article presents this as an early-stage trial with no outcome yet, so the impact on Roche is uncertain."
+      },
+      {
+        "ticker": "PFE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Pfizer's Xtandi is being studied with relacorilant in early-stage prostate cancer in a phase II study led by the University of Chicago. The article notes Xtandi is a key Pfizer revenue driver but gives no direct outcome for Pfizer, so the sentiment is neutral."
+      }
+    ]
+  },
+  {
+    "id": "5b3afc1f309079ff25f3d3e8dce99740e3b166509c9b33b1162a2b12c56fe5bf",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Does Milvexian's Setback Weaken BMY's Long-Term Growth Outlook?",
+    "author": "Na",
+    "published_utc": "2026-12-21T13:01:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048287/does-milvexian-s-setback-weaken-bmy-s-long-term-growth-outlook?cid=CS-ZC-FT-analyst_blog|quick_take-3048287",
+    "tickers": [
+      "BMY",
+      "CELGr",
+      "JNJ",
+      "PFE",
+      "CYTK",
+      "EWTX"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/b7/2106.jpg",
+    "description": "Bristol Myers Squibb's milvexian failed the phase III LIBREXIA Stroke study, showing a numerical but non-superior stroke reduction versus placebo, with safety encouraging. This follows the 2025 discontinuation of LIBREXIA ACS, narrowing milvexian's commercial potential and making the LIBREXIA AF readout (expected Q1 2027) a critical test. Camzyos sales rose 61% to $1.1 billion in the first nine months of 2026 and gained a pediatric oHCM approval, while Eliquis sales grew 21% to $13.3 billion, though European exclusivity losses loom. Competition is intensifying from Cytokinetics' Myqorzo, and Edgewise's EDG-7500 is a potential future entrant. BMY trades at a valuation discount to the large-cap pharma industry.",
+    "keywords": [
+      "Bristol Myers Squibb",
+      "milvexian",
+      "LIBREXIA",
+      "atrial fibrillation",
+      "Camzyos",
+      "Eliquis",
+      "Cytokinetics",
+      "Myqorzo",
+      "Edgewise",
+      "EDG-7500",
+      "hypertrophic cardiomyopathy",
+      "factor XIa inhibitor",
+      "valuation"
+    ],
+    "insights": [
+      {
+        "ticker": "BMY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong Camzyos and Eliquis growth and a valuation discount support the company, but the milvexian setbacks narrow its pipeline successor prospects and the Zacks Rank is Hold (#3)."
+      },
+      {
+        "ticker": "CELGr",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong Camzyos and Eliquis growth and a valuation discount support the company, but the milvexian setbacks narrow its pipeline successor prospects and the Zacks Rank is Hold (#3)."
+      },
+      {
+        "ticker": "JNJ",
+        "sentiment": "negative",
+        "sentiment_reasoning": "As partner on milvexian, it shares in the failure of the LIBREXIA Stroke study, which did not meet its primary endpoint and narrowed the drug's commercial opportunity."
+      },
+      {
+        "ticker": "PFE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "As co-developer and co-commercializer of Eliquis, it benefits from strong sales growth, but anticipated European exclusivity losses threaten its longer-term contribution."
+      },
+      {
+        "ticker": "CYTK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Myqorzo's encouraging initial uptake after December 2025 FDA approval, plus label expansion efforts, strengthen its position as a growing competitor to Camzyos."
+      },
+      {
+        "ticker": "EWTX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Favorable FDA feedback at the end-of-phase II meeting for EDG-7500 in symptomatic HCM signals promising potential as a future competitor."
       }
     ]
   }

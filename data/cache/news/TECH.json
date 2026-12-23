@@ -1,337 +1,356 @@
 [
   {
-    "id": "50e7348c0db8e2f4ecf3b519dac7593e09307446f2f5a23a1aedaf193e11e89b",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "S&P 500, Nasdaq 100 Smash Records As AMD Jumps 16% On AI Hype: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-06T17:35:23Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52335887/amd-earnings-iran-peace-oil-sp500-record-markets-wednesday-stock-today?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "AMD",
-      "SMCI",
-      "NVDA",
-      "FLEX",
-      "DVA",
-      "IFF",
-      "CDW",
-      "CPNG",
-      "BFAM",
-      "ANET",
-      "TECH",
-      "DIS",
-      "UBER",
-      "INTC",
-      "MU",
-      "SMH",
-      "XLE",
-      "OIH"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/06/Charlotte--North-Carolina---November-11-_3.jpeg?width=1200&height=800&fit=crop",
-    "description": "U.S. equities hit fresh record highs on May 6, 2026, with the S&P 500 and Nasdaq 100 reaching all-time peaks. AMD and Super Micro Computer surged 16% on strong AI-driven earnings, while oil prices collapsed 6-7% on diplomatic hopes between Washington and Tehran. Technology stocks led gains, though energy stocks declined sharply. Mixed earnings results saw winners like Flex Ltd. (+30%) and DaVita (+18%), while CDW and Coupang fell 20% and 17.5% respectively.",
-    "keywords": [
-      "AI earnings",
-      "semiconductor stocks",
-      "record highs",
-      "oil prices",
-      "Iran-U.S. diplomacy",
-      "data center demand",
-      "earnings beats"
-    ],
-    "insights": [
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 16% after beating earnings estimates and raising guidance on strong data-center demand driven by AI infrastructure expansion"
-      },
-      {
-        "ticker": "SMCI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 16% on strong earnings beat tied to robust AI server orders"
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 4.5% as semiconductor peers benefited from AI capex commentary and infrastructure demand"
-      },
-      {
-        "ticker": "FLEX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 30% after delivering strong Q4 EPS and revenue beats with record margins and robust fiscal 2027 guidance"
-      },
-      {
-        "ticker": "DVA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 18.4% after reporting Q1 EPS beat and raising full-year EPS guidance"
-      },
-      {
-        "ticker": "IFF",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 15.1% on Q1 EPS and EBITDA beat with revenue topping consensus despite year-over-year sales decline"
-      },
-      {
-        "ticker": "CDW",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 20% despite EPS and revenue beats due to management warnings about memory supply constraints and pricing volatility pressuring margins"
-      },
-      {
-        "ticker": "CPNG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 17.5% as adjusted EBITDA collapsed from $382M to $29M year-over-year, with gross margin compression of 228 basis points and swing to net loss"
-      },
-      {
-        "ticker": "BFAM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 16.7% after Q1 revenue missed consensus estimates despite EPS beat, with Australia headwinds cited"
-      },
-      {
-        "ticker": "ANET",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sold off 15.5% despite beat-and-raise quarter due to management warnings of persistent supply constraints for 1-2 years and capped growth guidance, triggering profit-taking"
-      },
-      {
-        "ticker": "TECH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 13.9% after Q1 revenue missed consensus by 3.7% and EPS fell below estimates with year-over-year sales decline"
-      },
-      {
-        "ticker": "DIS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 8% after strong revenue print"
-      },
-      {
-        "ticker": "UBER",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 7% after issuing upbeat bookings forecast"
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained over 2% on AI infrastructure read-throughs from semiconductor sector strength"
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained over 2% on AI infrastructure read-throughs from semiconductor sector strength"
-      },
-      {
-        "ticker": "SMH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 4.21% alongside semiconductor peers benefiting from AI infrastructure demand"
-      },
-      {
-        "ticker": "XLE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Only major sector in the red as crude oil collapsed 6-7% on diplomatic hopes between U.S. and Iran"
-      },
-      {
-        "ticker": "OIH",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dragged sharply lower in tandem with WTI crude oil collapse on Iran-U.S. diplomatic developments"
-      }
-    ]
-  },
-  {
-    "id": "68f469fbc45b6fbd91befb2f03837dbeabc54166825746f5fefa407d47baaf1f",
+    "id": "ac47893c88f18e6d6f18f3b023b045a88754de5295f43c4771e7ac26ec69617c",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "ELISpot & FluoroSpot Assay Market Report 2026-2031: Mabtech, Oxford Immunotec Global, and Cellular Technology Dominate the Landscape",
-    "author": "Researchandmarkets.Com",
-    "published_utc": "2026-03-20T11:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/03/20/3259667/28124/en/ELISpot-FluoroSpot-Assay-Market-Report-2026-2031-Mabtech-Oxford-Immunotec-Global-and-Cellular-Technology-Dominate-the-Landscape.html",
+    "title": "Merck Completes US$ 11.3 Billion Acquisition of Bio-Techne",
+    "author": "Merck",
+    "published_utc": "2026-12-02T16:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/02/3414178/0/en/merck-completes-us-11-3-billion-acquisition-of-bio-techne.html",
     "tickers": [
-      "MRK",
-      "BDX",
-      "TMO",
-      "BIO",
-      "BIO.B",
-      "TECH"
+      "TECH",
+      "MRK"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
-    "description": "The global ELISpot & FluoroSpot assay market is projected to grow at a CAGR of 7.1% from 2025 to 2031, driven by increasing adoption of immunology research techniques, personalized immune therapies, and advanced diagnostic assays. Key growth areas include reagent products, pharmaceutical & biotechnology firms, and the APAC region. Major trends include automation, multiplexing capabilities, and expanding applications in clinical diagnostics, vaccine development, and immuno-oncology.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/71c4c142-202c-4574-ab1d-fffad1b985c5",
+    "description": "Merck has completed its acquisition of Bio-Techne Corporation, a global life science tools provider, for an enterprise value of about US$11.3 billion (\u20ac9.9 billion). The deal adds spatial biology, multi-omics, proteomics, precision diagnostics, and cell and gene therapy technologies to Merck's Life Science business and is expected to be immediately accretive to sales growth and EBITDA pre margin. Merck expects about \u20ac140 million in annual cost synergies by year three and EPS pre accretion by year three. The deal also brings Bio-Techne's 19.9% stake in Wilson Wolf, whose G-Rex bioreactor is used in six approved cell therapies, with Merck planning to acquire the remaining ownership after calendar year 2027. Bio-Techne stock will be delisted from Nasdaq.",
     "keywords": [
-      "ELISpot assay",
-      "FluoroSpot assay",
-      "immunology research",
-      "personalized medicine",
-      "vaccine development",
-      "cancer immunotherapy",
-      "diagnostic assays",
-      "automation",
-      "multiplexing"
+      "Merck",
+      "Bio-Techne",
+      "acquisition",
+      "Life Science",
+      "spatial biology",
+      "multi-omics",
+      "proteomics",
+      "precision diagnostics",
+      "cell and gene therapy",
+      "Wilson Wolf",
+      "G-Rex",
+      "synergies",
+      "accretive",
+      "delisting"
     ],
     "insights": [
+      {
+        "ticker": "TECH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article reports that Bio-Techne is being acquired and its stock will be delisted from Nasdaq, which ends its independent public market existence. It gives no premium or per-share price details, so the outcome for shareholders cannot be assessed beyond the completed transaction."
+      },
       {
         "ticker": "MRK",
         "sentiment": "positive",
-        "sentiment_reasoning": "Included among major companies in a growing market segment with increasing demand for advanced diagnostic assays and personalized therapies."
-      },
-      {
-        "ticker": "BDX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key player in the expanding ELISpot & FluoroSpot assay market with opportunities in clinical diagnostics and therapeutic monitoring."
-      },
-      {
-        "ticker": "TMO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Featured among major companies in a market experiencing strong growth with expanding applications in immunology research and personalized medicine."
-      },
-      {
-        "ticker": "BIO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Included as a key market participant in a growing industry driven by technological advancements and increased adoption in clinical settings."
-      },
-      {
-        "ticker": "BIO.B",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Included as a key market participant in a growing industry driven by technological advancements and increased adoption in clinical settings."
-      },
-      {
-        "ticker": "TECH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed among major companies in an expanding market with favorable growth drivers including automation, multiplexing, and personalized medicine trends."
+        "sentiment_reasoning": "The acquisition is described as a significant strategic step that broadens Merck's Life Science portfolio across the value chain, deepens presence in growth markets, and is expected to be immediately accretive to sales growth and EBITDA pre margin, with about \u20ac140 million in cost synergies targeted. The main risks, such as the \u20ac9.9 billion price tag and integration execution, are not discussed in the article."
       }
     ]
   },
   {
-    "id": "b37447720d4292c084b10c8a58ff5b2e5610d03d7a3b618e9b5addfda08ecdcf",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Bio-Techne Declares Dividend",
-    "author": "Prnewswire",
-    "published_utc": "2026-02-04T11:30:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/26/02/n50365493/bio-techne-declares-dividend?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "TECH"
-    ],
-    "image_url": "https://www.benzinga.com/next-assets/images/benzinga-schema-image-default.png",
-    "description": "Bio-Techne Corporation (NASDAQ: TECH) announced a quarterly dividend of $0.08 per share for the quarter ended December 31, 2025, payable on February 27, 2026, to shareholders of record on February 16, 2026. The company generated over $1.2 billion in net sales in fiscal 2025 and employs approximately 3,100 people worldwide.",
-    "keywords": [
-      "dividend declaration",
-      "quarterly dividend",
-      "life sciences",
-      "biotech",
-      "shareholder returns"
-    ],
-    "insights": [
-      {
-        "ticker": "TECH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company declared a dividend payment, demonstrating financial stability and profitability. The dividend announcement indicates confidence in cash flow generation and commitment to returning value to shareholders. Strong fiscal 2025 revenue of $1.2 billion+ supports the positive outlook."
-      }
-    ]
-  },
-  {
-    "id": "63cc92cf5cd9d430519d7c8eebb05a6698b663e3fc107d637515e994e9364d7e",
+    "id": "1d26d5ee30f342ccfe6bba13159bacbe6bd52ee058f82f9e5d5214b24d348bb9",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Middle East Exosomes Market Research Report 2025-2033: Diagnostic and Therapeutic Adoption, R&D Investment, and Liquid Biopsy Demand Drive Growth",
-    "author": "Researchandmarkets.Com",
-    "published_utc": "2026-01-21T09:42:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/01/21/3222477/28124/en/Middle-East-Exosomes-Market-Research-Report-2025-2033-Diagnostic-and-Therapeutic-Adoption-R-D-Investment-and-Liquid-Biopsy-Demand-Drive-Growth.html",
+    "title": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
+    "author": "Globe Newswire",
+    "published_utc": "2026-12-02T15:57:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/02/3414173/0/en/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne.html",
     "tickers": [
-      "DHR",
-      "HOLX",
-      "FUJIY",
-      "LZAGY",
       "TECH",
-      "QGEN",
-      "TMO"
+      "MKKGY"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
-    "description": "The Middle East exosomes market is projected to grow from USD 3.07 million in 2024 to USD 20.03 million by 2033, at a CAGR of 23.38%. Growth is driven by increasing adoption of exosome-based diagnostics and therapeutics, rising biomedical R&D investment, and growing demand for liquid biopsy technologies. Key challenges include stringent regulatory requirements and high manufacturing costs.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/8038e1e7-df1e-4e5c-9f87-f695f17364bb",
+    "description": "Merck KGaA, Darmstadt, Germany, has completed its acquisition of Bio-Techne Corporation for an enterprise value of about US$11.3 billion (\u20ac9.9 billion), the second-largest acquisition in Merck's history. The deal adds spatial biology, multi-omics, proteomics, precision diagnostics and cell and gene therapy technologies to Merck's Life Science business, and brings Bio-Techne's 19.9% stake in Wilson Wolf (G-Rex bioreactor). Merck expects immediate accretion to EBITDA pre margin, EPS pre accretion by year three, and about \u20ac140 million in annual cost synergies by year three. Bio-Techne stock will be delisted from Nasdaq.",
     "keywords": [
-      "exosomes",
-      "extracellular vesicles",
-      "liquid biopsy",
-      "diagnostics",
-      "therapeutics",
-      "Middle East market",
-      "biomedical research",
-      "non-invasive diagnostics"
+      "Merck KGaA",
+      "Bio-Techne",
+      "acquisition",
+      "life science",
+      "spatial biology",
+      "multi-omics",
+      "proteomics",
+      "cell and gene therapy",
+      "precision diagnostics",
+      "Wilson Wolf",
+      "G-Rex",
+      "cost synergies",
+      "delisting"
     ],
     "insights": [
       {
-        "ticker": "DHR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key player in the exosomes market, which is experiencing strong growth at 23.38% CAGR with expanding applications in diagnostics and therapeutics."
-      },
-      {
-        "ticker": "HOLX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Featured as a key market player in the rapidly growing exosomes sector with significant opportunities in diagnostic and therapeutic applications."
-      },
-      {
-        "ticker": "FUJIY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified as a key player in the exosomes market with exposure to high-growth diagnostic and therapeutic segments."
-      },
-      {
-        "ticker": "LZAGY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed among key players in the exosomes market, benefiting from growing demand for manufacturing and purification services in this expanding sector."
-      },
-      {
         "ticker": "TECH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Featured as a key market player in the exosomes sector, which is experiencing robust growth driven by diagnostics and therapeutics adoption."
+        "sentiment_reasoning": "Bio-Techne shareholders are receiving a substantial US$11.3 billion enterprise value acquisition, and the company's innovation track record and portfolio are highlighted. The stock is being delisted, so its future trading performance is no longer relevant."
       },
       {
-        "ticker": "QGEN",
+        "ticker": "MKKGY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Listed as a key player in the exosomes market with strong positioning in kits, reagents, and isolation methods for the growing diagnostic and therapeutic applications."
-      },
-      {
-        "ticker": "TMO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Key player in the exosomes market with broad exposure to kits, reagents, instruments, and services in a rapidly expanding market."
+        "sentiment_reasoning": "The acquisition is described as strategically significant, expanding its Life Science portfolio and global reach, with expected immediate EBITDA pre margin accretion and about \u20ac140 million in annual cost synergies by year three. Its EPS pre accretion is only expected by year three, and the large deal price adds some financial risk, so the outlook is positive but not unqualified."
       }
     ]
   },
   {
-    "id": "7ca31d1c2a9d07f7dc689ff6801fa0592b9be8bb357a4a4d39f25d8c4f6b34f3",
+    "id": "c0da301dfbe5fae8db8ddd8a89f1cba18cf5788deb7111f9cd751b3d2a52bbce",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "BIO-TECHNE DECLARES DIVIDEND",
-    "author": "Prnewswire",
-    "published_utc": "2025-11-05T11:30:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/25/11/n48648394/bio-techne-declares-dividend?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Rocket Companies to Join S&P 500: Can It Fuel Stock Recovery?",
+    "author": "Na",
+    "published_utc": "2026-12-02T15:41:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3038813/rocket-companies-to-join-s-p-500-can-it-fuel-stock-recovery?cid=CS-ZC-FT-analyst_blog|company_news_finance_sector-3038813",
     "tickers": [
-      "TECH"
+      "RKT",
+      "TECH",
+      "MKKGY",
+      "IBKR",
+      "HOOD"
     ],
-    "image_url": "https://www.benzinga.com/next-assets/images/benzinga-schema-image-default.png",
-    "description": "Bio-Techne Corporation announced a quarterly dividend of $0.08 per share, payable on November 28, 2025, to shareholders of record on November 17, 2025. The global life sciences company generated over $1.2 billion in net sales in fiscal 2025.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/34/40658.jpg",
+    "description": "Rocket Companies (RKT) will join the S&P 500 before trading opens on Dec. 4, 2026, replacing Bio-Techne, which is being acquired by Merck KGaA. Its market cap exceeds $40 billion, and Q3 adjusted earnings rose 114.3% year over year to $0.15 per share while adjusted revenues climbed 37.4% to $2.57 billion. Its $2 trillion servicing portfolio and acquisition synergies support growth, though elevated mortgage rates and affordability issues constrain origination. RKT shares are down 22.2% year to date, and it carries a Zacks Rank #4 (Sell). Index inclusion may bring passive inflows and visibility, though sustained gains depend on market share, synergies, and profitability. Interactive Brokers and Robinhood also joined the index in 2025.",
     "keywords": [
-      "dividend",
-      "life sciences",
-      "biotechnology",
-      "quarterly dividend"
+      "Rocket Companies",
+      "S&P 500",
+      "index inclusion",
+      "mortgage lender",
+      "Q3 earnings",
+      "servicing portfolio",
+      "acquisition synergies",
+      "Redfin",
+      "Mr. Cooper",
+      "Zacks Rank"
     ],
     "insights": [
       {
+        "ticker": "RKT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong earnings growth, a $2 trillion servicing portfolio, and index inclusion are positives, but shares are down 22.2% YTD, the Zacks Rank is #4 (Sell), and elevated mortgage rates, affordability challenges, and integration risks weigh on outlook."
+      },
+      {
+        "ticker": "TECH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article only notes it is being acquired by Merck KGaA and replaced in the S&P 500, with no performance assessment provided."
+      },
+      {
+        "ticker": "MKKGY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as the acquirer of Bio-Techne, with no assessment of its own prospects in the article."
+      },
+      {
+        "ticker": "IBKR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Joined the S&P 500 in August 2025 and is described as leveraging technology and expanding products to strengthen its market position and drive growth."
+      },
+      {
+        "ticker": "HOOD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Joined the S&P 500 in September 2025 and is described as a major fintech player supported by continued product expansion and customer base growth."
+      }
+    ]
+  },
+  {
+    "id": "86b64c12467d0d6d766a9f3adf5b6619032bb49072ff3164c7ebafe789b1a849",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Rocket Companies Joins the S&P 500 on Dec. 4. Should You Buy Before Index Funds Do?",
+    "author": "Jonathan Ponciano",
+    "published_utc": "2026-12-02T01:47:41Z",
+    "article_url": "https://www.fool.com/investing/2026/12/01/rocket-companies-joins-the-s-and-p-500-on-dec-4-should-you-buy-before-index-funds-do/?source=iedfolrf0000001",
+    "tickers": [
+      "RKT",
+      "TECH"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F8cd16a330a52b1246628b937368755412d41bb8d-4368x2912.jpg&w=1200&op=resize",
+    "description": "Rocket Companies (RKT) will join the S&P 500 before the open on Dec. 4, replacing Bio-Techne, and its shares rose about 6% after hours to roughly $16. Academic research by Robin Greenwood and Marco Sammon, plus S&P Dow Jones Indices, shows the index-addition boost has shrunk from about 7.6% in the 1990s to under 1% recently, with most gains priced in at announcement. Rocket, which regained index eligibility when S&P dropped its multi-share-class ban in 2023, has grown after acquiring Redfin and Mr. Cooper, posting strong third-quarter results. However, it expects lower fourth-quarter revenue and its results remain heavily tied to mortgage rates. The author advises against buying simply because of the index news.",
+    "keywords": [
+      "Rocket Companies",
+      "S&P 500",
+      "index inclusion",
+      "index effect",
+      "index funds",
+      "mortgage rates",
+      "Redfin",
+      "Mr. Cooper",
+      "fintech",
+      "Bio-Techne",
+      "Okta"
+    ],
+    "insights": [
+      {
+        "ticker": "RKT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Business is growing after major acquisitions and Q3 revenue nearly doubled to $3.28 billion with a $709 million profit, but guided Q4 adjusted revenue lower and results depend heavily on mortgage rates, so the article takes a balanced view."
+      },
+      {
+        "ticker": "TECH",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as the company being replaced in the S&P 500 because it is being acquired; no performance judgment is made."
+      }
+    ]
+  },
+  {
+    "id": "791023474f55430cf0ca4bbbdd79d2e596a8ec5857b026835f0844e036dc3e63",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Top Research Reports for Chevron, Lam Research & BlackRock",
+    "author": "Mark Vickery",
+    "published_utc": "2026-12-01T20:18:00Z",
+    "article_url": "https://www.zacks.com/commentary/3037734/top-research-reports-for-chevron-lam-research-blackrock?cid=CS-ZC-FT-research_daily-3037734",
+    "tickers": [
+      "CVX",
+      "LRCX",
+      "BLK",
+      "DIVB",
+      "UTMD",
+      "ADI",
+      "TDG",
+      "HST",
+      "GNRC",
+      "FLS",
+      "ABM",
+      "RXRX",
+      "TECH",
+      "WWW",
+      "CBRL",
+      "PBR",
+      "PBR.A",
+      "PBF",
+      "IART"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/73/488.jpg",
+    "description": "Zacks' daily research roundup highlights new reports on 16 stocks. Chevron, Lam Research, and BlackRock are rated neutral or favorable on growth and acquisitions but face cyclical, geopolitical, or cost risks. Utah Medical Products faces declining sales and litigation costs. Analog Devices benefits from AI data center demand, while Integra and Remegen-style clinical-stage risks weigh on others. The article also summarizes shorter analyst notes on companies including TransDigm, Host Hotels, Generac, Flowserve, ABM, Bio-Techne, Wolverine, Cracker Barrel, Petrobras, and PBF Energy.",
+    "keywords": [
+      "Zacks Research Daily",
+      "equity research",
+      "Chevron",
+      "Lam Research",
+      "BlackRock",
+      "Utah Medical Products",
+      "Analog Devices",
+      "TransDigm",
+      "Host Hotels",
+      "Generac",
+      "Flowserve",
+      "ABM",
+      "Recursion",
+      "Bio-Techne",
+      "Wolverine",
+      "Cracker Barrel",
+      "Petrobras",
+      "PBF Energy",
+      "Integra",
+      "stock ratings",
+      "AI demand",
+      "microcap"
+    ],
+    "insights": [
+      {
+        "ticker": "CVX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Upstream expansion, Hess synergies, and strong cash generation are offset by commodity sensitivity, uneven refined-product sales, geopolitical risk, and below-median free cash flow conversion, leading to a Neutral recommendation."
+      },
+      {
+        "ticker": "LRCX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "AI-driven memory and packaging demand, record revenue, and strong cash generation are positives, but cyclical spending, China and export risks, supply bottlenecks, and competitive pressures temper the outlook, supporting a Neutral view."
+      },
+      {
+        "ticker": "BLK",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Earnings beat estimates in each of the last four quarters, and acquisitions plus growth in ETFs and alternatives should drive AUM and revenue, with a strong balance sheet supporting capital returns. Elevated expenses and international risks are noted concerns."
+      },
+      {
+        "ticker": "DIVB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Earnings beat estimates in each of the last four quarters, and acquisitions plus growth in ETFs and alternatives should drive AUM and revenue, with a strong balance sheet supporting capital returns. Elevated expenses and international risks are noted concerns."
+      },
+      {
+        "ticker": "UTMD",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Sales are declining, with the loss of two major customers, a 32.7% drop in Filshie sales, and lower neonatal sales, plus a projected 2026 sales decline of 7-8%. Litigation costs and lower factory utilization further constrain earnings, though a strong cash position and no debt partly offset these concerns."
+      },
+      {
+        "ticker": "ADI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong AI-related data center demand, higher utilization, and favorable product mix are described as driving growth momentum."
+      },
+      {
+        "ticker": "TDG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Improving air traffic is a tailwind, but labor shortages causing delays are likely to weigh on operating results, producing a balanced view."
+      },
+      {
+        "ticker": "HST",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Group travel demand, renovations, and acquisitions support growth, but wage inflation, weather disruptions, and lodging cyclicality may constrain earnings."
+      },
+      {
+        "ticker": "GNRC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strengthening C&I segment sales are a key growth driver, but reliance on weather-driven residential demand is a concern, leaving the outlook mixed."
+      },
+      {
+        "ticker": "FLS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strength in the Flowserve Pump Division and aftermarket momentum are positives, but the company's high debt level is a notable concern."
+      },
+      {
+        "ticker": "ABM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Growing exposure to semiconductor, microgrid, and data center markets is favorable, but elevated expenses and debt offset the upside."
+      },
+      {
+        "ticker": "RXRX",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Although pipeline programs show promise, the company has no approved products and is years from commercialization, exposing the stock to significant clinical risk."
+      },
+      {
         "ticker": "TECH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company reported strong financial performance with $1.2 billion in net sales, declared a consistent dividend, and highlighted its global presence in life sciences research and diagnostics"
+        "sentiment_reasoning": "Global operations position it to serve research and biopharma customers, and high cash reserves relative to debt add to its appeal."
+      },
+      {
+        "ticker": "WWW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong momentum at Saucony and Merrell, product innovation, international expansion, and operational efficiencies support profitable growth."
+      },
+      {
+        "ticker": "CBRL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Menu innovation, value offerings, improving guest traffic, and a focus on loyalty and digital upgrades are expected to benefit the company."
+      },
+      {
+        "ticker": "PBR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong third-quarter production growth of about 11.7% year over year strengthens its market position, though commodity sensitivity remains a concern."
+      },
+      {
+        "ticker": "PBR.A",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong third-quarter production growth of about 11.7% year over year strengthens its market position, though commodity sensitivity remains a concern."
+      },
+      {
+        "ticker": "PBF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Restoring its full product slate at Martinez and the planned purchase of two hydrogen plants serving Torrance should help coordinate maintenance and turnarounds."
+      },
+      {
+        "ticker": "IART",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Persistent competition in the Tissue Reconstruction business, tariff uncertainty, and rising operating costs threaten earnings growth."
       }
     ]
   }

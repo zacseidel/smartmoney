@@ -1,5 +1,111 @@
 [
   {
+    "id": "38eb25d96b52e5f51454565c81047251812af405cca5ac4047abacdc8d3bdd12",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "4 Meeder Mutual Funds Offering Diverse Opportunities",
+    "author": "Not Provided",
+    "published_utc": "2026-12-22T11:06:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048662/4-meeder-mutual-funds-offering-diverse-opportunities?cid=CS-ZC-FT-mutual_fund_commentary-3048662",
+    "tickers": [
+      "NVDA",
+      "AAPL",
+      "MSFT",
+      "IEF"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/3b/649.jpg",
+    "description": "The article profiles four Meeder Investment Management mutual funds (DYGAX, FLMAX, FLBDX and IFAAX) that have Zacks Mutual Fund Ranks of #1 or #2, positive three- and five-year returns, minimum investments under $5,000 and low expense ratios. Meeder, founded in 1974 and based in Dublin, OH, reported about $70.32 billion in regulatory AUM as of Dec. 31, 2025. The firm is positioning cautiously amid elevated rates, persistent inflation, narrowing market leadership and credit concerns, reducing exposure to lower-quality credit and adjusting equity allocations. The article notes that its funds offer options for equity growth, fixed-income exposure or balanced portfolios, and advises investors to weigh risk tolerance and time horizon before investing.",
+    "keywords": [
+      "Meeder Investment Management",
+      "mutual funds",
+      "DYGAX",
+      "FLMAX",
+      "FLBDX",
+      "IFAAX",
+      "Zacks Mutual Fund Rank",
+      "expense ratio",
+      "annualized returns",
+      "asset allocation",
+      "risk management",
+      "fixed income",
+      "credit quality",
+      "market breadth",
+      "interest rates",
+      "inflation"
+    ],
+    "insights": [
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Nvidia is a top holding in DYGAX (4.8%) and FLMAX (5.7%), but the article does not evaluate its business or outlook."
+      },
+      {
+        "ticker": "AAPL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Apple is a top holding in DYGAX (4.6%) and FLMAX (5.5%), mentioned only as a portfolio position without any assessment of its prospects."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is a top holding in DYGAX (3.7%) and FLMAX (4.4%), listed without commentary on its performance or outlook."
+      },
+      {
+        "ticker": "IEF",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The ETF is one of IFAAX's top holdings (9.4%), providing Treasury exposure for income, and the article does not assess its performance."
+      }
+    ]
+  },
+  {
+    "id": "49f588c95d6f19ec1f787bf11757f2268b16034a61297f5acea434800205cb6a",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "A Rare Bullish Call on U.S. Treasuries: ETFs to Play",
+    "author": "Na",
+    "published_utc": "2026-09-30T13:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/2998183/a-rare-bullish-call-on-u-s-treasuries-etfs-to-play?cid=CS-ZC-FT-etf_news_and_commentary-2998183",
+    "tickers": [
+      "IEF",
+      "SHV",
+      "VGSH"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/f2/1072.jpg",
+    "description": "Market analyst Jim Bianco sees value in U.S. Treasuries as yields climb above 5% for the first time in nearly two decades. With improved risk-reward dynamics, Bianco recommends gradually building bond positions, particularly through short-term Treasury ETFs and total market bond funds that now offer meaningful income cushions.",
+    "keywords": [
+      "Treasury yields",
+      "bond market",
+      "fixed income",
+      "ETFs",
+      "interest rates",
+      "investment opportunity"
+    ],
+    "insights": [
+      {
+        "ticker": "IEF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as a viable option for Treasury exposure with 4.11% annual yield, though down 6.8% year-to-date, it benefits from the improved yield environment above 5%."
+      },
+      {
+        "ticker": "SHV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Highlighted as a smart bet for short-term Treasury exposure with 3.69% annual yield and low fees, offering income with reduced rate risk."
+      },
+      {
+        "ticker": "VGSH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Specifically recommended with 3.80% annual yield, very low 3 bps fees, and recent strong inflows of $4.4 billion, indicating investor confidence."
+      }
+    ]
+  },
+  {
     "id": "433c6eb5f42bbd467ed56071882060946d3c3044336a9a8414edb4a38458b2b3",
     "publisher": {
       "name": "The Motley Fool",
@@ -145,78 +251,6 @@
         "ticker": "SHY",
         "sentiment": "positive",
         "sentiment_reasoning": "Presented as alternative for risk-minimizing investors with similar 0.15% expense ratio and 3.7% dividend yield, providing shorter-duration Treasury exposure with reduced interest rate sensitivity."
-      }
-    ]
-  },
-  {
-    "id": "a73355683351342d5fbee7cfce71c67412db9a6d5ad7cde579b19153e6d5b7ae",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "America's Debt Crisis Is Worse Than You Think \u2014 And The Oil Shock Will Expose It",
-    "author": "Stjepan Kalinic",
-    "published_utc": "2026-03-27T14:54:19Z",
-    "article_url": "https://www.benzinga.com/markets/economic-data/26/03/51511582/america-debt-crisis-oil-shock?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "IEF"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/27/Americas-Ballooning-Debt.jpeg?width=1200&height=800&fit=crop",
-    "description": "Johns Hopkins economist Steve Hanke warns that the US faces a severe debt crisis masked by abstract trillion-dollar figures. With $47.78 trillion in liabilities against $6.06 trillion in assets (excluding unfunded social insurance obligations totaling $136 trillion), the federal government is technically insolvent. An oil supply shock from Middle East conflict could exacerbate the crisis by widening the deficit and pressuring the Federal Reserve to monetize debt, compounded by protectionism, militarism, and interventionism.",
-    "keywords": [
-      "US debt crisis",
-      "fiscal insolvency",
-      "oil supply shock",
-      "Middle East conflict",
-      "federal deficit",
-      "Treasury bonds",
-      "monetary policy",
-      "balance sheet",
-      "fiscal responsibility"
-    ],
-    "insights": [
-      {
-        "ticker": "IEF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The article highlights concerns about US fiscal insolvency and potential Federal Reserve monetization of deficits, which would devalue long-term Treasury bonds. The ETF is down 1.55% year-to-date, and the underlying thesis suggests further pressure on Treasury valuations as debt concerns mount."
-      }
-    ]
-  },
-  {
-    "id": "3f87a974b558d17ade87f2817c5e0da015db58fbf85b25974d76bbafc13f83df",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "US Debt Binge: Foreign Investors Scoop Up Treasuries At Near-Record Pace With $34.8 Billion Increase As Japan Leads",
-    "author": "Rishabh Mishra",
-    "published_utc": "2026-03-26T11:56:30Z",
-    "article_url": "https://www.benzinga.com/markets/treasuries/26/03/51478214/us-debt-binge-foreign-investors-scoop-up-treasuries-near-record-pace-with-34-8-billion-increas?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "IEF"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/03/26/Washington--Dc--Usa---June-24--2022-Exte.jpeg?width=1200&height=800&fit=crop",
-    "description": "Foreign investors are purchasing U.S. Treasuries at near-record levels, with total holdings reaching $9.3 trillion in January. Japan leads with $1.2 trillion in holdings, while the UK and EU also increased purchases. However, China has systematically reduced its Treasury holdings amid geopolitical tensions. The surge masks underlying market pressures including persistent inflation, rising yields approaching 4.5%, and concerns about the sustainability of U.S. fiscal policy.",
-    "keywords": [
-      "U.S. Treasuries",
-      "foreign investors",
-      "Japan",
-      "China",
-      "federal debt",
-      "Treasury yields",
-      "fiscal policy",
-      "bond market",
-      "geopolitical tensions"
-    ],
-    "insights": [
-      {
-        "ticker": "IEF",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The ETF is down 1.16% year-to-date and tracks the 10-year Treasury yield, which is rising toward 4.5%. Rising yields indicate falling bond prices, and BlackRock warned that Treasuries are not providing portfolio ballast as equities fall, undermining the traditional 60-40 investment approach."
       }
     ]
   }

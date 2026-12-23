@@ -1,5 +1,81 @@
 [
   {
+    "id": "1dc93c0a1f17328ec5b9323295773497ebe7633ce0e094205f07d56fc41cc8b3",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Anthropic IPO, AI Trade and Prediction Markets",
+    "author": "Na",
+    "published_utc": "2026-11-02T20:22:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3021102/anthropic-ipo-ai-trade-and-prediction-markets?cid=CS-ZC-FT-etf_spotlight-3021102",
+    "tickers": [
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "AMZN",
+      "LAZR",
+      "DICE",
+      "SPCX"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/da/181877.webp",
+    "description": "In an ETF Spotlight podcast episode, Paisley Nardini from Tema ETFs discusses the recent AI market pullback following earnings disappointments from major tech companies, Anthropic's upcoming IPO with impressive 1,200% revenue growth, and the growing popularity of prediction market ETFs. The episode covers concerns about AI valuations, Anthropic's $1.4 trillion implied valuation through ETF exposure, and how SpaceX's public listing affects space-focused ETFs.",
+    "keywords": [
+      "AI trade",
+      "market pullback",
+      "Anthropic IPO",
+      "prediction markets",
+      "ETF exposure",
+      "tech earnings",
+      "valuations"
+    ],
+    "insights": [
+      {
+        "ticker": "GOOG",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Stock tumbled after earnings report, contributing to broader AI trade pullback and raising investor concerns about valuations and sustainability of the AI rally."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Stock tumbled after earnings report, contributing to broader AI trade pullback and raising investor concerns about valuations and sustainability of the AI rally."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Stock tumbled after earnings report, contributing to broader AI trade pullback and raising investor concerns about valuations and sustainability of the AI rally."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Stock tumbled after earnings report, contributing to broader AI trade pullback and raising investor concerns about valuations and sustainability of the AI rally."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Share price declined following earnings report, part of the broader AI sector pullback that has investors questioning the strength of the AI investment narrative."
+      },
+      {
+        "ticker": "LAZR",
+        "sentiment": "positive",
+        "sentiment_reasoning": "ETF provides pre-IPO exposure to Anthropic through SPV at $1.4 trillion implied valuation, offering investors access to high-growth AI company before public listing."
+      },
+      {
+        "ticker": "DICE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "First ETF offering exposure to both Kalshi and Polymarket, capitalizing on growing investor interest in prediction markets around elections and major economic events."
+      },
+      {
+        "ticker": "SPCX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Recently went public; article notes transition from pre-IPO SPV exposure in NASA ETF to publicly traded status, representing a structural change rather than fundamental performance assessment."
+      }
+    ]
+  },
+  {
     "id": "aaf80c1f607f5341a7ba4855ceb323fe551f97b90e84e1460ff793e18f52f5a6",
     "publisher": {
       "name": "The Motley Fool",
@@ -201,37 +277,6 @@
         "ticker": "CAT",
         "sentiment": "positive",
         "sentiment_reasoning": "Recently shipped first design validation units and progressing towards production start"
-      }
-    ]
-  },
-  {
-    "id": "95f18debd14b2e3fb8651fb639575126683af119c8981f1b2f6ecf43870bbb12",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "LAZR INVESTOR ALERT: Bronstein, Gewirtz & Grossman LLC Announces that Luminar Technologies, Inc. Investors with Substantial Losses Have Opportunity to Lead Class Action Lawsuit",
-    "author": "Bronstein, Gewirtz & Grossman Llc",
-    "published_utc": "2025-09-17T16:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/09/17/3151884/9788/en/LAZR-INVESTOR-ALERT-Bronstein-Gewirtz-Grossman-LLC-Announces-that-Luminar-Technologies-Inc-Investors-with-Substantial-Losses-Have-Opportunity-to-Lead-Class-Action-Lawsuit.html",
-    "tickers": [
-      "LAZR"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/1a031130-a9cc-48ff-b281-d1e47c9a91a5",
-    "description": "A class action lawsuit has been filed against Luminar Technologies alleging false statements and undisclosed risks related to CEO Austin Russell's conduct during the period of March 20-May 14, 2025.",
-    "keywords": [
-      "class action",
-      "securities lawsuit",
-      "investor alert",
-      "corporate misconduct"
-    ],
-    "insights": [
-      {
-        "ticker": "LAZR",
-        "sentiment": "negative",
-        "sentiment_reasoning": "The lawsuit alleges multiple serious issues including potential misconduct by CEO, risks to business operations, and misleading financial guidance, which suggests significant corporate governance and transparency problems"
       }
     ]
   }

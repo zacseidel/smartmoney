@@ -1,34 +1,30 @@
 {
   "ticker": "SATS",
-  "name": "EchoStar Corporation",
+  "name": "Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",
   "market": "stocks",
   "locale": "us",
   "primary_exchange": "XNAS",
-  "type": "CS",
+  "type": "PFD",
   "active": true,
   "currency_name": "usd",
-  "cik": "0001415404",
-  "composite_figi": "BBG000TGLV00",
-  "share_class_figi": "BBG001T048Z5",
-  "market_cap": 32372166609.600002,
-  "phone_number": "303-723-1000",
+  "cik": "0001920406",
+  "phone_number": "855-427-7360",
   "address": {
-    "address1": "9601 SOUTH MERIDIAN BOULEVARD",
-    "city": "ENGLEWOOD",
-    "state": "CO",
-    "postal_code": "80112"
+    "address1": "200 CRESCENT CT",
+    "address2": "SUITE 1400",
+    "city": "DALLAS",
+    "state": "TX"
   },
-  "description": "Satellite television provides the bulk of EchoStar's revenue. The firm serves about 5 million US satellite customers, about 10% of the traditional television market. It also serves 2 million customers under the Sling brand. EchoStar has also amassed an extensive portfolio of spectrum licenses. It acquired Sprint's prepaid business, serving approximately 7 million customers, primarily under the Boost brand. The firm has agreed to sell a portion of its wireless licenses to AT&T and SpaceX, and will rely heavily on the AT&T network to serve customers. EchoStar's legacy businesses provide satellite telecom services and equipment to businesses and consumers, including about 700,000 internet customers.",
-  "sic_code": "4899",
-  "sic_description": "COMMUNICATIONS SERVICES, NEC",
+  "description": "Strive Inc is a structured finance company and institutional asset manager focused on disciplined capital allocation and long term value creation. The company has adopted bitcoin as its hurdle rate for capital deployment because of its fiduciary duty to maximize long-term value for stockholders, and compounding purchasing power over time. It operates in two reportable operating segments: the Asset Management segment, which provides investment advisory services and the Corporate & Other segment, which includes the company's bitcoin treasury operations. The majority of the revenue is derived from the Asset Management segment.",
+  "sic_code": "6199",
+  "sic_description": "FINANCE SERVICES",
   "ticker_root": "SATS",
-  "homepage_url": "https://www.echostar.com",
-  "total_employees": 12100,
-  "list_date": "2007-12-31",
+  "homepage_url": "https://www.strive.com",
+  "total_employees": 28,
+  "list_date": "2026-10-16",
   "branding": {
-    "logo_url": "https://api.polygon.io/v1/reference/company-branding/ZWNob3N0YXIuY29t/images/2024-09-01_logo.svg"
+    "logo_url": "https://api.polygon.io/v1/reference/company-branding/c3RyaXZlLmNvbQ/images/2026-12-01_logo.png",
+    "icon_url": "https://api.polygon.io/v1/reference/company-branding/c3RyaXZlLmNvbQ/images/2026-12-01_icon.jpeg"
   },
-  "share_class_shares_outstanding": 158465020,
-  "weighted_shares_outstanding": 289813488,
   "round_lot": 100
 }

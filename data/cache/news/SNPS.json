@@ -1,272 +1,308 @@
 [
   {
-    "id": "6c42d883689587dd23fe34e9ac479ce87e5fe198de71014fc784688ac266c8ec",
+    "id": "6e450049353af657ac7d55f3392b36a1be646bdadc58724badc19f1bf75d5e1d",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "IonQ's New Research Shows Up to 14.6% Gains in Engineering Workloads",
-    "author": "Zacks.Com",
-    "published_utc": "2026-09-22T12:31:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2993459/ionq-s-new-research-shows-up-to-14-6-gains-in-engineering-workloads?cid=CS-ZC-FT-analyst_blog|quick_take-2993459",
+    "title": "Cadence's Margin Pressure: Can AI Revenue Offset Rising Investments?",
+    "author": "Na",
+    "published_utc": "2026-12-22T12:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048691/cadence-s-margin-pressure-can-ai-revenue-offset-rising-investments?cid=CS-ZC-FT-analyst_blog|quick_take-3048691",
     "tickers": [
-      "IONQ",
-      "IONQ.WS",
-      "SNPS",
-      "RGTI",
-      "RGTIW",
-      "MU"
+      "CDNS",
+      "KEYS",
+      "SNPS"
     ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/cf/212.jpg",
-    "description": "IonQ and Synopsys demonstrated that quantum algorithms integrated into engineering simulation software can accelerate complex industrial design by up to 14.6%. The hybrid quantum-classical approach improved runtime efficiency in large-scale simulations, with physical execution validated on IonQ's 36-qubit Forte system. The research won the Best Paper Award at IEEE Quantum Week 2026.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/7f/211.jpg",
+    "description": "Cadence Design Systems (CDNS) is investing in agentic AI while integrating Hexagon's Design & Engineering business, which is weighing on incremental margins. Q3 2026 revenue rose 22% year over year to $1.63 billion, and recurring revenue grew 18%. Management guides 2026 non-GAAP operating margin to 44.2-45.2%, with Hexagon D&E expected to contribute little profit until steps taken to improve it in 2027 take effect. Agentic AI adoption, with over 100 active AI super agent engagements, is driving software consumption, and management expects internal AI cost savings to offset investment costs. Competitors Keysight (KEYS) and Synopsys (SNPS) are also benefiting from AI-driven demand and margin expansion. CDNS trades at a forward P/E of 33.05 versus the industry's 19.61, and its 2026 earnings estimates have been revised upward, earning a Zacks Rank #2 (Buy).",
     "keywords": [
-      "quantum computing",
-      "hybrid quantum algorithms",
-      "engineering simulation",
-      "performance optimization",
-      "quantum acceleration"
+      "Cadence Design Systems",
+      "CDNS",
+      "agentic AI",
+      "Hexagon D&E",
+      "margin expansion",
+      "recurring revenue",
+      "Maestro AI",
+      "EDA",
+      "Keysight",
+      "Synopsys",
+      "AI infrastructure",
+      "Zacks Rank"
     ],
     "insights": [
       {
-        "ticker": "IONQ",
+        "ticker": "CDNS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Demonstrated significant performance improvements (5.9-14.6%) in quantum-accelerated engineering workloads with practical validation on their Forte system. Won Best Paper Award at IEEE Quantum Week 2026, indicating strong research credibility and progress toward practical quantum computing applications."
+        "sentiment_reasoning": "Revenue grew 22% year over year, recurring revenue rose 18%, and 2026 earnings estimates were revised upward. Agentic AI monetization and improving Hexagon D&E profitability support expected margin expansion despite ongoing investments, though the Hexagon business currently weighs on incremental margins and the stock trades at a premium P/E."
       },
       {
-        "ticker": "IONQ.WS",
+        "ticker": "KEYS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Demonstrated significant performance improvements (5.9-14.6%) in quantum-accelerated engineering workloads with practical validation on their Forte system. Won Best Paper Award at IEEE Quantum Week 2026, indicating strong research credibility and progress toward practical quantum computing applications."
+        "sentiment_reasoning": "AI-related bookings reached about 2.5 times the prior-year level, and Q4 fiscal 2026 operating margin rose 950 bps to 35.8%. Management expects stable gross margins in fiscal 2027 and record backlog, though capital expenditures are rising."
       },
       {
         "ticker": "SNPS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Successfully integrated quantum algorithms into their Ansys LS-DYNA simulation software, demonstrating practical applications of quantum computing in mainstream engineering tools and expanding their software capabilities."
+        "sentiment_reasoning": "Q4 fiscal 2026 organic EDA revenue grew 14%, and non-GAAP operating margin expanded to 43.6% from 36.5%. Management targets about 50% margin by fiscal 2030, supported by over 100 AgentEngineer engagements and an OpenAI collaboration, though capex is about $500 million."
+      }
+    ]
+  },
+  {
+    "id": "a85e6b97cdfa33b336002ac1d0e6f80acc565a16dea8695e4850a5bff73ba4bf",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts.",
+    "author": "Adam Levy",
+    "published_utc": "2026-12-19T23:30:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/19/semiconductor-stocks-are-historically-cheap-here-are-the-top-5-to-buy-for-2027-according-to-select-wall-street-analysts/?source=iedfolrf0000001",
+    "tickers": [
+      "AVGO",
+      "MRVL",
+      "COHR",
+      "MU",
+      "SNPS",
+      "NVDA"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F42b3293e5dbbd0bd2f50afbeec4738a002bd7f0b-1280x720.png&w=1200&op=resize",
+    "description": "Semiconductor stocks have fallen nearly 40% from their peak amid AI build-out concerns, financing challenges, and chip smuggling worries tied to Nvidia, leaving the sector at historically low valuations of about 12 times forward earnings. Bank of America still expects semiconductor sales to rise 40% next year and names five top picks for 2027: Broadcom and Marvell for custom silicon, Coherent and Marvell for optical interconnects, Micron for memory demand, and Synopsys for chip design software. Nvidia was excluded because its competitive position and business uncertainty make its outlook less predictable.",
+    "keywords": [
+      "semiconductor stocks",
+      "AI build-out",
+      "custom silicon",
+      "XPU",
+      "optical interconnect",
+      "memory chips",
+      "chip design software",
+      "forward P/E",
+      "Bank of America",
+      "2027 outlook",
+      "valuation",
+      "sell-off"
+    ],
+    "insights": [
+      {
+        "ticker": "AVGO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Bank of America's top custom silicon pick; AI chip sales expected to more than double next year, offering more upside. Sentiment is tempered by heavy reliance on Anthropic and OpenAI for its revenue growth."
       },
       {
-        "ticker": "RGTI",
+        "ticker": "MRVL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Secured $100 million funding award from U.S. Department of Commerce under the CHIPS Act to advance superconducting quantum computing R&D, indicating strong government support and resources for scaling quantum technology."
+        "sentiment_reasoning": "XPU sales expected to drive overall sales to $22 billion next year, up more than 80%, with exposure to custom silicon and optical interconnects through its planned Lumentum acquisition."
       },
       {
-        "ticker": "RGTIW",
+        "ticker": "COHR",
         "sentiment": "positive",
-        "sentiment_reasoning": "Secured $100 million funding award from U.S. Department of Commerce under the CHIPS Act to advance superconducting quantum computing R&D, indicating strong government support and resources for scaling quantum technology."
+        "sentiment_reasoning": "Named a top pick by Bank of America; photonics and optical interconnect growth in AI data centers should outpace overall accelerator deployment."
       },
       {
         "ticker": "MU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Top pick expected to benefit from rising memory prices and supply-demand imbalance in 2027, with exceptional earnings growth expected. Sentiment is tempered by risk of supply increases and price pressure from 2028 onward."
+      },
+      {
+        "ticker": "SNPS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Bank of America's final pick; rising chip complexity and faster design cadence support steady revenue growth and expected operating margin expansion, though growth will lag chipmakers."
+      },
+      {
+        "ticker": "NVDA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Demonstrated 512GB DDR5 memory module milestone, which is a memory innovation achievement but unrelated to the main quantum computing focus of the article and lacks specific performance or market impact details."
+        "sentiment_reasoning": "Stock is cheap, but uncertainty about its business, competitive position, and growing demand for custom compute led to its exclusion from Bank of America's top five picks."
       }
     ]
   },
   {
-    "id": "e37c96c97e36b51492ad120195bd48f8987d6fe5237042614ce923c999e45b8c",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Arteris \u52a0\u901f\u884c\u4e1a\u5411 Multi-Die \u82af\u7c92\u67b6\u6784\u8f6c\u578b",
-    "author": "Arteris",
-    "published_utc": "2026-09-15T23:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/09/15/3362786/0/zh-hans/arteris-%E5%8A%A0%E9%80%9F%E8%A1%8C%E4%B8%9A%E5%90%91-multi-die-%E8%8A%AF%E7%B2%92%E6%9E%B6%E6%9E%84%E8%BD%AC%E5%9E%8B.html",
-    "tickers": [
-      "AIP",
-      "AMD",
-      "CDNS",
-      "SNPS"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/f8be4404-a9d1-42a3-95a3-56b29bf790b8",
-    "description": "Arteris announced an expansion of its Multi-Die product portfolio to help semiconductor companies transition from monolithic SoCs to chiplet architectures for AI, HPC, and consumer electronics. The new FlexGen Multi-Die NoC IP extends on-chip network connectivity across chip boundaries, reducing PHY area, power, and I/O requirements by up to 50%. The expanded solution includes FlexGen Multi-Die, Ncore Multi-Die, Magillem integration automation, and Cycuity hardware security verification, with support from major partners including AMD, Socionext, Cadence, Synopsys, and others.",
-    "keywords": [
-      "Multi-Die architecture",
-      "chiplet design",
-      "NoC interconnect",
-      "AI computing",
-      "HPC",
-      "UCIe",
-      "system integration",
-      "semiconductor design"
-    ],
-    "insights": [
-      {
-        "ticker": "AIP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Company announced significant product expansion addressing major industry trend toward Multi-Die architectures. New solutions reduce design complexity and accelerate time-to-market, positioning Arteris as a key enabler of chiplet-based systems. Strong customer and partner endorsements from AMD, Socionext, Cadence, Synopsys, and others validate market demand."
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "AMD is highlighted as an early adopter and strategic customer using Arteris technology for Multi-Die products across data center, client, gaming, and embedded computing. The partnership demonstrates AMD's commitment to advanced chiplet architectures and validates the technology's effectiveness."
-      },
-      {
-        "ticker": "CDNS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cadence is partnering with Arteris to integrate comprehensive Physical AI platform, IP, and security solutions with Arteris NoC IP, enabling accelerated chip implementation and supporting trusted system deployment from cloud to edge."
-      },
-      {
-        "ticker": "SNPS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Synopsys' verified UCIe IP has completed interoperability verification with Arteris Ncore Multi-Die, providing customers with high-bandwidth, low-latency chiplet connectivity and reducing integration risk."
-      }
-    ]
-  },
-  {
-    "id": "5b0de183acb2466938a31c004020693d16bd57e2ad1f8709a045684834e1a421",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Arteris, \uc5c5\uacc4\uc758 Multi-Die \uce69\ub81b \uae30\ubc18 \uc544\ud0a4\ud14d\ucc98 \uc804\ud658 \uac00\uc18d\ud654",
-    "author": "Arteris, Inc.",
-    "published_utc": "2026-09-15T23:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/09/15/3362786/0/ko/arteris-%EC%97%85%EA%B3%84%EC%9D%98-multi-die-%EC%B9%A9%EB%A0%9B-%EA%B8%B0%EB%B0%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%A0%84%ED%99%98-%EA%B0%80%EC%86%8D%ED%99%94.html",
-    "tickers": [
-      "AIP",
-      "AMD",
-      "CDNS",
-      "SNPS"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/f8be4404-a9d1-42a3-95a3-56b29bf790b8",
-    "description": "Arteris announced an expanded Multi-Die portfolio including the new FlexGen Multi-Die product to help semiconductor companies transition from monolithic SoC designs to chiplet-based architectures. The solution extends Network-on-Chip (NoC) connectivity across die boundaries while maintaining QoS and architectural flexibility, addressing data movement challenges in AI and high-performance computing systems.",
-    "keywords": [
-      "Multi-Die architecture",
-      "chiplet",
-      "Network-on-Chip (NoC)",
-      "FlexGen Multi-Die",
-      "die-to-die connectivity",
-      "AI computing",
-      "semiconductor design",
-      "UCIe PHY",
-      "data movement"
-    ],
-    "insights": [
-      {
-        "ticker": "AIP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Arteris announced significant product expansion with FlexGen Multi-Die, addressing critical industry challenges in multi-die architecture adoption. The company is positioned as a technology leader with strong customer adoption from major semiconductor firms (AMD, Socionext) and ecosystem partnerships."
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "AMD is actively adopting Arteris technology for multi-die architecture in next-generation datacenter, client, gaming, and embedded computing products, indicating confidence in the solution and commitment to chiplet-based design strategy."
-      },
-      {
-        "ticker": "CDNS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cadence's Physical AI platform is being integrated with Arteris NoC IP, positioning the company to accelerate silicon implementation and support customers in building reliable multi-die systems."
-      },
-      {
-        "ticker": "SNPS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Synopsys' UCIe IP has been successfully validated for interoperability with Arteris Ncore Cache Coherent NoC, reducing integration risk and supporting customer adoption of multi-die chiplet designs."
-      }
-    ]
-  },
-  {
-    "id": "59bccc8df64611e986860ec2b491fb06f4af512e44a69c6c60247e875be16273",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Arteris\u3001\u30de\u30eb\u30c1\u30c0\u30a4\uff0f\u30c1\u30c3\u30d7\u30ec\u30c3\u30c8\u30d9\u30fc\u30b9 \u30a2\u30fc\u30ad\u30c6\u30af\u30c1\u30e3\u3078\u306e\u696d\u754c\u79fb\u884c\u3092\u52a0\u901f",
-    "author": "Arteris, Inc.",
-    "published_utc": "2026-09-15T23:30:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/09/15/3362786/0/ja/arteris-%E3%83%9E%E3%83%AB%E3%83%81%E3%83%80%E3%82%A4-%E3%83%81%E3%83%83%E3%83%97%E3%83%AC%E3%83%83%E3%83%88%E3%83%99%E3%83%BC%E3%82%B9-%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E3%81%B8%E3%81%AE%E6%A5%AD%E7%95%8C%E7%A7%BB%E8%A1%8C%E3%82%92%E5%8A%A0%E9%80%9F.html",
-    "tickers": [
-      "AIP",
-      "AMD",
-      "CDNS",
-      "SNPS"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/f8be4404-a9d1-42a3-95a3-56b29bf790b8",
-    "description": "Arteris announced an expanded multi-die product portfolio including the new FlexGen Multi-Die solution, enabling semiconductor manufacturers to transition from monolithic SoC designs to chiplet-based architectures while maintaining QoS and design flexibility. The solution addresses challenges in AI, HPC, and consumer electronics by seamlessly extending NoC connectivity across chip boundaries, reducing PHY area and power consumption by up to 50%.",
-    "keywords": [
-      "multi-die architecture",
-      "chiplets",
-      "NoC (Network-on-Chip)",
-      "FlexGen Multi-Die",
-      "QoS",
-      "AI computing",
-      "HPC",
-      "UCIe",
-      "system integration",
-      "semiconductor design"
-    ],
-    "insights": [
-      {
-        "ticker": "AIP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Arteris announced significant product expansion with FlexGen Multi-Die addressing critical industry needs in multi-die architecture. The solution offers substantial technical improvements (50% reduction in PHY area/power), strong customer adoption from major semiconductor companies (AMD, Socionext), and strategic partnerships with industry leaders (Cadence, Synopsys, Silitronics, UniVista), positioning the company favorably in the growing chiplet ecosystem."
-      },
-      {
-        "ticker": "AMD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "AMD is actively leveraging Arteris's multi-die technology for next-generation data center, client, gaming, and embedded computing products. The partnership enables AMD to simplify chiplet integration while maintaining bandwidth and performance, supporting faster innovation and differentiated product time-to-market."
-      },
-      {
-        "ticker": "CDNS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Cadence is partnering with Arteris to integrate Physical AI platform, IP, and security solutions with Arteris NoC IP. This collaboration accelerates silicon realization and enables customers to efficiently scale Physical AI systems while reducing development risk and time-to-market."
-      },
-      {
-        "ticker": "SNPS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Synopsys's silicon-proven UCIe IP has been validated for interoperability with Arteris Ncore Cache Coherent NoC IP. This successful verification reduces integration risk for customers and strengthens Synopsys's position in the multi-die chiplet ecosystem."
-      }
-    ]
-  },
-  {
-    "id": "fd41f6d3c30a3f63dfa5b81a81809479e1fee514052b2f8ab95c6aaa4de36bfa",
+    "id": "24e8bda7684e9e2e011ac2e138722f9acc250328779f858acd2a00d8f6fb0e84",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "CEVA Stock Slides 19% in a Month: Should You Buy the Dip or Wait?",
+    "title": "Will Synopsys' IP Portfolio Benefit From the Rise of Physical AI?",
     "author": "Na",
-    "published_utc": "2026-09-01T16:03:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2983298/ceva-stock-slides-19-in-a-month-should-you-buy-the-dip-or-wait?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-2983298",
+    "published_utc": "2026-12-17T13:59:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047085/will-synopsys-ip-portfolio-benefit-from-the-rise-of-physical-ai?cid=CS-ZC-FT-analyst_blog|quick_take-3047085",
     "tickers": [
-      "CEVA",
       "SNPS",
-      "CDNS"
+      "CDNS",
+      "ARM"
     ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/ca/171.jpg",
-    "description": "CEVA Inc. shares fell 18.7% over the past month following profit-taking after reaching a 52-week high of $51.60 in June amid AI hype. Despite beating Q2 earnings estimates with 8 cents per share (vs. 7 cents consensus) and 13% revenue growth to $29M, investors were unimpressed. The stock trades at a premium valuation of 5.66X forward sales versus its sub-industry average of 4.04X. Analysts recommend patience, citing a Hold rating due to the disconnect between favorable growth prospects and expensive valuation.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/42/1942.jpg",
+    "description": "Synopsys (SNPS) is benefiting from growing demand for specialized chips used in physical AI applications such as robots, autonomous vehicles and spacecraft. Its IP portfolio supports Tesla's special-purpose AI chip development, reaching a final system-on-chip milestone in under 12 months, and is deployed in orbit via SpaceX Advanced Silicon for Starlink. Synopsys also secured industry-first TSMC A14 design wins, and Design IP revenues rose 29% year over year in Q4 fiscal 2026, though full-year Design IP growth was about 6%. Competitors Cadence (IP business up 24% in Q3 2026) and Arm (Physical AI royalties up 50% in Q2 fiscal 2027) are also benefiting. SNPS shares are down 4% year to date versus an industry decline of 18.5%, trade at a higher P/S multiple than the industry, and carry a Zacks Rank #3 (Hold), though consensus fiscal 2027 earnings estimates have been revised upward.",
     "keywords": [
-      "CEVA",
+      "Synopsys",
+      "physical AI",
+      "Design IP",
+      "specialized chips",
       "semiconductor IP",
-      "AI hype",
-      "profit-taking",
-      "valuation premium",
-      "earnings beat",
-      "Edge AI",
-      "wireless connectivity"
+      "Tesla",
+      "SpaceX",
+      "Starlink",
+      "TSMC A14",
+      "Cadence Design Systems",
+      "Arm Holdings",
+      "Zacks Rank",
+      "P/S multiple",
+      "autonomous vehicles",
+      "robotics"
     ],
     "insights": [
       {
-        "ticker": "CEVA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock declined 18.7% in one month after AI-fueled rally. While Q2 results beat estimates with strong revenue growth (13% YoY) and margin improvement, investors were unimpressed. The stock trades at an expensive 5.66X forward sales multiple (above sub-industry 4.04X average) with a Value Score of F. Zacks Rank #3 (Hold) recommends patience rather than buying, citing valuation concerns despite favorable growth profile."
+        "ticker": "SNPS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Article highlights strong customer traction in physical AI, milestones with Tesla and SpaceX, TSMC A14 design wins, a 29% Q4 Design IP revenue increase, and upward revised earnings estimates, offset by a 4% year-to-date share decline, a premium P/S valuation, and a Zacks Rank #3 (Hold)."
+      },
+      {
+        "ticker": "CDNS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Its IP business grew 24% year over year in Q3 2026, supported by demand for high-performance IP and its Star IP portfolio, with customers moving to advanced nodes and chiplet architectures."
+      },
+      {
+        "ticker": "ARM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Physical AI royalty revenues rose 50% year over year in Q2 fiscal 2027, driven by adoption in ADAS, in-vehicle infotainment and robotics, with its licensing and royalty model well positioned for growth."
+      }
+    ]
+  },
+  {
+    "id": "e400e0847664f73448f1c8e58b05aed864f6d32cd81c7b3b1d4551cfb4b4d79c",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Vector at CES 2027: Open Ecosystem Approach in Action",
+    "author": "Na",
+    "published_utc": "2026-12-16T18:55:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/16/3423051/0/en/vector-at-ces-2027-open-ecosystem-approach-in-action.html",
+    "tickers": [
+      "TXN",
+      "NXPI",
+      "IFNNY",
+      "SNPS",
+      "NVDA"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/966c70d7-f36b-4505-bc9e-8ba54127b0c9",
+    "description": "Vector will showcase its open ecosystem approach at CES 2027 (January 6\u20139, Las Vegas), with joint tech demos at the booths of Infineon, Kudelski, MathWorks, NXP, Real-Time Innovations, Synopsys, and Texas Instruments. Demonstrations cover embedded software integration with TI's TDA5 SoC, a high-performance vehicle architecture blueprint with NXP, cybersecurity with Kudelski, MCP-based testing workflows with RTI, hardware-independent development with Infineon and Synopsys, and AI-supported development with MathWorks. The QNX collaboration reports first design wins for Alloy Kore, part of Vector's AXUMO software platform. Vector also hosts a CES Research Summit panel on Physical AI.",
+    "keywords": [
+      "Vector",
+      "CES 2027",
+      "software-defined systems",
+      "open ecosystem",
+      "AXUMO",
+      "MICROSAR",
+      "CoreRide",
+      "Alloy Kore",
+      "QNX",
+      "Physical AI",
+      "automotive software",
+      "cybersecurity",
+      "Model Context Protocol"
+    ],
+    "insights": [
+      {
+        "ticker": "TXN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Vector is integrating its MICROSAR software into the software ecosystem for TI's TDA5 SoC family, a joint demo highlighted at CES, indicating a productive partnership."
+      },
+      {
+        "ticker": "NXPI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "NXP is presenting a joint blueprint with Vector for high-performance vehicle architectures based on the pre-validated CoreRide architecture, signaling collaboration on next-generation automotive systems."
+      },
+      {
+        "ticker": "IFNNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Joint demonstrations with Vector explore hardware-independent software development, a featured partner showcase at CES."
       },
       {
         "ticker": "SNPS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Synopsys shares gained over 12% in the past month, outperforming both CEVA and the broader sector, demonstrating stronger relative momentum among semiconductor design companies."
+        "sentiment_reasoning": "Joint demonstrations with Vector address simulation of complex vehicle architectures, presenting a collaborative showcase at CES."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "NVIDIA's Ali Kani is only participating as a panelist in a CES Research Summit discussion on Physical AI, with no substantive business announcement involving the company."
+      }
+    ]
+  },
+  {
+    "id": "35ad11784a13379c6bd9035f9a48495c2160dd934a9523a95aff10ea3c7f26ba",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Figma vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-16T17:00:02Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/16/figma-vs-synopsys-which-technology-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+    "tickers": [
+      "FIG",
+      "SNPS",
+      "NVDA",
+      "CDNS",
+      "ADBE",
+      "AMZN"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F966e6b7238dec442a1dc1e6e4cae342d4c3c8928-1285x734.png&w=1200&op=resize",
+    "description": "The article compares Figma, a cloud-based collaborative design platform with about 44% revenue growth and a GAAP net loss of $562.5 million, against Synopsys, a semiconductor design software leader with $9.8 billion in revenue, 39% growth, and GAAP net income of $789.9 million. Figma trades at a higher forward P/E (46.0x vs. 22.6x), while Synopsys's valuation is only modestly above the S&P 500's. The author concludes that Synopsys offers the better balance of growth and valuation for a 2027 portfolio, citing its AI chip exposure, the Ansys acquisition, and its Nvidia partnership. The article also notes risks for both companies, including Synopsys's roughly $13.5 billion in acquisition debt and Figma's dependence on AWS.",
+    "keywords": [
+      "Figma",
+      "Synopsys",
+      "technology stocks",
+      "2027 investing",
+      "forward P/E",
+      "semiconductor software",
+      "cloud design platform",
+      "revenue growth",
+      "valuation",
+      "Ansys acquisition",
+      "Nvidia partnership",
+      "AI chip design"
+    ],
+    "insights": [
+      {
+        "ticker": "FIG",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Figma shows rapid revenue growth (about 44%) and a low debt-to-equity ratio, but it posted a large GAAP net loss, has a high forward P/E of 46x, and relies heavily on AWS and faces IP and export compliance risks. The article's verdict favors Synopsys over Figma for 2027."
+      },
+      {
+        "ticker": "SNPS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Synopsys is profitable with $9.8 billion in revenue, 39% growth, and about $3 billion in free cash flow. It has a forward P/E of 22.6x, a central role in AI chip design, and a Nvidia partnership. The author explicitly recommends it as the better buy, though acquisition debt and customer consolidation are flagged as risks."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article describes Nvidia's recently expanded partnership with Synopsys as something that should help Synopsys reach market, implying a favorable view of the relationship, though Nvidia is not analyzed directly."
       },
       {
         "ticker": "CDNS",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Cadence shares inched up marginally over the past month, showing modest performance that slightly outpaced the sector but significantly underperformed Synopsys, indicating neutral momentum."
+        "sentiment_reasoning": "Cadence is named only as a competitor of Synopsys, with no performance or outlook data provided, so the article takes no clear position on it."
+      },
+      {
+        "ticker": "ADBE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Adobe is mentioned only as a large competitor of Figma, with no financial analysis, so the article takes no clear position on it."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Amazon is noted as the hosting provider Figma depends on, which the article describes as a concentrated dependency risk. No direct performance judgment is given."
       }
     ]
   }

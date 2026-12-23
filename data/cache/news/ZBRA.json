@@ -1,394 +1,383 @@
 [
   {
-    "id": "fbd2172e6260fa9c49020b86e0719c183afbea0045058de575c54487c62883a4",
+    "id": "0228091926bc0df593551605b824cc131c10b52078d1188c0d51f82ca46fe7fb",
     "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Brady Corp Wires Up a Massive AI-Powered Breakout",
-    "author": "Jeffrey Neal Johnson",
-    "published_utc": "2026-05-20T15:25:00Z",
-    "article_url": "https://www.investing.com/analysis/brady-corp-wires-up-a-massive-aipowered-breakout-200680650",
+    "title": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
+    "author": "Na",
+    "published_utc": "2026-12-18T21:50:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/18/3424736/28124/en/b2b-enterprise-and-industrial-wearables-market-forecast-to-grow-from-12-55-billion-2025-to-44-14-billion-by-2035-profiling-google-microsoft-realwear-6-other-key-players.html",
     "tickers": [
-      "BRC",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "MSFT",
+      "VUZI",
       "HON",
-      "ZBRA"
+      "ZBRA",
+      "KOPN"
     ],
-    "amp_url": "https://m.investing.com/analysis/brady-corp-wires-up-a-massive-aipowered-breakout-200680650?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Brady Corporation experienced an 18% single-day stock surge following a strong earnings beat and upward guidance revision. The company is capitalizing on AI data center infrastructure expansion, with its Wire and Identification segment posting 19% growth in the Americas and Asia. Brady also announced a $1.4 billion acquisition of Honeywell's Productivity Solutions and Services division, expected to be accretive and double its addressable market. The stock trades at reasonable valuations (P/E of 20 trailing, 17 forward) with a 39-year dividend aristocrat status.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "A ResearchAndMarkets.com report projects the global B2B enterprise and industrial wearables market to grow from $12.55 billion in 2025 to $44.14 billion by 2035, a 13.4% CAGR from 2026. Smart glasses and head-mounted displays lead the market, while wearable exoskeletons are the fastest-growing segment. North America is the largest region and Asia-Pacific the fastest-growing. Key drivers include frontline productivity, worker safety, and AI, AR, and connectivity advances moving deployments from pilots to scale. Vendors such as Vuzix, Samsung, Google, and Microsoft are launching enterprise-ready platforms and kits.",
     "keywords": [
-      "AI data center infrastructure",
-      "earnings beat",
-      "acquisition",
-      "dividend aristocrat",
-      "enterprise automation",
-      "picks-and-shovels play",
-      "gross margin expansion",
-      "capital expenditure"
+      "enterprise wearables",
+      "industrial wearables",
+      "smart glasses",
+      "augmented reality",
+      "wearable exoskeletons",
+      "head-mounted displays",
+      "Android XR",
+      "remote assistance",
+      "market forecast",
+      "North America",
+      "Asia-Pacific",
+      "workforce safety"
     ],
     "insights": [
       {
-        "ticker": "BRC",
+        "ticker": "GOOG",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong earnings beat ($1.50 EPS vs $1.35 consensus), 13.8% YOY revenue growth, 50 bps gross margin expansion, strategic $1.4B acquisition expected to be accretive, positioned to benefit from AI data center buildout, conservative payout ratio with 39-year dividend increase track record, and reasonable valuation multiples relative to growth peers."
+        "sentiment_reasoning": "Google's Android XR platform and expanded glasses program were cited as broadening the potential device base for enterprise AI-assisted workplace applications, and it co-developed Samsung's Galaxy XR."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Google's Android XR platform and expanded glasses program were cited as broadening the potential device base for enterprise AI-assisted workplace applications, and it co-developed Samsung's Galaxy XR."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Google's Android XR platform and expanded glasses program were cited as broadening the potential device base for enterprise AI-assisted workplace applications, and it co-developed Samsung's Galaxy XR."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Google's Android XR platform and expanded glasses program were cited as broadening the potential device base for enterprise AI-assisted workplace applications, and it co-developed Samsung's Galaxy XR."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Microsoft's Teams collaboration and mixed-reality software support remote assistance, and native Teams support in Vuzix devices reduces integration effort, signaling strong enterprise relevance."
+      },
+      {
+        "ticker": "VUZI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Vuzix launched enterprise deployment kits, received broad FCC and CE certification for its LX1 glasses, began customer shipments, and hired RealWear's co-founder as enterprise president, all indicating growing commercial momentum."
       },
       {
         "ticker": "HON",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as the seller of the Productivity Solutions and Services division to Brady Corporation. No direct impact on Honeywell's operations or valuation discussed in the article."
+        "sentiment_reasoning": "Honeywell is listed as a prominent participant without specific product, deal, or performance details in the article."
       },
       {
         "ticker": "ZBRA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a legacy competitor in the automated identification and data capture market that Brady will now compete with following the Honeywell acquisition. No specific negative or positive implications discussed."
+        "sentiment_reasoning": "Zebra Technologies is listed as a prominent participant without specific product, deal, or performance details in the article."
+      },
+      {
+        "ticker": "KOPN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Kopin is listed as a prominent participant without specific product, deal, or performance details in the article."
       }
     ]
   },
   {
-    "id": "c7d6823ba656c009b682a655da5ad46146f52db166a26a9a20899a919ed2025d",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Nasdaq 100 Dips On Hot CPI, Sandisk And Micron Tumble 9%: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-12T17:28:38Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52499209/nasdaq-100-dips-hot-cpi-sandisk-micron-tumble-stock-market-today?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "SNDK",
-      "MU",
-      "INTC",
-      "AMAT",
-      "ASML",
-      "AVGO",
-      "WDC",
-      "QCOM",
-      "ZBRA",
-      "WEN",
-      "ARMK",
-      "RAL",
-      "GTM",
-      "UA",
-      "UAA",
-      "ASTS",
-      "ACM"
-    ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/12/U-S--inflation.jpeg?width=1200&height=800&fit=crop",
-    "description": "U.S. equities fell sharply on May 12, 2026, after April's CPI came in hotter than expected at 3.8%, raising concerns the Federal Reserve will keep rates on hold throughout the year. The Nasdaq 100 sank 2.1% as the semiconductor sector collapsed, with memory chip stocks hit particularly hard by South Korea's proposed 'AI Citizen Dividend.' Notable gainers included Zebra Technologies (+18%) and Wendy's (+15%), while ZoomInfo plummeted 33% on slashed guidance.",
-    "keywords": [
-      "CPI inflation",
-      "Federal Reserve",
-      "interest rates",
-      "semiconductor selloff",
-      "technology stocks",
-      "earnings",
-      "guidance cuts"
-    ],
-    "insights": [
-      {
-        "ticker": "SNDK",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock tumbled 9.0% due to broad-based semiconductor sector collapse triggered by hot CPI data and South Korea's proposed AI dividend threatening memory chip gains."
-      },
-      {
-        "ticker": "MU",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 8.6% as memory chip stocks were hit hard by concerns over South Korea's 'AI Citizen Dividend' and broader semiconductor weakness."
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 8.9% as part of the semiconductor complex collapse driven by inflation concerns and rate-hold expectations."
-      },
-      {
-        "ticker": "AMAT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Down 5.5% as chip equipment names followed semiconductor stocks lower amid market selloff."
-      },
-      {
-        "ticker": "ASML",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 5.3% as chip equipment sector weakened alongside semiconductor stocks."
-      },
-      {
-        "ticker": "AVGO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Lower by 3.6% as semiconductor-related stocks declined broadly."
-      },
-      {
-        "ticker": "WDC",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 7.6% as memory and storage chip stocks were pressured by sector-wide weakness."
-      },
-      {
-        "ticker": "QCOM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 13% on continuation of post-earnings slide amid semiconductor sector collapse."
-      },
-      {
-        "ticker": "ZBRA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 18% after Q1 adjusted EPS of $4.75 crushed consensus of $4.33 and management raised full-year guidance."
-      },
-      {
-        "ticker": "WEN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Ripped 15% after beating Q1 EPS and revenue expectations, with catalyst being a new franchise agreement to develop 1,000 restaurants in China."
-      },
-      {
-        "ticker": "ARMK",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 10% after Q2 adjusted EPS beat consensus and management raised fiscal 2026 organic revenue growth guidance."
-      },
-      {
-        "ticker": "RAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 14% after reporting Q1 results and raising full-year guidance in its first earnings report as a public company."
-      },
-      {
-        "ticker": "GTM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Collapsed 33% after slashing full-year 2026 revenue guidance significantly below consensus expectations."
-      },
-      {
-        "ticker": "UA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 17% after Q4 EPS missed expectations and fiscal 2027 guidance pointed to continued revenue declines and weak profit."
-      },
-      {
-        "ticker": "UAA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 17% after Q4 EPS missed expectations and fiscal 2027 guidance pointed to continued revenue declines and weak profit."
-      },
-      {
-        "ticker": "ASTS",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 13% after Q1 revenue missed consensus by wide margin and management flagged a $155-160 million asset write-off due to satellite loss."
-      },
-      {
-        "ticker": "ACM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 11% as fiscal Q2 revenue missed Street estimates and was flat year-over-year, despite EPS beat and raised outlook."
-      }
-    ]
-  },
-  {
-    "id": "8c58cad2a2f28c567e6e48325a9d45f1a42310fe04acfcdc8245149ddea466cf",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "10 S&P 500 Stocks Showing Strong Upside Despite Market at Record Highs",
-    "author": "David Wagner",
-    "published_utc": "2026-04-23T17:29:00Z",
-    "article_url": "https://www.investing.com/analysis/10-stocks-in-sp-500-still-show-strong-upside-at-record-market-200679019",
-    "tickers": [
-      "ZBRA",
-      "PCG",
-      "PCGpA",
-      "PCGpB",
-      "PCGpC",
-      "PCGpD",
-      "PCGpE",
-      "PCGpG",
-      "PCGpH",
-      "PCGpI",
-      "PCGpX",
-      "FICO"
-    ],
-    "amp_url": "https://m.investing.com/analysis/10-stocks-in-sp-500-still-show-strong-upside-at-record-market-200679019?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "The S&P 500 reached a new record at 7,137.90, driven by reduced Iran tensions and strong earnings with 88% of companies beating profit estimates. While the market appears expensive at a forward P/E of 20x, selective stock picking remains important. Three highlighted undervalued stocks with significant upside potential are Zebra Technologies, PG&E, and Fair Isaac, each showing 25-58% undervaluation with analyst upside of 35-75%.",
-    "keywords": [
-      "S&P 500",
-      "record highs",
-      "earnings season",
-      "valuation",
-      "stock selection",
-      "undervalued stocks",
-      "market volatility"
-    ],
-    "insights": [
-      {
-        "ticker": "ZBRA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Company shows strong Q1 2026 earnings expectations (~10% YoY growth) and confident full-year guidance ($17.70-$18.30). Benefits from growing automation and e-commerce trends. Identified as undervalued with significant upside potential."
-      },
-      {
-        "ticker": "PCG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "PCGpA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "PCGpB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "PCGpC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "PCGpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "PCGpE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "PCGpG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "PCGpH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "PCGpI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "PCGpX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Utility stock gaining attention as stable investment with expected 10% YoY earnings growth. Benefits from rising power demand from AI and data centers with projects exceeding 9.5 gigawatts. Identified as undervalued with upside potential."
-      },
-      {
-        "ticker": "FICO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong market position in credit scoring with steady recurring revenue. AI-based software business growing rapidly with 33% annual recurring revenue growth. Q2 2026 earnings expected to be ~41% higher YoY. Identified as undervalued with significant upside potential."
-      }
-    ]
-  },
-  {
-    "id": "04d0fa8681ad94b2442255ac12b3c302fa8b2f7067960ef02498f3beb17a5464",
+    "id": "25fe89dc89aa3e39612ff667dc9b7b631a3ebd4bbf1159c9dda0617075b8a71c",
     "publisher": {
       "name": "GlobeNewswire Inc.",
       "homepage_url": "https://www.globenewswire.com",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
     },
-    "title": "Robotics-as-a-Service (RaaS) Industry Research 2025-2035: Continuous Improvement in AI, IoT, and Cloud-Based Platforms Drives Market Opportunities",
-    "author": "Researchandmarkets.Com",
-    "published_utc": "2026-04-07T08:53:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/07/3268895/28124/en/Robotics-as-a-Service-RaaS-Industry-Research-2025-2035-Continuous-Improvement-in-AI-IoT-and-Cloud-Based-Platforms-Drives-Market-Opportunities.html",
+    "title": "Global Sports Analytics Market 2026-2034 by Sport, Component, Deployment, End User, Country, and Company, Featuring Agile Sports Analytics, Chyron, HCL Technologies, iSportsAnalysis, Oracle, SAP and More",
+    "author": "Na",
+    "published_utc": "2026-12-16T15:59:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/16/3422888/28124/en/global-sports-analytics-market-2026-2034-by-sport-component-deployment-end-user-country-and-company-featuring-agile-sports-analytics-chyron-hcl-technologies-isportsanalysis-oracle-.html",
     "tickers": [
-      "ZBRA",
-      "KSCP",
-      "ABBNY"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/a1d754c9-c290-4c05-9df1-0ad748ddaac2",
-    "description": "The global Robotics-as-a-Service (RaaS) market is projected to grow from USD 3.09 billion in 2025 to USD 27.58 billion by 2035, at a CAGR of 24.45%. Growth is driven by AI advancements, cloud platforms, and collaborative robotics addressing labor shortages and automation demands. Logistics dominates as the primary end-user sector, while professional robotics leads by type. Key challenges include subscription model complexity and fleet scalability.",
-    "keywords": [
-      "Robotics-as-a-Service",
-      "RaaS market",
-      "AI integration",
-      "cloud platforms",
-      "collaborative robotics",
-      "logistics automation",
-      "warehouse automation",
-      "autonomous mobile robots",
-      "subscription models",
-      "digital transformation"
-    ],
-    "insights": [
-      {
-        "ticker": "ZBRA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Included among leading RaaS providers, positioned to benefit from logistics and warehouse automation growth, which represents the dominant end-user segment."
-      },
-      {
-        "ticker": "KSCP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed among RaaS market leaders, positioned to benefit from growing demand for autonomous mobile robots and service robotics solutions."
-      },
-      {
-        "ticker": "ABBNY",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Listed among major companies in the RaaS market, well-positioned to capitalize on rising demand for industrial automation, collaborative robotics, and manufacturing solutions."
-      }
-    ]
-  },
-  {
-    "id": "f2b294e68f0f109d719be5b5679c0b890ed5f93933948450e33e6a30d828e2a0",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "On-Shelf Availability Solution Market to Surpass USD 16.02 Billion by 2035 | SNS Insider",
-    "author": "Sns Insider",
-    "published_utc": "2026-03-12T03:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/03/12/3254255/0/en/On-Shelf-Availability-Solution-Market-to-Surpass-USD-16-02-Billion-by-2035-SNS-Insider.html",
-    "tickers": [
+      "MSFT",
       "IBM",
       "SAP",
       "ORCL",
       "ORCLpD",
-      "ZBRA",
-      "HON"
+      "GENI",
+      "ZBRA"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/d6272c2e-d204-41b8-b545-a6e2e24f85c2",
-    "description": "The global On-Shelf Availability Solution Market is projected to grow from USD 6.56 billion in 2025 to USD 16.02 billion by 2035, driven by retailers' adoption of AI, IoT shelf sensors, and real-time inventory monitoring to reduce stockouts. The U.S. market alone is expected to grow from USD 2.18 billion to USD 5.37 billion during the same period. Key growth drivers include rising stockout-related revenue losses, AI-powered demand forecasting, and consumer expectations for consistent product availability across retail formats.",
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "The global sports analytics market is projected to grow from US$5.01 billion in 2025 to US$23.14 billion by 2034, at a CAGR of 18.53% from 2026 to 2034. Growth is driven by AI, machine learning, cloud computing, wearable sensors, and real-time tracking, which teams, leagues, broadcasters, and academies use for performance optimization, tactics, scouting, injury prevention, and fan engagement. Key developments include Microsoft's Copilot-enabled sideline tool rolling out league-wide, a five-year AI deal between the English Premier League and Microsoft, IBM's AI-powered digital experiences at Wimbledon 2026, and SAP's AI scouting work with TSG Hoffenheim. Challenges include data privacy, cybersecurity, high implementation costs, and integration complexity.",
     "keywords": [
-      "on-shelf availability",
-      "AI and IoT",
-      "inventory management",
-      "retail technology",
-      "demand forecasting",
-      "stockout reduction",
-      "SaaS deployment",
-      "supply chain digitization"
+      "sports analytics",
+      "artificial intelligence",
+      "machine learning",
+      "cloud computing",
+      "wearable technology",
+      "predictive analytics",
+      "real-time tracking",
+      "fan engagement",
+      "performance optimization",
+      "injury prevention",
+      "scouting",
+      "data privacy",
+      "cybersecurity",
+      "market forecast",
+      "CAGR"
     ],
     "insights": [
       {
+        "ticker": "MSFT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article reports that its Copilot-enabled sideline tool was rolled out league-wide and that the English Premier League signed a five-year AI agreement with it, both signs of growing adoption."
+      },
+      {
         "ticker": "IBM",
         "sentiment": "positive",
-        "sentiment_reasoning": "IBM expanded its Sterling Inventory Visibility platform with AI-powered shelf gap detection and real-time replenishment capabilities in January 2025, demonstrating active innovation and market engagement in the growing on-shelf availability solutions sector."
+        "sentiment_reasoning": "IBM introduced AI-powered digital platforms for Wimbledon 2026 built on IBM Watsonx, showing expanded use of its technology in sports."
       },
       {
         "ticker": "SAP",
         "sentiment": "positive",
-        "sentiment_reasoning": "SAP launched an enhanced on-shelf availability module within SAP S/4HANA Retail in March 2024 with ML-driven out-of-stock prediction and automated supplier replenishment workflows, showing strong product development and market positioning."
+        "sentiment_reasoning": "SAP expanded its co-innovation work with TSG Hoffenheim to test AI-assisted scouting within SAP Sports One, indicating growing product engagement."
       },
       {
         "ticker": "ORCL",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Oracle is listed as a key player in the market but no specific recent developments or initiatives are mentioned in the article."
+        "sentiment_reasoning": "Oracle is named only in the report's company list and no specific developments or performance are described."
       },
       {
         "ticker": "ORCLpD",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Oracle is listed as a key player in the market but no specific recent developments or initiatives are mentioned in the article."
+        "sentiment_reasoning": "Oracle is named only in the report's company list and no specific developments or performance are described."
+      },
+      {
+        "ticker": "GENI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Genius Sports is listed among covered companies without any specific developments or performance details in the article."
       },
       {
         "ticker": "ZBRA",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Zebra Technologies is identified as a key player in the on-shelf availability solutions market, but no specific recent developments are detailed in the article."
+        "sentiment_reasoning": "Zebra is mentioned only as the provider of RFID chips used in NFL shoulder pads, with no performance or outlook information."
+      }
+    ]
+  },
+  {
+    "id": "eaa7240965072a0aa1f1e552da9637ec19fbde6589bdeb8664faf80104224670",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Connected Logistics Market Forecast to Grow from $47.88 Billion (2026) to $93.92 Billion by 2032, Profiling SAP, Oracle, Descartes, project44, FourKites & 15 Other Key Players",
+    "author": "Globe Newswire (Researchandmarkets.Com)",
+    "published_utc": "2026-12-09T18:52:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/09/3418666/28124/en/connected-logistics-market-forecast-to-grow-from-47-88-billion-2026-to-93-92-billion-by-2032-profiling-sap-oracle-descartes-project44-fourkites-15-other-key-players.html",
+    "tickers": [
+      "SAP",
+      "ORCL",
+      "ORCLpD",
+      "DSGX",
+      "CSCO",
+      "IBM",
+      "MSFT",
+      "HON",
+      "TRMB",
+      "ZBRA",
+      "INTC",
+      "T",
+      "TBB",
+      "TpA",
+      "TpC",
+      "FDX",
+      "UPS",
+      "AMKBY"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "A ResearchAndMarkets report projects the global connected logistics market to grow from $47.88 billion in 2026 to $93.92 billion by 2032, a CAGR of 11.68%. Growth is driven by demand for shipment visibility, coordination, and resilience as logistics shifts from basic asset tracking to AI-enabled, orchestrated supply chains built on telematics, cloud platforms, APIs, and digital twins. The report highlights adoption barriers such as interoperability, cybersecurity, and workforce readiness, and profiles regional and country-level priorities alongside 20 key players.",
+    "keywords": [
+      "connected logistics",
+      "supply chain orchestration",
+      "telematics",
+      "artificial intelligence",
+      "digital twins",
+      "shipment visibility",
+      "IoT",
+      "cloud computing",
+      "market forecast",
+      "interoperability",
+      "cybersecurity",
+      "logistics technology"
+    ],
+    "insights": [
+      {
+        "ticker": "SAP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named in the report's profiled players, but the article offers no company-specific performance, financial, or strategic data; it only lists SAP among key players in a sector forecast to grow."
+      },
+      {
+        "ticker": "ORCL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Included among profiled companies in the connected logistics market report without any company-specific details or outcomes; the mention is descriptive rather than evaluative."
+      },
+      {
+        "ticker": "ORCLpD",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Included among profiled companies in the connected logistics market report without any company-specific details or outcomes; the mention is descriptive rather than evaluative."
+      },
+      {
+        "ticker": "DSGX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed as a key profiled player in the connected logistics market, with no specific performance or news about the company provided in the article."
+      },
+      {
+        "ticker": "CSCO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Appears only in the full list of profiled companies; the article does not discuss its products, performance, or role in connected logistics."
+      },
+      {
+        "ticker": "IBM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed among profiled companies in the report's table of contents with no specific details or commentary provided in the article."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Included in the company profile list only; the article does not describe its activities or outlook in connected logistics."
       },
       {
         "ticker": "HON",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Honeywell is listed among key players but lacks specific recent developments or market activities mentioned in the article."
+        "sentiment_reasoning": "Appears in the profile list only; the article gives no company-specific performance or strategic information."
+      },
+      {
+        "ticker": "TRMB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed among profiled companies in the report with no specific developments or commentary about the company in the article."
+      },
+      {
+        "ticker": "ZBRA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as a key player in the related asset tracking market report headline, with no company-specific details provided."
+      },
+      {
+        "ticker": "INTC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Included in the company profile list only, with no discussion of its role or performance in connected logistics."
+      },
+      {
+        "ticker": "T",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed among profiled companies with no specific information about its connectivity offerings or outlook in the article."
+      },
+      {
+        "ticker": "TBB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed among profiled companies with no specific information about its connectivity offerings or outlook in the article."
+      },
+      {
+        "ticker": "TpA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed among profiled companies with no specific information about its connectivity offerings or outlook in the article."
+      },
+      {
+        "ticker": "TpC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Listed among profiled companies with no specific information about its connectivity offerings or outlook in the article."
+      },
+      {
+        "ticker": "FDX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Named in the company profile list only; the article does not discuss its operations or prospects."
+      },
+      {
+        "ticker": "UPS",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Included in the profiled companies list without any company-specific commentary in the article."
+      },
+      {
+        "ticker": "AMKBY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Appears only in the full company profile list; the article offers no information about its activities or performance."
+      }
+    ]
+  },
+  {
+    "id": "291c70d2d5a10ce4293b7037727e0b21c13246799c800f0c9723612c2eecfa83",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Why Is Zebra (ZBRA) Down 0.9% Since Last Earnings Report?",
+    "author": "Na",
+    "published_utc": "2026-12-03T15:30:24Z",
+    "article_url": "https://www.zacks.com/stock/news/3039522/why-is-zebra-zbra-down-0-9-since-last-earnings-report?cid=CS-ZC-FT-realtime_blog-3039522",
+    "tickers": [
+      "ZBRA"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default12.jpg",
+    "description": "Zebra Technologies beat Q3 2026 non-GAAP EPS estimates ($4.95 vs. $4.90) and posted net sales of $1.61 billion, up 22.3% year over year, driven by Connected Frontline growth (34.6%, boosted by Elo Touch) and Asset Visibility & Automation growth (8.1%). Gross margin contracted to 45.7% from 48.0% due to higher memory costs and business mix, though operating leverage and pricing actions are expected to help. The company raised its full-year outlook, projects Q4 sales growth of 10-14%, and expects at least $1 billion in 2026 free cash flow. Despite this, earnings estimates have trended downward over the past month, and the stock carries a Zacks Rank #3 (Hold), implying an in-line return in the coming months.",
+    "keywords": [
+      "Zebra Technologies",
+      "ZBRA",
+      "earnings",
+      "Q3 2026",
+      "Connected Frontline",
+      "Asset Visibility & Automation",
+      "gross margin",
+      "memory costs",
+      "free cash flow",
+      "Zacks Rank",
+      "estimate revisions",
+      "guidance"
+    ],
+    "insights": [
+      {
+        "ticker": "ZBRA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Strong top-line and EPS growth, raised full-year outlook, and solid free cash flow are offset by margin compression from memory component costs, cash/debt concerns, and a downward trend in earnings estimates. The Zacks Rank #3 (Hold) signals an in-line expected return."
+      }
+    ]
+  },
+  {
+    "id": "0a4077f3f87dfe1ef8e24e6f28642d8dbf962b572855fa13e1b0c3d0d2de259b",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Zebra Technologies (ZBRA) is a Top-Ranked Growth Stock: Should You Buy?",
+    "author": "Na",
+    "published_utc": "2026-12-01T13:45:04Z",
+    "article_url": "https://www.zacks.com/stock/news/3037963/zebra-technologies-zbra-is-a-top-ranked-growth-stock-should-you-buy?cid=CS-ZC-FT-fundamental_analysis|zacks_education_growth_score-3037963",
+    "tickers": [
+      "ZBRA"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default120.jpg",
+    "description": "Zacks highlights Zebra Technologies (ZBRA), a leading enterprise asset intelligence and data capture provider, as a potential growth pick. ZBRA holds a #3 (Hold) Zacks Rank with a VGM Score of B and a Growth Style Score of B, with forecast fiscal-year earnings growth of 34.2%. Four analysts raised fiscal 2026 estimates in the last 60 days, lifting the consensus to $21.26 per share, and the company has averaged a +14.9% earnings surprise.",
+    "keywords": [
+      "Zebra Technologies",
+      "ZBRA",
+      "Zacks Rank",
+      "Style Scores",
+      "VGM Score",
+      "Growth Style Score",
+      "earnings estimates",
+      "enterprise asset intelligence",
+      "data capture",
+      "growth stock"
+    ],
+    "insights": [
+      {
+        "ticker": "ZBRA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article cites strong growth forecasts (34.2% expected earnings growth), a B Growth Style Score and B VGM Score, upward analyst estimate revisions, and a consistent average earnings surprise of +14.9%. The #3 (Hold) Zacks Rank tempers the enthusiasm, so the overall tone is positive rather than strongly bullish."
       }
     ]
   }

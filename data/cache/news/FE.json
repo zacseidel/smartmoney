@@ -1,257 +1,321 @@
 [
   {
-    "id": "a9a09b558a6125dbce4e0a59f6f15d281b457c65131388d0b7f4adc6ccfa1995",
+    "id": "87fcbab1cc8aff7a2d011de817d9757a385a223230187eeed6b02b70f0fc8970",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Billionaire Peter Thiel Recently Dumped Most of His Utility Stocks and Loaded 35% of His Fund Into an Exchange-Traded Fund Betting Big on Artificial Intelligence (AI) Infrastructure",
+    "author": "Bram Berkowitz",
+    "published_utc": "2026-12-02T07:45:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/02/billionaire-peter-thiel-recently-dumped-most-of-his-utility-stocks-and-loaded-35-of-his-fund-into-an-exchange-traded-fund-betting-big-on-artificial-intelligence-ai-infrastructure/?source=iedfolrf0000001",
+    "tickers": [
+      "AEP",
+      "CMS",
+      "CMSpB",
+      "CMSpC",
+      "DTB",
+      "DTE",
+      "DTG",
+      "DTK",
+      "DTW",
+      "FE",
+      "XE",
+      "VST",
+      "VIST",
+      "SOXX",
+      "AMD",
+      "AVGO",
+      "NVDA",
+      "MU"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbfb281f28671404b36a686fc4421ea217e427248-8192x5464.jpg&w=1200&op=resize",
+    "description": "Peter Thiel's hedge fund, Thiel Macro, sold most of its utility stocks in Q3 and exited X-Energy, reducing its holdings from eight to five positions. The sales came as rising interest rates pressured utilities, which were the worst-performing sector that quarter. The fund put about 35% of its portfolio into the iShares Semiconductor ETF (SOXX), betting that chip stocks, which had sold off, would recover on long-term AI demand. The fund also kept its Vistra stake and raised its Vista Energy position by 59%. The article notes that 13F filings are delayed and incomplete, so investors should not blindly copy Thiel's moves.",
+    "keywords": [
+      "Peter Thiel",
+      "Thiel Macro",
+      "13F filing",
+      "utility stocks",
+      "artificial intelligence",
+      "AI infrastructure",
+      "iShares Semiconductor ETF",
+      "SOXX",
+      "semiconductors",
+      "data center demand",
+      "interest rates",
+      "hedge fund",
+      "portfolio diversification"
+    ],
+    "insights": [
+      {
+        "ticker": "AEP",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Thiel Macro sold 308,617 shares, but the company reported higher Q3 earnings, a surge in data center demand, and an expanded $100 billion five-year capital plan."
+      },
+      {
+        "ticker": "CMS",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Thiel Macro fully exited its position (517,124 shares sold) amid a sector-wide utility sell-off driven by rising yields, with no offsetting positive company-specific news in the article."
+      },
+      {
+        "ticker": "CMSpB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Thiel Macro fully exited its position (517,124 shares sold) amid a sector-wide utility sell-off driven by rising yields, with no offsetting positive company-specific news in the article."
+      },
+      {
+        "ticker": "CMSpC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Thiel Macro fully exited its position (517,124 shares sold) amid a sector-wide utility sell-off driven by rising yields, with no offsetting positive company-specific news in the article."
+      },
+      {
+        "ticker": "DTB",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Thiel Macro exited its position (264,450 shares sold), and the article offers no company-specific positives to offset the sell-off in utilities."
+      },
+      {
+        "ticker": "DTE",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Thiel Macro exited its position (264,450 shares sold), and the article offers no company-specific positives to offset the sell-off in utilities."
+      },
+      {
+        "ticker": "DTG",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Thiel Macro exited its position (264,450 shares sold), and the article offers no company-specific positives to offset the sell-off in utilities."
+      },
+      {
+        "ticker": "DTK",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Thiel Macro exited its position (264,450 shares sold), and the article offers no company-specific positives to offset the sell-off in utilities."
+      },
+      {
+        "ticker": "DTW",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Thiel Macro exited its position (264,450 shares sold), and the article offers no company-specific positives to offset the sell-off in utilities."
+      },
+      {
+        "ticker": "FE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Thiel Macro sold 839,319 shares, but the company reported higher Q3 earnings and expects data center demand to lift its transmission investment plan by at least 25%."
+      },
+      {
+        "ticker": "XE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Thiel Macro sold 200,000 shares and the article gives no reason, so the move is ambiguous; X-Energy is a nuclear reactor company without a listed ticker in the article."
+      },
+      {
+        "ticker": "VST",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Thiel Macro maintained its stake while exiting utilities, suggesting continued confidence in the power producer's position."
+      },
+      {
+        "ticker": "VIST",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Thiel Macro increased its position in the Argentine oil company by 59%, and energy was the top-performing sector with a 16.5% gain in the quarter."
+      },
+      {
+        "ticker": "SOXX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Thiel Macro put nearly 35% of its portfolio into the ETF after its Q3 drop of 11.2%, and the author believes there is a strong chance the AI trade is a good long-term investment, though he advises diversification."
+      },
+      {
+        "ticker": "AMD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "AMD's data center revenue more than doubled last quarter, and it is a top holding in SOXX, though its stock fell after earnings."
+      },
+      {
+        "ticker": "AVGO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Broadcom's AI chip sales more than tripled, though its stock fell after strong earnings and it is a top SOXX holding."
+      },
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article references a recent sell-off in Nvidia that made the ETF a wiser choice than a concentrated bet, but gives no clear view on its prospects."
+      },
+      {
+        "ticker": "MU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Micron is mentioned only as one of SOXX's top holdings (7.05%), with no company-specific analysis in the article."
+      }
+    ]
+  },
+  {
+    "id": "dd98a0df3adeba65644081271b87c9cf7c8d238ee0a64104f948aa12cc7000f9",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "PPL Stock Underperforms Its Industry in the Past Month: How to Play?",
-    "author": "Zacks.Com",
-    "published_utc": "2026-09-14T15:28:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2989271/ppl-stock-underperforms-its-industry-in-the-past-month-how-to-play?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-2989271",
+    "title": "Can PPL Protect Profitability Amid Increasing Operating Expenses?",
+    "author": "Na",
+    "published_utc": "2026-12-01T17:46:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3038221/can-ppl-protect-profitability-amid-increasing-operating-expenses?cid=CS-ZC-FT-analyst_blog|quick_take-3038221",
+    "tickers": [
+      "PPL",
+      "PPLC",
+      "EVRG",
+      "FE"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/8f/567.jpg",
+    "description": "PPL Corporation's third-quarter revenues rose 11.5%, outpacing a 9.7% rise in operating expenses, lifting operating income 16.9%, net income 15.4%, and ongoing EPS 12.5% to 54 cents. Growing data-center demand, with Pennsylvania's pipeline reaching 35.3 GW, plus a targeted 0.5% annual O&M expense growth and $25 billion of investment from 2027 through 2030, supports expected 7-9% annual ongoing EPS growth. Evergy and FirstEnergy also reported revenue growth exceeding expense growth in the quarter, driven by rising demand, rate recovery, and infrastructure investment.",
+    "keywords": [
+      "PPL Corporation",
+      "electricity demand",
+      "data centers",
+      "operating leverage",
+      "regulated infrastructure",
+      "EPS growth",
+      "rate base",
+      "Evergy",
+      "FirstEnergy",
+      "utilities",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "PPL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue growth (11.5%) outpaced expense growth (9.7%), operating income rose 16.9% and ongoing EPS rose 12.5%. A large data-center pipeline, cost controls targeting 0.5% O&M growth, and expected 7-9% EPS growth through 2030 support a favorable outlook, though the article notes a Zacks Rank #3 (Hold)."
+      },
+      {
+        "ticker": "PPLC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue growth (11.5%) outpaced expense growth (9.7%), operating income rose 16.9% and ongoing EPS rose 12.5%. A large data-center pipeline, cost controls targeting 0.5% O&M growth, and expected 7-9% EPS growth through 2030 support a favorable outlook, though the article notes a Zacks Rank #3 (Hold)."
+      },
+      {
+        "ticker": "EVRG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Third-quarter revenue grew 15.8%, exceeding a 11.9% rise in operating expenses. Operating income rose 22.8% and adjusted EPS grew 27.1% to $2.58, indicating improved operating leverage and earnings strength."
+      },
+      {
+        "ticker": "FE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue grew 9.9% to $4.56 billion, exceeding a 9.2% rise in operating expenses. Operating income increased 12.7% and adjusted EPS advanced 18.1% to 98 cents, reflecting rate recovery and infrastructure investment benefits."
+      }
+    ]
+  },
+  {
+    "id": "51994f097bffdff292d96e8ef9e34298a112a893f761bf8d401ed80390f4a0b3",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "PPL Beats Industry in 6 Months: Should Investors Buy the Stock Now?",
+    "author": "Na",
+    "published_utc": "2026-12-01T14:30:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3038093/ppl-beats-industry-in-6-months-should-investors-buy-the-stock-now?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3038093",
     "tickers": [
       "PPL",
       "PPLC",
       "FE",
       "EXC"
     ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/fe/332.jpg",
-    "description": "PPL Corporation's shares fell 5.2% in the past month, underperforming its industry. While the company benefits from rising data center demand and plans $23 billion in regulated infrastructure investment through 2029, it trades at a premium valuation with below-industry ROE of 9.33% versus 11.4%, suggesting investors may wait for a better entry point. The stock holds a Zacks Rank #3 (Hold) rating.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/6f/861.jpg",
+    "description": "PPL Corporation's shares rose 0.9% over the past six months, outperforming its industry's 0.5% decline. The company is positioned to benefit from rising data center and large-load electricity demand, and it plans about $25 billion in investments for 2027-2030, targeting nearly 10% annual rate-base growth through 2030. However, its trailing 12-month ROE (9.58%) and net margin (14.92%) trail industry averages, and risks include competition, weather, and the capital plan's financing needs. With a Zacks Rank #3 (Hold), the article suggests investors may wait for a better entry point. The article also cites peers FirstEnergy, whose shares rose 3.7% amid infrastructure spending, and Exelon, whose higher debt-to-capital ratio is a concern.",
     "keywords": [
       "PPL Corporation",
-      "utility stocks",
+      "utilities",
+      "Zacks Rank",
       "data center demand",
-      "infrastructure investment",
-      "valuation premium",
+      "rate-base growth",
+      "capital investment",
+      "regulated infrastructure",
       "return on equity",
-      "regulated utilities"
+      "net margin",
+      "long-term debt to capital",
+      "earnings estimates",
+      "Rhode Island Energy",
+      "FirstEnergy",
+      "Exelon",
+      "Pennsylvania transmission",
+      "Hold rating"
     ],
     "insights": [
       {
         "ticker": "PPL",
         "sentiment": "neutral",
-        "sentiment_reasoning": "PPL has positive growth drivers including $23B infrastructure investment plan, 10.3% rate base CAGR, and rising data center demand. However, it trades at a premium (P/E 16.56X vs industry 14.7X), has below-industry ROE (9.33% vs 11.4%), and faces execution risks and competition. The Hold rating reflects balanced risks and opportunities."
+        "sentiment_reasoning": "The article lists strong growth drivers, including data center demand, a $25 billion investment plan, rising earnings estimates, and a lower debt-to-capital ratio than peers. However, its ROE and net margin are below industry averages, and it carries a Zacks Rank #3 (Hold), so the author recommends waiting for a better entry point."
       },
       {
         "ticker": "PPLC",
         "sentiment": "neutral",
-        "sentiment_reasoning": "PPL has positive growth drivers including $23B infrastructure investment plan, 10.3% rate base CAGR, and rising data center demand. However, it trades at a premium (P/E 16.56X vs industry 14.7X), has below-industry ROE (9.33% vs 11.4%), and faces execution risks and competition. The Hold rating reflects balanced risks and opportunities."
+        "sentiment_reasoning": "The article lists strong growth drivers, including data center demand, a $25 billion investment plan, rising earnings estimates, and a lower debt-to-capital ratio than peers. However, its ROE and net margin are below industry averages, and it carries a Zacks Rank #3 (Hold), so the author recommends waiting for a better entry point."
       },
       {
         "ticker": "FE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a comparable operator making substantial infrastructure investments with better recent performance (down 2.7% vs PPL's 5.2%), but no detailed analysis provided. Trades at premium P/E of 15.98X."
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article notes FirstEnergy is making a substantial infrastructure investment to serve its expanding customer base, its shares gained 3.7% over six months, and its 2026 and 2027 EPS growth estimates (7.84% and 7.31%) are solid. The coverage is brief, so the view rests on limited detail."
       },
       {
         "ticker": "EXC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced as a peer utility with strong transmission and distribution operations and strategic infrastructure expansion. Trades at industry discount (P/E 14.4X) with lower earnings growth projections (3.25% and 6.57% for 2026-2027) compared to PPL."
-      }
-    ]
-  },
-  {
-    "id": "eeacb9d531222b3c5465c2be92d12d15eefd7f74cafed6fecd5be4a9c1826cbf",
-    "publisher": {
-      "name": "Zacks Investment Research",
-      "homepage_url": "https://www.zacks.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
-    },
-    "title": "Tenet Healthcare and Archrock have been highlighted as Zacks Bull and Bear of the Day",
-    "author": "Zacks Equity Research",
-    "published_utc": "2026-09-02T12:04:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2983599/tenet-healthcare-and-archrock-have-been-highlighted-as-zacks-bull-and-bear-of-the-day?cid=CS-ZC-FT-press_releases-2983599",
-    "tickers": [
-      "THC",
-      "AROC",
-      "NEE",
-      "NEEpN",
-      "NEEpS",
-      "NEEpT",
-      "NEEpU",
-      "NEEpV",
-      "NEEpW",
-      "FE",
-      "PPL",
-      "PPLC"
-    ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/e6/52046.jpg",
-    "description": "Tenet Healthcare (THC) is highlighted as the Bull of the Day with a Zacks Rank #1 (Strong Buy) due to strong Q2 earnings that beat expectations by 50%, 26 consecutive quarters of earnings beats, and attractive valuation at 12.6X forward earnings. Archrock (AROC) is the Bear of the Day with a Zacks Rank #5 (Strong Sell) following back-to-back earnings misses, reduced guidance, and declining EPS estimates. The article also provides analysis on NextEra Energy (NEE), FirstEnergy (FE), and PPL Corp. (PPL) regarding AI-driven data center demand opportunities.",
-    "keywords": [
-      "healthcare stocks",
-      "earnings surprise",
-      "valuation",
-      "natural gas compression",
-      "earnings misses",
-      "data center demand",
-      "utility stocks",
-      "AI infrastructure"
-    ],
-    "insights": [
-      {
-        "ticker": "THC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong Q2 results with 50% EPS surprise, 26 consecutive quarters of earnings beats, raised full-year guidance, surging analyst EPS revisions (+17% over 60 days), attractive valuation at 12.6X forward earnings (below sector average), and strong price performance (36% YTD, 250% over 5 years). Zacks Rank #1 (Strong Buy)."
-      },
-      {
-        "ticker": "AROC",
         "sentiment": "negative",
-        "sentiment_reasoning": "Back-to-back earnings and revenue misses (Q2 EPS missed by 17%, Q1 also missed), reduced 2026 EBITDA guidance, declining EPS estimates (down 9% for FY26, 7% for FY27), deteriorating technical picture with stock falling below 50-day and 200-day moving averages. Zacks Rank #5 (Strong Sell)."
-      },
-      {
-        "ticker": "NEE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Positioned to benefit from AI-driven data center demand with strong backlog growth (35.1 GW), but trading at premium valuation (19.4X vs. industry average 14.95X). Zacks Rank #3 (Hold) with modest earnings growth expectations (8.09% and 8.71% YoY for 2026-2027)."
-      },
-      {
-        "ticker": "NEEpN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Positioned to benefit from AI-driven data center demand with strong backlog growth (35.1 GW), but trading at premium valuation (19.4X vs. industry average 14.95X). Zacks Rank #3 (Hold) with modest earnings growth expectations (8.09% and 8.71% YoY for 2026-2027)."
-      },
-      {
-        "ticker": "NEEpS",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Positioned to benefit from AI-driven data center demand with strong backlog growth (35.1 GW), but trading at premium valuation (19.4X vs. industry average 14.95X). Zacks Rank #3 (Hold) with modest earnings growth expectations (8.09% and 8.71% YoY for 2026-2027)."
-      },
-      {
-        "ticker": "NEEpT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Positioned to benefit from AI-driven data center demand with strong backlog growth (35.1 GW), but trading at premium valuation (19.4X vs. industry average 14.95X). Zacks Rank #3 (Hold) with modest earnings growth expectations (8.09% and 8.71% YoY for 2026-2027)."
-      },
-      {
-        "ticker": "NEEpU",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Positioned to benefit from AI-driven data center demand with strong backlog growth (35.1 GW), but trading at premium valuation (19.4X vs. industry average 14.95X). Zacks Rank #3 (Hold) with modest earnings growth expectations (8.09% and 8.71% YoY for 2026-2027)."
-      },
-      {
-        "ticker": "NEEpV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Positioned to benefit from AI-driven data center demand with strong backlog growth (35.1 GW), but trading at premium valuation (19.4X vs. industry average 14.95X). Zacks Rank #3 (Hold) with modest earnings growth expectations (8.09% and 8.71% YoY for 2026-2027)."
-      },
-      {
-        "ticker": "NEEpW",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Positioned to benefit from AI-driven data center demand with strong backlog growth (35.1 GW), but trading at premium valuation (19.4X vs. industry average 14.95X). Zacks Rank #3 (Hold) with modest earnings growth expectations (8.09% and 8.71% YoY for 2026-2027)."
-      },
-      {
-        "ticker": "FE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Benefiting from rising AI-driven data center demand supporting electricity load and infrastructure investment through its $36-billion Energize365 program, but no specific rating or detailed analysis provided in the article."
-      },
-      {
-        "ticker": "PPL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Benefiting from expanding Pennsylvania data-center pipeline with potential $10-$12 billion of additional generation opportunities through 2032, but no specific rating or detailed analysis provided in the article."
-      },
-      {
-        "ticker": "PPLC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Benefiting from expanding Pennsylvania data-center pipeline with potential $10-$12 billion of additional generation opportunities through 2032, but no specific rating or detailed analysis provided in the article."
+        "sentiment_reasoning": "Exelon is making substantial transmission and distribution investments, but its debt-to-capital ratio of 63.84% is higher than its industry peers, which the article presents as a financial risk."
       }
     ]
   },
   {
-    "id": "8938bb50dee1632c18c9d91b393b12c59e30598035894cc2d20d599cef841301",
+    "id": "12b75e3fdd21c28e5cbcfb52b535c97d589192e8b57d5bf279b40034d86448c4",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Can AI Driven Data Center Growth Continue to Strengthen NEE's Backlog?",
-    "author": "Zacks.Com",
-    "published_utc": "2026-09-01T16:15:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2983320/can-ai-driven-data-center-growth-continue-to-strengthen-nee-s-backlog?cid=CS-ZC-FT-analyst_blog|quick_take-2983320",
+    "title": "Can PNW's Earnings Growth Keep Pace With Rising Operating Expenses?",
+    "author": "Na",
+    "published_utc": "2026-11-27T17:09:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3036870/can-pnw-s-earnings-growth-keep-pace-with-rising-operating-expenses?cid=CS-ZC-FT-analyst_blog|quick_take-3036870",
     "tickers": [
-      "NEE",
-      "NEEpN",
-      "NEEpS",
-      "NEEpT",
-      "NEEpU",
-      "NEEpV",
-      "NEEpW",
-      "FE",
-      "PPL",
-      "PPLC"
+      "PNW",
+      "EVRG",
+      "FE"
     ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/4a/337.jpg",
-    "description": "NextEra Energy's backlog reached 35.1 GW after adding 3.6 GW in Q2 2026, driven by AI data center demand. The company is in talks with 30 potential data center hubs and targets 15 GW of new generation by 2035, with upside potential exceeding 30 GW. However, NEE trades at a premium valuation of 19.4X forward P/E versus the industry average of 14.95X and carries a Zacks Rank #3 (Hold).",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/fe/332.jpg",
+    "description": "Pinnacle West Capital (PNW) is experiencing robust growth driven by rising electricity demand from large customers, customer additions, and favorable weather. The company raised its 2026 EPS guidance to $5.05-$5.25 and expects 5-7% long-term annual EPS growth, supported by $7.95 billion in capital investments through 2028. Peer utilities Evergy and FirstEnergy also reported strong third-quarter results with significant revenue and earnings growth outpacing expense increases.",
     "keywords": [
-      "AI data centers",
-      "renewable energy",
-      "backlog growth",
       "electricity demand",
-      "utility infrastructure",
-      "battery storage",
-      "hyperscalers"
+      "utility sector",
+      "capital expenditure",
+      "EPS growth",
+      "rate recovery",
+      "customer growth",
+      "commercial and industrial customers"
     ],
     "insights": [
       {
-        "ticker": "NEE",
+        "ticker": "PNW",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong backlog growth of 35.1 GW with significant contributions from AI data center demand (30% of Q1 additions). Expanding pipeline with 30 data center hub discussions and ambitious 15-30 GW targets by 2035 demonstrate substantial growth opportunities. However, positive sentiment is tempered by premium valuation and Hold rating."
+        "sentiment_reasoning": "Company raised 2026 EPS guidance, expects 8-10% retail electricity sales growth, targets 5-7% long-term EPS growth, and benefits from strong customer additions and C&I demand. Operating income grew 6.7% despite rising expenses, and debt-to-capital ratio is below industry average."
       },
       {
-        "ticker": "NEEpN",
+        "ticker": "EVRG",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong backlog growth of 35.1 GW with significant contributions from AI data center demand (30% of Q1 additions). Expanding pipeline with 30 data center hub discussions and ambitious 15-30 GW targets by 2035 demonstrate substantial growth opportunities. However, positive sentiment is tempered by premium valuation and Hold rating."
-      },
-      {
-        "ticker": "NEEpS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong backlog growth of 35.1 GW with significant contributions from AI data center demand (30% of Q1 additions). Expanding pipeline with 30 data center hub discussions and ambitious 15-30 GW targets by 2035 demonstrate substantial growth opportunities. However, positive sentiment is tempered by premium valuation and Hold rating."
-      },
-      {
-        "ticker": "NEEpT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong backlog growth of 35.1 GW with significant contributions from AI data center demand (30% of Q1 additions). Expanding pipeline with 30 data center hub discussions and ambitious 15-30 GW targets by 2035 demonstrate substantial growth opportunities. However, positive sentiment is tempered by premium valuation and Hold rating."
-      },
-      {
-        "ticker": "NEEpU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong backlog growth of 35.1 GW with significant contributions from AI data center demand (30% of Q1 additions). Expanding pipeline with 30 data center hub discussions and ambitious 15-30 GW targets by 2035 demonstrate substantial growth opportunities. However, positive sentiment is tempered by premium valuation and Hold rating."
-      },
-      {
-        "ticker": "NEEpV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong backlog growth of 35.1 GW with significant contributions from AI data center demand (30% of Q1 additions). Expanding pipeline with 30 data center hub discussions and ambitious 15-30 GW targets by 2035 demonstrate substantial growth opportunities. However, positive sentiment is tempered by premium valuation and Hold rating."
-      },
-      {
-        "ticker": "NEEpW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong backlog growth of 35.1 GW with significant contributions from AI data center demand (30% of Q1 additions). Expanding pipeline with 30 data center hub discussions and ambitious 15-30 GW targets by 2035 demonstrate substantial growth opportunities. However, positive sentiment is tempered by premium valuation and Hold rating."
+        "sentiment_reasoning": "Third-quarter revenues increased 15.8% while operating expenses grew only 11.9%, resulting in 22.8% operating income growth and 27.1% adjusted EPS increase to $2.58, demonstrating strong operating leverage."
       },
       {
         "ticker": "FE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Benefiting from rising AI-driven data center demand with a $36 billion Energize365 program supporting long-term earnings growth and infrastructure investment expansion."
-      },
-      {
-        "ticker": "PPL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Expanding Pennsylvania data center pipeline creating $10-12 billion of additional generation opportunities through 2032, strengthening long-term growth prospects from AI infrastructure demand."
-      },
-      {
-        "ticker": "PPLC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Expanding Pennsylvania data center pipeline creating $10-12 billion of additional generation opportunities through 2032, strengthening long-term growth prospects from AI infrastructure demand."
+        "sentiment_reasoning": "Third-quarter revenues grew 9.9% to $4.56 billion while operating expenses increased only 5.2%, leading to 32.8% operating income growth and 26.3% GAAP EPS increase to 96 cents, supported by rate recovery and investment contributions."
       }
     ]
   },
   {
-    "id": "d4356bf4b4e2e6ab21932c7ff365b8101961e105efe3e876ce9861dbb50ce0a2",
+    "id": "a07394978a33a4fd5eb157510314975231abe05f456c25736c40c6b5963172df",
     "publisher": {
       "name": "Zacks Investment Research",
       "homepage_url": "https://www.zacks.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Can Rising Operating Income Support PPL's Long-Term Earnings Growth?",
+    "title": "Can PPL's Data Center Opportunities Support Future Earnings Growth?",
     "author": "Na",
-    "published_utc": "2026-08-31T17:09:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2982791/can-rising-operating-income-support-ppl-s-long-term-earnings-growth?cid=CS-ZC-FT-analyst_blog|quick_take-2982791",
+    "published_utc": "2026-11-26T15:48:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3036051/can-ppl-s-data-center-opportunities-support-future-earnings-growth?cid=CS-ZC-FT-analyst_blog|quick_take-3036051",
     "tickers": [
       "PPL",
       "PPLC",
@@ -262,105 +326,57 @@
       "DUKU",
       "DUKpA"
     ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/fe/332.jpg",
-    "description": "PPL Corporation reported a 17% year-over-year increase in Q2 operating income to $475 million, driving a 20% rise in EPS. The company is positioned for sustained growth through 2029 with a $23 billion investment outlook supporting 10.3% annual rate-base growth and 6-8% EPS growth, bolstered by significant data center demand in Pennsylvania (31.8 GW) and Kentucky (13.7 GW). PPL's debt-to-capital ratio of 57.46% is lower than the industry average, strengthening its financial capacity.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/8f/567.jpg",
+    "description": "PPL Corporation is well-positioned to capitalize on accelerating data center development across Pennsylvania and Kentucky, with its advanced-stage pipeline reaching 35.3 GW in Q3 2026. The company's $25 billion investment plan for 2027-2030 and targeted 7-9% EPS growth through 2030 are supported by rising electricity demand from AI and digital infrastructure expansion. Other utilities like FirstEnergy and Duke Energy are also benefiting from similar data center demand trends.",
     "keywords": [
-      "operating income growth",
-      "data center demand",
-      "rate-base growth",
+      "data centers",
+      "electricity demand",
+      "infrastructure investment",
       "EPS growth",
-      "capital investment",
+      "artificial intelligence",
       "utility sector",
-      "Pennsylvania rate case",
-      "Kentucky load growth"
+      "rate base expansion"
     ],
     "insights": [
       {
         "ticker": "PPL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong 17% operating income growth, 20% EPS increase, significant data center demand opportunities, approved rate case settlements providing $275M annual revenue increase, $23B investment outlook through 2029 supporting 6-8% EPS growth, and lower debt-to-capital ratio than industry average all support positive outlook."
+        "sentiment_reasoning": "PPL shows strong growth catalysts from data center expansion with 35.3 GW pipeline, signed agreements of 11.4 GW, and a substantial $25B investment plan supporting 7-9% EPS growth through 2030. The company's debt-to-capital ratio of 57.87% is also favorable compared to industry average."
       },
       {
         "ticker": "PPLC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong 17% operating income growth, 20% EPS increase, significant data center demand opportunities, approved rate case settlements providing $275M annual revenue increase, $23B investment outlook through 2029 supporting 6-8% EPS growth, and lower debt-to-capital ratio than industry average all support positive outlook."
+        "sentiment_reasoning": "PPL shows strong growth catalysts from data center expansion with 35.3 GW pipeline, signed agreements of 11.4 GW, and a substantial $25B investment plan supporting 7-9% EPS growth through 2030. The company's debt-to-capital ratio of 57.87% is also favorable compared to industry average."
       },
       {
         "ticker": "FE",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Reported 4.8% year-over-year operating income increase and is executing a $36 billion capital program, but the modest operating income growth rate and limited detail provided warrant a neutral stance."
+        "sentiment": "positive",
+        "sentiment_reasoning": "FirstEnergy reported significant data center demand of 27 GW in Q3 2026, with nearly 60% growth since year-end 2025, indicating strong opportunities for utility growth and infrastructure investments."
       },
       {
         "ticker": "DUK",
         "sentiment": "positive",
-        "sentiment_reasoning": "Reported 12% year-over-year operating income increase and is backing a substantial $103 billion capital program for grid modernization and generation expansion, demonstrating strong financial capacity and growth prospects."
+        "sentiment_reasoning": "Duke Energy has 7.8 GW of signed data center agreements with 5.2 GW under construction, creating incremental investment opportunities and supporting long-term earnings growth from rising electricity demand."
       },
       {
         "ticker": "DUKB",
         "sentiment": "positive",
-        "sentiment_reasoning": "Reported 12% year-over-year operating income increase and is backing a substantial $103 billion capital program for grid modernization and generation expansion, demonstrating strong financial capacity and growth prospects."
+        "sentiment_reasoning": "Duke Energy has 7.8 GW of signed data center agreements with 5.2 GW under construction, creating incremental investment opportunities and supporting long-term earnings growth from rising electricity demand."
       },
       {
         "ticker": "DUKH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Reported 12% year-over-year operating income increase and is backing a substantial $103 billion capital program for grid modernization and generation expansion, demonstrating strong financial capacity and growth prospects."
+        "sentiment_reasoning": "Duke Energy has 7.8 GW of signed data center agreements with 5.2 GW under construction, creating incremental investment opportunities and supporting long-term earnings growth from rising electricity demand."
       },
       {
         "ticker": "DUKU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Reported 12% year-over-year operating income increase and is backing a substantial $103 billion capital program for grid modernization and generation expansion, demonstrating strong financial capacity and growth prospects."
+        "sentiment_reasoning": "Duke Energy has 7.8 GW of signed data center agreements with 5.2 GW under construction, creating incremental investment opportunities and supporting long-term earnings growth from rising electricity demand."
       },
       {
         "ticker": "DUKpA",
         "sentiment": "positive",
-        "sentiment_reasoning": "Reported 12% year-over-year operating income increase and is backing a substantial $103 billion capital program for grid modernization and generation expansion, demonstrating strong financial capacity and growth prospects."
-      }
-    ]
-  },
-  {
-    "id": "47718adbdefa92d42befe4f7ed1ea2ca45728c5cc6bfb349d55f121a05c48321",
-    "publisher": {
-      "name": "Zacks Investment Research",
-      "homepage_url": "https://www.zacks.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
-    },
-    "title": "PPL vs. FE: Which Utility Stock Offers Stronger Long-Term Growth?",
-    "author": "Na",
-    "published_utc": "2026-08-31T17:04:00Z",
-    "article_url": "https://www.zacks.com/stock/news/2982759/ppl-vs-fe-which-utility-stock-offers-stronger-long-term-growth?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-2982759",
-    "tickers": [
-      "FE",
-      "PPL",
-      "PPLC"
-    ],
-    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/fe/332.jpg",
-    "description": "A comparative analysis of two electric utility companies shows FirstEnergy (FE) emerging as the stronger investment choice over PPL Corporation (PPL). FirstEnergy demonstrates higher return on equity (10.51% vs 9.33%), a cheaper valuation (15.94X vs 16.67X P/E), and stronger share price performance (+5.2% vs -6.2% over the past year. Additionally, FE's $36 billion investment program through 2030 exceeds PPL's $23 billion plan for 2026-2029, supporting long-term growth despite higher debt levels. Both stocks carry a Zacks Rank #3 (Hold) rating.",
-    "keywords": [
-      "electric utilities",
-      "infrastructure investment",
-      "renewable energy",
-      "grid modernization",
-      "data center demand",
-      "valuation comparison",
-      "return on equity",
-      "capital expenditure"
-    ],
-    "insights": [
-      {
-        "ticker": "FE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Higher ROE (10.51%), cheaper valuation (15.94X P/E), stronger year-over-year share performance (+5.2%), larger capital investment program ($36B through 2030), and better positioned for long-term growth despite higher debt levels."
-      },
-      {
-        "ticker": "PPL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Solid fundamentals with higher net profit margin (14.74%) and lower debt-to-capital ratio (57.46%), but underperforms FirstEnergy on ROE, valuation premium (16.67X P/E), and recent share price performance (-6.2%). Rated Hold with stable but less compelling investment profile."
-      },
-      {
-        "ticker": "PPLC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Solid fundamentals with higher net profit margin (14.74%) and lower debt-to-capital ratio (57.46%), but underperforms FirstEnergy on ROE, valuation premium (16.67X P/E), and recent share price performance (-6.2%). Rated Hold with stable but less compelling investment profile."
+        "sentiment_reasoning": "Duke Energy has 7.8 GW of signed data center agreements with 5.2 GW under construction, creating incremental investment opportunities and supporting long-term earnings growth from rising electricity demand."
       }
     ]
   }

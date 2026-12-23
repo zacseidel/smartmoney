@@ -1,222 +1,369 @@
 [
   {
-    "id": "56158d12f38f9bf6495e01fffdfb46d6035a5d02d1a027d02cbef4fd855b9ce6",
+    "id": "b81ed24dad55be942569aa9426786eed342c4f6a5c5abc0c9b95cd4455e48514",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Oracle Has Fantastic News for Nvidia Stock Investors",
-    "author": "Harsh Chauhan",
-    "published_utc": "2026-06-17T13:33:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/17/oracle-has-fantastic-news-for-nvidia-stock-investo/?source=iedfolrf0000001",
+    "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario",
+    "author": "Geoffrey Seiler",
+    "published_utc": "2026-12-23T11:30:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/23/prediction-usd10000-investment-nvidia-made-now-will-be-worth-this-much-by-end-2027-worst-case-scenario/?source=iedfolrf0000001",
     "tickers": [
       "NVDA",
-      "ORCL",
-      "ORCLpD",
+      "AMD",
+      "META",
+      "METAM",
+      "IT",
+      "SPCX"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
+    "description": "Nvidia shares fell about 25% in 2026, and the author argues the stock could lose more than 50% in 2027 if several risks materialize. Those risks include a possible exit of CEO Jensen Huang amid investigations, chip smuggling to China, financial stress at neocloud GPU renters that Nvidia has financed, and customers diversifying to AMD and custom chips. Anthropic's ability to migrate models from Nvidia to AMD GPUs quickly could erode Nvidia's CUDA moat and force price cuts, hurting its roughly 75% gross margins. In a worst-case model, fiscal 2029 revenue falls to about $470 billion from the $918 billion consensus, EPS to about $8.24, and a 72-share stake would be worth under $4,800. The author calls this unlikely but not far-fetched.",
+    "keywords": [
+      "Nvidia",
+      "NVDA",
+      "worst-case scenario",
+      "downside risk",
+      "Jensen Huang",
+      "neocloud",
+      "AI chips",
+      "CUDA moat",
+      "gross margin",
+      "AMD",
+      "custom AI accelerators",
+      "China export controls",
+      "data centers",
+      "fiscal 2029 projections",
+      "stock forecast"
+    ],
+    "insights": [
+      {
+        "ticker": "NVDA",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The article projects more than 50% downside risk in a worst-case scenario, citing CEO risk, China chip diversion, neocloud financing exposure, customer shifts to rivals, and margin pressure from cheaper alternatives. It calls this scenario unlikely but says the risks are real."
+      },
+      {
+        "ticker": "AMD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "OpenAI and Meta have signed large deals for AMD GPUs, and Anthropic's model migration to AMD hardware was highlighted as a threat to Nvidia. AMD is positioned to gain share as customers diversify, though it is cited as a competitor rather than analyzed directly."
+      },
+      {
+        "ticker": "META",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Meta is described as diversifying away from Nvidia through a large AMD deal and its own custom AI accelerators. This is a risk for Nvidia, but the article offers no direct view on Meta's own prospects."
+      },
+      {
+        "ticker": "METAM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Meta is described as diversifying away from Nvidia through a large AMD deal and its own custom AI accelerators. This is a risk for Nvidia, but the article offers no direct view on Meta's own prospects."
+      },
+      {
+        "ticker": "IT",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Gartner projects that 80% of neoclouds will stop operating independently by 2030. The article cites this as evidence of financing strain in a segment that matters to Nvidia, which is a negative signal for the neocloud sector."
+      },
+      {
+        "ticker": "SPCX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article notes that, apart from SpaceX, most of Nvidia's largest customers are building their own chips. Nvidia co-designed a 72-GPU server for SpaceX satellites, which suggests SpaceX remains a committed Nvidia customer."
+      }
+    ]
+  },
+  {
+    "id": "031dbcf225bc991a807d2f1129bf42f3fbf5a6c76ef46bb1ee96fafcaf7d4eae",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "HRB Nearly Triples Second Look Volume: Can Retention Benefits Scale?",
+    "author": "Na",
+    "published_utc": "2026-12-22T14:29:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3049027/hrb-nearly-triples-second-look-volume-can-retention-benefits-scale?cid=CS-ZC-FT-analyst_blog|rank_focused-3049027",
+    "tickers": [
+      "HRB",
+      "IT",
+      "EFX"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/c7/1271.jpg",
+    "description": "H&R Block (HRB) expanded its free Second Look tax-review service nationally in tax season 2026, nearly tripling volume. New clients who received Second Look in 2025 returned in 2026 at a rate more than 600 basis points higher than those who did not. AI and automation review up to three years of prior transcripts, while a dedicated team contacts clients, easing pressure on peak-season tax professionals. The company is expanding its consultative client experience test to about 650 offices for 2027. Rising field compensation and benefits costs (up 23.3% to $102.1 million in Q1 2027, partly from the Second Look team) mean retained revenue must justify program costs. Sustained retention gains and service quality will be key. HRB trades at a 1.40 forward price-to-sales ratio, below Gartner and Equifax, carries a Zacks Rank #2 (Buy), and its consensus earnings estimates have risen modestly.",
+    "keywords": [
+      "H&R Block",
+      "Second Look",
+      "tax review",
+      "client retention",
+      "artificial intelligence",
+      "automation",
+      "tax season 2027",
+      "field compensation expenses",
+      "price-to-sales ratio",
+      "Zacks Rank",
+      "consultative client experience",
+      "earnings estimates"
+    ],
+    "insights": [
+      {
+        "ticker": "HRB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Second Look delivered a retention lift of over 600 basis points, volume nearly tripled, AI and automation improve scalability, and the stock gained 11.7% over the past year with rising earnings estimates and a Zacks Rank #2 (Buy). Offsetting this, rising compensation costs and execution risks temper the outlook."
+      },
+      {
+        "ticker": "IT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a comparison point. Its shares fell 31.9% over the past year, but it has a Value Score of A and a forward price-to-sales ratio of 1.62, which is higher than HRB's."
+      },
+      {
+        "ticker": "EFX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as a comparison point. Its shares fell 23.4% over the past year, it has a Value Score of B, and its forward price-to-sales ratio of 2.78 is the highest of the peers cited."
+      }
+    ]
+  },
+  {
+    "id": "2755c4822c685782fd697ef4a1ee028447779c395f535bd46a4d1a4b72ec399d",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "The Zacks Analyst Blog Highlights Vertiv, Arista Networks and KLA",
+    "author": "Na",
+    "published_utc": "2026-12-21T09:29:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048169/the-zacks-analyst-blog-highlights-vertiv-arista-networks-and-kla?cid=CS-ZC-FT-press_releases-3048169",
+    "tickers": [
+      "VRT",
+      "ANET",
+      "KLAC",
       "IT"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F874813%2Fnvda_tmf.png&w=1200&op=resize",
-    "description": "Oracle's fiscal 2026 results reveal robust demand for data center GPUs with a 97.5% utilization rate, signaling strong continued demand for Nvidia's chips. Oracle plans to dramatically increase capital expenditures to $90-95 billion in fiscal 2027, well above the $56 billion spent in fiscal 2026, indicating sustained growth in AI infrastructure spending that benefits Nvidia's dominant position in the AI accelerator market.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/cd/162582.webp",
+    "description": "Zacks Equity Research highlights Vertiv, Arista Networks and KLA Corp. as AI infrastructure plays with strong operating performance and growth prospects for 2027, despite a volatile year-end market. The S&P 500 fell 5.3% in December before a sharp semiconductor-led rebound on Dec. 17 revived Santa Claus rally hopes. Gartner forecasts global AI infrastructure spending of $2.4 trillion in 2027, up 53%. However, the Fed's second 2026 rate hike, with inflation well above target and a projected 4.6% federal funds rate for 2027, adds uncertainty for growth valuations and capital-intensive data-center financing.",
     "keywords": [
-      "AI infrastructure spending",
-      "GPU demand",
-      "data center capex",
-      "AI accelerators",
-      "capital expenditures"
+      "AI infrastructure",
+      "Santa Claus rally",
+      "semiconductors",
+      "Federal Reserve",
+      "interest rates",
+      "inflation",
+      "data centers",
+      "Gartner",
+      "year-end market",
+      "earnings growth"
+    ],
+    "insights": [
+      {
+        "ticker": "VRT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Third-quarter 2026 organic orders surged over 100%, adjusted operating margin expanded to 25.2%, adjusted EPS rose 78%, full-year guidance was raised, and expected 2026 and 2027 earnings growth is 70.9% and 36.2%. It holds a Zacks Rank #1 (Strong Buy)."
+      },
+      {
+        "ticker": "ANET",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Third-quarter 2026 revenue rose 58.5% year over year, adjusted operating margin expanded to 49.1%, and expected 2026 and 2027 earnings growth is 46.3% and 37.4%. It holds a Zacks Rank #1, and its AI networking architectures are backed by industry partnerships."
+      },
+      {
+        "ticker": "KLAC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "AI-driven demand broadens need for process control, a growing order backlog provides visibility into 2027, and expected fiscal 2027 and 2028 earnings growth is 52.4% and 21.4%. It holds a Zacks Rank #1."
+      },
+      {
+        "ticker": "IT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Forecast of AI infrastructure spending rising 53% to $2.4 trillion in 2027 signals strong sector demand, though it is a research firm cited as a source rather than an investable company."
+      }
+    ]
+  },
+  {
+    "id": "2d87f265808fb739394cd3abb25c8cd5767f5a88e51f49a83b29a09bc969a342",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+    "author": "Mark Vickery",
+    "published_utc": "2026-12-18T20:15:00Z",
+    "article_url": "https://www.zacks.com/commentary/3047734/top-research-reports-for-tsmc-berkshire-hathaway-astrazeneca?cid=CS-ZC-FT-research_daily-3047734",
+    "tickers": [
+      "TSM",
+      "BRK.A",
+      "BRK.B",
+      "AZN",
+      "CSBB",
+      "VASO",
+      "AMAT",
+      "MRVL",
+      "DE",
+      "ROK",
+      "HAL",
+      "IT",
+      "LEN",
+      "LEN.B",
+      "OC"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/c3/215.jpg",
+    "description": "Zacks Research Daily highlights new analyst reports on 16 stocks. Taiwan Semiconductor benefits from strong AI chip demand but faces capital, customer concentration and geopolitical risks. Berkshire Hathaway has diversified operations and strong liquidity, offset by rising auto claims, catastrophe exposure and lower rates. AstraZeneca faces generic competition and Chinese procurement pressure despite a promising pipeline. CSB Bancorp shows loan growth and improving margins but has credit quality and expense concerns. Vaso benefits from its GEHC relationship and improved margins but remains dependent on GEHC with persistent losses. Other reports cover Applied Materials and Marvell (positive), Deere, Rockwell, Halliburton and Gartner (mixed), and Lennar and Owens Corning (negative).",
+    "keywords": [
+      "Zacks Research Daily",
+      "Taiwan Semiconductor",
+      "Berkshire Hathaway",
+      "AstraZeneca",
+      "CSB Bancorp",
+      "Vaso Corporation",
+      "AI chip demand",
+      "insurance float",
+      "generic competition",
+      "volume-based procurement",
+      "loan growth",
+      "GEHC",
+      "Applied Materials",
+      "Marvell",
+      "Deere",
+      "Lennar",
+      "Owens Corning",
+      "analyst reports"
+    ],
+    "insights": [
+      {
+        "ticker": "TSM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+24.6% vs. +16.4%) and the company benefits from strong AI chip demand, advanced manufacturing and packaging, and a strong ecosystem, though capital needs, customer concentration and geopolitical risks temper the outlook."
+      },
+      {
+        "ticker": "BRK.A",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+14.6% vs. +9.2%) on diversified operations, disciplined underwriting and strong liquidity, though rising auto claims, catastrophe exposure, lower rates and capital allocation uncertainty are concerns."
+      },
+      {
+        "ticker": "BRK.B",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+14.6% vs. +9.2%) on diversified operations, disciplined underwriting and strong liquidity, though rising auto claims, catastrophe exposure, lower rates and capital allocation uncertainty are concerns."
+      },
+      {
+        "ticker": "AZN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Shares underperformed the industry (+0.5% vs. +9.8%) over six months due to generic competition from patent expirations and Chinese volume-based procurement pressure, partly offset by a diversified portfolio and promising pipeline."
+      },
+      {
+        "ticker": "CSBB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+44.1% vs. -17.7%) on loan growth, improving margins, lower funding costs and fee income, though weakening credit quality, concentration risks and a P/E above industry average temper the view."
+      },
+      {
+        "ticker": "VASO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Shares outperformed the industry (+49.3% vs. +1.4%) thanks to its long-standing GEHC relationship, improving margins, operating leverage and enhanced liquidity, though GEHC dependence and persistent losses pose risks."
+      },
+      {
+        "ticker": "AMAT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Rising AI infrastructure spending on advanced foundry-logic, DRAM and packaging technologies is boosting demand for its semiconductor equipment."
+      },
+      {
+        "ticker": "MRVL",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Solid momentum in electro-optics, custom silicon, storage, interconnect and switching products is driving data center revenues."
+      },
+      {
+        "ticker": "DE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Replacement demand and construction activity help, while weak farm economics and higher costs offset those gains."
+      },
+      {
+        "ticker": "ROK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Automation demand and productivity gains are offset by cost inflation and uneven project demand."
+      },
+      {
+        "ticker": "HAL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "An improving business mix and cost efficiencies support profitability, but sluggish North American activity is a headwind."
+      },
+      {
+        "ticker": "IT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Domain expertise supports its insights, but intense competition from numerous providers remains a concern."
+      },
+      {
+        "ticker": "LEN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "High mortgage rates are lowering deliveries, and high land costs and rising incentives are hurting margins and profitability."
+      },
+      {
+        "ticker": "LEN.B",
+        "sentiment": "negative",
+        "sentiment_reasoning": "High mortgage rates are lowering deliveries, and high land costs and rising incentives are hurting margins and profitability."
+      },
+      {
+        "ticker": "OC",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Weak residential demand, distributor destocking, subdued roofing sales, rising costs and margin pressure weigh on results."
+      }
+    ]
+  },
+  {
+    "id": "938106804fc2ec3a7809920f7b908751bbd7afcc47b3ee5f9491624d4e1e2f12",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "NVIDIA, IBM Advance in AI-Quantum Convergence: 2 Stocks to Buy in 2027",
+    "author": "Na",
+    "published_utc": "2026-12-14T19:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3045289/nvidia-ibm-advance-in-ai-quantum-convergence-2-stocks-to-buy-in-2027?cid=CS-ZC-FT-analyst_blog|investment_ideas-3045289",
+    "tickers": [
+      "NVDA",
+      "IBM",
+      "FORM",
+      "QNT",
+      "IT"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/37/121443.webp",
+    "description": "NVIDIA and IBM are combining accelerated AI computing with quantum processors, including a joint modular quantum-classical platform with Fermilab and an NVIDIA CUDA-Q decoding algorithm that can speed certain quantum error-correction workloads up to 13,000 times. The article argues quantum computers will complement, not replace, classical CPUs and GPUs. It contrasts large near-term AI infrastructure spending (Gartner projects $3.64 trillion in AI spending in 2027) with much smaller quantum revenues (about $1.1 billion in 2027). It highlights FormFactor, which benefits from semiconductor testing demand tied to HBM, GPUs, custom AI chips and photonics, and Quantinuum, whose full-stack quantum strategy and planned Sol launch in the second half of 2027 are key catalysts.",
+    "keywords": [
+      "AI-quantum convergence",
+      "quantum computing",
+      "quantum error correction",
+      "accelerated computing",
+      "semiconductor testing",
+      "high-bandwidth memory",
+      "photonics",
+      "AI infrastructure",
+      "Quantinuum Sol",
+      "2027 outlook"
     ],
     "insights": [
       {
         "ticker": "NVDA",
         "sentiment": "positive",
-        "sentiment_reasoning": "Oracle's high GPU utilization rate (97.5%) and aggressive capex increases signal sustained strong demand for Nvidia's GPUs. With 80-90% market share in AI accelerators and projected 88% earnings growth in fiscal 2027, Nvidia is well-positioned to capitalize on the expanding AI infrastructure market."
-      },
-      {
-        "ticker": "ORCL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While Oracle's results initially caused investor concern due to rising capex and debt, the company's substantial increase in capital spending ($90-95 billion planned for fiscal 2027) and remaining performance obligations ($638 billion) demonstrate strong business momentum and commitment to AI infrastructure, though execution risks remain."
-      },
-      {
-        "ticker": "ORCLpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "While Oracle's results initially caused investor concern due to rising capex and debt, the company's substantial increase in capital spending ($90-95 billion planned for fiscal 2027) and remaining performance obligations ($638 billion) demonstrate strong business momentum and commitment to AI infrastructure, though execution risks remain."
-      },
-      {
-        "ticker": "IT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Gartner is mentioned as a source for AI infrastructure spending projections ($1.36 trillion in 2026, $1.75 trillion in 2027), providing market context but not directly benefiting or being negatively impacted by the trends discussed."
-      }
-    ]
-  },
-  {
-    "id": "cf3a3462d51a0a9b9f3c5a2f799eedea64e0009092ff802a1e222290ceac0c9d",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "1 Stock-Split Stock to Buy Before It Jumps 27% According to 1 Wall Street Analyst",
-    "author": "Danny Vena, Cpa",
-    "published_utc": "2026-06-12T07:02:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/12/1-stock-split-stock-to-buy-before-it-jumps-27-acco/?source=iedfolrf0000001",
-    "tickers": [
-      "CRWD",
-      "IBM",
-      "IT"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F874114%2Fa-lighted-computer-circuit-board-with-a-cybersecurity-lock-icon-projected-above.jpg&w=1200&op=resize",
-    "description": "CrowdStrike Holdings, a cybersecurity company leveraging AI technology, is highlighted as a strong buy opportunity following its stock split announcement. With 78% of Wall Street analysts rating it a buy and one analyst projecting 27% upside potential, the company demonstrates strong fundamentals including 26% revenue growth and record annual recurring revenue of $5.5 billion.",
-    "keywords": [
-      "stock split",
-      "cybersecurity",
-      "artificial intelligence",
-      "CrowdStrike",
-      "Wall Street analyst",
-      "endpoint protection",
-      "data breach",
-      "recurring revenue"
-    ],
-    "insights": [
-      {
-        "ticker": "CRWD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong financial performance with 26% YoY revenue growth, 24% ARR growth, and 51% EPS growth. Recognized as a Leader in Gartner's Magic Quadrant for 7 consecutive years. 78% of analysts rate it a buy/strong buy, with one analyst projecting 27% upside. Company positioned as critical AI infrastructure in cybersecurity."
+        "sentiment_reasoning": "The article credits NVIDIA with advancing AI-quantum computing through a Fermilab collaboration and a CUDA-Q decoding algorithm that accelerates quantum error-correction workloads by up to 13,000 times, positioning its GPUs as central to hybrid quantum-classical systems."
       },
       {
         "ticker": "IBM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as the source of data on global average cost of data breaches ($4.44 million). No direct investment recommendation or analysis provided."
-      },
-      {
-        "ticker": "IT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced only as the source of Magic Quadrant rankings for CrowdStrike. No direct investment analysis or recommendation provided."
-      }
-    ]
-  },
-  {
-    "id": "6ba4f8866c4599ab3d4b48f6d3497d45f5f594ab2883f6c770922e22ab8d677e",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "ControlUp Named a Leader for Third Consecutive Year in 2026 Gartner\u00ae Magic Quadrant\u2122 for Digital Employee Experience Management Tools",
-    "author": "Controlup",
-    "published_utc": "2026-06-09T18:46:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/09/3309273/0/en/ControlUp-Named-a-Leader-for-Third-Consecutive-Year-in-2026-Gartner-Magic-Quadrant-for-Digital-Employee-Experience-Management-Tools.html",
-    "tickers": [
-      "IT",
-      "MSFT"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/7fa3309a-c193-4b1d-beba-7ea9957e85cd",
-    "description": "ControlUp has been recognized as a Leader in the 2026 Gartner Magic Quadrant for Digital Employee Experience Management Tools for the third consecutive year. The company's ControlUp ONE platform, powered by agentic AI, provides real-time visibility and automated remediation across digital workspaces. According to Gartner, 70% of enterprises are expected to deploy agentic AI in IT operations by 2029, aligning with ControlUp's strategy for Autonomous Endpoint Management.",
-    "keywords": [
-      "Digital Employee Experience Management",
-      "Autonomous Endpoint Management",
-      "Agentic AI",
-      "Gartner Magic Quadrant",
-      "ControlUp ONE platform",
-      "IT operations automation",
-      "Endpoint visibility",
-      "Self-healing automation"
-    ],
-    "insights": [
-      {
-        "ticker": "IT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Gartner is mentioned as the independent analyst firm conducting the Magic Quadrant assessment. While the recognition is positive for ControlUp, Gartner's role is purely evaluative and neutral in this context."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Microsoft is mentioned indirectly through references to Cloud PCs and Microsoft Teams monitoring capabilities within ControlUp's platform. The mention is neutral as it simply indicates integration points rather than any positive or negative development."
-      }
-    ]
-  },
-  {
-    "id": "ec41d63ab245ec6680c5b7c3531c27bab843f7d9d92b83849a93625d9ecef231",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "CrowdStrike Just Announced a 4-for-1 Stock Split and Robust Results. Is the Stock a Buy?",
-    "author": "Danny Vena, Cpa",
-    "published_utc": "2026-06-04T01:08:04Z",
-    "article_url": "https://www.fool.com/investing/2026/06/03/crowdstrike-4-for-1-stock-split-stock-a-buy/?source=iedfolrf0000001",
-    "tickers": [
-      "CRWD",
-      "IBM",
-      "IT"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F873056%2Fa-lighted-computer-circuit-board-with-a-cybersecurity-lock-icon-projected-above.jpg&w=1200&op=resize",
-    "description": "CrowdStrike announced a 4-for-1 stock split effective July 2026 and reported strong Q1 2027 results with 26% revenue growth to $1.39 billion and 51% EPS growth to $1.10, beating analyst expectations. While the stock has surged 394% over three years and trades at a premium 154x forward earnings, the company's leadership position in cybersecurity, industry recognition, and consistent execution make it a compelling investment despite its high valuation.",
-    "keywords": [
-      "stock split",
-      "cybersecurity",
-      "earnings beat",
-      "revenue growth",
-      "valuation",
-      "endpoint protection",
-      "annual recurring revenue"
-    ],
-    "insights": [
-      {
-        "ticker": "CRWD",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong financial performance with 26% YoY revenue growth and 51% EPS growth beating analyst expectations. Company recognized as a leader in endpoint protection for 7 consecutive years by Gartner. Positioned as a cybersecurity leader with high industry demand. However, elevated valuation at 154x forward earnings is noted as a potential concern for some investors."
+        "sentiment_reasoning": "IBM is pairing its quantum processors with NVIDIA's accelerated systems and has a roadmap targeting further processor scaling and quantum-classical integration, which the article presents as progress toward practical applications."
       },
       {
-        "ticker": "IBM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a source of data regarding global data breach costs ($4.44 million average in 2025). No direct investment recommendation or analysis provided."
+        "ticker": "FORM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article cites a 63.8% surge in Systems revenue, rising demand from HBM, GPUs, custom AI chips and co-packaged optics, expected 2026 earnings growth of 154.6%, upward estimate revisions, and a Zacks Rank #1 (Strong Buy)."
+      },
+      {
+        "ticker": "QNT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose 233% year over year in Q3 2026, cash stood at $1.94 billion, enterprise adoption is expanding, and the planned second-half 2027 Sol launch is a major catalyst, though the company remains loss-making and carries a Zacks Rank #2 (Buy)."
       },
       {
         "ticker": "IT",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Referenced only as the source of the Magic Quadrant ranking that recognizes CrowdStrike as a leader. No direct investment analysis provided."
-      }
-    ]
-  },
-  {
-    "id": "08914d41939e24b8a195696b3e5f8337b975f1f62b8f19cb8e220625bad2fda8",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "NordLayer research reveals 82% of IT professionals report their organization experienced a web-based security incident",
-    "author": "Nordlayer",
-    "published_utc": "2026-05-28T12:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/28/3302740/0/en/NordLayer-research-reveals-82-of-IT-professionals-report-their-organization-experienced-a-web-based-security-incident.html",
-    "tickers": [
-      "IT"
-    ],
-    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/abd51ced-9dac-4c17-a59e-335aa295c0aa",
-    "description": "NordLayer's 2026 report finds that 82% of IT professionals experienced web-based security incidents in the past year, with half reporting moderate to severe impact. Organizations with BYOD policies, remote work, and extensive SaaS use face higher risks. Despite 73% of IT professionals claiming preparedness, security coverage remains modest, with only 53% deploying data loss prevention tools. The report highlights a gap between threat awareness and effective security controls, recommending observability, threat blocking, and zero-trust approaches.",
-    "keywords": [
-      "web-based security incidents",
-      "BYOD policies",
-      "remote work",
-      "SaaS applications",
-      "data loss prevention",
-      "infostealer malware",
-      "browser security",
-      "zero-trust security",
-      "shadow IT",
-      "DNS filtering"
-    ],
-    "insights": [
-      {
-        "ticker": "IT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Gartner is mentioned only as a data source (Peer Insights platform) for the research methodology. No direct business impact or sentiment is implied."
+        "sentiment_reasoning": "Cited only as a source of market projections for AI spending and infrastructure, without a stated view on any investment."
       }
     ]
   }

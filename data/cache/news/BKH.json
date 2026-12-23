@@ -1,132 +1,20 @@
 [
   {
-    "id": "7d068ae07a6e5a16caad426166284daff98b7046c068be5a9ddc89c203874d39",
+    "id": "ab42285a62968f30c7745e17d2ebc856dd6c8b0d86997ef3f7fc0c35f65855c5",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Why Bloom Energy Stock Plunged Over 10% Today",
-    "author": "Neha Chamaria",
-    "published_utc": "2026-06-10T19:16:10Z",
-    "article_url": "https://www.fool.com/investing/2026/06/10/why-bloom-energy-stock-plunged-over-10-today/?source=iedfolrf0000001",
-    "tickers": [
-      "BE",
-      "ORCL",
-      "ORCLpD",
-      "MSFT",
-      "BKH"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F873893%2Fbloom-energy-logo-in-blue-and-silver-on-grey-metallic-server-be.jpg&w=1200&op=resize",
-    "description": "Bloom Energy stock dropped over 10% after Crusoe Energy paused development of a 1.8 GW data center project in Wyoming where Bloom was set to supply fuel-cell systems. However, utility company Black Hills stated the project remains on track and expects it to begin by early 2028, suggesting the pause may not directly impact Bloom's revenue. The sell-off reflects investor concerns about potential slowdowns in AI spending and data center development.",
-    "keywords": [
-      "Bloom Energy",
-      "AI data centers",
-      "fuel cell systems",
-      "Crusoe Energy",
-      "project pause",
-      "stock decline",
-      "AI spending slowdown"
-    ],
-    "insights": [
-      {
-        "ticker": "BE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Stock plunged 10% due to uncertainty around a major data center project pipeline. While Black Hills confirmed the project remains active, the pause triggered investor concerns about potential delays in AI-driven revenue opportunities and broader slowdown in AI spending."
-      },
-      {
-        "ticker": "ORCL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Oracle is mentioned as a partner with Bloom Energy for AI data center fuel cell systems but is not directly impacted by the Cheyenne project pause. No specific negative or positive developments mentioned."
-      },
-      {
-        "ticker": "ORCLpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Oracle is mentioned as a partner with Bloom Energy for AI data center fuel cell systems but is not directly impacted by the Cheyenne project pause. No specific negative or positive developments mentioned."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Microsoft is mentioned as a customer of Crusoe Energy's data center services but is not directly involved in the paused Cheyenne project. No specific impact mentioned."
-      },
-      {
-        "ticker": "BKH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Black Hills provided reassurance that the Cheyenne project remains on track and is now working directly with the customer, positioning itself as a key infrastructure provider for the continued development."
-      }
-    ]
-  },
-  {
-    "id": "f1d399407c3c593e08418de30eb853c73e1fb6f7ee803c290e70e4c1fcd72560",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Market Crash: The 3 Best Dividend Stocks to Buy Right Now",
-    "author": "Jack Delaney",
-    "published_utc": "2026-05-26T19:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/26/market-crash-the-3-best-dividend-stocks-to-buy-now/?source=iedfolrf0000001",
-    "tickers": [
-      "PEP",
-      "BKH",
-      "CL",
-      "KO",
-      "MSFT"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F870277%2Fgettyimages-bullvsbear.jpg&w=1200&op=resize",
-    "description": "The article recommends three Dividend King stocks (companies with 50+ consecutive years of dividend increases) as defensive positions during market uncertainty: PepsiCo with a 3.9% dividend yield and diversified snack/beverage portfolio, Black Hills utility company with a 3.7% yield and planned merger with NorthWestern Energy, and Colgate-Palmolive with a 2.3% yield and 63 years of consecutive dividend increases.",
-    "keywords": [
-      "dividend stocks",
-      "Dividend Kings",
-      "market downturn",
-      "defensive positions",
-      "consumer staples",
-      "utilities"
-    ],
-    "insights": [
-      {
-        "ticker": "PEP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recommended as a top defensive pick with higher dividend yield (3.9%) than competitor Coca-Cola, diversified product portfolio spanning drinks and snacks, and strong growth potential in the global snack market projected to reach $922 billion by 2030."
-      },
-      {
-        "ticker": "BKH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Selected for portfolio variety as a utility provider with essential services, 56 consecutive years of dividend increases, 3.7% dividend yield, and expansion potential through planned merger with NorthWestern Energy to serve over 2 million customers."
-      },
-      {
-        "ticker": "CL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recommended as a defensive stock with 63 consecutive years of dividend increases, strong brand portfolio of essential consumer products, recent record quarterly sales, and 2.3% dividend yield, despite warnings about rising packaging and material costs."
-      },
-      {
-        "ticker": "KO",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a quality Dividend King with 63 years of consecutive increases and 2.6% yield, but not included in top recommendations due to lower dividend yield compared to PepsiCo and less diversified product portfolio."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only in context of Black Hills' utility partnership in Wyoming; not a focus of the article's investment recommendations."
-      }
-    ]
-  },
-  {
-    "id": "b285743d358fdb2002a28225dc7f6c68811ebf242c92ff9b73492dc6a420a21d",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "Better Dividend Stock: NextEra Energy vs. Black Hills",
+    "title": "Why Investors Should Own Businesses That Can Win Under Any Administration",
     "author": "Reuben Gregg Brewer",
-    "published_utc": "2026-05-03T12:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/05/03/better-dividend-stock-nextera-energy-vs-black-hill/?source=iedfolrf0000001",
+    "published_utc": "2026-11-15T20:15:00Z",
+    "article_url": "https://www.fool.com/investing/2026/11/15/why-investors-should-own-businesses-that-can-win-u/?source=iedfolrf0000001",
     "tickers": [
+      "PG",
+      "FRT",
+      "FRTpC",
       "NEE",
       "NEEpN",
       "NEEpS",
@@ -134,162 +22,429 @@
       "NEEpU",
       "NEEpV",
       "NEEpW",
-      "BKH",
-      "NWE"
+      "BKH"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F865068%2F25_02_06-a-water-pail-watering-plants-atop-a-rising-series-of-coin-piles-leading-to-a-piggy-bank_-mf-dloadgettyimages-1236903031-1200x800-5b2df79.jpg&w=1200&op=resize",
-    "description": "NextEra Energy and Black Hills are compared as dividend investment options. NextEra Energy offers higher dividend growth (~10% historically, expected to slow to ~6%) with a 2.6% yield, powered by its clean energy business alongside regulated utilities. Black Hills is a simpler regulated utility with Dividend King status, offering a higher 3.7% yield but slower growth. The choice depends on investor preference: NextEra for dividend growth investors, Black Hills for conservative income-focused investors seeking stability.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F893504%2F26_11_12-a-person-in-a-store-buying-paper-products-_mf-dload-gettyimages-2060276280-1280x853-c533c3e.jpg&w=1200&op=resize",
+    "description": "The article argues that long-term investors should focus on businesses resilient to political cycles rather than trying to time investments around elections. With U.S. elections every two years, political winds shift rapidly. The author recommends three stocks representing different sectors: Procter & Gamble (consumer staples), Federal Realty (REITs), and NextEra Energy (utilities)\u2014all businesses whose demand remains stable regardless of which political party is in power.",
     "keywords": [
+      "political cycle",
+      "long-term investing",
+      "consumer staples",
+      "REITs",
+      "utilities",
       "dividend stocks",
-      "utility sector",
-      "dividend growth",
-      "clean energy",
-      "regulated utilities",
-      "dividend yield",
-      "Dividend King"
+      "election cycle"
     ],
     "insights": [
       {
+        "ticker": "PG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as a Dividend King with 50+ annual dividend increases, 2.6% yield, and sells essential products (toilet paper, toothpaste) regardless of political administration. Strong organic sales growth (4%) despite consumer budget tightening demonstrates resilience and effective management."
+      },
+      {
+        "ticker": "FRT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Only Dividend King REIT with selective portfolio of ~100 premium strip-mall and mixed-use properties in wealthy areas. 4% dividend yield and long-term asset focus make it immune to short-term political cycles. Properties take years to develop, requiring multi-year planning horizons."
+      },
+      {
+        "ticker": "FRTpC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Only Dividend King REIT with selective portfolio of ~100 premium strip-mall and mixed-use properties in wealthy areas. 4% dividend yield and long-term asset focus make it immune to short-term political cycles. Properties take years to develop, requiring multi-year planning horizons."
+      },
+      {
         "ticker": "NEE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Praised for impressive dividend growth history (~10% annually over past decade), diversified business model combining regulated utilities with a large clean energy division, and attractive 2.6% yield with expected 6% future growth. Well-positioned for dividend growth investors."
+        "sentiment_reasoning": "Utility company with 31 years of consecutive dividend increases and 2.9% yield. Despite government regulation, all political parties need reliable electricity, ensuring stable relationships. Dual growth avenues in regulated and unregulated renewable power assets provide resilience."
       },
       {
         "ticker": "NEEpN",
         "sentiment": "positive",
-        "sentiment_reasoning": "Praised for impressive dividend growth history (~10% annually over past decade), diversified business model combining regulated utilities with a large clean energy division, and attractive 2.6% yield with expected 6% future growth. Well-positioned for dividend growth investors."
+        "sentiment_reasoning": "Utility company with 31 years of consecutive dividend increases and 2.9% yield. Despite government regulation, all political parties need reliable electricity, ensuring stable relationships. Dual growth avenues in regulated and unregulated renewable power assets provide resilience."
       },
       {
         "ticker": "NEEpS",
         "sentiment": "positive",
-        "sentiment_reasoning": "Praised for impressive dividend growth history (~10% annually over past decade), diversified business model combining regulated utilities with a large clean energy division, and attractive 2.6% yield with expected 6% future growth. Well-positioned for dividend growth investors."
+        "sentiment_reasoning": "Utility company with 31 years of consecutive dividend increases and 2.9% yield. Despite government regulation, all political parties need reliable electricity, ensuring stable relationships. Dual growth avenues in regulated and unregulated renewable power assets provide resilience."
       },
       {
         "ticker": "NEEpT",
         "sentiment": "positive",
-        "sentiment_reasoning": "Praised for impressive dividend growth history (~10% annually over past decade), diversified business model combining regulated utilities with a large clean energy division, and attractive 2.6% yield with expected 6% future growth. Well-positioned for dividend growth investors."
+        "sentiment_reasoning": "Utility company with 31 years of consecutive dividend increases and 2.9% yield. Despite government regulation, all political parties need reliable electricity, ensuring stable relationships. Dual growth avenues in regulated and unregulated renewable power assets provide resilience."
       },
       {
         "ticker": "NEEpU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Praised for impressive dividend growth history (~10% annually over past decade), diversified business model combining regulated utilities with a large clean energy division, and attractive 2.6% yield with expected 6% future growth. Well-positioned for dividend growth investors."
+        "sentiment_reasoning": "Utility company with 31 years of consecutive dividend increases and 2.9% yield. Despite government regulation, all political parties need reliable electricity, ensuring stable relationships. Dual growth avenues in regulated and unregulated renewable power assets provide resilience."
       },
       {
         "ticker": "NEEpV",
         "sentiment": "positive",
-        "sentiment_reasoning": "Praised for impressive dividend growth history (~10% annually over past decade), diversified business model combining regulated utilities with a large clean energy division, and attractive 2.6% yield with expected 6% future growth. Well-positioned for dividend growth investors."
+        "sentiment_reasoning": "Utility company with 31 years of consecutive dividend increases and 2.9% yield. Despite government regulation, all political parties need reliable electricity, ensuring stable relationships. Dual growth avenues in regulated and unregulated renewable power assets provide resilience."
       },
       {
         "ticker": "NEEpW",
         "sentiment": "positive",
-        "sentiment_reasoning": "Praised for impressive dividend growth history (~10% annually over past decade), diversified business model combining regulated utilities with a large clean energy division, and attractive 2.6% yield with expected 6% future growth. Well-positioned for dividend growth investors."
+        "sentiment_reasoning": "Utility company with 31 years of consecutive dividend increases and 2.9% yield. Despite government regulation, all political parties need reliable electricity, ensuring stable relationships. Dual growth avenues in regulated and unregulated renewable power assets provide resilience."
       },
       {
         "ticker": "BKH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recognized as a Dividend King with rare status among utilities, offers higher dividend yield of 3.7%, and provides stable, conservative investment option. Merger with NorthWestern Energy will increase scale and diversification without changing business fundamentals."
-      },
-      {
-        "ticker": "NWE",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as merger partner with Black Hills. Merger is shareholder-approved but still requires regulatory approval. Described as a straightforward regulated utility that will enhance combined company's scale and diversification."
+        "sentiment_reasoning": "Mentioned as alternative Dividend King utility for investors seeking longest dividend records, but not the primary recommendation. Included for comparison rather than endorsement."
       }
     ]
   },
   {
-    "id": "346fc42954ea71f4cfca560305d29641d2049bc84d10aa4e1c2af0f72b8050eb",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Black Hills Corp. Announces Quarterly Dividend",
-    "author": "Na",
-    "published_utc": "2026-04-28T23:36:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/28/3283348/10381/en/Black-Hills-Corp-Announces-Quarterly-Dividend.html",
-    "tickers": [
-      "BKH"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/56b34e64-17c6-4ecf-a4f6-b7848f82cfeb",
-    "description": "Black Hills Corp. announced a quarterly dividend of $0.703 per share payable June 1, 2026, to shareholders of record on May 15, 2026. The company will release its 2026 first-quarter earnings on May 6, 2026, followed by a conference call and webcast on May 7, 2026.",
-    "keywords": [
-      "dividend",
-      "quarterly earnings",
-      "conference call",
-      "shareholder returns",
-      "utility company"
-    ],
-    "insights": [
-      {
-        "ticker": "BKH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company declared a dividend payment, demonstrating financial stability and commitment to returning value to shareholders. Regular dividend payments and scheduled earnings announcements indicate operational confidence and transparency with investors."
-      }
-    ]
-  },
-  {
-    "id": "0f08bbeec4424237c5015bc36f4e98992456c092e879ea5e40e6f32a1bf04143",
+    "id": "0104eff7fceb164a56bc41f20ee8aee8b29b6bce28e5070050e36d910bc80400",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "3 Dividend-Paying AI Stocks for 2026",
+    "title": "This Under-the-Radar Utility Just Signed a Massive Data Center Deal Without Anyone Noticing",
     "author": "James Brumley",
-    "published_utc": "2026-04-13T18:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/04/13/3-dividend-paying-ai-stocks-for-2026/?source=iedfolrf0000001",
+    "published_utc": "2026-10-29T11:21:00Z",
+    "article_url": "https://www.fool.com/investing/2026/10/29/under-radar-utility-massive-deal-black-hills/?source=iedfolrf0000001",
     "tickers": [
-      "QCOM",
-      "ORCL",
-      "ORCLpD",
       "BKH",
-      "NVDA",
-      "CEG"
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "CEG",
+      "VST",
+      "MSFT",
+      "META",
+      "AMZN"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F861672%2Fai-robot.jpg&w=1200&op=resize",
-    "description": "The article highlights three AI-related dividend-paying stocks: Qualcomm, which is expanding into mobile AI processors and data centers with a 2.9% dividend yield; Oracle, which is investing heavily in AI infrastructure despite recent stock weakness, with potential for strong future growth; and Black Hills, a utility positioned to benefit from AI data center demand in the Mountain West region with a 3.7% dividend yield.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F891254%2Fai-data-center.jpg&w=1200&op=resize",
+    "description": "Black Hills, a small-cap South Dakota utility company, signed a major 22-year power purchase agreement with Google to supply 590 megawatts of electricity to a data center in Cheyenne. The deal will require $1.8 billion in capital investment but is expected to generate $150 million in net income by 2030 and $2.4 billion in free cash flow over its lifetime. The agreement highlights how smaller utility companies are capitalizing on the surging electricity demand from AI data centers.",
     "keywords": [
-      "AI stocks",
-      "dividend stocks",
-      "Qualcomm",
-      "Oracle",
-      "Black Hills",
-      "data centers",
-      "AI processors",
-      "dividend yield"
+      "AI data centers",
+      "electricity demand",
+      "power purchase agreements",
+      "utility companies",
+      "renewable energy infrastructure",
+      "dividend stocks"
     ],
     "insights": [
       {
-        "ticker": "QCOM",
+        "ticker": "BKH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Company is expanding into AI processor market with Snapdragon mobile processors and data center chips. Expected industry growth of 26% annually through 2034, with 23-year dividend growth streak and 2.9% yield."
+        "sentiment_reasoning": "Signed a major 22-year power supply deal with Google worth $2.4 billion in lifetime free cash flow, enabling $1.8 billion in new generation capacity expansion. Strong dividend history with 56 consecutive years of increases."
       },
       {
-        "ticker": "ORCL",
+        "ticker": "GOOG",
         "sentiment": "positive",
-        "sentiment_reasoning": "Despite recent 50% stock decline and heavy $50B infrastructure spending, company has strong long-term growth prospects with revenue expected to grow from $67B to $225B by 2030, driven by AI cloud infrastructure. Dividend has grown 130% over 10 years."
+        "sentiment_reasoning": "Securing long-term power supply agreements for data center expansion, demonstrating proactive infrastructure planning to support AI operations and data center growth."
       },
       {
-        "ticker": "ORCLpD",
+        "ticker": "GOOGL",
         "sentiment": "positive",
-        "sentiment_reasoning": "Despite recent 50% stock decline and heavy $50B infrastructure spending, company has strong long-term growth prospects with revenue expected to grow from $67B to $225B by 2030, driven by AI cloud infrastructure. Dividend has grown 130% over 10 years."
+        "sentiment_reasoning": "Securing long-term power supply agreements for data center expansion, demonstrating proactive infrastructure planning to support AI operations and data center growth."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Securing long-term power supply agreements for data center expansion, demonstrating proactive infrastructure planning to support AI operations and data center growth."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Securing long-term power supply agreements for data center expansion, demonstrating proactive infrastructure planning to support AI operations and data center growth."
+      },
+      {
+        "ticker": "CEG",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Reactivating nuclear reactor at Three Mile Island to serve Microsoft data centers, benefiting from the AI-driven electricity demand surge."
+      },
+      {
+        "ticker": "VST",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Secured long-term power purchase agreements with Meta and Amazon, positioning itself as a key beneficiary of data center electricity demand."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as securing power agreements with Constellation Energy for data center operations, but no specific deal details provided in the article."
+      },
+      {
+        "ticker": "META",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as having power purchase agreement with Vistra, but limited detail on the specific impact or terms."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as having power purchase agreement with Vistra, but limited detail on the specific impact or terms."
+      }
+    ]
+  },
+  {
+    "id": "24ad6412a803991995108278307ff01fbba67e9a4f7c52970746802de45f2b7a",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "Subject to Receipt of Satisfactory Final Regulatory Approval and Completion of Proposed Merger, Black Hills Corp. to be Renamed Bright Horizon Energy Corporation with Ticker Symbol \u201cHZN\u201d",
+    "author": "Na",
+    "published_utc": "2026-10-22T23:00:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/10/22/3386986/10381/en/subject-to-receipt-of-satisfactory-final-regulatory-approval-and-completion-of-proposed-merger-black-hills-corp-to-be-renamed-bright-horizon-energy-corporation-with-ticker-symbol-h.html",
+    "tickers": [
+      "BKH",
+      "NWE"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/56b34e64-17c6-4ecf-a4f6-b7848f82cfeb",
+    "description": "Black Hills Corp. and NorthWestern Energy announced plans for the combined company name and ticker symbol pending final regulatory approval. If approved, Black Hills will be renamed Bright Horizon Energy Corporation and trade under ticker 'HZN' on NYSE, with NorthWestern Energy becoming a wholly owned subsidiary. The merger has already received shareholder and most regulatory approvals, with Montana Public Service Commission expected to decide by November 12, 2026.",
+    "keywords": [
+      "merger",
+      "regulatory approval",
+      "ticker symbol change",
+      "utility company",
+      "energy infrastructure"
+    ],
+    "insights": [
+      {
+        "ticker": "BKH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The merger announcement represents significant corporate growth and consolidation. The company has already secured multiple regulatory approvals and shareholder support, indicating strong progress toward completion. The rebranding to Bright Horizon Energy suggests a strategic repositioning for future growth."
+      },
+      {
+        "ticker": "NWE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The merger represents a major strategic transaction that will integrate NorthWestern Energy into a larger utility company, potentially providing access to greater resources and expanded market reach. The completion of multiple regulatory approvals demonstrates momentum toward closing."
+      }
+    ]
+  },
+  {
+    "id": "0a06abd2cefd4c1d9319531f6e17ff6b8c2e5973e19b51d18a184da09214f23c",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "This Dividend King Is Getting In on the AI Energy Boom With Its Recent Deal with Google. Is It a Buy?",
+    "author": "Courtney Carlsen",
+    "published_utc": "2026-10-16T10:15:00Z",
+    "article_url": "https://www.fool.com/investing/2026/10/16/dividend-king-ai-energy-boom-google-bkh/?source=iedfolrf0000001",
+    "tickers": [
+      "BKH",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "MSFT",
+      "META"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F891083%2Fglowing-high-voltage-power-lines-source-getty.jpg&w=1200&op=resize",
+    "description": "Black Hills, a Dividend King with 56 years of consecutive dividend growth, signed a long-term agreement with Google to supply 2.7 gigawatts of power to its Wyoming data center campus through 2048. The deal is projected to generate $150 million in annual net income by 2030, significantly boosting the utility's position as Wyoming emerges as a major AI data center hub with investments from Microsoft, Meta, and Alphabet.",
+    "keywords": [
+      "dividend king",
+      "AI energy boom",
+      "data center",
+      "Wyoming",
+      "utility stocks",
+      "hyperscalers",
+      "power generation",
+      "long-term contracts"
+    ],
+    "insights": [
+      {
+        "ticker": "BKH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Secured a major 24-year contract with Google worth $150M in annual net income by 2030, representing 51% of 2025 net income. Strong dividend history (56 years), positioned to benefit from growing AI data center demand in Wyoming with additional commitments from Microsoft and Meta."
+      },
+      {
+        "ticker": "GOOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Signed a major infrastructure deal for its Wyoming data center campus, demonstrating commitment to AI expansion and energy infrastructure. However, the article focuses primarily on Black Hills' perspective rather than Alphabet's strategic implications."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Signed a major infrastructure deal for its Wyoming data center campus, demonstrating commitment to AI expansion and energy infrastructure. However, the article focuses primarily on Black Hills' perspective rather than Alphabet's strategic implications."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Signed a major infrastructure deal for its Wyoming data center campus, demonstrating commitment to AI expansion and energy infrastructure. However, the article focuses primarily on Black Hills' perspective rather than Alphabet's strategic implications."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Signed a major infrastructure deal for its Wyoming data center campus, demonstrating commitment to AI expansion and energy infrastructure. However, the article focuses primarily on Black Hills' perspective rather than Alphabet's strategic implications."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned as an existing partner in Wyoming's data center hub with plans to acquire 3,200 acres for new capacity. Presence supports regional growth but is not the focus of the article."
+      },
+      {
+        "ticker": "META",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Building a data center in Wyoming scheduled to open in 2027, contributing to regional energy demand growth. Mentioned as part of the broader hyperscaler trend but not central to the article's narrative."
+      }
+    ]
+  },
+  {
+    "id": "949d6b4cad265e8b9587311c81e08e9bff6cfbbf66c52bb55a05471a9517a85b",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "I'd Rather Bet on AI's Electric Bill Than Its Chips. Here's Why.",
+    "author": "Reuben Gregg Brewer",
+    "published_utc": "2026-08-29T16:15:00Z",
+    "article_url": "https://www.fool.com/investing/2026/08/29/id-rather-bet-on-ais-electric-bill-than-its-chips/?source=iedfolrf0000001",
+    "tickers": [
+      "NVDA",
+      "INTC",
+      "NEE",
+      "NEEpN",
+      "NEEpS",
+      "NEEpT",
+      "NEEpU",
+      "NEEpV",
+      "NEEpW",
+      "SO",
+      "SOJC",
+      "SOJD",
+      "SOJE",
+      "SOJF",
+      "SOMN",
+      "BEP",
+      "BEPH",
+      "BEPI",
+      "BEPJ",
+      "BEPpA",
+      "BKH",
+      "D"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F884867%2F23_08_16-electricity-engineer-working-on-electrical-pylons-_mf-dload.jpg&w=1200&op=resize",
+    "description": "Rather than betting on which AI chip company will dominate, the author advocates for investing in electricity and utility stocks. Using a 'picks-and-shovels' investment strategy, he argues that regardless of which chipmaker wins the AI race, all AI systems require reliable electricity. He recommends utility stocks like NextEra Energy, Southern Company, Brookfield Renewable Partners, and Black Hills as safer bets that benefit from AI growth while providing dividend income.",
+    "keywords": [
+      "AI chips",
+      "electricity demand",
+      "utility stocks",
+      "picks-and-shovels strategy",
+      "dividend investing",
+      "renewable energy"
+    ],
+    "insights": [
+      {
+        "ticker": "NVDA",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Acknowledged as current AI chip leader but author expresses skepticism about sustainability of its dominance, preferring to avoid betting on any specific chipmaker."
+      },
+      {
+        "ticker": "INTC",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Used as historical example of a former industry leader that was unseated, illustrating the risk of betting on specific chip companies."
+      },
+      {
+        "ticker": "NEE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the best single utility stock choice for AI power play, offering 3% yield, decades of dividend increases, large regulated utility business, and major solar/wind production capacity."
+      },
+      {
+        "ticker": "NEEpN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the best single utility stock choice for AI power play, offering 3% yield, decades of dividend increases, large regulated utility business, and major solar/wind production capacity."
+      },
+      {
+        "ticker": "NEEpS",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the best single utility stock choice for AI power play, offering 3% yield, decades of dividend increases, large regulated utility business, and major solar/wind production capacity."
+      },
+      {
+        "ticker": "NEEpT",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the best single utility stock choice for AI power play, offering 3% yield, decades of dividend increases, large regulated utility business, and major solar/wind production capacity."
+      },
+      {
+        "ticker": "NEEpU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the best single utility stock choice for AI power play, offering 3% yield, decades of dividend increases, large regulated utility business, and major solar/wind production capacity."
+      },
+      {
+        "ticker": "NEEpV",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the best single utility stock choice for AI power play, offering 3% yield, decades of dividend increases, large regulated utility business, and major solar/wind production capacity."
+      },
+      {
+        "ticker": "NEEpW",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Recommended as the best single utility stock choice for AI power play, offering 3% yield, decades of dividend increases, large regulated utility business, and major solar/wind production capacity."
+      },
+      {
+        "ticker": "SO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Held by author for years, provides reliable dividends and attractive yields as part of diversified utility portfolio strategy."
+      },
+      {
+        "ticker": "SOJC",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Held by author for years, provides reliable dividends and attractive yields as part of diversified utility portfolio strategy."
+      },
+      {
+        "ticker": "SOJD",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Held by author for years, provides reliable dividends and attractive yields as part of diversified utility portfolio strategy."
+      },
+      {
+        "ticker": "SOJE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Held by author for years, provides reliable dividends and attractive yields as part of diversified utility portfolio strategy."
+      },
+      {
+        "ticker": "SOJF",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Held by author for years, provides reliable dividends and attractive yields as part of diversified utility portfolio strategy."
+      },
+      {
+        "ticker": "SOMN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Held by author for years, provides reliable dividends and attractive yields as part of diversified utility portfolio strategy."
+      },
+      {
+        "ticker": "BEP",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Owned by author, focused on clean energy and taps into global renewable energy trend while providing reliable dividends."
+      },
+      {
+        "ticker": "BEPH",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Owned by author, focused on clean energy and taps into global renewable energy trend while providing reliable dividends."
+      },
+      {
+        "ticker": "BEPI",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Owned by author, focused on clean energy and taps into global renewable energy trend while providing reliable dividends."
+      },
+      {
+        "ticker": "BEPJ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Owned by author, focused on clean energy and taps into global renewable energy trend while providing reliable dividends."
+      },
+      {
+        "ticker": "BEPpA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Owned by author, focused on clean energy and taps into global renewable energy trend while providing reliable dividends."
       },
       {
         "ticker": "BKH",
         "sentiment": "positive",
-        "sentiment_reasoning": "Utility company positioned to benefit from AI data center growth due to geographic advantages in Wyoming/Colorado region with fiber connectivity and cooling capabilities. High 3.7% dividend yield and 56-year dividend increase streak. Upcoming merger with NorthWestern Energy expected to improve efficiency."
+        "sentiment_reasoning": "Held by author, designated as Dividend King with over 50 consecutive annual dividend increases and attractive yields."
       },
       {
-        "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as dominant AI hardware player but not recommended as alternative to the three featured stocks in this article."
-      },
-      {
-        "ticker": "CEG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as comparable utility benefiting from AI data center electricity demand but not featured as primary recommendation."
+        "ticker": "D",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Being acquired by NextEra Energy, which will strengthen NextEra's position and demonstrate the company's commitment to meeting growing electricity demand."
       }
     ]
   }

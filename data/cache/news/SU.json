@@ -1,278 +1,258 @@
 [
   {
-    "id": "1a75a8d16d8a162b0e8b0e881bf508e2590d2409d2ccb866dc266a427d7ff8c7",
+    "id": "1013bfe88a75e99d91b96b3736a74307173d9d82a42b32ac9ea5a1b6eaa77cdc",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Stock Market Today, March 27: Crude Surges Above $110, Driving Broad Sell-Off",
-    "author": "Emma Newbery",
-    "published_utc": "2026-03-27T21:11:30Z",
-    "article_url": "https://www.fool.com/coverage/stock-market-today/2026/03/27/stock-market-today-march-27-crude-surges-above-usd110-driving-broad-sell-off/?source=iedfolrf0000001",
+    "title": "Canadian Oil Sands: Can Heavy Oil Producers Stay Competitive?",
+    "author": "Zacks Investment Research",
+    "published_utc": "2026-12-22T12:30:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048732/canadian-oil-sands-can-heavy-oil-producers-stay-competitive?cid=CS-ZC-FT-analyst_blog|industry_focus-3048732",
     "tickers": [
+      "CNQ",
       "SU",
-      "XOM",
-      "CVX",
-      "NVDA",
-      "META",
-      "GOOG",
-      "GOOGL",
-      "AMZN",
-      "MSFT",
-      "DAL",
-      "UAL",
-      "CCL"
+      "IMO",
+      "CVE"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23fc1b822f8eafa9d627ca7fbac8d5b39aebf467-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "Major U.S. stock indexes fell on March 27, 2026, as crude oil surged above $110 per barrel amid geopolitical tensions, driving a broad sell-off. Energy stocks gained while tech mega-caps declined due to AI spending concerns and lawsuit pressures. The Nasdaq entered correction territory, falling over 10% from its October high.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/48/2218.jpg",
+    "description": "Canada's oil sands producers benefit from long-life reserves, established infrastructure and operational efficiency opportunities, though crude price volatility, heavy-oil discounts, transportation constraints and capital discipline remain key risks. Western Canadian oil production rose 14% to 5.1 MMb/d in 2025 versus 2021, with about 0.9 MMb/d of new takeaway capacity added. Canadian Natural Resources (Zacks Rank #3) posted record thermal output and net debt below target. Suncor (Zacks Rank #3) benefits from integration across upstream and downstream, with 95% refinery utilization. Imperial Oil (Zacks Rank #3) reported record quarterly net income of C$2.5 billion despite lower upstream output. Cenovus (Zacks Rank #2, Buy) reported record oil sands production, generated C$3.6 billion of free funds flow and completed its Athabasca Oil acquisition.",
     "keywords": [
-      "crude oil surge",
-      "stock market sell-off",
-      "geopolitical tensions",
-      "tech stocks decline",
-      "energy stocks gain",
-      "inflation concerns",
-      "market volatility"
+      "oil sands",
+      "Canada energy",
+      "Western Canadian Select",
+      "heavy oil discount",
+      "takeaway capacity",
+      "long-life reserves",
+      "integrated oil",
+      "free cash flow",
+      "thermal in-situ",
+      "Zacks Rank"
     ],
     "insights": [
+      {
+        "ticker": "CNQ",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Record thermal in-situ production of about 300,000 barrels per day (up 9% year over year) and net debt of C$12.1 billion, below the C$13 billion target, signal operational strength and financial flexibility, though maintenance needs and commodity price volatility are noted risks. Zacks Rank #3 (Hold) indicates a neutral stance."
+      },
       {
         "ticker": "SU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Energy producer gained 2.56% as Brent crude jumped above $110, benefiting from elevated oil prices"
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Integrated model and 95% refinery utilization offer margin capture across the value chain, but maintenance, refinery downtime, weaker product margins and higher input costs could weigh on results. Zacks Rank #3 (Hold) reflects a balanced view."
       },
       {
-        "ticker": "XOM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Posted gains of 3.36% as rising crude oil prices boosted energy sector performance"
-      },
-      {
-        "ticker": "CVX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 1.62% as elevated oil prices benefited energy producers"
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 2.13% due to AI spending concerns and risk-off sentiment affecting mega-cap tech stocks"
-      },
-      {
-        "ticker": "META",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 3.91% following court ruling on social media addiction and broader tech sector weakness"
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 2.49% due to court ruling on social media addiction and tech sector sell-off"
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 2.49% due to court ruling on social media addiction and tech sector sell-off"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 3.89% on AI expenditure questions and broader tech sector weakness"
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slipped 2.51% due to concerns about AI spending"
-      },
-      {
-        "ticker": "DAL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 3.04% due to heightened geopolitical tensions impacting airline stocks"
-      },
-      {
-        "ticker": "UAL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 4.58% as geopolitical tensions negatively affected airline sector"
-      },
-      {
-        "ticker": "CCL",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 4.31% after cutting 2026 outlook and facing geopolitical headwinds"
-      }
-    ]
-  },
-  {
-    "id": "cbdb25ff9458220ff97fe18cc1c6d7b1b18e42b689cb64b0ed2dbccc1c9ae249",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "Why US Energy Stocks and Gold Could Be the Biggest Winners Ahead",
-    "author": "Frank Holmes",
-    "published_utc": "2026-03-25T19:32:00Z",
-    "article_url": "https://www.investing.com/analysis/why-us-energy-stocks-and-gold-could-be-the-biggest-winners-ahead-200677268",
-    "tickers": [
-      "COP",
-      "CVX",
-      "CVE",
-      "SU",
-      "CNQ"
-    ],
-    "amp_url": "https://m.investing.com/analysis/why-us-energy-stocks-and-gold-could-be-the-biggest-winners-ahead-200677268?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "Following Middle East hostilities, a significant oil price divergence has emerged between Western benchmarks and Middle Eastern markets, with Oman crude hitting record $173/barrel. While the U.S. is better insulated due to strong domestic production and strategic reserves, Europe faces severe risks with natural gas storage at five-year lows. The article identifies U.S. energy stocks and gold as primary investment opportunities, with energy producers benefiting from higher oil prices and gold positioned to benefit from fiscal pressures and stagflation risks.",
-    "keywords": [
-      "Middle East conflict",
-      "oil prices",
-      "energy crisis",
-      "U.S. energy stocks",
-      "gold",
-      "Strait of Hormuz",
-      "LNG exports",
-      "domestic production",
-      "stagflation",
-      "fiscal pressure"
-    ],
-    "insights": [
-      {
-        "ticker": "COP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified by Goldman Sachs as a top oil producer with favorable risk-reward profiles; benefits from elevated oil prices and strong domestic production positioning"
-      },
-      {
-        "ticker": "CVX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Named as a top oil pick by Goldman Sachs; positioned to capture additional revenue from higher oil prices, with domestic producers capturing ~$400 billion in additional revenue at $130 oil"
+        "ticker": "IMO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Record quarterly net income of C$2.5 billion and C$3.2 billion operating cash flow highlight downstream resilience, but upstream production fell from 462,000 to 418,000 barrels per day due to a third-party pipeline outage and turnarounds. Zacks Rank #3 (Hold) supports a neutral rating."
       },
       {
         "ticker": "CVE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Identified by Goldman Sachs as a top oil producer with favorable risk-reward profiles; benefits from elevated oil prices and energy sector strength"
-      },
-      {
-        "ticker": "SU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Named as a top oil pick by Goldman Sachs; positioned to benefit from higher oil prices and strong energy sector performance"
-      },
-      {
-        "ticker": "CNQ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Identified by Goldman Sachs as a top oil producer with favorable risk-reward profiles; benefits from elevated oil prices and domestic production strength"
+        "sentiment_reasoning": "Record upstream and oil sands production, C$3.6 billion of free funds flow, C$1.9 billion returned to shareholders and the Athabasca Oil acquisition strengthen long-term growth prospects. Zacks Rank #2 (Buy) supports a positive view, tempered by integration and debt management risks."
       }
     ]
   },
   {
-    "id": "b67760acae30d15ba9754d1ef42b7ffc99e9821e7152d0924108c1ba44d7be75",
+    "id": "9a6384e0293e054366a2e78b9f2d118b9096e07b8607a6f487a0d22dfbe20cbe",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Canadian Safety Achievement Awards Honour AlumaSafway with 14 National Safety Awards",
-    "author": "Lauren Falcone",
-    "published_utc": "2025-12-17T19:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/12/17/3207266/0/en/Canadian-Safety-Achievement-Awards-Honour-AlumaSafway-with-14-National-Safety-Awards.html",
+    "title": "Pembina Sets 2027 Guidance as Major Growth Projects Gain Momentum",
+    "author": "Na",
+    "published_utc": "2026-12-17T15:58:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3047248/pembina-sets-2027-guidance-as-major-growth-projects-gain-momentum?cid=CS-ZC-FT-analyst_blog|company_news_energy_sector-3047248",
     "tickers": [
-      "SU"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/a569c5bb-9890-4695-95ba-bc325d9157dd",
-    "description": "AlumaSafway was recognized with 14 Canadian Safety Achievement Awards for exceptional safety performance in 2024, including the General Presidents' Safety Excellence Award. Scaffold Journeyman Rene Hiscock was also named Craft Person of the Year for his outstanding safety and professional standards.",
-    "keywords": [
-      "safety",
-      "maintenance",
-      "industrial",
-      "awards",
-      "scaffolding"
-    ],
-    "insights": [
-      {
-        "ticker": "SU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Recognized for sustained superior safety performance across multiple years"
-      }
-    ]
-  },
-  {
-    "id": "69c702eb3abe20eb95ee344084914e20699e7633946595b65d3842c465fca7bd",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Les Prix canadiens d\u2019excellence en mati\u00e8re de s\u00e9curit\u00e9 r\u00e9compensent AlumaSafway avec 14\u00a0prix nationaux",
-    "author": "Lauren Falcone",
-    "published_utc": "2025-12-17T19:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/12/17/3207266/0/fr/Les-Prix-canadiens-d-excellence-en-mati%C3%A8re-de-s%C3%A9curit%C3%A9-r%C3%A9compensent-AlumaSafway-avec-14-prix-nationaux.html",
-    "tickers": [
-      "SU"
-    ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/a569c5bb-9890-4695-95ba-bc325d9157dd",
-    "description": "AlumaSafway received 14 Canadian Safety Achievement Awards in 2024, including the prestigious General Presidents' Safety Excellence Award. Rene Hiscock was named Craft Person of the Year, and 12 industrial site teams were recognized for maintaining high safety standards.",
-    "keywords": [
-      "safety",
-      "maintenance",
-      "industrial sites",
-      "awards",
-      "workplace safety"
-    ],
-    "insights": [
-      {
-        "ticker": "SU",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of the sites receiving a safety award"
-      }
-    ]
-  },
-  {
-    "id": "01401e918202a0f599776ee90527994e9ee1e1fa714abbf14f9e664213dba91d",
-    "publisher": {
-      "name": "Investing.com",
-      "homepage_url": "https://www.investing.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/investing.png",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/investing.ico"
-    },
-    "title": "4 Canadian Oil Stocks That Are Filling the Heavy Crude Gap",
-    "author": "Chris Markoch",
-    "published_utc": "2025-12-12T18:36:00Z",
-    "article_url": "https://www.investing.com/analysis/4-canadian-oil-stocks-that-are-filling-the-heavy-crude-gap-200671746",
-    "tickers": [
-      "CNQ",
-      "ENB",
+      "PBA",
       "IMO",
       "SU"
     ],
-    "amp_url": "https://m.investing.com/analysis/4-canadian-oil-stocks-that-are-filling-the-heavy-crude-gap-200671746?ampMode=1",
-    "image_url": "https://i-invdn-com.investing.com/redesign/images/seo/investingcom_analysis_og.jpg",
-    "description": "The article highlights four Canadian oil companies positioned to benefit from low heavy crude inventories and increasing diesel fuel demand, focusing on companies with strong heavy crude reserves and strategic market positioning.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/04/1137.jpg",
+    "description": "Pembina Pipeline (PBA) guides to 2027 adjusted EBITDA of C$4.4-C$4.7 billion, with fee-based EBITDA projected up about 3% on higher volumes and new infrastructure, though normalizing marketing margins after record 2026 levels are a headwind. The company has about C$20 billion in growth opportunities, including the Nipisi Pipeline expansion, the Hythe NGL recovery project, the Cedar LNG project (late 2028) and the Greenlight Electricity Centre (2030). Imperial Oil and Suncor Energy also outlined 2027 plans centered on production growth, efficiency and shareholder returns.",
     "keywords": [
-      "heavy crude",
-      "oil stocks",
-      "Canadian energy",
-      "diesel fuel",
-      "oil production"
+      "Pembina Pipeline",
+      "PBA",
+      "2027 guidance",
+      "adjusted EBITDA",
+      "fee-based business",
+      "marketing margins",
+      "Nipisi Pipeline",
+      "Hythe NGL",
+      "Cedar LNG",
+      "Greenlight Electricity Centre",
+      "data centers",
+      "Imperial Oil",
+      "Suncor Energy",
+      "midstream",
+      "share repurchases"
     ],
     "insights": [
       {
-        "ticker": "CNQ",
+        "ticker": "PBA",
         "sentiment": "positive",
-        "sentiment_reasoning": "Large land base, dividend growth for 24 consecutive years, analysts predict 83% potential price gain"
-      },
-      {
-        "ticker": "ENB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest transporter of Western Canadian select, stable long-term contracts, analysts forecast 33% growth"
+        "sentiment_reasoning": "Company guides to C$4.4-C$4.7 billion in 2027 adjusted EBITDA, projects about 3% fee-based EBITDA growth, has over C$20 billion in growth projects, and targets 5-7% compound annual growth in fee-based EBITDA per share through 2030. Offsetting this, normalizing marketing margins are a headwind and execution risk remains."
       },
       {
         "ticker": "IMO",
         "sentiment": "positive",
-        "sentiment_reasoning": "Already up 49% in 2025, strong downstream integration, Exxon Mobil majority ownership, analysts predict additional 25% upside"
+        "sentiment_reasoning": "Company projects 450,000-470,000 boe/d of upstream production for 2027, benefiting from no planned turnarounds, accelerated Cold Lake drilling and Kearl recovery improvements, with a focus on cost reductions to strengthen cash generation."
       },
       {
         "ticker": "SU",
         "sentiment": "positive",
-        "sentiment_reasoning": "Extensive oil sands operations, strong diesel market positioning, up 23% in 2025, analysts forecast 47% potential price gain"
+        "sentiment_reasoning": "Company expects upstream production of 840,000-870,000 bbl/d, high refinery utilization of 94-98%, and plans C$12 billion in share repurchases (C$1 billion per month), supporting shareholder value."
+      }
+    ]
+  },
+  {
+    "id": "64b2de5f291e85742da6cd8af5392508e74534aa5c61a860c26c36f25e29020f",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Can Imperial Oil's 2027 Growth Plan Unlock More Cash for Investors?",
+    "author": "Na",
+    "published_utc": "2026-12-16T15:00:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3046337/can-imperial-oil-s-2027-growth-plan-unlock-more-cash-for-investors?cid=CS-ZC-FT-analyst_blog|company_news_energy_sector-3046337",
+    "tickers": [
+      "IMO",
+      "PBA",
+      "SU"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/6d/3880.jpg",
+    "description": "Imperial Oil (IMO) plans to boost cash flow in 2027 through higher upstream production of 450,000-470,000 oil-equivalent barrels per day, driven by no planned upstream maintenance shutdowns, Kearl expansion, Cold Lake infill drilling and the Leming development. It expects refinery utilization of 91-93%, supported by fewer maintenance activities, rail improvements at Strathcona and growing renewable diesel margins. With a C$2-C$2.2 billion capital plan, strong operating cash flow of C$6.69 billion in the first nine months of 2026 and large shareholder returns, the company is positioned for stronger cash generation. The article also notes Pembina Pipeline and Suncor Energy pursuing similar disciplined growth plans, while flagging commodity price volatility and refining margin risks.",
+    "keywords": [
+      "Imperial Oil",
+      "2027 plan",
+      "upstream production",
+      "refinery utilization",
+      "Kearl",
+      "Cold Lake",
+      "Leming",
+      "Mahihkan",
+      "renewable diesel",
+      "cash flow",
+      "shareholder returns",
+      "Pembina Pipeline",
+      "Suncor Energy",
+      "capital discipline"
+    ],
+    "insights": [
+      {
+        "ticker": "IMO",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The company expects higher production, lower per-barrel costs, improved refinery utilization and record recent earnings, with strong operating cash flow and substantial shareholder returns supporting a positive outlook, though commodity price and refining margin risks are acknowledged."
+      },
+      {
+        "ticker": "PBA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Pembina expects adjusted EBITDA of C$4.4-C$4.7 billion in 2027, a roughly 3% increase in fee-based adjusted EBITDA, and targets 5-7% annualized per-share growth through 2030, supporting dividend growth prospects."
+      },
+      {
+        "ticker": "SU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Suncor projects upstream production of 840,000-870,000 barrels per day, refinery utilization of 94-98% and C$12 billion in planned share repurchases, reflecting confidence in its cash-generating capabilities."
+      }
+    ]
+  },
+  {
+    "id": "8016aa8a1f06b14a6170d0e6a27e94ba6e5755643224fcb1a17335dca6a76e87",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "CVX vs. SU: Which 2027 Plan Offers Better Upside for Investors?",
+    "author": "Na",
+    "published_utc": "2026-12-16T14:39:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3046282/cvx-vs-su-which-2027-plan-offers-better-upside-for-investors?cid=CS-ZC-FT-analyst_blog|most_popular_stocks-3046282",
+    "tickers": [
+      "CVX",
+      "SU"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/40/930.jpg",
+    "description": "The article compares Chevron (CVX) and Suncor Energy (SU) 2027 strategies. Chevron plans $18.5-$19.5 billion in organic capital spending, focused on international upstream growth in Argentina, Guyana, West Africa and the Eastern Mediterranean, plus lower U.S. shale spending and new petrochemical capacity. Suncor targets record or near-record volumes from its integrated oil sands and refining operations, plans C$5.8-C$6 billion in capital spending, and intends C$12 billion in share repurchases. Suncor's shares are up 42.2% year-to-date versus Chevron's 25.6%, but Chevron trades at a lower forward price-to-sales multiple (1.56X vs. 1.69X) and has seen upward 2026 EPS estimate revisions while Suncor's have been unchanged. The author concludes Chevron is the better investment heading into 2027, though both carry a Zacks Rank #3 (Hold).",
+    "keywords": [
+      "Chevron",
+      "Suncor Energy",
+      "2027 outlook",
+      "integrated oil",
+      "upstream",
+      "oil sands",
+      "share repurchases",
+      "capital expenditures",
+      "valuation",
+      "EPS estimates",
+      "price-to-sales",
+      "petrochemicals",
+      "Zacks Rank"
+    ],
+    "insights": [
+      {
+        "ticker": "CVX",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article favors Chevron for its geographically diversified portfolio, disciplined capital spending, improving U.S. capital efficiency, lower forward price-to-sales multiple, and upward revisions to 2026 EPS estimates, while noting risks from commodity prices, geopolitics and Venezuela authorizations."
+      },
+      {
+        "ticker": "SU",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Suncor has strengths including record operating targets, a C$12 billion buyback, a recent dividend increase and strong year-to-date stock performance, but unchanged 2026 EPS estimates, a higher valuation and risks such as maintenance, pipeline disruptions and falling crude prices limit its appeal relative to Chevron."
+      }
+    ]
+  },
+  {
+    "id": "18cfc04e1456d97cc808acd95d4e50933916ac89b18ff5140970c36fca3ee2e3",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Best Growth Stocks to Buy for December 14th",
+    "author": "Zacks Investment Research",
+    "published_utc": "2026-12-14T10:12:00Z",
+    "article_url": "https://www.zacks.com/commentary/3045013/best-growth-stocks-to-buy-for-december-14th?cid=CS-ZC-FT-zacks_1_rank_additions|growth_additions-3045013",
+    "tickers": [
+      "LRN",
+      "BEKE",
+      "SU"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/4e/301.jpg",
+    "description": "Three stocks, Stride (LRN), KE Holdings (BEKE), and Suncor Energy (SU), were added to Zacks' Rank #1 (Strong Buy) growth list on December 14, 2026. Each has a Zacks Rank #1 and rising consensus earnings estimates over the past 60 days, and each trades at a low PEG ratio relative to its industry. Stride's current-year estimate rose 4.9%, KE Holdings' rose 4.2%, and Suncor's rose 26.3%. The article is a Zacks promotional piece for its stock-ranking services.",
+    "keywords": [
+      "Zacks Rank #1",
+      "Strong Buy",
+      "growth stocks",
+      "Stride",
+      "KE Holdings",
+      "Suncor Energy",
+      "PEG ratio",
+      "Growth Score",
+      "consensus earnings estimate",
+      "earnings revisions"
+    ],
+    "insights": [
+      {
+        "ticker": "LRN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Holds a Zacks Rank #1, its current-year earnings consensus rose 4.9% over 60 days, it has a low PEG ratio of 0.45 versus 2.31 for the industry, and it earns a Growth Score of B."
+      },
+      {
+        "ticker": "BEKE",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Holds a Zacks Rank #1, its current-year earnings consensus rose 4.2% over 60 days, it has a PEG ratio of 0.57 versus 2.40 for the industry, and it earns the strongest Growth Score of A among the three."
+      },
+      {
+        "ticker": "SU",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Holds a Zacks Rank #1, its current-year earnings consensus rose the most of the three at 26.3% over 60 days, it has a PEG ratio of 0.21 versus 0.31 for the industry, and it earns a Growth Score of B."
       }
     ]
   }

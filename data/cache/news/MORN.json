@@ -1,252 +1,299 @@
 [
   {
-    "id": "31512eb14f3c865118b81fe7877090d951d87beda91dcce44eea3c73a6f74a37",
+    "id": "aae193ca3ed3e680dcf1871e29b38b8409a0316b8878d5781707f792342c2242",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "SpaceX IPO: Is This Space and AI Stock Really Only Worth $780 Billion?",
-    "author": "Ryan Vanzo",
-    "published_utc": "2026-06-05T15:05:00Z",
-    "article_url": "https://www.fool.com/investing/2026/06/05/spacex-ipo-is-this-space-and-ai-stock-really-only/?source=iedfolrf0000001",
+    "title": "Coinbase Global vs. Morningstar: Which Company Is Seeing the Better Revenue Trend?",
+    "author": "Brendan Coffey",
+    "published_utc": "2026-12-22T17:00:02Z",
+    "article_url": "https://www.fool.com/coverage/charts/2026/12/22/coinbase-global-vs-morningstar-which-company-is-seeing-the-better-revenue-trend/?source=iedfolrf0000001",
     "tickers": [
-      "MORN"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F872654%2Fgettyimages-466727938-1201x869-c90abca.jpg&w=1200&op=resize",
-    "description": "Morningstar analysts are skeptical of SpaceX's $1.77 trillion IPO valuation, suggesting the company is worth only $780 billion. The analysts are particularly concerned about SpaceX's AI division (Grok), which accounts for $26.5 trillion of the company's $28.5 trillion total addressable market but remains unprofitable. Morningstar recommends waiting for a post-IPO correction before investing, though the author acknowledges SpaceX's strong rocket and connectivity businesses.",
-    "keywords": [
-      "SpaceX IPO",
-      "valuation",
-      "AI",
-      "Starlink",
-      "Grok",
-      "Morningstar",
-      "overvalued",
-      "rocket business",
-      "connectivity"
-    ],
-    "insights": [
-      {
-        "ticker": "MORN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Morningstar is mentioned as the source of analysis and valuation skepticism regarding SpaceX. As a research and analysis firm, the mention is neutral and factual in nature."
-      }
-    ]
-  },
-  {
-    "id": "49c5b80676f9ed0d4fd0ac83983c62261935f22772fd24cb8379bc9ab88dfaea",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "TIFIN Australia Launches to Accelerate AI-Powered Wealth Innovation in the Region",
-    "author": "Not Specified",
-    "published_utc": "2026-05-26T22:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/26/3301558/0/en/TIFIN-Australia-Launches-to-Accelerate-AI-Powered-Wealth-Innovation-in-the-Region.html",
-    "tickers": [
-      "AMJB",
-      "JPM",
-      "JPMpC",
-      "JPMpD",
-      "JPMpJ",
-      "JPMpK",
-      "JPMpL",
-      "JPMpM",
-      "VYLD",
+      "COIN",
       "MORN",
-      "BEN"
+      "PNC",
+      "AMZN"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/04f540b3-2b15-4e47-b63b-63290d649007",
-    "description": "TIFIN.AI announced the launch of TIFIN Australia, a joint venture with experienced executives Marcus Price (Executive Chairman, former CEO of Iress and Pexa) and Justin Schmitt (CEO, former COO of Iress). The expansion aims to bring AI-native solutions for financial advisors and wealth managers to the Australian market, continuing TIFIN.AI's global growth strategy following expansions into Japan and India.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Fcharts%2Fproduction%2Fprocessed%2Fcoin-morn%2Fquarter%2Frevenue%2Fbar%2Fprimary%2Fstandard%2Flimit-8%2Flatest%2Fcoin-morn_quarter_revenue_bar_primary_standard_limit8.png&w=1200&op=resize",
+    "description": "Coinbase Global's revenue fell in six of the last seven quarters, reflecting its dependence on the volatile cryptocurrency market, with quarterly revenue dropping from $2.3 billion in Q4 2024 to $1.2 billion in Q3 2026. Morningstar's revenue rose in six of seven quarters, climbing steadily from $591.0 million to $672.1 million on a subscription-led trajectory. Both firms rolled out new integrations: Coinbase added stablecoin payments for PNC corporate clients and a Ripple-partnered stablecoin, while Morningstar connected its MCP server to Amazon's AWS Quick. Although Coinbase has far higher revenue, Morningstar shows the more consistent revenue trend.",
     "keywords": [
-      "TIFIN.AI",
-      "artificial intelligence",
-      "wealth management",
-      "Australia expansion",
-      "joint venture",
-      "financial advisory",
-      "AI solutions"
+      "Coinbase Global",
+      "Morningstar",
+      "revenue trend",
+      "quarterly revenue",
+      "cryptocurrency",
+      "stablecoin",
+      "subscription revenue",
+      "seasonality",
+      "fintech",
+      "financial data"
     ],
     "insights": [
       {
-        "ticker": "AMJB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
-      },
-      {
-        "ticker": "JPM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
-      },
-      {
-        "ticker": "JPMpC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
-      },
-      {
-        "ticker": "JPMpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
-      },
-      {
-        "ticker": "JPMpJ",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
-      },
-      {
-        "ticker": "JPMpK",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
-      },
-      {
-        "ticker": "JPMpL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
-      },
-      {
-        "ticker": "JPMpM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
-      },
-      {
-        "ticker": "VYLD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
+        "ticker": "COIN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Revenue fell in six of seven quarters, declining from $2.3 billion to $1.2 billion, and the article ties its results to the volatile crypto market, which the author views as a potential red flag despite new stablecoin partnerships."
       },
       {
         "ticker": "MORN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue rose in six of seven quarters, showing steady sequential growth from subscriptions, and the article describes its upward trajectory as consistent, supported by a new AWS integration."
       },
       {
-        "ticker": "BEN",
+        "ticker": "PNC",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a backing investor with no new developments or changes to the relationship disclosed in the article."
+        "sentiment_reasoning": "Mentioned only as a corporate banking client receiving Coinbase's stablecoin payments feature, with no direct assessment of its performance."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as the provider of AWS Quick, which connects to Morningstar's MCP server, with no assessment of its performance."
       }
     ]
   },
   {
-    "id": "c50349a08bbaa0717d5c8664a66e0b83bd3ca5e27b01e06b387761d2f7d4a260",
+    "id": "f17a9d58c90cc2af36dbb0a9e7dec7f0ceecc9931998c523dbdcc1a10e3ec793",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Maximizing Your 401(k), and Is Retirement Bad for Your Brain?",
+    "title": "Coinbase Global vs. Morningstar: Which Stock Is a Better Buy for 2027?",
+    "author": "Erin Kennedy",
+    "published_utc": "2026-12-18T20:38:02Z",
+    "article_url": "https://www.fool.com/coverage/better-buy/2026/12/18/coinbase-global-vs-morningstar-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001",
+    "tickers": [
+      "COIN",
+      "MORN",
+      "BLK",
+      "DIVB",
+      "SPGI",
+      "MCO",
+      "MSCI"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd5688beb27ca486d3ca650d9f4ab3a1b1fa620a3-1290x860.jpg&w=1200&op=resize",
+    "description": "The article compares Coinbase Global, a high-risk crypto trading platform whose revenue fell 26.6% to $5.6 billion over the 12 months ended Sept. 30, 2026 and posted a GAAP net loss of $701.6 million, with Morningstar, a steady research and data provider whose revenue rose 9.4% to $2.6 billion and which reported $445.5 million in GAAP net income. Coinbase trades at a forward P/E of 40.4 versus Morningstar's 17.4, and the author finds Coinbase unattractive due to crypto's volatility and lack of earnings, while favoring Morningstar as the safer choice for 2027 with a modest dividend.",
+    "keywords": [
+      "Coinbase Global",
+      "Morningstar",
+      "cryptocurrency",
+      "stock comparison",
+      "valuation",
+      "revenue trends",
+      "forward P/E",
+      "digital assets",
+      "financial data",
+      "2027 investing"
+    ],
+    "insights": [
+      {
+        "ticker": "COIN",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Revenue declined 26.6% and the company posted a GAAP net loss of $701.6 million, its valuation (forward P/E 40.4) is much higher than Morningstar's, and its fortunes are tightly linked to volatile crypto prices, which the author views as lacking earnings or intrinsic value."
+      },
+      {
+        "ticker": "MORN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Revenue grew 9.4% to $2.6 billion, it was profitable with $445.5 million GAAP net income, it trades at a more affordable valuation (forward P/E 17.4, P/S 3.2), pays a modest dividend, and has less crypto exposure, making it the author's preferred safer pick, though described as not terribly exciting."
+      },
+      {
+        "ticker": "BLK",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as one of Morningstar's clients, with no direct commentary on its own performance or outlook."
+      },
+      {
+        "ticker": "DIVB",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mentioned only as one of Morningstar's clients, with no direct commentary on its own performance or outlook."
+      },
+      {
+        "ticker": "SPGI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cited as a competitor of Morningstar among established giants, with no evaluative commentary about its prospects."
+      },
+      {
+        "ticker": "MCO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cited as a competitor of Morningstar, with no evaluative commentary about its prospects."
+      },
+      {
+        "ticker": "MSCI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Cited as a competitor of Morningstar, with no evaluative commentary about its prospects."
+      }
+    ]
+  },
+  {
+    "id": "ff7c99a290f206f78a37aba0f62436be311a9fcb9a4a763e53da8c9b2c41b908",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Is Anthropic Overvalued?",
+    "author": "Lyle Daly",
+    "published_utc": "2026-12-14T12:45:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/14/is-anthropic-overvalued/?source=iedfolrf0000001",
+    "tickers": [
+      "ANT",
+      "GOOG",
+      "GOOGL",
+      "GOOGM",
+      "GOOGN",
+      "AMZN",
+      "MSFT",
+      "SPCX",
+      "MORN"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F73fbd05091fd99a4bb6d995f0e43a8782bf43b6f-1280x854.jpg&w=1200&op=resize",
+    "description": "Anthropic (ANT) went public on Nov. 19 at an $83 IPO price and has risen to about $116, giving it a market cap near $1.6 trillion. It leads enterprise LLM API spending with 55% share and posted Q3 revenue of $17 billion, up 1,127% year over year. However, it is not profitable, trades at 44 times trailing sales, and has about $900.9 billion in compute commitments against roughly $232.4 billion in cash and short-term investments. The author considers the stock overvalued, since it prices in growth that has not yet happened, and suggests waiting for a better entry point or buying gradually given volatility and upcoming insider lockup expirations through November 2027.",
+    "keywords": [
+      "Anthropic",
+      "Claude",
+      "LLM",
+      "AI valuation",
+      "IPO",
+      "enterprise AI",
+      "compute commitments",
+      "price-to-sales",
+      "insider lockup",
+      "overvalued",
+      "volatility"
+    ],
+    "insights": [
+      {
+        "ticker": "ANT",
+        "sentiment": "negative",
+        "sentiment_reasoning": "The author considers the stock overvalued at 44x trailing sales and unprofitable, with its price reflecting growth that has not yet occurred. Massive compute commitments and upcoming insider unlocks add risk, though strong enterprise adoption and revenue growth are acknowledged."
+      },
+      {
+        "ticker": "GOOG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is used as a valuation benchmark, trading at about 7x trailing sales versus Anthropic's 44x. It is also a compute provider and a competing AI model developer, but no strong positive or negative view is expressed."
+      },
+      {
+        "ticker": "GOOGL",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is used as a valuation benchmark, trading at about 7x trailing sales versus Anthropic's 44x. It is also a compute provider and a competing AI model developer, but no strong positive or negative view is expressed."
+      },
+      {
+        "ticker": "GOOGM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is used as a valuation benchmark, trading at about 7x trailing sales versus Anthropic's 44x. It is also a compute provider and a competing AI model developer, but no strong positive or negative view is expressed."
+      },
+      {
+        "ticker": "GOOGN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Alphabet is used as a valuation benchmark, trading at about 7x trailing sales versus Anthropic's 44x. It is also a compute provider and a competing AI model developer, but no strong positive or negative view is expressed."
+      },
+      {
+        "ticker": "AMZN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Amazon is mentioned only as one of several cloud providers with which Anthropic has compute contracts. The article offers no specific judgment about Amazon's performance or prospects."
+      },
+      {
+        "ticker": "MSFT",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Microsoft is mentioned only as one of Anthropic's cloud compute contract partners. The article makes no specific assessment of Microsoft."
+      },
+      {
+        "ticker": "SPCX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The article notes that the AI segment of Space Exploration Technologies has a compute contract with Anthropic. It gives no evaluative view of the company."
+      },
+      {
+        "ticker": "MORN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Morningstar set a fair value of $92 for Anthropic at its IPO, below the trading price, which supports the overvaluation view. The article does not render an opinion on Morningstar itself."
+      }
+    ]
+  },
+  {
+    "id": "349de081d6afe7680f3129edd4c608c26bd1fafd2f09c994897634651c6bc8dd",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Ways Successful Retirement Savers Think That Sets Them Apart",
     "author": "Motley Fool Staff",
-    "published_utc": "2026-05-16T21:03:56Z",
-    "article_url": "https://www.fool.com/investing/2026/05/16/maximizing-your-401k-and-is-retirement-bad-for-your-brain/?source=iedfolrf0000001",
+    "published_utc": "2026-12-12T14:05:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/12/ways-successful-retirement-savers-think-that-sets-them-apart/?source=iedfolrf0000001",
     "tickers": [
       "MORN"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3c97551da23a00c6729022dbbd8ddf4565053a9f-480x270.jpg%3Fw%3D800%26q%3D75%26fit%3Dmax%26auto%3Dformat&w=1200&op=resize",
-    "description": "Retirement expert Robert Brokamp provides 11 tips for maximizing employer-sponsored 401(k) plans, including securing full employer matches, choosing between traditional and Roth accounts, and exploring mega backdoor Roth strategies. The article also discusses a study showing that retiring before age 65 may accelerate cognitive decline, and highlights that small-cap and international stocks are outperforming the S&P 500 in 2026.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd4ad36ab154aa394b9f2cc9501a1cc9112377a08-1280x720.jpg&w=1200&op=resize",
+    "description": "Motley Fool retirement expert Robert Brokamp reviews academic research on what separates successful retirement savers from others. He identifies five traits: they think about the future, avoid procrastination, understand compounding, use retirement calculators, and are financially knowledgeable. He notes that some people cannot save due to circumstances beyond their control, and he encourages listeners to share these habits with friends and family in a supportive way. He also recommends retirement planning tools such as Boldin, MaxiFi, and ProjectionLab, which charge fees.",
     "keywords": [
-      "401(k) optimization",
-      "retirement planning",
-      "cognitive decline",
-      "small-cap stocks",
-      "international stocks",
-      "Roth conversion",
-      "employer match",
-      "asset allocation"
+      "retirement savings",
+      "behavioral finance",
+      "future time perspective",
+      "procrastination",
+      "present bias",
+      "compound interest",
+      "retirement calculators",
+      "financial literacy",
+      "401(k)",
+      "financial planning",
+      "estate planning",
+      "Social Security"
     ],
     "insights": [
       {
         "ticker": "MORN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Morningstar is cited as a research source providing analysis on international stock performance and retirement savings strategies. The mention is informational without positive or negative implications for the company itself."
+        "sentiment_reasoning": "Cited as the source of a study estimating that most workers will not be able to maintain their lifestyle in retirement. The reference is factual and does not express a view on the company itself."
       }
     ]
   },
   {
-    "id": "114e02e392d7b0cc3afc4423504d52091dd23d57fc526bb497864af4140b36ca",
+    "id": "55d0060f5ee8adc706386b6635cc3094c41b471c24f807812e0753482ca26555",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Why Atlassian Stock Rallied Today",
-    "author": "Chris Neiger",
-    "published_utc": "2026-04-20T15:32:00Z",
-    "article_url": "https://www.fool.com/investing/2026/04/20/why-atlassian-stock-rallied-today/?source=iedfolrf0000001",
+    "title": "Here's What I Think 10 Shares of SpaceX Will Be Worth in 2030",
+    "author": "Ryan Vanzo",
+    "published_utc": "2026-12-08T20:30:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/08/here-s-what-i-think-10-shares-of-spacex-will-be-worth-in-2030/?source=iedfolrf0000001",
     "tickers": [
-      "TEAM",
+      "SPCX",
       "MORN"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F866408%2Fgettyimages-1358049777.jpg&w=1200&op=resize",
-    "description": "Atlassian stock rallied 5.17% as tech investors reassess the software sector, believing it has become undervalued after a 54% decline over six months. Despite no company-specific news, investors are gaining confidence that software companies like Atlassian have successfully integrated AI into their products, addressing earlier concerns about AI disruption. Morningstar estimates fair value at $220 versus the current $70 price, while analyst price targets average $151.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F122df5b011ff88b8a34b3b05b7308621653b08eb-1280x800.jpg&w=1200&op=resize",
+    "description": "Ten shares of SpaceX (SPCX), about $1,300 at the time, depend on whether the company executes on Starship reusability and orbital data centers. Morningstar's bear case, with a $63 fair value and only a 7% chance of success for those initiatives, implies about $630 for 10 shares in 2030. Ark Invest's bull case implies about $1,840 to $2,280. The author sees a coin-flip outcome with asymmetric results, either above $2,000 or near $600.",
     "keywords": [
-      "Atlassian",
-      "software stocks",
-      "artificial intelligence",
-      "undervalued",
-      "tech sector",
-      "stock rally",
-      "AI integration"
+      "SpaceX",
+      "SPCX",
+      "Starship",
+      "Starlink",
+      "orbital data centers",
+      "Morningstar",
+      "fair value",
+      "Ark Invest",
+      "valuation",
+      "dilution",
+      "cash burn",
+      "IPO"
     ],
     "insights": [
       {
-        "ticker": "TEAM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock rallied on investor reassessment of valuation; significant upside potential with Morningstar fair value estimate of $220 versus current price of $70; successful AI integration into products addresses previous disruption concerns; analyst price targets average $151, more than double current price"
+        "ticker": "SPCX",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The author calls the stock a coin flip with asymmetric outcomes. The bull case rests on a structural lead in cheap orbital launch and Starship progress, while the bear case cites a stock already priced for success at about 53 times sales, heavy cash burn, and dilution risk."
       },
       {
         "ticker": "MORN",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as analyst/research firm providing valuation analysis; no direct impact on Morningstar's business discussed; serves as supporting evidence for Atlassian's positive sentiment"
-      }
-    ]
-  },
-  {
-    "id": "347da38b9e3c8fe25d5571925e74dceb7acbd6a2e07a19c8662f4530d31f5495",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "This Vanguard ETF Could Be the Best for Growth Stock Investors",
-    "author": "Dan Caplinger",
-    "published_utc": "2026-03-23T16:03:00Z",
-    "article_url": "https://www.fool.com/investing/2026/03/23/this-vanguard-etf-could-be-the-best-for-growth-sto/?source=iedfolrf0000001",
-    "tickers": [
-      "VUG",
-      "NVDA",
-      "MORN"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F862009%2Fstock-market-getty.jpg&w=1200&op=resize",
-    "description": "The Vanguard Growth ETF (VUG) is highlighted as an effective option for growth stock investors seeking exposure to high-growth companies. The fund tracks the CRSP US Large Cap Growth index with over 150 stocks and is heavily weighted toward technology (over 50%), with top holdings including Nvidia at 12% of assets. The fund uses a market-cap weighted approach and has become popular among investors pursuing portfolio growth.",
-    "keywords": [
-      "growth stock investing",
-      "ETF",
-      "Vanguard Growth ETF",
-      "technology sector",
-      "market-cap weighted",
-      "CRSP index",
-      "large cap growth"
-    ],
-    "insights": [
-      {
-        "ticker": "VUG",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The article presents VUG as an effective and popular choice for growth investors, highlighting its inexpensive exposure to growth stocks, strong historical performance, and well-constructed portfolio based on CRSP's rigorous growth/value scoring methodology."
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Nvidia is highlighted as the largest single holding in VUG at 12% of assets, reflecting its prominence in the growth stock category and technology sector dominance within the fund."
-      },
-      {
-        "ticker": "MORN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Morningstar is mentioned only as the acquirer of the Center for Research in Securities Prices (CRSP), which provides the index methodology for VUG. The mention is factual with no positive or negative implications."
+        "sentiment_reasoning": "Morningstar is cited as a research source. It set SpaceX's fair value at $63 per share and gave only a 7% chance that Starship becomes reusable and orbital data centers succeed at scale. The article presents this as the bear case without endorsing or rejecting Morningstar itself."
       }
     ]
   }

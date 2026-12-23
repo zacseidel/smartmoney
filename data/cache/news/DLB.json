@@ -1,344 +1,206 @@
 [
   {
-    "id": "5ef09ae4b8547c89175c0a7e407ec0737a380f267d9f014f3a0bf8b6258d6a65",
+    "id": "9e9f7881576a7040ef464df33dbdd44427de32156d2f993482b6486697b376d2",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Stock Market Today: Apple Earnings Power S&P 500, Nasdaq To Records; Trump Hits EU",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-01T17:11:59Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52224836/apple-earnings-stocks-records-oil-sinks-iran-eu-auto-tariffs-markets-friday?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Dolby Laboratories (DLB) Down 8.6% Since Last Earnings Report: Can It Rebound?",
+    "author": "Na",
+    "published_utc": "2026-12-17T15:30:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3047216/dolby-laboratories-dlb-down-8-6-since-last-earnings-report-can-it-rebound?cid=CS-ZC-FT-realtime_blog-3047216",
     "tickers": [
-      "AAPL",
-      "TEAM",
-      "TWLO",
-      "RDDT",
-      "MSFT",
-      "AMZN",
-      "TSLA",
-      "NVDA",
-      "GOOG",
-      "GOOGL",
-      "AMGN",
-      "QCOM",
-      "ORCL",
-      "ORCLpD",
-      "INTC",
-      "PLTR",
-      "NVT",
-      "VEEV",
-      "SMMT",
-      "RBLX",
       "DLB",
-      "BIO",
-      "BIO.B",
-      "RYAN"
+      "SONO"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/05/01/AAPL-Price-Action-Apple-shares-were-down.jpeg?width=1200&height=800&fit=crop",
-    "description": "U.S. equities reached all-time highs on Friday as Apple's blowout Q2 earnings powered a broad technology rally. The S&P 500 advanced 0.7% to 7,262, while the Nasdaq 100 rose 1.1% to 27,743. Apple surged 5.1% on strong revenue and guidance, while software stocks like Atlassian, Twilio, and Reddit soared on earnings beats. Energy stocks declined as crude oil fell over 3%. Some mega-cap earnings disappointed, including Amgen and Roblox, which posted significant declines.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default38.jpg",
+    "description": "Dolby Laboratories beat Q4 fiscal 2026 estimates with non-GAAP EPS of $1.25 (vs. $1.19 consensus) and revenue of $374 million, driven by licensing growth, lower operating expenses, and a one-time tax benefit. Management guided fiscal 2027 revenue roughly flat at $1.42 billion and non-GAAP EPS of $4.27-$4.42, citing memory supply constraints and weaker consumer electronics shipments. Despite the beat, estimates have trended downward since the report, the stock fell about 8.6% in the past month, and Zacks assigns a Zacks Rank #4 (Sell). Sonos, a peer in the same industry, gained 7.8% over the same period but also carries a Zacks Rank #4 (Sell).",
     "keywords": [
-      "S&P 500",
-      "Nasdaq 100",
-      "Apple earnings",
-      "technology rally",
-      "software stocks",
-      "crude oil decline",
-      "earnings season"
+      "Dolby Laboratories",
+      "DLB",
+      "earnings",
+      "Q4 fiscal 2026",
+      "licensing revenue",
+      "Dolby Atmos",
+      "Dolby Vision",
+      "fiscal 2027 guidance",
+      "estimate revisions",
+      "Zacks Rank",
+      "Sonos",
+      "Audio Video Production"
     ],
     "insights": [
       {
-        "ticker": "AAPL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 5.1% after delivering $111.2B in Q2 revenue (up 17%), beating EPS consensus, with Greater China sales up 28% and strong forward guidance of 14-17% revenue growth"
-      },
-      {
-        "ticker": "TEAM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Exploded 24.4% higher on best day ever after fiscal Q3 EPS of $1.75 trounced $0.98 consensus and full-year revenue growth guidance was lifted to 24%"
-      },
-      {
-        "ticker": "TWLO",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Surged 20.2% on 20% revenue growth and raised full-year outlook"
-      },
-      {
-        "ticker": "RDDT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 11.9% on 69% revenue jump and Q2 guidance of $715M-$725M"
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 2.1% as part of broad-based technology rally"
-      },
-      {
-        "ticker": "AMZN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 1.9% as part of broad-based technology rally"
-      },
-      {
-        "ticker": "TSLA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 3.6% as part of broad-based technology rally"
-      },
-      {
-        "ticker": "NVDA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Edged 0.2% lower despite AI-infrastructure bid spreading across semis"
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Edged 0.2% lower despite being part of Magnificent Seven"
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Edged 0.2% lower despite being part of Magnificent Seven"
-      },
-      {
-        "ticker": "AMGN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 5.7% despite Q1 beat and raised 2026 guidance due to patent headwinds and biosimilar pressure"
-      },
-      {
-        "ticker": "QCOM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 3.5% in profit-taking after Thursday's 15% post-earnings rally"
-      },
-      {
-        "ticker": "ORCL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 7.2% on renewed AI cloud capex enthusiasm"
-      },
-      {
-        "ticker": "ORCLpD",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 7.2% on renewed AI cloud capex enthusiasm"
-      },
-      {
-        "ticker": "INTC",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 5.2% as AI-infrastructure bid spread across semis"
-      },
-      {
-        "ticker": "PLTR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 3.8% as AI-infrastructure bid spread across software"
-      },
-      {
-        "ticker": "NVT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rallied 11.0% on Q1 beat with sales growth above 34%"
-      },
-      {
-        "ticker": "VEEV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 12.0% tied to sector-rotation flows into life-sciences software"
-      },
-      {
-        "ticker": "SMMT",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Cratered 23.7% after fresh ivonescimab data missed statistical significance versus Keytruda"
-      },
-      {
-        "ticker": "RBLX",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Sank 15.1% after slashing full-year 2026 bookings guidance and missing on Q1 DAUs"
-      },
-      {
         "ticker": "DLB",
         "sentiment": "negative",
-        "sentiment_reasoning": "Tumbled 12.6% on next-quarter revenue guidance roughly 9.5% below expectations"
+        "sentiment_reasoning": "Although the company beat Q4 estimates and showed strong licensing growth, fiscal 2027 guidance calls for flat revenue and EPS, estimates have been revised downward sharply, the stock lost about 8.6% in the past month, and it holds a Zacks Rank #4 (Sell)."
       },
       {
-        "ticker": "BIO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 10.6% after cutting 2026 revenue and margin outlook"
-      },
-      {
-        "ticker": "BIO.B",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 10.6% after cutting 2026 revenue and margin outlook"
-      },
-      {
-        "ticker": "RYAN",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Slid 11.3% with no fresh news catalyst, move tied to sector positioning"
+        "ticker": "SONO",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Sonos gained 7.8% over the past month and reported revenue up 19.6% year over year, but its expected EPS for the current quarter is down 28% year over year and it holds a Zacks Rank #4 (Sell), leaving a mixed outlook."
       }
     ]
   },
   {
-    "id": "f7eb981ac98a96fc3aa45ebac8bcb084f54824c1757b18cd1bc21e28688a8219",
+    "id": "783e02d5277ec4243f4f247a79203e7be0b19851e51e3387c072d6482ac57581",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Healthcare REIT Posts 16.4% NOI Growth as Shares Soar 93%: Why This Fund's New Stake Stands Out",
-    "author": "Jonathan Ponciano",
-    "published_utc": "2026-02-13T20:21:38Z",
-    "article_url": "https://www.fool.com/coverage/filings/2026/02/13/healthcare-reit-posts-16-4-noi-growth-as-shares-soar-93-why-this-fund-s-new-stake-stands-out/?source=iedfolrf0000001",
+    "title": "Zacks Industry Outlook Highlights Sony, Dolby Laboratories and Sonos",
+    "author": "Zacks Equity Research",
+    "published_utc": "2026-11-24T14:43:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3034617/zacks-industry-outlook-highlights-sony-dolby-laboratories-and-sonos?cid=CS-ZC-FT-press_releases-3034617",
     "tickers": [
-      "AHR",
+      "SONY",
       "DLB",
-      "NVDA",
-      "ROIV"
+      "SONO"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F280eca1b4ecd8cc2401a2f4b2c3a68395e00dc85-1401x1251.png%3Frect%3D76%2C0%2C1251%2C1251%26w%3D384%26h%3D384%26q%3D75%26fit%3Dcrop%26auto%3Dformat&w=1200&op=resize",
-    "description": "Neo Ivy Capital Management initiated a new position in American Healthcare REIT by purchasing 136,925 shares worth approximately $6.44 million. The REIT delivered strong 16.4% same-store NOI growth in Q3, driven by senior housing and integrated senior health campuses segments. Shares have surged 93% over the past year, with management raising full-year guidance.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/d9/1183.jpg",
+    "description": "The Audio Video Production industry is experiencing growth driven by demand for immersive entertainment, streaming, gaming, and AI-powered tools. However, it faces headwinds from macroeconomic uncertainty, supply chain issues, and intense competition. Three stocks highlighted are Sony Group Corp., Dolby Laboratories, and Sonos Inc., each showing mixed performance with both growth opportunities and cost pressures.",
     "keywords": [
-      "healthcare REIT",
-      "NOI growth",
-      "senior housing",
-      "real estate investment",
-      "demographic tailwinds",
-      "capital allocation"
+      "audio video production",
+      "immersive entertainment",
+      "streaming",
+      "spatial audio",
+      "4K/8K technology",
+      "supply chain",
+      "component costs",
+      "consumer discretionary"
     ],
     "insights": [
       {
-        "ticker": "AHR",
+        "ticker": "SONY",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong 16.4% same-store NOI growth, 93% one-year stock appreciation, raised full-year NFFO guidance, solid GAAP net income of $55.9 million, and sustained occupancy gains above 90% in senior housing demonstrate solid operational performance and positive demographic tailwinds."
+        "sentiment_reasoning": "Strong Q2 fiscal 2026 performance with 10% revenue growth and 45% operating income surge. Raised full-year guidance for sales and operating income. PlayStation and Music divisions performing well. Strategic ventures with TCL and TSMC provide growth opportunities, though offset by rising memory costs and softer hardware demand."
       },
       {
         "ticker": "DLB",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a top holding of Neo Ivy Capital Management with no specific performance data or analysis provided in the article."
+        "sentiment_reasoning": "Q4 fiscal 2026 showed strong 22% revenue growth and expanding licensing program with major tech platforms. However, fiscal 2027 guidance projects flat revenues with mid-single-digit decline in foundational audio revenues due to lower unit sales across key markets. Zacks Rank #2 (Buy) reflects cautious optimism."
       },
       {
-        "ticker": "NVDA",
+        "ticker": "SONO",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a top holding of Neo Ivy Capital Management with no specific performance data or analysis provided in the article."
-      },
-      {
-        "ticker": "ROIV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned only as a top holding of Neo Ivy Capital Management with no specific performance data or analysis provided in the article."
+        "sentiment_reasoning": "Q4 fiscal 2026 showed strong 19.6% revenue growth with successful new product launches and geographic expansion. However, elevated memory and component costs pose significant headwinds with ~1,200 basis points gross-margin pressure expected in Q1 fiscal 2027. Company targeting margin recovery by end of fiscal 2027."
       }
     ]
   },
   {
-    "id": "0e6865a8d5b43cbc0c2127af2fe0936bb1e79f065b7afe38d988270426a498b7",
+    "id": "609407caad30e8471fb104d10b3858f033f740f3ae4d02375f0a684ed2c12eb9",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Is Dolby Stock a Buy or Sell After the CEO Sold Shares Worth $2.5 Million?",
-    "author": "Robert Izquierdo",
-    "published_utc": "2025-12-02T08:03:10Z",
-    "article_url": "https://www.fool.com/coverage/filings/2025/12/02/is-dolby-stock-a-buy-or-sell-after-the-ceo-sold-shares-worth-usd2-5-million/?source=iedfolrf0000001",
+    "title": "Why Dolby Laboratories (DLB) is a Top Growth Stock for the Long-Term",
+    "author": "Na",
+    "published_utc": "2026-11-18T13:45:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3031775/why-dolby-laboratories-dlb-is-a-top-growth-stock-for-the-long-term?cid=CS-ZC-FT-fundamental_analysis|zacks_education_growth_score-3031775",
+    "tickers": [
+      "NVDA",
+      "DLB"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default327.jpg",
+    "description": "The stock market closed lower, but NVIDIA delivered strong earnings results after the close. The article highlights Dolby Laboratories (DLB) as a stock to watch, with a #2 Buy rating and B-grade VGM Score, forecasting 4.4% year-over-year earnings growth.",
+    "keywords": [
+      "stock market",
+      "earnings",
+      "Zacks Rank",
+      "Style Scores",
+      "growth investing",
+      "momentum trading"
+    ],
+    "insights": [
+      {
+        "ticker": "NVDA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Company delivered strong earnings results after market close, indicating solid financial performance and positive investor outlook."
+      },
+      {
+        "ticker": "DLB",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Assigned #2 Buy rating on Zacks Rank with B-grade VGM Score, forecasting 4.4% year-over-year earnings growth, positive analyst revisions, and 7.6% average earnings surprise, making it a recommended stock to watch."
+      }
+    ]
+  },
+  {
+    "id": "99f97756625b2b66fcc8b29e78d9bcb0259176a7434fcb8ae8c1edbadf0b8466",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Dolby Laboratories (DLB) Q4 Earnings: Taking a Look at Key Metrics Versus Estimates",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-17T22:00:01Z",
+    "article_url": "https://www.zacks.com/stock/news/3031454/dolby-laboratories-dlb-q4-earnings-taking-a-look-at-key-metrics-versus-estimates?cid=CS-ZC-FT-fundamental_analysis|nfm-3031454",
     "tickers": [
       "DLB"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F782b0b9f4f412d891de6f8f7670abc6b1a621e10-1401x1251.png%3Fw%3D1401%26h%3D1251&w=1200&op=resize",
-    "description": "Dolby Laboratories CEO Kevin J. Yeaman sold 36,699 shares worth approximately $2.5 million on November 24, 2025. Despite the sale, he retains significant direct and indirect ownership. The company reported mixed fiscal year results with modest revenue growth and forecasts continued growth in fiscal 2026.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default168.jpg",
+    "description": "Dolby Laboratories reported Q4 2026 revenue of $373.54 million, up 21.7% year-over-year, beating consensus estimates by 1.4%. EPS of $1.25 exceeded expectations of $1.19 by 5.04%. Licensing revenue grew 23.2% to $346.83 million, with strong performance in the 'Other' market segment (+71.3%), though PC and Consumer Electronics segments underperformed estimates. The stock holds a Zacks Rank #2 (Buy) rating.",
     "keywords": [
-      "Dolby",
-      "stock sale",
-      "CEO",
-      "technology licensing",
-      "audio technology"
-    ],
-    "insights": [
-      {
-        "ticker": "DLB",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mixed financial performance with slight revenue increase, modest growth forecast, and a stock price near 52-week low. The CEO's share sale appears routine and does not indicate significant concern, as he maintains substantial share ownership."
-      }
-    ]
-  },
-  {
-    "id": "2475b8c6e949d34e349cb1d613d9fe5ee69bd78074a10da06ae4937b42426d2a",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Dolby Laboratories Reports Third Quarter 2025 Financial Results",
-    "author": "Prnewswire",
-    "published_utc": "2025-07-31T20:15:00Z",
-    "article_url": "https://www.benzinga.com/pressreleases/25/07/n46774605/dolby-laboratories-reports-third-quarter-2025-financial-results",
-    "tickers": [
-      "DLB",
-      "MSI",
-      "XIACF"
-    ],
-    "image_url": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-    "description": "Dolby Laboratories reported strong Q3 2025 financial results with total revenue of $316 million, up from $289 million in the same quarter last year. The company saw growth across various technology platforms including Dolby Atmos and Dolby Vision in multiple industries.",
-    "keywords": [
-      "earnings",
-      "technology",
-      "audio",
-      "video",
-      "licensing"
+      "Q4 earnings",
+      "revenue beat",
+      "EPS surprise",
+      "licensing revenue",
+      "year-over-year growth",
+      "market segments",
+      "stock rating"
     ],
     "insights": [
       {
         "ticker": "DLB",
         "sentiment": "positive",
-        "sentiment_reasoning": "Increased revenue, strong engagement across multiple sectors, positive financial outlook, and expansion of technology into new device categories"
-      },
-      {
-        "ticker": "MSI",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Launched first smartphone with Dolby Vision Capture"
-      },
-      {
-        "ticker": "XIACF",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Launched smartphones with Dolby Vision and Dolby Atmos"
+        "sentiment_reasoning": "Strong earnings beat on both revenue (+1.4% vs. consensus) and EPS (+5.04% vs. consensus), with robust year-over-year revenue growth of 21.7%. Licensing revenue grew 23.2% YoY with exceptional performance in the 'Other' market segment (+71.3%). The company received a Zacks Rank #2 (Buy) rating, indicating outperformance potential. However, some segments like PC and Consumer Electronics underperformed analyst estimates, providing a slight offset to the overall positive results."
       }
     ]
   },
   {
-    "id": "f381d7d82100ba38a47a2969e90a94049a4c3bceec73b1ad2697e1a9260745c2",
+    "id": "29b7a7d500de3f28ac5a425860ea6f9db6c9179aaa5ea1a11c059f363b97088a",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Home Audio Equipment Market Size to Hit USD 89.5 Billion by 2033 | Straits Research",
-    "author": "N/A",
-    "published_utc": "2025-01-27T14:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2025/01/27/3015641/0/en/Home-Audio-Equipment-Market-Size-to-Hit-USD-89-5-Billion-by-2033-Straits-Research.html",
+    "title": "Dolby Laboratories (DLB) Q4 Earnings and Revenues Surpass Estimates",
+    "author": "Na",
+    "published_utc": "2026-11-17T21:45:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3031443/dolby-laboratories-dlb-q4-earnings-and-revenues-surpass-estimates?cid=CS-ZC-FT-fundamental_analysis|yseop_template_4-3031443",
     "tickers": [
       "DLB",
-      "XPER",
-      "PHG"
+      "HOFT"
     ],
-    "image_url": "https://ml.globenewswire.com/Resource/Download/0772b43c-9649-415d-a2b8-bd58fd4badd8",
-    "description": "The global home audio equipment market is projected to grow from $33.2 billion in 2025 to $89.5 billion by 2033, driven by increasing demand for high-quality, immersive audio experiences and innovations in audio technologies.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default73.jpg",
+    "description": "Dolby Laboratories reported quarterly earnings of $1.25 per share, beating consensus estimates of $1.19, with revenues of $373.54 million exceeding expectations by 1.40%. The company received a Zacks Rank #2 (Buy) rating despite underperforming the S&P 500 by 13.1% year-to-date. Meanwhile, Hooker Furniture is expected to report a 61.5% year-over-year earnings decline with flat revenues, facing significant headwinds in the consumer discretionary sector.",
     "keywords": [
-      "home audio equipment",
-      "market growth",
-      "audio technology",
-      "immersive audio",
-      "regional analysis"
+      "earnings surprise",
+      "earnings estimates",
+      "Zacks Rank",
+      "revenue growth",
+      "consumer discretionary",
+      "stock performance",
+      "earnings outlook"
     ],
     "insights": [
       {
         "ticker": "DLB",
         "sentiment": "positive",
-        "sentiment_reasoning": "The article highlights Dolby Laboratories' role in developing advanced audio technologies, such as Dolby Atmos, which are driving growth in the home audio equipment market."
+        "sentiment_reasoning": "Company beat EPS consensus estimates by 5.04% ($1.25 vs $1.19) and revenue estimates by 1.40%. Demonstrated consistent outperformance with four consecutive quarters beating EPS estimates. Assigned Zacks Rank #2 (Buy) with favorable estimate revision trends, indicating expected near-term market outperformance."
       },
       {
-        "ticker": "XPER",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The article lists XPERI INC as one of the key players in the home audio equipment market, but does not provide any additional details about the company."
-      },
-      {
-        "ticker": "PHG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "The article mentions Koninklijke Philips N.V. as one of the key players in the home audio equipment market, but does not provide any specific information about the company's performance or outlook."
+        "ticker": "HOFT",
+        "sentiment": "negative",
+        "sentiment_reasoning": "Expected to report a severe 61.5% year-over-year earnings decline to $0.15 per share. Consensus EPS estimate was revised 20.6% lower over the last 30 days. Revenues expected to decline 1.3% year-over-year, indicating deteriorating business performance in a challenging consumer discretionary environment."
       }
     ]
   }

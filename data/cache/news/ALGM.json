@@ -1,253 +1,195 @@
 [
   {
-    "id": "ab5febdc72bef3e949c2a4f8e42ce96664d6840480f3fb1e3f81a90b3919f93a",
+    "id": "108874d735b472bb4df9165e9a17eceb96fb948dcc88ad2ca9cbea0831ba08c6",
     "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Allegro MicroSystems Appoints Brian White to its Board of Directors",
-    "author": "Not Specified",
-    "published_utc": "2026-06-18T12:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/06/18/3314097/0/en/Allegro-MicroSystems-Appoints-Brian-White-to-its-Board-of-Directors.html",
-    "tickers": [
-      "ALGM"
-    ],
-    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/54dfc1f1-de7a-4b34-8a3c-08b5cc2e966c",
-    "description": "Allegro MicroSystems announced the appointment of Brian C. White as an independent director effective June 17, 2026. White brings over 30 years of semiconductor industry experience, including CFO roles at Ambarella, Maxim Integrated Products, and Integrated Device Technology. His expertise in financial strategy, governance, and capital allocation is expected to support Allegro's growth in AI data centers, robotics, and automotive markets.",
-    "keywords": [
-      "board appointment",
-      "semiconductor industry",
-      "CFO experience",
-      "corporate governance",
-      "financial strategy",
-      "AI data center",
-      "robotics",
-      "automotive"
-    ],
-    "insights": [
-      {
-        "ticker": "ALGM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The appointment of an experienced CFO with strong semiconductor industry background and governance expertise strengthens the board's financial and strategic capabilities. This signals confidence in the company's growth strategy and ability to create shareholder value in key markets like AI data centers, robotics, and automotive."
-      }
-    ]
-  },
-  {
-    "id": "e0866df616a0390742777e4bcb201a5b950a69e2e1dd1e5c0b764087cdec6eec",
-    "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
-    },
-    "title": "Nasdaq 100 Hits Record Above 30,000 On Micron's 18% Rally: Stock Market Today",
-    "author": "Piero Cingari",
-    "published_utc": "2026-05-26T17:57:30Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/05/52788918/micron-powers-tech-records-18-percent-nasdaq-100-highs?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
-    "tickers": [
-      "MU",
-      "AMKR",
-      "ALGM",
-      "ON",
-      "APH",
-      "AAL",
-      "AZO",
-      "MDB"
-    ],
-    "image_url": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/05/26/Micron-Technology-Logo-Displayed-On-A-Mo_6.jpeg",
-    "description": "The Nasdaq 100 crossed 30,000 during intraday trading as semiconductor stocks surged, led by Micron Technology's 18% gain following a UBS analyst price target hike to $1,625. The rally was driven by increased AI spending expectations from hyperscalers, with chip stocks dominating market leadership. The S&P 500 rose 0.6%, while the Russell 2000 outperformed with a 1.7% gain. AutoZone plunged 10.1% after missing revenue estimates despite beating EPS.",
-    "keywords": [
-      "Nasdaq 100",
-      "semiconductor rally",
-      "AI spending",
-      "Micron Technology",
-      "chip stocks",
-      "market record"
-    ],
-    "insights": [
-      {
-        "ticker": "MU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Stock surged 18% on UBS analyst price target hike to $1,625 (from $535), driven by strong AI memory demand expectations. Market cap exceeded $1 trillion for the first time, with stock up 200% year-to-date."
-      },
-      {
-        "ticker": "AMKR",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Jumped 12.3% tracking the broader semiconductor rally and benefiting from announced cash dividend, with no company-specific negative catalyst."
-      },
-      {
-        "ticker": "ALGM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Rose 9.1% on sympathy buying with the semiconductor sector rotation, driven by positive AI infrastructure spending sentiment."
-      },
-      {
-        "ticker": "ON",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Climbed 8.7% lifted by the chip sector rotation and increased AI-related spending expectations."
-      },
-      {
-        "ticker": "APH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Added 8.4% as part of the broader semiconductor and tech sector rally driven by AI infrastructure demand."
-      },
-      {
-        "ticker": "AAL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Gained 6.8% as cheaper jet fuel and Iran deal narrative boosted airline stocks, lifting the broader airline sector."
-      },
-      {
-        "ticker": "AZO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Plunged 10.1% despite beating EPS estimates, due to revenue miss ($4.84B vs $4.88B estimate) and soft domestic same-store sales of 4.1% against elevated expectations."
-      },
-      {
-        "ticker": "MDB",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Dropped 6% as investors trimmed positions ahead of May 28 earnings announcement."
-      }
-    ]
-  },
-  {
-    "id": "ce87aba63a41ab7883274121b5c4b5e8f9300f90b2c634ffca9faca2d69e6db1",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Allegro MicroSystems to Present at TD Cowen\u2019s 54th Annual Technology, Media & Telecom Conference on Wednesday, May 27, 2026",
-    "author": "Not Specified",
-    "published_utc": "2026-05-13T12:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/05/13/3293910/0/en/Allegro-MicroSystems-to-Present-at-TD-Cowen-s-54th-Annual-Technology-Media-Telecom-Conference-on-Wednesday-May-27-2026.html",
-    "tickers": [
-      "ALGM"
-    ],
-    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/54dfc1f1-de7a-4b34-8a3c-08b5cc2e966c",
-    "description": "Allegro MicroSystems announced it will present at TD Cowen's 54th Annual Technology, Media & Telecom Conference on May 27, 2026, with CFO Derek D'Antilio participating in a fireside chat. The company reported strong financial performance with Q4 2026 sales up 26% year-over-year to $243 million and full-year 2026 sales up 23% to $890 million.",
-    "keywords": [
-      "Allegro MicroSystems",
-      "semiconductor",
-      "power and sensing",
-      "TD Cowen Conference",
-      "financial results",
-      "sales growth",
-      "investor relations"
-    ],
-    "insights": [
-      {
-        "ticker": "ALGM",
-        "sentiment": "positive",
-        "sentiment_reasoning": "The company demonstrated strong financial performance with 26% year-over-year Q4 sales growth and 23% full-year growth, indicating robust business momentum. The company's participation in a major industry conference and investor engagement activities further support positive market positioning."
-      }
-    ]
-  },
-  {
-    "id": "8cfaf30d377cd827f1eae40c33d3ac6150931e7c794750c623189b2fb0fd689e",
-    "publisher": {
-      "name": "GlobeNewswire Inc.",
-      "homepage_url": "https://www.globenewswire.com",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
-    },
-    "title": "Allegro MicroSystems to Announce Fourth Quarter and Fiscal Year 2026 Financial Results",
+    "title": "Why Is Navitas Semiconductor (NVTS) Down 11.6% Since Last Earnings Report?",
     "author": "Na",
-    "published_utc": "2026-04-16T12:00:00Z",
-    "article_url": "https://www.globenewswire.com/news-release/2026/04/16/3275264/0/en/Allegro-MicroSystems-to-Announce-Fourth-Quarter-and-Fiscal-Year-2026-Financial-Results.html",
+    "published_utc": "2026-12-03T15:30:17Z",
+    "article_url": "https://www.zacks.com/stock/news/3039541/why-is-navitas-semiconductor-nvts-down-11-6-since-last-earnings-report?cid=CS-ZC-FT-realtime_blog-3039541",
     "tickers": [
+      "NVTS",
       "ALGM"
     ],
-    "image_url": "https://ml-eu.globenewswire.com/Resource/Download/54dfc1f1-de7a-4b34-8a3c-08b5cc2e966c",
-    "description": "Allegro MicroSystems announced it will release its fourth quarter and fiscal year 2026 financial results on May 7, 2026, prior to market open. CEO Mike Doogue and CFO Derek D'Antilio will host a conference call at 8:30 a.m. ET to discuss results and business outlook. The company will provide a live webcast and archived audio accessible for 90 days.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default236.jpg",
+    "description": "Navitas Semiconductor (NVTS) shares fell about 11.6% in the month after its Q3 2026 earnings report, underperforming the S&P 500, even though the company beat estimates with a narrower-than-expected non-GAAP loss of 3 cents per share and revenue of $14 million (up 38% year over year). Growth was driven by high-power markets such as AI data centers, with a book-to-bill ratio of 2, and the company completed its Claros acquisition, expanding its addressable market. Q4 2026 revenue guidance of $15.5-16.5 million and gross margin improvement were positive, but consensus estimates have trended downward (down 42.86%), and the stock carries a Zacks Rank #3 (Hold) with an F aggregate VGM Score. Allegro MicroSystems (ALGM), a sector peer, gained 1% over the past month and holds a Zacks Rank #2 (Buy).",
     "keywords": [
-      "earnings announcement",
-      "Q4 2026 results",
-      "conference call",
-      "financial results",
-      "investor relations"
+      "Navitas Semiconductor",
+      "NVTS",
+      "earnings report",
+      "high-power demand",
+      "AI data centers",
+      "GaN",
+      "SiC",
+      "Claros acquisition",
+      "NVIDIA",
+      "estimate revisions",
+      "Zacks Rank",
+      "VGM Score",
+      "Allegro MicroSystems",
+      "semiconductors"
     ],
     "insights": [
       {
-        "ticker": "ALGM",
+        "ticker": "NVTS",
         "sentiment": "neutral",
-        "sentiment_reasoning": "The article is a routine earnings announcement with standard procedural information about when and how financial results will be disclosed. There is no forward-looking guidance, performance metrics, or strategic announcements that would indicate positive or negative sentiment. It is purely informational in nature."
+        "sentiment_reasoning": "The company beat Q3 earnings and revenue estimates, showed margin expansion, strong high-power growth, and solid backlog, but the stock fell 11.6% since the report, consensus estimates were revised down sharply (-42.86%), and it holds a Zacks Rank #3 (Hold) with an F aggregate VGM Score, producing a mixed outlook."
+      },
+      {
+        "ticker": "ALGM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The company reported revenue up 29.2% year over year and EPS nearly doubled, its consensus estimate rose 0.9% over 30 days, it gained 1% over the past month, and it carries a Zacks Rank #2 (Buy)."
       }
     ]
   },
   {
-    "id": "aa1170408e91865356b7a068410ffe9d08de2ddcb66ff8dd2ae5b935cc552a84",
+    "id": "a7d2a1e578df7e26bbc278c9d0e576f485f8624e10c431e0617936ac8d50b381",
     "publisher": {
-      "name": "Benzinga",
-      "homepage_url": "https://www.benzinga.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/benzinga.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/benzinga.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "Tech Stocks Rebound, Crude Rallies Above $64 On Iran Tensions: What's Moving Markets Wednesday?",
-    "author": "Piero Cingari",
-    "published_utc": "2026-02-18T18:06:42Z",
-    "article_url": "https://www.benzinga.com/markets/equities/26/02/50696965/tech-stocks-market-news-wednesday-wall-street-movers-earnings-gold-oil-iran-war-risks?utm_source=benzinga_taxonomy&utm_medium=rss_feed_free&utm_content=taxonomy_rss&utm_campaign=channel",
+    "title": "Are Computer and Technology Stocks Lagging  Allegro MicroSystems (ALGM) This Year?",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-24T14:10:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3034575/are-computer-and-technology-stocks-lagging-allegro-microsystems-algm-this-year?cid=CS-ZC-FT-fundamental_analysis|yseop_template_1-3034575",
     "tickers": [
-      "CDNS",
-      "PLTR",
-      "PANW",
       "ALGM",
-      "DINO",
-      "GDX",
-      "OIH",
-      "XAR"
+      "DFIN"
     ],
-    "image_url": "https://cdn.benzinga.com/files/images/story/2026/02/18/Broadcom--Lululemon--Costco--RH--And-Til.jpeg?width=1200&height=800&fit=crop",
-    "description": "Tech stocks rebounded on Wednesday with the Nasdaq 100 jumping 1.4% past 25,000, led by software stocks. Cadence Design Systems surged nearly 10% after beating revenue estimates and projecting strong 2026 growth. Commodity markets rallied amid Middle East tensions, with oil climbing above $64 per barrel and gold surging past $5,000. However, Palo Alto Networks fell 6% despite beating quarterly expectations due to trimmed profit outlook.",
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default125.jpg",
+    "description": "Allegro MicroSystems (ALGM) has outperformed the Computer and Technology sector year-to-date, gaining 11.1% compared to the sector average of 1.8%. The stock holds a Zacks Rank #2 (Buy) with improving earnings outlook, as consensus estimates have risen 10.2% over the past 90 days. Donnelley Financial Solutions (DFIN) is another sector outperformer, up 40.4% year-to-date.",
     "keywords": [
-      "tech stocks rebound",
-      "Iran tensions",
-      "crude oil rally",
-      "Nasdaq 100",
-      "software stocks",
-      "commodities",
-      "geopolitical risk"
+      "Computer and Technology stocks",
+      "year-to-date performance",
+      "Zacks Rank",
+      "earnings estimates",
+      "sector outperformance",
+      "Electronics - Semiconductors",
+      "Internet - Software and Services"
     ],
     "insights": [
       {
-        "ticker": "CDNS",
+        "ticker": "ALGM",
         "sentiment": "positive",
-        "sentiment_reasoning": "Stock jumped nearly 10% after topping Q4 revenue estimates and projecting strong 2026 growth supported by AI-driven demand and share buybacks"
+        "sentiment_reasoning": "Stock has outperformed its sector with 11.1% year-to-date gains versus 1.8% sector average. Holds Zacks Rank #2 (Buy) with improving earnings outlook, as consensus EPS estimates increased 10.2% over the past 90 days."
       },
       {
-        "ticker": "PLTR",
+        "ticker": "DFIN",
         "sentiment": "positive",
-        "sentiment_reasoning": "AI darling surged 4.5% as part of broader tech sector rally"
-      },
-      {
-        "ticker": "PANW",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 6% after trimming annual profit outlook despite beating quarterly expectations, sliding to levels last seen during April 2025 tariff shock"
-      },
+        "sentiment_reasoning": "Strong year-to-date performance of 40.4%, significantly outperforming its industry. Maintains Zacks Rank #2 (Buy) with consensus EPS estimates up 3.4% over the past three months."
+      }
+    ]
+  },
+  {
+    "id": "c2f92bbe25a10d237eb59ca33569c07ce8589ffabf9e14e5b609ab280a6b446e",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Here's Why Allegro MicroSystems (ALGM) Is a Great 'Buy the Bottom' Stock Now",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-18T13:55:03Z",
+    "article_url": "https://www.zacks.com/stock/news/3031795/here-s-why-allegro-microsystems-algm-is-a-great-buy-the-bottom-stock-now?cid=CS-ZC-FT-fundamental_analysis|hammer_chart_pattern_(ta)-3031795",
+    "tickers": [
+      "ALGM",
+      "NVDA"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default201.jpg",
+    "description": "Allegro MicroSystems (ALGM) has declined 8.1% over the past week but shows signs of potential trend reversal. A hammer chart pattern formed in its last trading session, combined with strong upward earnings estimate revisions (10.2% increase over 30 days) and a Zacks Rank #2 (Buy) rating, suggests bullish prospects for the stock.",
+    "keywords": [
+      "hammer chart pattern",
+      "trend reversal",
+      "earnings estimate revisions",
+      "Zacks Rank",
+      "technical analysis",
+      "buy signal"
+    ],
+    "insights": [
       {
         "ticker": "ALGM",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Declined 7% on the day, underperforming broader tech sector"
-      },
-      {
-        "ticker": "DINO",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Fell 11.17% despite broader commodity sector strength from oil rally"
-      },
-      {
-        "ticker": "GDX",
         "sentiment": "positive",
-        "sentiment_reasoning": "Gained 2.6% as gold surged past $5,000 per ounce amid geopolitical tensions"
+        "sentiment_reasoning": "The stock shows technical indicators of a potential bottom (hammer pattern), combined with fundamental strength from 10.2% upward earnings estimate revisions over 30 days and a Zacks Rank #2 (Buy) rating, suggesting improved prospects and potential trend reversal despite recent 8.1% weekly decline."
       },
       {
-        "ticker": "OIH",
+        "ticker": "NVDA",
         "sentiment": "positive",
-        "sentiment_reasoning": "Gained 2.4% as crude oil jumped 3.6% above $64 per barrel on Iran tensions"
-      },
+        "sentiment_reasoning": "Mentioned as delivering strong earnings results after market close, indicating positive financial performance."
+      }
+    ]
+  },
+  {
+    "id": "c72a9d2713cd57984bf2da192c392f35d309649f4b22b17e32f8219718985788",
+    "publisher": {
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
+    },
+    "title": "Here's Why Allegro MicroSystems, Inc. (ALGM) is a Strong Growth Stock",
+    "author": "Zacks.Com",
+    "published_utc": "2026-11-17T13:45:02Z",
+    "article_url": "https://www.zacks.com/stock/news/3031089/here-s-why-allegro-microsystems-inc-algm-is-a-strong-growth-stock?cid=CS-ZC-FT-fundamental_analysis|zacks_education_growth_score-3031089",
+    "tickers": [
+      "ALGM"
+    ],
+    "image_url": "https://staticx-tuner.zacks.com/images/default_article_images/default11.jpg",
+    "description": "Allegro MicroSystems (ALGM), a fabless semiconductor company, has been identified as a strong growth stock with a Zacks Rank #2 (Buy) rating and a VGM Score of B. The company is forecasting year-over-year earnings growth of 92.6% for the current fiscal year, with two analysts revising earnings estimates upward in the last 60 days. ALGM boasts a Growth Style Score of A and an average earnings surprise of +6.7%, making it a top pick for growth investors.",
+    "keywords": [
+      "semiconductor",
+      "growth stock",
+      "earnings growth",
+      "Zacks Rank",
+      "fabless semiconductor",
+      "analyst estimates"
+    ],
+    "insights": [
       {
-        "ticker": "XAR",
+        "ticker": "ALGM",
         "sentiment": "positive",
-        "sentiment_reasoning": "Gained 1.9% as defense contractors outperformed amid Middle East geopolitical tensions"
+        "sentiment_reasoning": "ALGM received a Zacks Rank #2 (Buy) rating with a VGM Score of B and Growth Style Score of A. The company is forecasting strong year-over-year earnings growth of 92.6%, with recent upward analyst estimate revisions and a consistent history of positive earnings surprises (+6.7% average). These factors collectively indicate strong growth potential and positive market outlook."
+      }
+    ]
+  },
+  {
+    "id": "32ad28a047e62821bf8c2acf30d03d4248748456a1e57d9a49cf389c5f0da62f",
+    "publisher": {
+      "name": "The Motley Fool",
+      "homepage_url": "https://www.fool.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+    },
+    "title": "Allegro: 3 Key Takeaways for Long-Term Investors",
+    "author": "The Motley Fool Team",
+    "published_utc": "2026-11-14T18:45:02Z",
+    "article_url": "https://www.fool.com/earnings/takeaways/2026/11/14/allegro-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "tickers": [
+      "ALGM"
+    ],
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb4204f36ed605fc54d4ba32e2cb31d1dd892afd6-800x450.jpg&w=1200&op=resize",
+    "description": "Allegro reported Q2 FY2027 sales of $277 million, up 29% year-over-year, driven by record data center sales ($46M) and automotive design wins (75% in xEV and ADAS). The company is benefiting from AI workload power demands requiring current sensors, vehicle electrification increasing chip content per vehicle, and factory efficiencies offsetting raw material inflation. Order bookings jumped 45% YoY, with management confident in exceeding mid-teens annual sales growth targets.",
+    "keywords": [
+      "AI data centers",
+      "current sensors",
+      "automotive electrification",
+      "ADAS systems",
+      "chip content",
+      "manufacturing efficiency",
+      "margin expansion",
+      "order bookings"
+    ],
+    "insights": [
+      {
+        "ticker": "ALGM",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Strong 29% YoY sales growth, record data center and automotive design wins, 45% YoY order booking growth, expanding chip content per unit in high-growth markets (AI, EVs, ADAS), and structural cost advantages through manufacturing efficiencies and pricing power provide multiple growth catalysts and margin protection."
       }
     ]
   }

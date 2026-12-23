@@ -1,400 +1,291 @@
 [
   {
-    "id": "d168bd6292b25267658cbadc5b106318a00881c184f7d4652f22aee19a2afcab",
+    "id": "c618dd1608448bdc9256aa56f5d1768929d00dd02a75108d375f1e7c321629ea",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Satya Nadella's Microsoft Needs Power. Joe Creed's Caterpillar Sells It.",
+    "title": "Forget Gas Turbines: This Stock Offers a Faster Path to AI Data Center Power",
     "author": "Reuben Gregg Brewer",
-    "published_utc": "2026-07-29T01:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/07/28/satya-nadellas-microsoft-needs-power-joe-creeds-ca/?source=iedfolrf0000001",
+    "published_utc": "2026-12-23T03:15:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/22/forget-gas-turbines-this-stock-offers-a-faster-path-to-ai-data-center-power/?source=iedfolrf0000001",
     "tickers": [
-      "CAT",
-      "MSFT",
-      "CVX",
-      "GEV",
-      "ORCL",
-      "ORCLpD",
-      "META",
-      "GOOG",
-      "GOOGL",
-      "GOOGM",
-      "GOOGN"
+      "BE",
+      "GEV"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F878698%2Fsatya-nadella_microsoft_msft_ceo_imagesource_microsoft-corporation.jpeg&w=1200&op=resize",
-    "description": "As tech giants like Microsoft race to build AI data centers requiring massive power infrastructure, Caterpillar stands to benefit significantly as a key supplier of generators for backup and primary power. With a record $63 billion backlog and 22% Q1 sales growth, Cat appears well-positioned for growth. However, the stock has doubled in a year and trades at valuations well above historical averages, suggesting caution for new investors despite strong fundamentals.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcbf88067a8130fa8c3001541e1a243794c17afe7-4000x2667.jpg&w=1200&op=resize",
+    "description": "AI data centers are driving surging electricity demand and increasingly need to bring their own power. GE Vernova sells turbines with a $107 billion backlog, a long-term beneficiary, but utilities' lengthy approval and build timelines mean it cannot quickly supply AI data centers. Bloom Energy's factory-built hydrogen fuel cells can be deployed quickly, including off-grid, with 138% year-over-year Q3 2026 sales growth and a possible first full-year profit in 2026. However, its 128x P/E ratio and extreme volatility make it suitable only for aggressive growth investors.",
     "keywords": [
-      "artificial intelligence",
-      "data centers",
-      "power infrastructure",
-      "generators",
-      "tech giants",
-      "valuation",
-      "backlog"
+      "AI data centers",
+      "electricity demand",
+      "hydrogen fuel cells",
+      "gas turbines",
+      "off-grid power",
+      "backlog",
+      "P/E ratio",
+      "AI bubble",
+      "volatility",
+      "electrification"
     ],
     "insights": [
       {
-        "ticker": "CAT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Strong beneficiary of AI data center buildout with record $63B backlog, 22% Q1 sales growth, and key supplier role to Microsoft and other hyperscalers. However, sentiment is tempered by overvaluation concerns."
-      },
-      {
-        "ticker": "MSFT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Leading AI infrastructure investment with $862B commitments across six major tech companies, accounting for 23% of total. Securing creative power solutions like Chevron partnership demonstrates strong execution."
-      },
-      {
-        "ticker": "CVX",
+        "ticker": "BE",
         "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as partner operating natural gas power plant for Microsoft data center, representing a business opportunity but not a primary focus of the article."
+        "sentiment_reasoning": "The article sees strong demand, rapid deployment speed, and 138% sales growth as positives, and it may turn a full-year profit in 2026. However, the 128x P/E ratio, 30%+ drawdowns, and dependence on AI sentiment make it suitable only for aggressive growth investors, resulting in a balanced view."
       },
       {
         "ticker": "GEV",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Identified as primary turbine supplier for the Microsoft-Chevron power plant project, but Caterpillar is positioned as the more significant beneficiary."
-      },
-      {
-        "ticker": "ORCL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of several tech companies investing heavily in AI data centers, but no specific analysis provided."
-      },
-      {
-        "ticker": "ORCLpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of several tech companies investing heavily in AI data centers, but no specific analysis provided."
-      },
-      {
-        "ticker": "META",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of several tech companies investing heavily in AI data centers, but no specific analysis provided."
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of several tech companies investing heavily in AI data centers, but no specific analysis provided."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of several tech companies investing heavily in AI data centers, but no specific analysis provided."
-      },
-      {
-        "ticker": "GOOGM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of several tech companies investing heavily in AI data centers, but no specific analysis provided."
-      },
-      {
-        "ticker": "GOOGN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as one of several tech companies investing heavily in AI data centers, but no specific analysis provided."
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article calls GE Vernova a long-term beneficiary of rising electricity demand, citing its massive $107 billion backlog and clearer outlook given its utility-leaning customer base. Its main drawback is that it cannot provide power to AI data centers quickly."
       }
     ]
   },
   {
-    "id": "853d30410365ae2ff8fd3f2c4823a967f356a725022f84f8d4a9b068ed968a2c",
+    "id": "ce35c77925218a1e2f0514fe0b31cda7d979221b6e6d1a5e8d0e2d8377581867",
+    "publisher": {
+      "name": "GlobeNewswire Inc.",
+      "homepage_url": "https://www.globenewswire.com",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/globenewswire.svg",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/globenewswire.ico"
+    },
+    "title": "South & Central America Energy Management Systems Market Forecast to Grow from $2.40 Billion (2025) to $4.75 Billion by 2034, Profiling Schneider Electric, Siemens, ABB & Other Key Players",
+    "author": "Not Specified",
+    "published_utc": "2026-12-22T15:59:00Z",
+    "article_url": "https://www.globenewswire.com/news-release/2026/12/22/3426223/28124/en/south-central-america-energy-management-systems-market-forecast-to-grow-from-2-40-billion-2025-to-4-75-billion-by-2034-profiling-schneider-electric-siemens-abb-other-key-players.html",
+    "tickers": [
+      "IBM",
+      "EMR",
+      "HON",
+      "ETN",
+      "GEV",
+      "JCI",
+      "STLA",
+      "ABBNY",
+      "SBGSY",
+      "SIEGY",
+      "MIELY"
+    ],
+    "image_url": "https://ml.globenewswire.com/Resource/Download/908fb457-7f8e-4a08-9081-5565e3dfb3d7",
+    "description": "The South & Central America energy management systems market is projected to grow from $2.40 billion in 2025 to $4.75 billion by 2034, a 7.9% CAGR from 2026 to 2034. Growth is driven by industrial expansion, infrastructure investment, digitalization, and demand for energy efficiency. Brazil is the largest country market, and manufacturing is the leading end-use industry. Hardware leads by component, and industrial energy management systems lead by system type. Stellantis' planned $6.08 billion regional investment and Brazil's growing automotive and oil and gas sectors add to electricity demand. Key players are expanding through partnerships, product launches, and acquisitions.",
+    "keywords": [
+      "energy management systems",
+      "South & Central America",
+      "market forecast",
+      "industrial expansion",
+      "IoT monitoring",
+      "Brazil",
+      "manufacturing",
+      "energy efficiency",
+      "digitalization",
+      "hardware",
+      "industrial energy management",
+      "Stellantis investment",
+      "oil and gas",
+      "smart energy technologies",
+      "competitive landscape"
+    ],
+    "insights": [
+      {
+        "ticker": "IBM",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "IBM is named only as a key competitor in the market, with no company-specific financial or product developments reported in the article."
+      },
+      {
+        "ticker": "EMR",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Emerson is named only as a key competitor in the market, with no company-specific developments reported."
+      },
+      {
+        "ticker": "HON",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Honeywell is listed only as a key competitor, with no company-specific developments or financial information in the article."
+      },
+      {
+        "ticker": "ETN",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Eaton is named only as a key competitor, with no specific developments or financial results reported."
+      },
+      {
+        "ticker": "GEV",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "GE Vernova is named only as a key competitor, with no company-specific developments or financial data in the article."
+      },
+      {
+        "ticker": "JCI",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Johnson Controls is listed only as a key competitor, with no company-specific developments reported."
+      },
+      {
+        "ticker": "STLA",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Stellantis announced a $6.08 billion investment to expand automotive products and production in South & Central America from 2025 to 2030, which is expected to raise electricity demand and support the regional market."
+      },
+      {
+        "ticker": "ABBNY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "ABB is highlighted in the headline and listed among key players pursuing regional expansion, innovation, and partnerships in a market projected to grow at a 7.9% CAGR."
+      },
+      {
+        "ticker": "SBGSY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Schneider Electric is highlighted in the headline and named as a key player benefiting from growing regional demand for energy management and optimization technologies."
+      },
+      {
+        "ticker": "SIEGY",
+        "sentiment": "positive",
+        "sentiment_reasoning": "Siemens is highlighted in the headline and noted for launching the Inhab Energy Monitor with Emporia in May 2024, reflecting product innovation in residential energy monitoring."
+      },
+      {
+        "ticker": "MIELY",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "Mitsubishi Electric is listed only as a key competitor, with no company-specific information provided."
+      }
+    ]
+  },
+  {
+    "id": "5439c7bc0c6096993c30272178557909d874708144b831b750074d543bcf7127",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Why GE Vernova Investors Should Ignore the Wind",
-    "author": "Catie Hogan",
-    "published_utc": "2026-07-26T13:30:00Z",
-    "article_url": "https://www.fool.com/investing/2026/07/26/why-ge-vernova-investors-should-ignore-the-wind/?source=iedfolrf0000001",
+    "title": "The 1 AI Infrastructure Stock I'd Buy Before 2027",
+    "author": "Leo Sun",
+    "published_utc": "2026-12-21T18:19:01Z",
+    "article_url": "https://www.fool.com/investing/2026/12/21/the-1-ai-infrastructure-stock-id-buy-before-2027/?source=iedfolrf0000001",
     "tickers": [
-      "GEV"
+      "GEV",
+      "GE"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F880335%2Fge-vernova-logo.png&w=1200&op=resize",
-    "description": "GE Vernova's stock fell 6% after Q2 earnings missed expectations, with its wind segment revenue declining 10% and orders falling 40%. However, the company's overall performance remains strong with 22% revenue growth, orders surging 88% to $24.2 billion, and a record $176 billion backlog. Management raised full-year guidance, and the power and electrification divisions are driving growth, particularly from AI-related infrastructure demand. Analysts suggest the wind segment's weakness is overshadowing a much stronger business narrative.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fdbd9db0fcb9ae32ef2e7aa1bcb286101beed2409-2560x1440.jpg&w=1200&op=resize",
+    "description": "GE Vernova, the former energy division of General Electric, has fallen about 30% from its June 2026 record high of $1,174.86 to roughly $820, yet the author still considers it his top AI infrastructure pick before 2027. Orders surged 92% year over year in the first nine months of 2026, driven by Power and Electrification demand from AI data centers, and its backlog reached $197 billion with projections of $250 billion by end of 2027. Valuation has compressed to about 30 times 2026 adjusted EBITDA from 47 times at the peak, while fears of peaking AI infrastructure spending, rising rates, and regulatory pushback on data centers drove the pullback. The author views the company's scale and diversification as strong long-term advantages despite possible lumpy growth.",
     "keywords": [
       "GE Vernova",
-      "Q2 earnings",
-      "wind segment decline",
-      "revenue growth",
-      "backlog",
-      "power and electrification",
       "AI infrastructure",
+      "gas turbines",
+      "data centers",
+      "backlog",
+      "orders growth",
+      "valuation",
+      "stock pullback",
+      "electrification",
+      "power generation",
       "free cash flow"
     ],
     "insights": [
       {
         "ticker": "GEV",
         "sentiment": "positive",
-        "sentiment_reasoning": "Despite near-term wind segment weakness, the company demonstrates strong fundamentals with 22% revenue growth, 88% order growth, record $176B backlog, increased free cash flow to $5.1B, and raised full-year guidance. The power and electrification divisions are rapidly expanding and well-positioned for AI infrastructure growth, making the stock decline an opportunity for long-term investors."
+        "sentiment_reasoning": "The author calls it his top AI infrastructure stock to buy before 2027, citing rapid order growth (92% YoY in first nine months of 2026), a backlog growing toward $250 billion, projected FCF over $16-17 billion, a reasonable valuation after the pullback, and a 44% EBITDA CAGR expected through 2030. Risks such as slowing AI spending and regulatory headwinds are acknowledged but viewed as manageable."
+      },
+      {
+        "ticker": "GE",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "GE Aerospace is mentioned only as the parent of the former GE energy division and as a stock the author's firm recommends or holds positions in, with no substantive analysis or opinion offered in the article."
       }
     ]
   },
   {
-    "id": "164601b1ce3c1345b3e294cad631e6c4ada9caac04a841bb7f63ad0cd13b7687",
+    "id": "585a6dee620e15a16b626fcbd509993d758900d3e0f00ff11513e20954364c90",
     "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
+      "name": "Zacks Investment Research",
+      "homepage_url": "https://www.zacks.com/",
+      "logo_url": "https://s3.polygon.io/public/assets/news/logos/zacks.png",
+      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/zacks.ico"
     },
-    "title": "This Industrial Stock Is Up 533% in 2 Years. I Predict It Will Join the Dow if Caterpillar Issues a Stock Split.",
-    "author": "Daniel Foelber",
-    "published_utc": "2026-07-25T00:15:00Z",
-    "article_url": "https://www.fool.com/investing/2026/07/24/this-industrial-stock-is-up-533-in-2-years-i-pred/?source=iedfolrf0000001",
+    "title": "Can SolarEdge's US-Made Optimizer Give It a Competitive Edge?",
+    "author": "Na",
+    "published_utc": "2026-12-21T13:08:00Z",
+    "article_url": "https://www.zacks.com/stock/news/3048303/can-solaredge-s-us-made-optimizer-give-it-a-competitive-edge?cid=CS-ZC-FT-analyst_blog|quick_take-3048303",
     "tickers": [
-      "GEV",
-      "CAT",
-      "GS",
-      "GSpA",
-      "GSpC",
-      "GSpD",
-      "NKE",
-      "GOOG",
-      "GOOGL",
-      "GOOGM",
-      "GOOGN"
+      "SEDG",
+      "ETN",
+      "GEV"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F878923%2Fengineers-working-with-specialized-industrial-machinery.jpg&w=1200&op=resize",
-    "description": "GE Vernova has surged 533% in two years and could potentially join the Dow Jones Industrial Average if Caterpillar issues a stock split to rebalance the index's industrial sector weighting. The company supplies heavy-duty gas turbines for AI data centers and trades at a reasonable 30.8 P/E ratio, though earnings growth is expected to decelerate after 2026, making it suitable only for risk-tolerant investors.",
+    "image_url": "https://staticx-tuner.zacks.com/images/articles/main/36/2625.jpg",
+    "description": "SolarEdge (SEDG) launched its Duo Power Optimizer for U.S. commercial and industrial solar installations, manufactured in Florida. The device connects two solar modules to one optimizer while maintaining independent maximum power point tracking, cutting optimizer units by 50% versus one-to-one designs and potentially lowering installer labor costs. The product is designed to meet U.S. Domestic Content and Foreign Entity of Concern requirements, subject to project eligibility. Shipments begin January 2027. Financial impact will depend on customer adoption, shipment volumes, and pricing competitiveness. The article also highlights Eaton and GE Vernova as possible beneficiaries of rising commercial solar adoption. SEDG shares have fallen 62.1% over six months, and its Zacks Rank is #3 (Hold).",
     "keywords": [
+      "SolarEdge",
+      "Duo Power Optimizer",
+      "commercial solar",
+      "industrial solar",
+      "domestic manufacturing",
+      "Foreign Entity of Concern",
+      "module-level optimization",
+      "Eaton",
       "GE Vernova",
-      "Dow Jones Industrial Average",
-      "stock split",
-      "AI infrastructure",
-      "industrial sector",
-      "data centers",
-      "Caterpillar"
+      "renewable energy"
     ],
     "insights": [
       {
+        "ticker": "SEDG",
+        "sentiment": "neutral",
+        "sentiment_reasoning": "The Duo optimizer could lower installation costs, expand the product line, and benefit from domestic manufacturing, and estimated EPS growth is strong. However, shares fell 62.1% over six months, the stock's gains depend on uncertain customer adoption and pricing, and the Zacks Rank is Hold (#3)."
+      },
+      {
+        "ticker": "ETN",
+        "sentiment": "positive",
+        "sentiment_reasoning": "The article says rising solar adoption could drive demand for its electrical protection, power distribution, and transformer products used in commercial and industrial solar installations."
+      },
+      {
         "ticker": "GEV",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong 533% two-year performance and industry-leading position in AI data center equipment supply. However, sentiment is tempered by expected earnings deceleration after 2026 and cyclical risk exposure."
-      },
-      {
-        "ticker": "CAT",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a heavily weighted Dow component (10.3%) that would need to issue a stock split to accommodate GE Vernova. No specific positive or negative outlook provided."
-      },
-      {
-        "ticker": "GS",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Noted as the top-weighted Dow component (12.4%) with strong recent performance, but mentioned primarily for index weighting context rather than investment recommendation."
-      },
-      {
-        "ticker": "GSpA",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Noted as the top-weighted Dow component (12.4%) with strong recent performance, but mentioned primarily for index weighting context rather than investment recommendation."
-      },
-      {
-        "ticker": "GSpC",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Noted as the top-weighted Dow component (12.4%) with strong recent performance, but mentioned primarily for index weighting context rather than investment recommendation."
-      },
-      {
-        "ticker": "GSpD",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Noted as the top-weighted Dow component (12.4%) with strong recent performance, but mentioned primarily for index weighting context rather than investment recommendation."
-      },
-      {
-        "ticker": "NKE",
-        "sentiment": "negative",
-        "sentiment_reasoning": "Described as hovering near a 12-year low with a turnaround taking longer than expected. Suggested as a candidate for removal from the Dow to make room for GE Vernova."
-      },
-      {
-        "ticker": "GOOG",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a precedent example for stock split (20-for-1 in 2022) before Dow inclusion, used for comparative context only."
-      },
-      {
-        "ticker": "GOOGL",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a precedent example for stock split (20-for-1 in 2022) before Dow inclusion, used for comparative context only."
-      },
-      {
-        "ticker": "GOOGM",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a precedent example for stock split (20-for-1 in 2022) before Dow inclusion, used for comparative context only."
-      },
-      {
-        "ticker": "GOOGN",
-        "sentiment": "neutral",
-        "sentiment_reasoning": "Mentioned as a precedent example for stock split (20-for-1 in 2022) before Dow inclusion, used for comparative context only."
+        "sentiment_reasoning": "The article says growing renewable installations could increase demand for its grid integration, power conversion, and electrification technologies that connect solar generation to the grid."
       }
     ]
   },
   {
-    "id": "840669197be8720c0a7eb0401be1ebe912e2b8af2274c36844303e06610fe400",
+    "id": "2b24231986c82e0ae8b97f66ac111b622b2e64b58ab0bfc4bff763c9372459c8",
     "publisher": {
       "name": "The Motley Fool",
       "homepage_url": "https://www.fool.com/",
       "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
       "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
     },
-    "title": "Want to Be a Millionaire? Buy These 3 Stocks and Hold for 20 Years",
-    "author": "Keith Speights",
-    "published_utc": "2026-07-24T08:17:00Z",
-    "article_url": "https://www.fool.com/investing/2026/07/24/want-to-be-a-millionaire-buy-these-3-stocks-and-ho/?source=iedfolrf0000001",
+    "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid",
+    "author": "Courtney Carlsen",
+    "published_utc": "2026-12-20T16:43:02Z",
+    "article_url": "https://www.fool.com/investing/2026/12/20/stocks-buy-before-2027-power-ai-data-centers-without-waiting-on-grid/?source=iedfolrf0000001",
     "tickers": [
+      "BE",
       "GEV",
-      "NEE",
-      "NEEpN",
-      "NEEpS",
-      "NEEpT",
-      "NEEpU",
-      "NEEpV",
-      "NEEpW",
-      "BIP",
-      "BIPH",
-      "BIPI",
-      "BIPJ",
-      "BIPpA",
-      "BIPpB",
-      "D"
+      "GNRC"
     ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F879465%2Fhands-behind-head-young-woman.jpg&w=1200&op=resize",
-    "description": "The article recommends three stocks for long-term wealth building over 20 years: GE Vernova, a leader in power generation technologies benefiting from AI demand; NextEra Energy, the largest U.S. electric utility expanding through a $66.8 billion acquisition of Dominion Energy; and Brookfield Infrastructure, a diversified infrastructure company offering income and growth. All three are positioned to benefit from global electrification and AI-driven energy demand.",
+    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F131e173bcc51b1aa5e3235c9c5533de56e3ffd51-1672x941.jpg&w=1200&op=resize",
+    "description": "Grid interconnection delays are pushing AI data center operators toward on-site power, benefiting three industrial companies. Bloom Energy may gain its largest deployment yet from a proposed 4.3 GW SpaceX project, though no binding contract is confirmed. GE Vernova holds a $197 billion backlog with slot reservations stretching to 2032, and its stock has fallen 37% from its 52-week high. Generac's data center backlog reached $4.5 billion, driven by a major Amazon supply deal. The author views all three as buys before 2027.",
     "keywords": [
-      "long-term investing",
-      "compound growth",
-      "renewable energy",
-      "AI demand",
-      "utilities",
-      "infrastructure",
-      "electrification"
+      "AI data centers",
+      "on-site power",
+      "grid constraints",
+      "interconnection delays",
+      "Bloom Energy",
+      "GE Vernova",
+      "Generac",
+      "fuel cells",
+      "gas turbines",
+      "backlog",
+      "SpaceX",
+      "Amazon",
+      "hyperscalers"
     ],
     "insights": [
       {
-        "ticker": "GEV",
+        "ticker": "BE",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong growth trajectory with $163 billion backlog representing 3.5+ years of sales; powers ~25% of world's electricity; positioned to benefit from AI revolution and global electrification trends; Wall Street expects continued upside."
+        "sentiment_reasoning": "The article highlights a potential 4.3 GW SpaceX deal, its largest yet, with analysts estimating up to $8 billion in revenue for the full site, plus expanded manufacturing space and raised revenue guidance of 122% year-over-year growth. The lack of a confirmed binding contract tempers the outlook somewhat."
       },
-      {
-        "ticker": "NEE",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest U.S. electric utility with planned $66.8 billion acquisition of Dominion Energy to become world's largest regulated utility; targeting 8%+ annual EPS growth through 2035; strong dividend growth plans; benefits from AI-driven energy demand."
-      },
-      {
-        "ticker": "NEEpN",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest U.S. electric utility with planned $66.8 billion acquisition of Dominion Energy to become world's largest regulated utility; targeting 8%+ annual EPS growth through 2035; strong dividend growth plans; benefits from AI-driven energy demand."
-      },
-      {
-        "ticker": "NEEpS",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest U.S. electric utility with planned $66.8 billion acquisition of Dominion Energy to become world's largest regulated utility; targeting 8%+ annual EPS growth through 2035; strong dividend growth plans; benefits from AI-driven energy demand."
-      },
-      {
-        "ticker": "NEEpT",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest U.S. electric utility with planned $66.8 billion acquisition of Dominion Energy to become world's largest regulated utility; targeting 8%+ annual EPS growth through 2035; strong dividend growth plans; benefits from AI-driven energy demand."
-      },
-      {
-        "ticker": "NEEpU",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest U.S. electric utility with planned $66.8 billion acquisition of Dominion Energy to become world's largest regulated utility; targeting 8%+ annual EPS growth through 2035; strong dividend growth plans; benefits from AI-driven energy demand."
-      },
-      {
-        "ticker": "NEEpV",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest U.S. electric utility with planned $66.8 billion acquisition of Dominion Energy to become world's largest regulated utility; targeting 8%+ annual EPS growth through 2035; strong dividend growth plans; benefits from AI-driven energy demand."
-      },
-      {
-        "ticker": "NEEpW",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Largest U.S. electric utility with planned $66.8 billion acquisition of Dominion Energy to become world's largest regulated utility; targeting 8%+ annual EPS growth through 2035; strong dividend growth plans; benefits from AI-driven energy demand."
-      },
-      {
-        "ticker": "BIP",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Diversified global infrastructure portfolio with 4.5-4.7% dividend yields; targets 12-15% annual returns on invested capital; expects 10%+ annual FFO growth; 85% of FFO inflation-protected; described as resilient growth/income alternative."
-      },
-      {
-        "ticker": "BIPH",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Diversified global infrastructure portfolio with 4.5-4.7% dividend yields; targets 12-15% annual returns on invested capital; expects 10%+ annual FFO growth; 85% of FFO inflation-protected; described as resilient growth/income alternative."
-      },
-      {
-        "ticker": "BIPI",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Diversified global infrastructure portfolio with 4.5-4.7% dividend yields; targets 12-15% annual returns on invested capital; expects 10%+ annual FFO growth; 85% of FFO inflation-protected; described as resilient growth/income alternative."
-      },
-      {
-        "ticker": "BIPJ",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Diversified global infrastructure portfolio with 4.5-4.7% dividend yields; targets 12-15% annual returns on invested capital; expects 10%+ annual FFO growth; 85% of FFO inflation-protected; described as resilient growth/income alternative."
-      },
-      {
-        "ticker": "BIPpA",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Diversified global infrastructure portfolio with 4.5-4.7% dividend yields; targets 12-15% annual returns on invested capital; expects 10%+ annual FFO growth; 85% of FFO inflation-protected; described as resilient growth/income alternative."
-      },
-      {
-        "ticker": "BIPpB",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Diversified global infrastructure portfolio with 4.5-4.7% dividend yields; targets 12-15% annual returns on invested capital; expects 10%+ annual FFO growth; 85% of FFO inflation-protected; described as resilient growth/income alternative."
-      },
-      {
-        "ticker": "D",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Being acquired by NextEra Energy in a $66.8 billion all-stock transaction, positioning it as part of the world's largest regulated electric utility."
-      }
-    ]
-  },
-  {
-    "id": "18987e3629c14429d26b08e7e5948143f7502e2c90f5bba05b6e83fd5e82e355",
-    "publisher": {
-      "name": "The Motley Fool",
-      "homepage_url": "https://www.fool.com/",
-      "logo_url": "https://s3.polygon.io/public/assets/news/logos/themotleyfool.svg",
-      "favicon_url": "https://s3.polygon.io/public/assets/news/favicons/themotleyfool.ico"
-    },
-    "title": "5 Stocks Poised to Outperform With Their Best Growth Still Ahead",
-    "author": "Micah Zimmerman",
-    "published_utc": "2026-07-19T10:24:00Z",
-    "article_url": "https://www.fool.com/investing/2026/07/19/stocks-poised-outperform-best-growth-ahead/?source=iedfolrf0000001",
-    "tickers": [
-      "GEV",
-      "VRT",
-      "FIX",
-      "STRL",
-      "POWL"
-    ],
-    "image_url": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F879095%2Fgettyimages-1437903456.jpg&w=1200&op=resize",
-    "description": "Five financially strong industrial companies\u2014GE Vernova, Vertiv Holdings, Comfort Systems USA, Sterling Infrastructure, and Powell Industries\u2014are positioned to benefit from AI data center expansion and power grid electrification. Each company has strong balance sheets with low debt and substantial cash reserves, enabling continued investment and growth. However, valuations are elevated and all five are exposed to the same cyclical theme, so a slowdown in data center spending could impact them collectively.",
-    "keywords": [
-      "AI infrastructure",
-      "data centers",
-      "power grid electrification",
-      "industrial stocks",
-      "balance sheet strength",
-      "low debt",
-      "backlog growth"
-    ],
-    "insights": [
       {
         "ticker": "GEV",
         "sentiment": "positive",
-        "sentiment_reasoning": "Strong cash position ($10B+), minimal debt, quadrupled free cash flow, massive backlog ($160B+), and record data center equipment orders indicate robust growth potential in AI infrastructure."
+        "sentiment_reasoning": "The company reports a $197 billion backlog up 45% year over year, slot reservations extending to 2032, and a broad installed base generating about a quarter of the world's electricity. The author sees the 37% stock decline from its high as a buying opportunity, though debate over the duration of the AI power boom is acknowledged."
       },
       {
-        "ticker": "VRT",
+        "ticker": "GNRC",
         "sentiment": "positive",
-        "sentiment_reasoning": "Direct beneficiary of data center expansion with $15B backlog, strong free cash flow generation, modest leverage, and recent investment-grade bond refinancing improve financial flexibility."
-      },
-      {
-        "ticker": "FIX",
-        "sentiment": "positive",
-        "sentiment_reasoning": "50% revenue from data center/technology projects, record-level backlog, $1B+ annual operating cash flow, and light leverage position the company well for continued growth."
-      },
-      {
-        "ticker": "STRL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Net cash position provides flexibility, backlog jumped over 100%, and major semiconductor campus project indicate strong demand and growth runway."
-      },
-      {
-        "ticker": "POWL",
-        "sentiment": "positive",
-        "sentiment_reasoning": "Fortress balance sheet with hundreds of millions in cash and no drawn debt, nearly 100% surge in new orders, record backlog, and largest data center order in company history ($400M+) signal significant demand acceleration."
+        "sentiment_reasoning": "A long-term Amazon supply deal lifted its data center backlog to $4.5 billion, with $2.4 billion in deliveries expected over two years. The company is tripling large-megawatt capacity and projects data center sales to rise from about $500 million in 2026 to over $2 billion in 2027."
       }
     ]
   }
